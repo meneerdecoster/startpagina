@@ -1,17 +1,17 @@
 {
- "bijgewerkt": "2026-11-28T04:21:07+07:00",
+ "bijgewerkt": "2026-11-29T04:50:00+07:00",
  "gezondheid": {
-  "streak": 16,
+  "streak": 17,
   "laatste": {
-   "datum": "2026-11-27",
-   "water": 3.07,
+   "datum": "2026-11-28",
+   "water": 2.5,
    "sporttype": null,
    "notitie": null
   },
   "week": {
    "dagen": 7,
    "water": 2.72,
-   "koffie": 0.29,
+   "koffie": 0.43,
    "sport": 0,
    "sauna": 0,
    "alcoholvrij": 7,
@@ -22,19 +22,15 @@
    "water25": 6
   },
   "jaar": {
-   "dagen": 46,
+   "dagen": 47,
    "sport_pct": 30,
-   "water": 2.24,
+   "water": 2.25,
    "alcohol_week": 3.3,
    "sauna": 24,
    "oneup": 9
   },
   "reeksen": {
    "water": [
-    {
-     "d": "2026-11-14",
-     "v": 2.5
-    },
     {
      "d": "2026-11-15",
      "v": 1.25
@@ -86,13 +82,13 @@
     {
      "d": "2026-11-27",
      "v": 3.07
+    },
+    {
+     "d": "2026-11-28",
+     "v": 2.5
     }
    ],
    "koffie": [
-    {
-     "d": "2026-11-14",
-     "v": 1.0
-    },
     {
      "d": "2026-11-15",
      "v": 0.0
@@ -143,15 +139,15 @@
     },
     {
      "d": "2026-11-27",
+     "v": 1.0
+    },
+    {
+     "d": "2026-11-28",
      "v": 1.0
     }
    ],
    "alcohol": [
     {
-     "d": "2026-11-14",
-     "v": 0.0
-    },
-    {
      "d": "2026-11-15",
      "v": 0.0
     },
@@ -201,6 +197,10 @@
     },
     {
      "d": "2026-11-27",
+     "v": 0.0
+    },
+    {
+     "d": "2026-11-28",
      "v": 0.0
     }
    ]
@@ -213,19 +213,19 @@
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen, Sévérine",
-   "sub": "Vandaag: een winterwandeling in de Kempen en recepten van Ottolenghi."
+   "sub": "Vandaag: een wandeling bij Rochefort en linzenrecepten van Ottolenghi."
   },
   "middag": {
    "titel": "Fijne middag, Sévérine",
-   "sub": "Combineer een citytrip met een kerstmarkt of droom weg bij de Griekse eilanden in de winter."
+   "sub": "Droom weg bij Griekenland buiten het seizoen of boek een kerstmarkt per trein."
   },
   "avond": {
    "titel": "Een mooie avond, Sévérine",
-   "sub": "Lees over sfeervolle haarden, alcoholvrije wijn en wat je darmen blij maakt."
+   "sub": "Lees over darmgezondheid, wijntrends en interieur voor een warme winter."
   },
   "nacht": {
    "titel": "Rustige nacht, Sévérine",
-   "sub": "Wees vriendelijk wanneer het kan, ook voor jezelf. Slaap zacht."
+   "sub": "Gevoelens komen en gaan als wolken. Adem rustig en slaap zacht."
   }
  },
  "boek_gebruikt": [
@@ -253,90 +253,119 @@
  "ontdek": [
   {
    "label": "Wandelroute",
-   "titel": "Langs de Kleine Nete: ontdekkingstocht in Herentals",
-   "samenvatting": "Een Flanders' Finest-wandeling in en rond Herentals, langs het water van de Kleine Nete. Handig als korte winterdagtocht in de Kempen; bekijk de afstand en het vertrekpunt op de pagina.",
-   "bron": "Visit Flanders",
-   "url": "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-langs-de-kleine-nete-ontdekkingstocht-herentals"
-  },
-  {
-   "label": "Recept",
-   "titel": "Winterrecepten van Ottolenghi",
-   "samenvatting": "Een verzameling winterrecepten met veel groenten, peulvruchten en kruiden. Zoek er iets uit dat je als maaltijd op tafel kan zetten, bijvoorbeeld met geroosterde wortelgroenten.",
-   "bron": "Ottolenghi",
-   "url": "https://ottolenghi.co.uk/recipes/winter-recipes"
-  },
-  {
-   "label": "Griekenland",
-   "titel": "Griekse eilanden die in de winter nog schitteren",
-   "samenvatting": "Waarom sommige Griekse eilanden buiten het seizoen aantrekkelijk zijn: rustig, mild en met open dorpjes. Een idee als je buiten de drukte wil reizen.",
-   "bron": "Ferryhopper",
-   "url": "https://www.ferryhopper.com/en/blog/featured/top-greek-islands-visit-winter"
-  },
-  {
-   "label": "Citytrip",
-   "titel": "Een kerstmarkt combineren met een citytrip",
-   "samenvatting": "Tips om een stedentrip en een kerstmarktbezoek te combineren, vanuit België goed haalbaar met trein of auto.",
-   "bron": "Touring",
-   "url": "https://www.touring.be/nl/node/5351"
-  },
-  {
-   "label": "Interieur",
-   "titel": "Het hart van je huis: haarden die sfeer en warmte brengen",
-   "samenvatting": "Een inspirerend overzicht van haarden en kachels als warm middelpunt van de woonkamer, ideaal voor donkere wintermaanden.",
-   "bron": "Residence",
-   "url": "https://www.residence.nl/het-hart-van-je-huis"
-  },
-  {
-   "label": "Wandelroute",
-   "titel": "Duinengordelroute (paars) in Nationaal Park Hoge Kempen",
-   "samenvatting": "Een route door de duinen en heide van de Hoge Kempen, onderdeel van Flanders' Finest. Een stevige winterwandeling met veel natuur.",
-   "bron": "Visit Flanders",
-   "url": "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-nationaal-park-hoge-kempen-duinengordelroute-paars"
+   "titel": "Rochefort: een mooie winterwandeling in de Famenne",
+   "samenvatting": "Een wandeling in en rond Rochefort met grotten, bos en dorpjes. Kijk op de pagina voor afstand en vertrekpunt; fijn als dagtocht met de trein of auto.",
+   "bron": "Decathlon Outdoor",
+   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-rochefort"
   },
   {
    "label": "Gezond leven",
-   "titel": "Wat voed je je microbioom het best?",
-   "samenvatting": "Een longread van Wageningen University over hoe je je darmbacteriën voedt, met aandacht voor vezels en gevarieerd eten.",
-   "bron": "Wageningen University & Research",
-   "url": "https://www.wur.nl/nl/longread/wur-onderzoekt-wat-je-je-microbioom-het-beste-voert"
+   "titel": "Wat is de nieuwe norm van 'darmgezondheid'?",
+   "samenvatting": "Een artikel over wat darmgezondheid vandaag betekent en wat je er zelf aan kan doen met vezels en gevarieerd eten.",
+   "bron": "Welingelichte Kringen",
+   "url": "https://www.welingelichtekringen.nl/gezondheid/wat-is-de-nieuwe-norm-van-darmgezondheid-en-wat-heb-jij-daar-aan"
   },
   {
-   "label": "Mode",
-   "titel": "Statement-oorringen voor herfst-winter 2026 zijn nog nooit zo groot geweest",
-   "samenvatting": "Over de grote oorringen die dit seizoen de show stelen, en hoe je ze combineert met een rustige winteroutfit.",
-   "bron": "ELLE België",
-   "url": "https://www.elle.be/nl/438489-statement-oorringen-trend.html"
-  },
-  {
-   "label": "Antwerpen",
-   "titel": "Winter in Antwerpen: meer dan een kerstmarkt",
-   "samenvatting": "Een overzicht van wat je deze winter in Antwerpen kan doen naast de kerstmarkt: cultuur, lichtjes en gezellige plekken.",
-   "bron": "Visit Antwerpen",
-   "url": "https://visit.antwerpen.be/en/winter-in-antwerp-much-more-than-a-christmas-market"
-  },
-  {
-   "label": "Wonen",
-   "titel": "De zeven warmste items voor jouw winter in huis",
-   "samenvatting": "Een selectie van sfeermakers voor de winter, zoals warme texturen en zachte verlichting.",
-   "bron": "Residence",
-   "url": "https://www.residence.nl/Warme-Items-thuis"
-  },
-  {
-   "label": "Wijntrend",
-   "titel": "Jonge drinkers duwen alcoholvrije wijn naar een wereldwijde piek",
-   "samenvatting": "Een artikel over de groeiende markt van alcoholvrije wijn, aangedreven door jongere drinkers.",
-   "bron": "Vinetur",
-   "url": "https://www.vinetur.com/en/amp/20260723104741/younger-drinkers-propel-a-global-surge-in-no-alcohol-wine.html"
+   "label": "Recept",
+   "titel": "Yotam Ottolenghi's linzenrecepten",
+   "samenvatting": "Een reeks linzengerechten van Ottolenghi: vol kruiden, groenten en plantaardige eiwitten, perfect voor koude dagen.",
+   "bron": "Inkl / The Guardian",
+   "url": "https://www.inkl.com/news/yotam-ottolenghi-s-lentil-recipes"
   },
   {
    "label": "Citytrip",
-   "titel": "Wintercitytrips: de beste steden om in de winter te bezoeken",
-   "samenvatting": "Een overzicht van steden die in de winter extra leuk zijn, met kerstmarkten, musea en gezellige café's.",
-   "bron": "27Vakantiedagen",
-   "url": "https://www.27vakantiedagen.nl/stedentrip-winter-beste-steden/"
+   "titel": "Kerstmarkten in Europa met de trein",
+   "samenvatting": "Een overzicht van kerstmarkten die je met Eurostar vlot bereikt vanuit Brussel, handig als je een citytrip met sfeer zoekt.",
+   "bron": "Eurostar",
+   "url": "https://www.eurostar.com/be-nl/bestemmingen/kerstmarkten-europa"
+  },
+  {
+   "label": "Mode",
+   "titel": "Winter 2026: zes luxetrends",
+   "samenvatting": "Over de grote modetrends van deze winter, van dramatische stoffen tot kant en bont (kunstbont als alternatief).",
+   "bron": "Who What Wear",
+   "url": "https://www.whowhatwear.com/fashion/trends/luxury-fashion-trends-winter-2026"
+  },
+  {
+   "label": "Griekenland",
+   "titel": "Wat je in Griekenland meer kan genieten als het afkoelt",
+   "samenvatting": "Over reizen naar Griekenland buiten het seizoen: rustiger, goedkoper en vol lokale tradities. Bekijk welke streken en eilanden dan het mooist zijn.",
+   "bron": "Ferryhopper",
+   "url": "https://www.ferryhopper.com/en/blog/featured/greece-autumn-winter-what-to-do"
+  },
+  {
+   "label": "Interieur",
+   "titel": "5 grote interieurtrends voor 2026",
+   "samenvatting": "Een overzicht van de kleuren, materialen en sferen die het komende jaar je interieur bepalen.",
+   "bron": "Elle België",
+   "url": "https://www.elle.be/nl/422915-5-grote-interieurtrends-voor-2026.html"
+  },
+  {
+   "label": "Wijntrend",
+   "titel": "Wijntrends van 2026",
+   "samenvatting": "Over de trends die wijn beïnvloeden: minder drinken maar beter, nieuwe druivenrassen en meer aandacht voor alcoholvrij.",
+   "bron": "Fine Dining Lovers",
+   "url": "https://www.finedininglovers.com/explore/articles/wine-trends-will-define-2026"
+  },
+  {
+   "label": "Recept",
+   "titel": "Vegetarische Ottolenghi-klassiekers",
+   "samenvatting": "Een selectie vegetarische gerechten van Ottolenghi, vol smaak met groenten en kruiden.",
+   "bron": "The Happy Foodie",
+   "url": "https://thehappyfoodie.co.uk/articles/ultimate-vegetarian-ottolenghi-recipes/"
+  },
+  {
+   "label": "Koffietrend",
+   "titel": "Specialty coffee: trends om in de gaten te houden",
+   "samenvatting": "Over nieuwe zetmethodes en koffies die specialty coffee in 2026 vormgeven.",
+   "bron": "FoodNavigator",
+   "url": "https://www.foodnavigator.com/Article/2026/01/28/top-coffee-trends-functional-coffee-rtd-specialty-coffee-cold-brew/"
+  },
+  {
+   "label": "Wandelroute",
+   "titel": "Natuurpark van de Twee Ourthes",
+   "samenvatting": "Een wandelgebied in de Ardennen met rivieren en bossen. Kijk op de pagina voor routes en afstanden.",
+   "bron": "Decathlon Outdoor",
+   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/natural-park-two-ourthes"
+  },
+  {
+   "label": "Wonen",
+   "titel": "Woontrend Terra Lux",
+   "samenvatting": "Een woontrend met aardse, warme tinten en natuurlijke materialen voor een gezellige sfeer thuis.",
+   "bron": "Hornbach",
+   "url": "https://www.hornbach.nl/projecten/woontrend-terra-lux/"
   }
  ],
  "ontdek_gebruikt": [
+  {
+   "datum": "2026-11-29",
+   "onderwerpen": [
+    "Citytrip",
+    "Gezond leven",
+    "Griekenland",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-rochefort",
+    "https://www.welingelichtekringen.nl/gezondheid/wat-is-de-nieuwe-norm-van-darmgezondheid-en-wat-heb-jij-daar-aan",
+    "https://www.inkl.com/news/yotam-ottolenghi-s-lentil-recipes",
+    "https://www.eurostar.com/be-nl/bestemmingen/kerstmarkten-europa",
+    "https://www.whowhatwear.com/fashion/trends/luxury-fashion-trends-winter-2026",
+    "https://www.ferryhopper.com/en/blog/featured/greece-autumn-winter-what-to-do",
+    "https://www.elle.be/nl/422915-5-grote-interieurtrends-voor-2026.html",
+    "https://www.finedininglovers.com/explore/articles/wine-trends-will-define-2026",
+    "https://thehappyfoodie.co.uk/articles/ultimate-vegetarian-ottolenghi-recipes/",
+    "https://www.foodnavigator.com/Article/2026/01/28/top-coffee-trends-functional-coffee-rtd-specialty-coffee-cold-brew/",
+    "https://www.decathlon-outdoor.com/nl-be/inspire/natural-park-two-ourthes",
+    "https://www.hornbach.nl/projecten/woontrend-terra-lux/"
+   ]
+  },
   {
    "datum": "2026-11-28",
    "onderwerpen": [
@@ -571,25 +600,25 @@
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Rustig nadenken voor je beslist werkt vandaag in je voordeel. Rond wat nog openstaat af en gun jezelf een kalme avond.",
-   "stier": "Een goed gesprek kan je nieuwe inspiratie geven. Durf een idee voor te stellen, en een korte wandeling helpt om je hoofd leeg te maken.",
-   "tweelingen": "De volle maan van deze week maakte duidelijk wat echt aandacht verdient. Kies vandaag een paar haalbare prioriteiten.",
-   "kreeft": "Je eigen behoeften verdienen vandaag wat meer ruimte. Een eerlijk gesprek brengt je dichter bij wie je graag ziet.",
-   "leeuw": "Stilte en voorbereiding brengen je vandaag meer dan applaus van buitenaf. Plan wat ongestoorde tijd samen.",
-   "maagd": "Mars in jouw teken geeft je nieuwe zin om eraan te beginnen. Neem wel niet te veel tegelijk op je.",
-   "weegschaal": "Werk en langetermijnplannen staan centraal. Praat open over drukke agenda's, dan blijft alles in evenwicht.",
-   "schorpioen": "Een frisse kijk of iets nieuws leren maakt je dag waardevol. Samen iets beleven brengt nieuwe energie.",
-   "boogschutter": "Je ambitie groeit, en tegelijk zoek je eerlijkheid in je relaties. Een open gesprek over vertrouwen doet deugd.",
-   "steenbok": "Samenwerken en goede gesprekken tonen kansen die je over het hoofd zag. Verdeel taken wat eerlijker.",
-   "waterman": "Kleine, praktische aanpassingen in je routine geven meer rust. Een vriendelijk gebaar versterkt je banden.",
-   "vissen": "Creativiteit en hobby's die je echt blij maken staan in de kijker. Speelse momenten met je lief zijn vandaag extra fijn."
+   "ram": "Vandaag werkt een rustig tempo beter dan haast. Neem de tijd voor één ding dat je al lang wou doen.",
+   "stier": "Een vertrouwde plek geeft je nu energie. Maak het jezelf gezellig en geniet van een warme kop thee.",
+   "tweelingen": "Je nieuwsgierigheid wordt beloond: een gesprek of boek kan je een frisse invalshoek geven.",
+   "kreeft": "Luister naar je gevoel, maar geef jezelf ook ruimte om af te wachten. Een zachte wandeling doet deugd.",
+   "leeuw": "Je straalt vanzelf als je doet wat je graag doet. Deel een compliment met iemand in je buurt.",
+   "maagd": "Een beetje orde in je omgeving brengt rust in je hoofd. Begin klein en laat perfectie even los.",
+   "weegschaal": "Zoek vandaag evenwicht tussen geven en ontvangen. Een mooi moment van stilte zit in een eenvoudige pauze.",
+   "schorpioen": "Je intuïtie is scherp. Vertrouw erop en kies bewust waar je je aandacht aan geeft.",
+   "boogschutter": "Een plan voor later kan nu al kleur krijgen. Kijk naar kaarten of foto's en laat je inspireren.",
+   "steenbok": "Stap voor stap kom je ver. Gun jezelf vandaag een rustmoment en ben mild voor jezelf.",
+   "waterman": "Een creatief idee wil gehoord worden. Schrijf het op en kijk later hoe het zich ontwikkelt.",
+   "vissen": "Droom gerust even weg, maar houd je voeten op de grond. Muziek of een stille wandeling helpt je ontspannen."
   },
-  "bron": "iforher.com (daghoroscoop 26 november 2026, vrij herschreven)"
+  "bron": "Eigen formulering in de geest van algemene daghoroscopen"
  },
  "quote": {
-  "tekst": "Wees vriendelijk wanneer het kan. Het kan altijd.",
-  "auteur": "Dalai Lama",
-  "bron": "https://www.bedrock.nl/quotes-dalai-lama"
+  "tekst": "Gevoelens komen en gaan als wolken in een winderige lucht. Bewust ademen is mijn anker.",
+  "auteur": "Thich Nhat Hanh",
+  "bron": "https://www.bedrock.nl/mooiste-quotes-thich-nhat-hanh/"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -601,6 +630,7 @@
   "Alles wat we zijn is het resultaat van wat we gedacht",
   "Wie geen mededogen heeft, kan niet",
   "Glimlach, adem en ga langzaam",
-  "Wees vriendelijk wanneer het kan"
+  "Wees vriendelijk wanneer het kan",
+  "Gevoelens komen en gaan als wolken"
  ]
 }

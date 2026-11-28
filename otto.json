@@ -1,6 +1,18 @@
 {
- "bijgewerkt": "2026-11-28T04:21:07+07:00",
+ "bijgewerkt": "2026-11-29T04:50:00+07:00",
  "nieuws": [
+  {
+   "titel": "Het was ijskoud: -8 graden in Enschede",
+   "samenvatting": "In Nederland was het heel koud. Blijf van het ijs af als het niet dik genoeg is!",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2641200"
+  },
+  {
+   "titel": "Jeugdjournaal-muziek van speelgoed",
+   "samenvatting": "De nieuwe tune is gemaakt met een fidget spinner en een knikker.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2640313"
+  },
   {
    "titel": "Kinderwoord van het jaar: wie wint?",
    "samenvatting": "Je kan stemmen op woorden als aura, bro, tuff en faah. Zondag 29 november is de laatste dag.",
@@ -8,189 +20,179 @@
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/kinder-en-tienerwoord-van-het-jaar-2026/"
   },
   {
-   "titel": "16 uilen op een schoolplein",
-   "samenvatting": "Op een schoolplein zaten ineens 16 uilen. De kinderen keken blij toe.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2640927-schoolplein-krijgt-bezoek-van-niet-1-niet-2-maar-16-uilen"
-  },
-  {
    "titel": "Kinderen schaatsen nu al op natuurijs",
    "samenvatting": "Het was zo koud dat het ijs al dik genoeg was. Kinderen gingen schaatsen op de sloot.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2641108"
-  },
-  {
-   "titel": "Hardloper die te vroeg juichte wint alsnog",
-   "samenvatting": "Een hardloper begon al te juichen voor de finish. Toch won hij de race.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2640941-hardloper-die-te-vroeg-juichte-wint-alsnog"
   }
  ],
  "wetenschap": [
   {
-   "emoji": "🌍",
-   "titel": "De aarde draait supersnel",
-   "tekst": "Bij de evenaar draait de aarde met ongeveer 1.600 kilometer per uur. Jij merkt er niets van!"
+   "emoji": "🇮🇸",
+   "titel": "Op IJsland verwarmt de aarde huizen",
+   "tekst": "Onder de grond is heet water. Op IJsland gebruiken ze dat om huizen warm te maken."
   },
   {
-   "emoji": "🌵",
-   "titel": "Een cactus heeft geen bladeren",
-   "tekst": "De stekels van een cactus zijn eigenlijk heel kleine bladeren. Zo verliest hij weinig water in de woestijn."
+   "emoji": "🐦",
+   "titel": "Een specht pikt supersnel",
+   "tekst": "Een specht kan wel 20 keer per seconde tegen een boom pikken. Zijn kop is er helemaal op gebouwd."
   },
   {
-   "emoji": "🚂",
-   "titel": "De eerste trein van Europa reed in België",
-   "tekst": "In 1835 reed de eerste trein op het vasteland van Europa tussen Brussel en Mechelen."
+   "emoji": "🐍",
+   "titel": "Een slang ruikt met zijn tong",
+   "tekst": "Met zijn tong haalt de slang geurtjes uit de lucht. Zo vindt hij zijn eten."
   },
   {
-   "emoji": "🐊",
-   "titel": "Een krokodil kan zijn tong niet uitsteken",
-   "tekst": "De tong zit vastgegroeid aan de onderkant van zijn bek. Daarom kan hij hem niet uitsteken."
+   "emoji": "🗼",
+   "titel": "De Eiffeltoren wordt groter in de zomer",
+   "tekst": "Door de warmte zet het ijzer een beetje uit. Dan is de toren soms wel 15 centimeter hoger."
   },
   {
-   "emoji": "🐋",
-   "titel": "De blauwe vinvis is gigantisch",
-   "tekst": "Het is het grootste dier dat ooit geleefd heeft. Hij kan wel 30 meter lang worden."
+   "emoji": "🪸",
+   "titel": "Koraal is een dier",
+   "tekst": "Koraal lijkt op een steen of plant, maar het bestaat uit heel kleine diertjes."
   }
  ],
  "duivels": [
+  {
+   "titel": "Rode Duivels zetten Italië opzij",
+   "samenvatting": "De Duivels speelden een supersterke wedstrijd tegen Italië en gaan door naar de kwartfinales van de Nations League.",
+   "bron": "Sporza",
+   "url": "https://sporza.be/nl/matches/voetbal/eur/uefa-nations-league/2026-2027/groep-1/06/belgie-italie-rode-duivels-verpletteren-italie-met-knalprestatie-en-swingen-naar-kwartfinales-nations-league~1770981782507/"
+  },
+  {
+   "titel": "De Bruyne en De Ketelaere draaien de match om in Turkije",
+   "samenvatting": "In vier minuten draaiden twee Duivels de wedstrijd in Turkije helemaal om. Een mooie zege!",
+   "bron": "Sporza",
+   "url": "https://sporza.be/nl/matches/voetbal/eur/uefa-nations-league/2026-2027/groep-1/05/turkije-belgie-goed-ingeduffeld-en-goedgezind-rode-duivels-werken-laatste-training-af-voor-turkije-in-slidingweer~1770981723267/"
+  },
   {
    "titel": "Witsel vertelt over de afscheidsspeech van Lukaku",
    "samenvatting": "Axel Witsel was erbij toen Romelu Lukaku afscheid nam van de Duivels. Hij vertelt hoe hij dat beleefde.",
    "bron": "Sporza",
    "url": "https://sporza.be/nl/2026/11/27/axel-witsel-getuigt-over-afscheidsspeech-van-romelu-lukaku-hij~1795774116090/"
-  },
-  {
-   "titel": "Lukaku wilde geen minuten uit medelijden",
-   "samenvatting": "Volgens zijn advocaat wilde Romelu Lukaku alleen spelen als hij het verdiende. Daarom stopte hij bij de Duivels.",
-   "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/25/-romelu-zei-dat-hij-geen-minuten-uit-medelijden-wil-advocaat-breekt-stilte-in-het-kamp-lukaku-over-afscheid-bij-duivels~1795610582852/"
-  },
-  {
-   "titel": "Kompany reageert op het afscheid van Lukaku",
-   "samenvatting": "Romelu Lukaku stopt bij de Rode Duivels. De bondscoach vertelt wat hij ervan vindt en looft ook Ngoy.",
-   "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/24/-is-dat-volledig-officieel-kompany-valt-een-beetje-uit-de-lucht-na-afscheid-lukaku-en-looft-ook-ngoy~1795554476460/"
   }
  ],
  "raadsel": {
-  "vraag": "Otto heeft 20 knikkers. Hij geeft de helft aan zijn zus en wint daarna 6 knikkers bij. Hoeveel knikkers heeft hij nu?",
-  "oplossing": "16",
-  "uitleg": "De helft van 20 is 10. Dan heeft Otto er nog 10 en met 6 erbij zijn het er 16."
+  "vraag": "Er liggen 3 bakjes met elk 4 appels. Otto eet er 2 op. Hoeveel appels zijn er nog?",
+  "oplossing": "10",
+  "uitleg": "3 keer 4 is 12. Als je er 2 eet, blijven er 10 over."
  },
  "mop": {
-  "vraag": "Wat is groter dan een olifant, maar weegt niets?",
-  "antwoord": "De schaduw van een olifant!"
+  "vraag": "Wat zegt de zee tegen het strand?",
+  "antwoord": "Niks, hij zwaait alleen maar!"
  },
  "land": {
-  "datum": "2026-11-28",
-  "naam": "Peru",
-  "hoofdstad": "Lima",
-  "vlag": "🇵🇪",
-  "iso2": "pe",
-  "iso": "604",
-  "lat": -9.2,
-  "lon": -75.0,
-  "inwoners": "ongeveer 34 miljoen",
+  "datum": "2026-11-29",
+  "naam": "Kenia",
+  "hoofdstad": "Nairobi",
+  "vlag": "🇰🇪",
+  "iso2": "ke",
+  "iso": "404",
+  "lat": 0.5,
+  "lon": 38.0,
+  "inwoners": "ongeveer 55 miljoen",
   "weetjes": [
-   "Peru ligt in Zuid-Amerika. Het grenst aan Ecuador, Colombia, Brazilië, Bolivia en Chili.",
-   "In Peru wonen lama's en alpaca's met zachte wol.",
-   "Hoog in de bergen ligt Machu Picchu, een stad van heel lang geleden."
+   "Kenia ligt in Afrika. Het grenst aan Ethiopië, Somalië, Tanzania, Oeganda en Zuid-Soedan.",
+   "In Kenia leven leeuwen, giraffen, zebra's en olifanten in grote natuurparken.",
+   "Kenianen zijn supersnelle hardlopers."
   ]
  },
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Otto! Peru wacht op je 🦙",
-   "sub": "Vandaag leer je over Peru, de dino Pachycephalosaurus en de grootste vulkaan van Mars.",
+   "titel": "Goeiemorgen, Otto! Kenia roept 🦁",
+   "sub": "Vandaag leer je over Kenia, de dino Carnotaurus en de ringen van Saturnus.",
    "iconen": [
-    "🦙",
+    "🦁",
     "🦖",
-    "🌋",
-    "🦉",
-    "🥣",
-    "🌞"
+    "🪐",
+    "🌊",
+    "🍎",
+    "🇬🇧"
    ]
   },
   "middag": {
-   "titel": "Hoi Otto, een dino met een harde kop! 🦖",
-   "sub": "Lees over Pachycephalosaurus en los het knikkerraadsel op.",
+   "titel": "Hoi Otto, een dino met hoorntjes! 🦖",
+   "sub": "Lees over Carnotaurus en los het appelraadsel op.",
    "iconen": [
+    "🦁",
     "🦖",
-    "🌋",
-    "⚽",
-    "🧮",
-    "😂",
-    "🐊"
+    "🪐",
+    "🌊",
+    "🍎",
+    "🇬🇧"
    ]
   },
   "avond": {
-   "titel": "Goeienavond, Otto! Wat is groter dan een olifant? 🐘",
-   "sub": "Lees de mop, kijk naar de Rode Duivels en leer drie Engelse woorden.",
+   "titel": "Goeienavond, Otto! Wat zegt de zee tegen het strand? 🌊",
+   "sub": "Lees de mop, de Duivels en leer drie Engelse woorden.",
    "iconen": [
-    "🐘",
-    "⚽",
-    "🇬🇧",
-    "🌙",
-    "⭐",
-    "🍋"
+    "🦁",
+    "🦖",
+    "🪐",
+    "🌊",
+    "🍎",
+    "🇬🇧"
    ]
   },
   "nacht": {
    "titel": "Slaap zacht, Otto 🌙",
-   "sub": "Morgen wacht er weer een nieuw dier en een nieuwe dino op je.",
+   "sub": "Morgen wacht er weer een nieuw land en een nieuwe dino.",
    "iconen": [
     "🌙",
-    "😴",
     "⭐",
-    "🦖",
-    "🧸",
+    "😴",
+    "🦉",
+    "🛌",
     "💤"
    ]
   }
  },
  "heelal": {
-  "emoji": "🌋",
-  "titel": "Op Mars staat de grootste vulkaan",
-  "tekst": "De vulkaan Olympus Mons staat op de planeet Mars. Hij is ongeveer 22 kilometer hoog, bijna drie keer zo hoog als de Mount Everest. Hij is ook super breed: zo breed als een heel land. Gelukkig is hij al heel lang niet meer actief."
+  "emoji": "🪐",
+  "titel": "De ringen van Saturnus",
+  "tekst": "Saturnus heeft grote ringen. Ze bestaan uit heel veel stukjes ijs en steen. Sommige stukjes zijn klein als zandkorrels, andere groot als een huis. De ringen zijn gigantisch breed, maar ook heel dun. Je ziet ze al met een kleine telescoop.",
+  "url": "https://spaceplace.nasa.gov/saturn-rings/en/",
+  "bron": "NASA Space Place"
  },
  "dino": {
   "emoji": "🦖",
-  "naam": "Pachycephalosaurus",
-  "betekenis": "Betekent 'dikkopige hagedis'",
-  "periode": "Laat-Krijt, ongeveer 70 tot 66 miljoen jaar geleden",
-  "dieet": "Planteneter",
-  "grootte": "ongeveer 4,5 meter lang",
-  "gewicht": "ongeveer 400 kilo",
-  "plaats": "Noord-Amerika",
-  "tekst": "Deze dino had een heel dikke, ronde botkop, als een helm. Hij liep op twee poten en had een kort snuitje. Hij at waarschijnlijk vooral planten.",
-  "weetje": "Zijn schedeldak was tot ongeveer 25 centimeter dik. Misschien gebruikte hij zijn harde kop om indruk te maken.",
+  "naam": "Carnotaurus",
+  "betekenis": "Betekent 'vleesetende stier'",
+  "periode": "Laat-Krijt, ongeveer 72 tot 69 miljoen jaar geleden",
+  "dieet": "Vleeseter",
+  "grootte": "ongeveer 7,5 meter lang",
+  "gewicht": "ongeveer 1,5 ton",
+  "plaats": "Zuid-Amerika (Argentinië)",
+  "tekst": "Carnotaurus had twee hoorntjes boven zijn ogen, net als een stier. Zijn armpjes waren piepklein. Hij liep op twee sterke achterpoten en kon waarschijnlijk snel rennen.",
+  "weetje": "Een beroemd skelet van Carnotaurus is in Argentinië gevonden en bleef verrassend compleet.",
   "bron": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Pachycephalosaurus"
+  "url": "https://en.wikipedia.org/wiki/Carnotaurus"
  },
  "engels": [
   {
-   "emoji": "🧳",
-   "en": "suitcase",
-   "uitspraak": "SOOT-keys",
-   "nl": "koffer",
-   "voorbeeld": "I pack my suitcase.",
-   "voorbeeld_nl": "Ik pak mijn koffer in."
+   "emoji": "👛",
+   "en": "wallet",
+   "uitspraak": "WOL-it",
+   "nl": "portemonnee",
+   "voorbeeld": "My wallet is in my bag.",
+   "voorbeeld_nl": "Mijn portemonnee zit in mijn tas."
   },
   {
-   "emoji": "🎵",
-   "en": "to whistle",
-   "uitspraak": "tuh WISS-ul",
-   "nl": "fluiten",
-   "voorbeeld": "I can whistle a song.",
-   "voorbeeld_nl": "Ik kan een liedje fluiten."
+   "emoji": "🥄",
+   "en": "to stir",
+   "uitspraak": "too STUR",
+   "nl": "roeren",
+   "voorbeeld": "I stir the soup.",
+   "voorbeeld_nl": "Ik roer de soep."
   },
   {
-   "emoji": "🍋",
-   "en": "lemonade",
-   "uitspraak": "lem-uh-NEYD",
-   "nl": "limonade",
-   "voorbeeld": "We drink cold lemonade.",
-   "voorbeeld_nl": "We drinken koude limonade."
+   "emoji": "🛁",
+   "en": "bathtub",
+   "uitspraak": "BATH-tub",
+   "nl": "bad",
+   "voorbeeld": "The bathtub is full of bubbles.",
+   "voorbeeld_nl": "Het bad zit vol bellen."
   }
  ],
  "dino_gebruikt": [
@@ -205,7 +207,8 @@
   "Allosaurus",
   "Iguanodon",
   "Therizinosaurus",
-  "Pachycephalosaurus"
+  "Pachycephalosaurus",
+  "Carnotaurus"
  ],
  "engels_gebruikt": [
   "umbrella",
@@ -243,7 +246,10 @@
   "to wave",
   "suitcase",
   "to whistle",
-  "lemonade"
+  "lemonade",
+  "wallet",
+  "to stir",
+  "bathtub"
  ],
  "mop_gebruikt": [
   "Waarom is een spin zo goed met computers?",
@@ -261,7 +267,8 @@
   "Waarom werd de tomaat rood?",
   "Waarom zitten olifanten soms in een boom?",
   "Wat is het lievelingsgerecht van een spook?",
-  "Wat is groter dan een olifant, maar weegt niets?"
+  "Wat is groter dan een olifant, maar weegt niets?",
+  "Wat zegt de zee tegen het strand?"
  ],
  "wetenschap_gebruikt": [
   "Een octopus heeft drie harten",
@@ -323,6 +330,11 @@
   "Een cactus heeft geen bladeren",
   "De eerste trein van Europa reed in België",
   "Een krokodil kan zijn tong niet uitsteken",
-  "De blauwe vinvis is gigantisch"
+  "De blauwe vinvis is gigantisch",
+  "Op IJsland verwarmt de aarde huizen",
+  "Een specht pikt supersnel",
+  "Een slang ruikt met zijn tong",
+  "De Eiffeltoren wordt groter in de zomer",
+  "Koraal is een dier"
  ]
 }

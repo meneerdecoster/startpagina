@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-28T04:21:07+07:00",
+ "bijgewerkt": "2026-11-29T04:50:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -15,139 +15,133 @@
   "Nepal",
   "Oost-Timor",
   "Ghana",
-  "Peru"
+  "Peru",
+  "Kenia"
  ],
  "nieuws": [
   {
-   "titel": "Schoolplein krijgt bezoek van 16 uilen",
-   "samenvatting": "Op een schoolplein zaten ineens 16 uilen. De kinderen konden ze van dichtbij bekijken.",
+   "titel": "Brrr: koudste 27 november in Enschede",
+   "samenvatting": "Het was ijskoud in Nederland. In Enschede vroor het zelfs 8 graden. Blijf altijd van dun ijs af!",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2640927-schoolplein-krijgt-bezoek-van-niet-1-niet-2-maar-16-uilen"
+   "url": "https://jeugdjournaal.nl/l/2641200"
+  },
+  {
+   "titel": "De nieuwe Jeugdjournaal-intro is gemaakt met speelgoed",
+   "samenvatting": "Het Jeugdjournaal heeft een nieuwe studio en nieuwe muziek. Voor de muziek gebruikten ze speelgoed, zoals een fidget spinner en een knikker.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2640313"
+  },
+  {
+   "titel": "Pijnlijk record voor Willem II",
+   "samenvatting": "Voetbalclub Willem II speelde gelijk tegen Groningen. Daardoor heeft de club al 31 wedstrijden niet gewonnen.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2641349"
   },
   {
    "titel": "Kinderwoord van het jaar: dit zijn de kanshebbers",
    "samenvatting": "Aura, bro, clock it, faah en tuff: dat zijn de woorden die kans maken om het Kinderwoord van het jaar te worden. Je kan stemmen tot 29 november.",
    "bron": "VRT NWS",
    "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/kinder-en-tienerwoord-van-het-jaar-2026/"
-  },
-  {
-   "titel": "Supermaan goed te zien: zo zag het eruit",
-   "samenvatting": "De maan stond extra dichtbij en zag er groot en helder uit. Het Jeugdjournaal laat foto's zien van de supermaan.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2640976-supermaan-goed-te-zien-zo-zag-het-eruit"
-  },
-  {
-   "titel": "Ondeugende zwaan laat kraan openstaan: hele vogelopvang onder water",
-   "samenvatting": "In een vogelopvang draaide een zwaan een kraan open. Daardoor liep alles vol water.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2640956-ondeugende-zwaan-laat-kraan-openstaan-hele-vogelopvang-onder-water"
   }
  ],
  "dieren": [
   {
-   "titel": "Baby capybara's spelen: superschattig",
+   "titel": "Puppy's spelen met kleine eendjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=m9UE83BCROM",
+   "url": "https://www.youtube.com/watch?v=2jiw3XJO7l0",
    "soort": "video"
   },
   {
-   "titel": "Een pinguïnkuiken: van eerste piep tot eerste duik",
+   "titel": "De schattigste babydieren ter wereld",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=OvIWLP92lxY",
+   "url": "https://www.youtube.com/watch?v=tJdz2-d9nw0",
    "soort": "video"
   },
   {
-   "titel": "Schattige kittens op een rij",
+   "titel": "Onweerstaanbare babydiertjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=5HRPkyCREgQ",
+   "url": "https://www.youtube.com/watch?v=i5JAphsPins",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-11-28",
-  "naam": "Peru",
-  "hoofdstad": "Lima",
-  "vlag": "🇵🇪",
-  "iso2": "pe",
-  "iso": "604",
-  "lat": -9.2,
-  "lon": -75.0,
-  "inwoners": "ongeveer 34 miljoen",
+  "datum": "2026-11-29",
+  "naam": "Kenia",
+  "hoofdstad": "Nairobi",
+  "vlag": "🇰🇪",
+  "iso2": "ke",
+  "iso": "404",
+  "lat": 0.5,
+  "lon": 38.0,
+  "inwoners": "ongeveer 55 miljoen",
   "weetjes": [
-   "Peru ligt in Zuid-Amerika, aan de Grote Oceaan. Het grenst aan Ecuador, Colombia, Brazilië, Bolivia en Chili.",
-   "Hoog in de bergen van Peru ligt Machu Picchu, een eeuwenoude stad van de Inca's.",
-   "In Peru leven veel lama's en alpaca's, en er groeien duizenden soorten aardappelen."
+   "Kenia ligt in Oost-Afrika en de evenaar loopt dwars door het land. Het grenst aan Ethiopië, Somalië, Tanzania, Oeganda en Zuid-Soedan.",
+   "In Nationaal Park Masai Mara trekken elk jaar miljoenen gnoes over de savanne, en je ziet er ook leeuwen, giraffen en olifanten.",
+   "Kenia heeft heel goede hardlopers: veel wereldrecordhouders op de lange afstand komen uit het hooggebergte van Kenia."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb steden maar geen huizen, bergen maar geen bomen en water maar geen vissen. Wat ben ik?",
-  "oplossing": "kaart",
-  "uitleg": "Op een landkaart staan steden, bergen en water getekend, maar het zijn alleen tekeningen.",
+  "vraag": "Ik heb vier poten, maar ik kan niet lopen. Je eet er elke dag aan. Wat ben ik?",
+  "oplossing": "tafel",
+  "uitleg": "Een tafel heeft vier poten, maar loopt nergens heen.",
   "opties": [
-   "kaart",
-   "eiland",
-   "droom",
-   "foto"
+   "tafel",
+   "hond",
+   "stoel",
+   "kast"
   ]
  },
  "mensen": [
   {
    "label": "Pommelien Thijs",
-   "titel": "Nieuwe single: 'Onomatopee'",
-   "samenvatting": "Pommelien bracht een nieuw nummer uit met de grappige titel 'Onomatopee'. Dat is een woord dat klinkt als een geluid, zoals 'boem' of 'miauw'.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/06/nieuwe-single-pommelien-thijs-onomatopee/"
-  },
-  {
-   "label": "Camille",
-   "titel": "Kijk de clip van 'Insomnia'",
-   "samenvatting": "In deze officiële videoclip zingt Camille over een nacht waarin je niet kan slapen.",
+   "titel": "Kijk de clip van 'Ongewoon'",
+   "samenvatting": "Pommelien zingt 'Ongewoon' in een officiële videoclip.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=hLp60RQZH5g"
+   "video": "https://www.youtube.com/watch?v=WAFLYQPPVEg"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Zing mee met 'Hoe Zit Het Met Ons?'",
-   "samenvatting": "Met deze lyricvideo kan je de tekst van Aarons liedje meteen meezingen.",
+   "titel": "Aaron Blommaert: 'Hoe Zit Het Met Ons?'",
+   "samenvatting": "Kijk naar de clip van 'Hoe Zit Het Met Ons?' van Aaron Blommaert.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=GuZq_HhLGWI"
+   "video": "https://www.youtube.com/watch?v=AGeuYWa5bBU"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hola, Peru 🦙",
-   "sub": "Vandaag reis je naar Peru en maak je een sneeuwpop van papier.",
+   "titel": "Goeiemorgen, Ida! Jambo, Kenia 🦁",
+   "sub": "Vandaag reis je naar Kenia en knip je een sneeuwvlok.",
    "iconen": [
-    "🦙",
-    "🇵🇪",
-    "⛄",
-    "🐧",
-    "🍝",
-    "🌞"
+    "🦁",
+    "🇰🇪",
+    "❄️",
+    "🥞",
+    "🌞",
+    "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, 16 uilen op een schoolplein! 🦉",
-   "sub": "Lees het nieuws, kijk naar baby capybara's en los het kaartraadsel op.",
+   "titel": "Hoi Ida, een fidget-spinner-intro? 🌀",
+   "sub": "Lees het nieuws, kijk naar puppy's met eendjes en los het tafelraadsel op.",
    "iconen": [
-    "🦉",
-    "🐹",
+    "🦓",
+    "🐶",
     "📰",
     "✂️",
     "🧩",
-    "🌙"
+    "🌍"
    ]
   },
   "avond": {
-   "titel": "Goeienavond, Ida! Pasta met groene broccoli 🍝",
-   "sub": "Kook morgen misschien penne met kip en kijk naar de pinguïnbaby.",
+   "titel": "Goeienavond, Ida! Pannenkoeken met groenten 🥞",
+   "sub": "Kook morgen hartige pannenkoeken en kijk nog eens naar de babydiertjes.",
    "iconen": [
-    "🍝",
-    "🐧",
+    "🥞",
+    "🦆",
     "⭐",
-    "🥦",
-    "🧁",
+    "🌙",
+    "❄️",
     "📚"
    ]
   },
@@ -156,61 +150,61 @@
    "sub": "Morgen wacht er weer een nieuw land en een nieuwe knutsel.",
    "iconen": [
     "🌙",
-    "😴",
     "⭐",
-    "🦙",
-    "🧸",
+    "😴",
+    "🦉",
+    "🛌",
     "💤"
    ]
   }
  },
  "knutsel": {
-  "titel": "Sneeuwpop van papier",
-  "intro": "Een vrolijke sneeuwpop die je op je kamer kan zetten.",
+  "titel": "Papieren sneeuwvlok",
+  "intro": "Een witte sneeuwvlok voor je raam: elke vlok is anders!",
   "materiaal": [
-   "wit papier of karton",
+   "wit papier",
    "schaar (met hulp van een volwassene)",
-   "lijm",
-   "stiften of kleurpotloden",
-   "een restje oranje papier"
+   "een potlood",
+   "een lintje of draad",
+   "eventueel glitterstift"
   ],
   "stappen": [
-   "Teken drie cirkels op wit papier: een grote, een middelgrote en een kleine.",
-   "Knip de cirkels uit (met hulp van een volwassene).",
-   "Plak de cirkels onder elkaar: de kleinste bovenaan als hoofd.",
-   "Knip van het oranje papier een klein driehoekje en plak het als wortelneus.",
-   "Teken ogen, een glimlach en knopjes met stiften.",
-   "Maak een sjaal van een strook gekleurd papier en plak die onder het hoofd."
+   "Knip van het papier een vierkant.",
+   "Vouw het vierkant twee keer dubbel tot een kleiner vierkantje.",
+   "Vouw het schuin dubbel tot een driehoek.",
+   "Knip met hulp van een volwassene kleine stukjes en driehoekjes uit de randen.",
+   "Vouw voorzichtig open en strijk de vlok plat.",
+   "Maak een gaatje, knoop een lintje door en hang hem voor het raam."
   ],
-  "tip": "Plak het geheel op een stuk blauw karton, dan lijkt het alsof het sneeuwt.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/950-idee-voor-een-kerstknutselwerk",
-  "bron": "Tutkit"
+  "tip": "Hoe meer stukjes je wegknipt, hoe mooier de vlok.",
+  "url": "https://www.unive.nl/inspiratie-en-voordeel/blog/sneeuwvlok-knutselen",
+  "bron": "Univé"
  },
  "eten": {
-  "titel": "Penne met basilicumsaus, broccoli en kip",
-  "intro": "Groene pasta met sappige kip: lekker en vol groenten.",
+  "titel": "Hartige pannenkoeken met groenten en kaas",
+  "intro": "Pannenkoeken voor het avondeten, met verstopte groentjes erin.",
   "ingredienten": [
-   "300 g penne",
-   "1 broccoli",
-   "300 g kipfilet",
-   "1 bosje basilicum of 3 el pesto",
-   "2 el olijfolie",
-   "1 teentje look",
-   "50 g geraspte kaas",
-   "1 dl room of kookroom",
-   "peper en zout"
+   "250 g bloem",
+   "5 dl melk",
+   "3 eieren",
+   "1 snuifje zout",
+   "1 courgette, geraspt",
+   "2 wortels, geraspt",
+   "150 g geraspte kaas",
+   "100 g gekookte ham of kip in blokjes",
+   "olie of boter om te bakken"
   ],
   "stappen": [
-   "Kook de penne in water met zout (met hulp van een volwassene).",
-   "Snijd de broccoli in kleine roosjes en laat ze de laatste 4 minuten meekoken (met hulp van een volwassene).",
-   "Snijd de kip in blokjes en bak ze goudbruin in de olijfolie (met hulp van een volwassene).",
-   "Doe de pesto en de room bij de kip en laat even zachtjes warm worden.",
-   "Giet de pasta en broccoli af en meng alles in de pan.",
-   "Strooi de kaas erover en proef: peper en zout erbij als het nodig is."
+   "Meng bloem, melk, eieren en zout tot een gladde, dunne massa.",
+   "Rasp de courgette en wortel en meng ze door het beslag.",
+   "Laat het beslag 15 minuten rusten.",
+   "Bak met hulp van een volwassene kleine pannenkoeken in een beetje boter of olie.",
+   "Strooi op elke pannenkoek kaas en ham of kip voor je hem omdraait.",
+   "Eet ze warm met een frisse salade ernaast."
   ],
-  "tip": "Geen kip? Gebruik kikkererwten voor een vegetarische versie.",
-  "url": "https://www.plus.nl/recept/penne-met-basilicosaus-broccoli-en-kip-r-zg0070",
-  "bron": "Plus"
+  "tip": "Rol de pannenkoek op als een wrap.",
+  "url": "https://www.kidsproof.nl/utrecht/blog/gezonde-pannenkoeken/",
+  "bron": "Kidsproof"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -223,6 +217,7 @@
   "Ovenschotel met kippengehakt, pompoen en appel",
   "Fishsticks van schelvis met preipuree",
   "Rijstschotel uit de oven met kip en veel groentjes",
-  "Penne met basilicumsaus, broccoli en kip"
+  "Penne met basilicumsaus, broccoli en kip",
+  "Hartige pannenkoeken met groenten en kaas"
  ]
 }
