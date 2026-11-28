@@ -1,21 +1,17 @@
 {
- "bijgewerkt": "2026-11-28T04:30:00+07:00",
+ "bijgewerkt": "2026-11-29T04:20:00+07:00",
  "vandaag": [
   {
-   "wanneer": "Za 28 nov",
-   "wat": "Voetbal: Antwerp - Anderlecht (Jupiler Pro League)"
+   "wanneer": "Zo 29 nov",
+   "wat": "Veldrijden: Wereldbeker Tabor – vrouwen 13:00, mannen 14:30 (BE)"
   },
   {
-   "wanneer": "Vr 27 nov (VS)",
-   "wat": "Wall Street met korte handelsdag na Thanksgiving: AI-aandelen in herstel"
+   "wanneer": "Ma 30 nov",
+   "wat": "Wall Street na de beste beursweek sinds 2022: houdt het herstel van AI-aandelen stand?"
   },
   {
    "wanneer": "Di 8-9 dec",
    "wat": "Fed-vergadering: markt rekent op een renteverhoging in december"
-  },
-  {
-   "wanneer": "Di 15 dec",
-   "wat": "EU-stemming over Tesla's rijhulpsysteem (Reuters)"
   },
   {
    "wanneer": "25-30 mrt 2027",
@@ -24,28 +20,28 @@
  ],
  "markten": [
   {
-   "titel": "Nasdaq en Dow stijgen ruim 500 punten in AI-herstel",
-   "samenvatting": "Raakt je wereld-aandelen-ETF: na de feestdag in de VS veerden Wall Street en vooral AI-aandelen op, volgens Invezz met de Nasdaq en de Dow elk ruim 500 punten hoger. Een korte handelsdag, dus de cijfers zijn met voorzichtigheid te lezen.",
-   "bron": "Invezz",
-   "url": "https://invezz.com/nl/nieuws/2026/11/27/nasdaq-en-dow-stijgen-ruim-500-punten-anthropic-11percent-leidt-ai-herstel"
+   "titel": "Wall Street sluit de beste week in jaren af dankzij AI-herstel",
+   "samenvatting": "Raakt je wereld-aandelen-ETF: de S&P 500 sloot vrijdag 1,6% hoger op 7.297 punten en won over de week ruim 5%, de grootste weekwinst sinds april 2025. Chip- en AI-aandelen trokken de beurs, al blijft november er een van de slechtste sinds 2008.",
+   "bron": "Reuters via MarketScreener",
+   "url": "https://nl.marketscreener.com/beursnieuws/wall-street-sluit-hoger-dankzij-herstel-van-zwaar-afgestrafte-ai-aandelen-in-volatiele-week-ce7851d9d189f520"
+  },
+  {
+   "titel": "Bitcoin zakt naar ongeveer 59.600 dollar, achtste dag ETF-uitstroom",
+   "samenvatting": "Raakt je bitcoin: de koers verloor vrijdag in korte tijd zo'n 2.300 dollar en bitcoin-ETF's zagen voor de achtste dag op rij geld wegvloeien (netto ongeveer 389 miljoen dollar). De angstindex staat op 10 van 100.",
+   "bron": "CryptoTicker",
+   "url": "https://cryptoticker.io/nl/bitcoin-koers-59600-dollar-achtste-dag-etf-uitstroom/"
+  },
+  {
+   "titel": "Markt prijst Fed-renteverhoging in december nagenoeg in",
+   "samenvatting": "Raakt je obligatie-ETF: na sterkere Amerikaanse groei en hogere inflatie rekenen beleggers vrijwel zeker op een renteverhoging, wat de koers van bestaande obligaties onder druk zet.",
+   "bron": "Reuters via MarketScreener",
+   "url": "https://nl.marketscreener.com/beursnieuws/wall-street-sluit-hoger-dankzij-herstel-van-zwaar-afgestrafte-ai-aandelen-in-volatiele-week-ce7851d9d189f520"
   },
   {
    "titel": "Zilver veert fors op na scherpe dip: rond 43,7 dollar",
    "samenvatting": "Raakt je zilver: na een diepe daling woensdag (goud raakte een 52-wekenlaagste rond 3.425 dollar) sprong zilver met ongeveer 6 tot 8% omhoog en kwam goud terug rond 3.650 dollar. Een duidelijke aanleiding ontbreekt; het gebeurde in dunne feestdaghandel.",
    "bron": "USAGOLD",
    "url": "https://www.usagold.com/daily-precious-metals-market-report-november-27-2026/"
-  },
-  {
-   "titel": "Hete Amerikaanse inflatiecijfers houden renteverhoging in december op tafel",
-   "samenvatting": "Raakt je obligatie-ETF: een hoger dan verwachte kern-PCE (Amerikaanse inflatiemaat) maakt een renteverhoging van de Fed op 8-9 december waarschijnlijker. Hogere rente drukt meestal op obligatiekoersen; goud en zilver reageerden woensdag met een stevige daling.",
-   "bron": "USAGOLD",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-november-25-2026/"
-  },
-  {
-   "titel": "Bitcoin houdt zich rond 61.500 dollar, angstindex blijft extreem",
-   "samenvatting": "Raakt je bitcoin: vrijdagochtend stond bitcoin op ongeveer 61.460 dollar (+0,8% op 24 uur) en de Fear & Greed-index op 12, dus nog steeds extreme angst.",
-   "bron": "CryptoTicker",
-   "url": "https://cryptoticker.io/nl/crypto-nieuws-goud-stijgt-2-7-procent-3662-dollar/"
   }
  ],
  "tech": [
@@ -55,6 +51,27 @@
    "samenvatting": "DeepMinds systeem verifieerde met machinaal gecontroleerde bewijzen enkele beveiligingseigenschappen van de code achter het Signal-protocol. Het gaat niet om de beveiliging van de hele app.",
    "bron": "Google DeepMind",
    "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+  },
+  {
+   "label": "Biotech",
+   "titel": "Alzheimer: onderzoekers vinden een verborgen fout in het schoonmaaksysteem van de hersenen",
+   "samenvatting": "Een nieuwe studie wijst op een zwakke plek in hoe de hersenen afvalstoffen opruimen, een mogelijk nieuw aangrijpingspunt voor behandelingen. Het gaat om onderzoek, nog geen therapie.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261120075600.htm"
+  },
+  {
+   "label": "Planeten",
+   "titel": "Verborgen grotten onder Australië als oefenterrein voor buitenaardse werelden",
+   "samenvatting": "Wetenschappers bestuderen diepe grotten in Australië om te leren hoe leven en gesteenten in extreme, afgesloten omgevingen werken, nuttig voor de zoektocht naar leven elders.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm"
+  },
+  {
+   "label": "AI × Muziek",
+   "titel": "Tidal verbiedt volledig door AI gegenereerde muziek",
+   "samenvatting": "Het streamingplatform haalt op 9 december ongeveer 27 miljoen nummers van de dienst, volgens Billboard.",
+   "bron": "Billboard",
+   "url": "https://www.billboard.com/pro/tidal-bans-ai-music-from-platform/"
   },
   {
    "label": "Quantum",
@@ -69,27 +86,6 @@
    "samenvatting": "De Amerikaanse telecomregulator FCC gaf toestemming voor een netwerk van satellieten met rekenkracht voor AI. Wetenschappers twijfelen aan de koeling en de economie ervan.",
    "bron": "Gizmodo",
    "url": "https://gizmodo.com/feds-approve-spacexs-ai-data-center-satellites-all-1-million-of-them-2000845526"
-  },
-  {
-   "label": "Recycling",
-   "titel": "Moeilijk recycleerbaar plastic wordt ingrediënt voor motorolie",
-   "samenvatting": "Onderzoekers van Virginia Tech zetten een van de lastigste plastics om in een bruikbare grondstof voor hoogwaardige motorolie.",
-   "bron": "ScienceDaily",
-   "url": "https://sciencedaily.com/releases/2026/11/261126033501.htm"
-  },
-  {
-   "label": "Biotech",
-   "titel": "Minder zuurstof verdrievoudigt levensduur van muizen met hersenziekte",
-   "samenvatting": "In een Gladstone-studie leefden muizen met een dodelijke hersenaandoening drie keer langer bij lagere zuurstofniveaus. Het is muizenonderzoek, nog geen behandeling voor mensen.",
-   "bron": "ScienceDaily",
-   "url": "https://sciencedaily.com/releases/2026/11/261125045304.htm"
-  },
-  {
-   "label": "Chips",
-   "titel": "Huawei kondigt nieuw AI-geheugen aan om Samsung en SK Hynix uit te dagen",
-   "samenvatting": "Het Chinese bedrijf toont een nieuwe generatie high-bandwidth-geheugenchips voor AI-servers, terwijl Amerikaanse exportregels de chipsector verder verstrakken.",
-   "bron": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-26/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix"
   }
  ],
  "podcasts": [
@@ -134,21 +130,33 @@
  ],
  "sport": [
   {
+   "label": "Veldrijden",
+   "titel": "Thibau Nys wint ook in besneeuwd Ostrava: vijfde zege op vijf",
+   "samenvatting": "Nys won na een spannend slot de Wereldbeker in de sneeuw voor Del Grosso en voert het klassement aan. Zondag volgt Tabor.",
+   "bron": "Sporza",
+   "url": "https://sporza.be/nl/matches/veldrijden/wereldbeker-veldrijden/2026/wb-ostrava-5e-zege-op-rij-thibau-nys-slaat-ook-toe-in-besneeuwde-wereldbeker-na-zinderend-slot-slipper-nekt-del-grosso-in-ostrava~1789533721324/"
+  },
+  {
    "label": "Rode Duivels",
    "titel": "Witsel over Lukaku's afscheidsspeech",
    "samenvatting": "Axel Witsel vertelt hoe hij de afscheidsspeech van Lukaku bij de Duivels beleefde; volgens hem zat Lukaku mentaal aan zijn limiet.",
    "bron": "Sporza",
    "url": "https://sporza.be/nl/2026/11/27/axel-witsel-getuigt-over-afscheidsspeech-van-romelu-lukaku-hij~1795774116090/"
-  },
-  {
-   "label": "Rode Duivels",
-   "titel": "Advocaat Lukaku: 'geen minuten uit medelijden'",
-   "samenvatting": "Lukaku's advocaat breekt de stilte over het afscheid: Romelu wilde geen speelminuten uit medelijden.",
-   "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/25/-romelu-zei-dat-hij-geen-minuten-uit-medelijden-wil-advocaat-breekt-stilte-in-het-kamp-lukaku-over-afscheid-bij-duivels~1795610582852/"
   }
  ],
  "opkomend": [
+  {
+   "titel": "RANT. geeft voorproefje van debuutalbum met 'TALK'",
+   "samenvatting": "Nieuwe single als voorsmaakje van het eerste album van RANT.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-rant-talk/"
+  },
+  {
+   "titel": "Marble Sounds brengt nieuwe single 'Shoulders'",
+   "samenvatting": "De Antwerpse band laat met 'Shoulders' opnieuw nieuw werk horen.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/26/nieuwe-single-marble-sounds-shoulders/"
+  },
   {
    "titel": "Teletext lost 'Grote Mond' voor debuutalbum",
    "samenvatting": "Het Antwerpse duo Leonore Spee en Sascha Bornkamp brengt de derde single van debuut 'Geen Therapie' (2 december), met een gastrol van FULCO en een releaseconcert in De Studio.",
@@ -160,44 +168,32 @@
    "samenvatting": "Lennert Coorevits uit Desselgem (ex-Compact Disk Dummies) brengt zijn vierde single: seventies-funk en soul met piano en strijkers, van het album 'The Ballad of Lenny Lenny' (26 februari).",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-lenny-lenny-bitch-to-blame/"
-  },
-  {
-   "titel": "Helena Casella lost 'Morning Madness' van nieuw album",
-   "samenvatting": "De Belgisch-Braziliaanse pianiste en zangeres uit Gent brengt de derde single van haar album 'Tumult' (5 februari 2027), een zes minuten lang nummer met invloeden van jazz, soul en r&b.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/20/nieuwe-single-helena-casella-morning-madness/"
-  },
-  {
-   "titel": "Wannes Cappelle zingt 'Vleugels'",
-   "samenvatting": "De West-Vlaamse frontman van Het Zesde Metaal brengt een sober solonummer met piano en stem, over een danseres met een onzichtbare immuunstoornis. Het hoort bij zijn one-manshow 'Verstaanbaar'.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/06/nieuwe-single-wannes-cappelle-vleugels/"
   }
  ],
  "fire": [
   {
-   "titel": "FIRE in België: haalbaar met breed indexbeleggen en de 4%-regel",
-   "samenvatting": "Je bouwt een vermogen op van ongeveer 25 keer je jaarlijkse uitgaven door veel te sparen en te beleggen in brede indexfondsen. Het artikel ziet FIRE in België haalbaar, mede door de beperkte meerwaardebelasting van 10% op aandelen; let wel, het komt van een aanbieder die ook zijn eigen dienst promoot.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
+   "titel": "Belgische beleggers willen financiële onafhankelijkheid, maar geven liever vandaag geld uit",
+   "samenvatting": "Een artikel over de kloof tussen de droom van financiële vrijheid en het spaargedrag van Belgische beleggers.",
+   "bron": "Business AM",
+   "url": "https://businessam.be/belgische-beleggers-willen-financiele-onafhankelijkheid-maar-geven-liever-vandaag-geld-uit"
+  },
+  {
+   "titel": "Op je veertigste met pensioen met FIRE?",
+   "samenvatting": "Fokus Online bekijkt wat het FIRE-principe in de praktijk vraagt als je vroeg wilt stoppen met werken.",
+   "bron": "Fokus Online",
+   "url": "https://www.fokus-online.be/business/finance/op-je-veertigste-met-pensioen-met-fire/"
+  },
+  {
+   "titel": "FIRE-strategie in België: financiële onafhankelijkheid",
+   "samenvatting": "Overzicht van hoe je FIRE aanpakt met de Belgische fiscaliteit en beleggingsproducten.",
+   "bron": "InvestNow",
+   "url": "https://investnow.be/fire-strategie-belgie/"
   },
   {
    "titel": "Belgische belegger: met 500.000 tot 750.000 euro ben je vrij",
    "samenvatting": "In de nieuwe ING-beleggersbarometer kent meer dan de helft van de beleggers het FIRE-principe niet. Wie het wel kent, mikt op een vermogen van 500.000 à 750.000 euro om financieel onafhankelijk te zijn.",
    "bron": "ING België",
    "url": "https://newsroom.ing.be/ing-beleggersbarometer-met-een-financieel-vermogen-van-500000-tot-750000-euro-ben-je-financieel-onafhankelijk-volgens-de-belgische-belegger"
-  },
-  {
-   "titel": "Test Aankoop zoekt de beste broker voor je ETF-spaarplan",
-   "samenvatting": "Trade Republic komt als beste uit de test, met gratis periodieke aankopen en sinds september grotendeels automatische fiscale afhandeling. ING is het goedkoopst per aankoop maar heeft een klein aanbod; bij N26 en Revolut moet je de beurstaks zelf aangeven.",
-   "bron": "Test Aankoop",
-   "url": "https://www.test-aankoop.be/invest/beleggen/etf/artikels/etf-spaarplannen"
-  },
-  {
-   "titel": "Beurstaks op je ETF: 0,12%, 0,35% of 1,32%?",
-   "samenvatting": "Welke beurstaks je betaalt, hangt af van waar je ETF geregistreerd is en of hij dividenden uitkeert of herbelegt. Een kapitaliserende ETF die in België geregistreerd is, kost 1,32% per transactie, dus check het ISIN en je afrekening.",
-   "bron": "Test Aankoop",
-   "url": "https://www.test-aankoop.be/invest/beleggen/fiscaliteit-and-rechten/dossiers/beurstaks-tob/beurstaks-etf-tob-belgie"
   }
  ],
  "optredens": [
@@ -505,49 +501,49 @@
  "goednieuws": [
   {
    "label": "Natuur",
-   "titel": "Chinese mangroven verdubbeld, vogels verdrievoudigd",
-   "samenvatting": "Sinds 1998 groeide het mangrovebos in China van ruim 26.000 naar ongeveer 70.000 acres, en het aantal vogelsoorten erin steeg van 148 naar 397.",
-   "bron": "Yale Environment 360",
-   "url": "https://e360.yale.edu/digest/china-mangrove-restoration-bird-species"
-  },
-  {
-   "label": "Gezondheid",
-   "titel": "New York: overdosissterfte 58% lager dan in 2022",
-   "samenvatting": "Tussen april en juni 2026 vielen 359 doden, het laagste niveau sinds 2019.",
-   "bron": "NY1",
-   "url": "https://ny1.com/nyc/all-boroughs/news/2026/11/13/nyc-overdose-deaths-fall-to-lowest-level-since-2019--mamdani-says"
-  },
-  {
-   "label": "Dieren",
-   "titel": "Eerste zeeschildpadnesten ooit aan Amerikaanse westkust: 75 jongen",
-   "samenvatting": "In Californië kwamen 75 jonge olijfridleyschildpadden uit twee nesten.",
-   "bron": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/nov/16/california-sea-turtle-eggs-hatched"
+   "titel": "Zimbabwe: lokale 'guardians' verminderen conflicten met leeuwen met 98%",
+   "samenvatting": "In twee wards zakte het aantal conflicten tussen dorpelingen en leeuwen in zes jaar met 98% dankzij vertrouwde lokale bewakers.",
+   "bron": "Mongabay",
+   "url": "https://news.mongabay.com/podcast/2026/11/in-zimbabwe-trusted-local-guardians-help-communities-coexist-with-lions/"
   },
   {
    "label": "Klimaat",
-   "titel": "Baikalmeer herstelt van jarenlange droogte",
-   "samenvatting": "Een boomringenstudie meldt dat de droogtetrend sinds 2017 is omgeslagen; de afvoer ligt ruim boven het langjarig gemiddelde.",
-   "bron": "Phys.org",
-   "url": "https://phys.org/news/2026-11-world-largest-freshwater-lake-recovering.html"
+   "titel": "Klein Spaans eiland sluit laatste kolencentrales, vier jaar eerder dan gepland",
+   "samenvatting": "Het eiland stapt definitief af van steenkool dankzij een snelle groei van hernieuwbare energie.",
+   "bron": "Euronews",
+   "url": "https://www.euronews.com/2026/11/06/tiny-spanish-island-quits-coal-for-good-amid-renewables-boom-but-country-struggling-to-ele"
   },
   {
    "label": "Samenleving",
-   "titel": "Sierra Leone: kinder- en moedersterfte dalen sterk",
-   "samenvatting": "Sinds 2005 daalde de kindersterfte met 12,3% en de moedersterfte met meer dan 32%; meer dan 10.000 kinderen zonder vaccin werden ingeënt.",
-   "bron": "Gavi",
-   "url": "https://www.gavi.org/vaccineswork/sierra-leone-races-drop-maternal-and-child-deaths-zero"
+   "titel": "Kenia: kindersterfte onder vijf jaar met twee derde gedaald sinds 2003",
+   "samenvatting": "Van 1 op 9 kinderen in 2005 naar 1 op 27 in de vijf jaar voor de enquête van 2025-2026.",
+   "bron": "Stats Kenya",
+   "url": "https://statskenya.co.ke/at-stats-kenya/about/child-mortality-in-kenya-under-5-infant-and-newborn-deaths/174"
   },
   {
-   "label": "Gezondheid",
-   "titel": "PFAS in Engelse rivieren bijna een derde gedaald",
-   "samenvatting": "De 'eeuwige chemicaliën' PFOS en PFOA namen het afgelopen decennium af na beperkingen op hun gebruik.",
-   "bron": "BBC",
-   "url": "https://www.bbc.com/news/articles/cmze75r55g3jo"
+   "label": "Energie",
+   "titel": "Zweden bouwt het eerste houten datacenter ter wereld",
+   "samenvatting": "Het datacenter in Falun draait op 100% hernieuwbare stroom en heeft ongeveer drie keer minder ingebedde CO2 dan een gebouw van staal en beton.",
+   "bron": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/nov/12/datacentres-unpopular-sweden-ecodatacenter-falun"
+  },
+  {
+   "label": "Dieren",
+   "titel": "Wildbrug in Colorado: 91% minder aanrijdingen met wild",
+   "samenvatting": "In tien maanden tijd zakte het aantal botsingen met wild sterk, en drie elanden gebruikten de brug al.",
+   "bron": "Good Good Good",
+   "url": "https://www.goodgoodgood.co/articles/colorado-wildlife-overpass-elk-crossing"
+  },
+  {
+   "label": "Wetenschap",
+   "titel": "Tiener bouwt toestel dat olifantenstropers in real time opspoort",
+   "samenvatting": "De prijswinnende camera kost zo'n 250 dollar en herkent verdachte personen met meer dan 90% nauwkeurigheid.",
+   "bron": "Good Good Good",
+   "url": "https://www.goodgoodgood.co/articles/teen-invents-device-to-catch-elephant-poachers"
   }
  ],
  "gezondheid": {
-  "streak": 16,
+  "streak": 0,
   "laatste": {
    "datum": "2026-11-27",
    "stappen": 5208.0,
@@ -560,18 +556,18 @@
    "opstaan": "07:00"
   },
   "week": {
-   "stappen": 9410.0,
-   "slaap": 7.67,
-   "hrv": 57.14,
-   "rhr": 49.86,
-   "water": 2.62,
-   "diep": 40.86,
-   "rem": 133.29,
-   "dagen": 7,
-   "sportdagen": 2,
-   "alcoholvrij": 7,
-   "koffie": 0.29,
-   "stappen10k": 4,
+   "stappen": 9260.5,
+   "slaap": 7.75,
+   "hrv": 56.33,
+   "rhr": 49.67,
+   "water": 2.63,
+   "diep": 39.67,
+   "rem": 135.33,
+   "dagen": 6,
+   "sportdagen": 1,
+   "alcoholvrij": 6,
+   "koffie": 0.33,
+   "stappen10k": 3,
    "water3l": 2
   },
   "jaar": {
@@ -582,10 +578,6 @@
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-11-14",
-     "v": 10270.0
-    },
     {
      "d": "2026-11-15",
      "v": 9551.0
@@ -641,13 +633,13 @@
     {
      "d": "2026-11-28",
      "v": null
+    },
+    {
+     "d": "2026-11-29",
+     "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-11-14",
-     "v": 6.26
-    },
     {
      "d": "2026-11-15",
      "v": 6.11
@@ -703,13 +695,13 @@
     {
      "d": "2026-11-28",
      "v": null
+    },
+    {
+     "d": "2026-11-29",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-11-14",
-     "v": 50.0
-    },
     {
      "d": "2026-11-15",
      "v": 54.0
@@ -765,13 +757,18 @@
     {
      "d": "2026-11-28",
      "v": null
+    },
+    {
+     "d": "2026-11-29",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Gemiddeld 9.410 stappen per dag; 4 van 7 dagen boven 10.000.",
-   "Water: gemiddeld 2,62 l. Nog 0,38 l per dag tot je doel van 3 l.",
-   "7 van 7 dagen alcoholvrij."
+   "Laatste invoer was 27/11. Even bijwerken?",
+   "Gemiddeld 9.260 stappen per dag; 3 van 6 dagen boven 10.000.",
+   "Water: gemiddeld 2,63 l. Nog 0,37 l per dag tot je doel van 3 l.",
+   "6 van 6 dagen alcoholvrij."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
