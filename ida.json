@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-29T04:50:00+07:00",
+ "bijgewerkt": "2026-11-30T04:21:07+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -16,9 +16,22 @@
   "Oost-Timor",
   "Ghana",
   "Peru",
-  "Kenia"
+  "Kenia",
+  "Nieuw-Zeeland"
  ],
  "nieuws": [
+  {
+   "titel": "Super-zeldzame schildpadden gevonden op Schiphol",
+   "samenvatting": "Op het vliegveld zijn 26 heel zeldzame schildpadden in beslag genomen. Alle diertjes hebben de reis overleefd.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2641355"
+  },
+  {
+   "titel": "Welk woord wordt het Kinderwoord van het jaar?",
+   "samenvatting": "Karrewiet heeft vijf kanshebbers: aura, bro, clock it, faah en tuff. Maandag 30 november weten we de winnaar!",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/kinder-en-tienerwoord-van-het-jaar-2026/"
+  },
   {
    "titel": "Brrr: koudste 27 november in Enschede",
    "samenvatting": "Het was ijskoud in Nederland. In Enschede vroor het zelfs 8 graden. Blijf altijd van dun ijs af!",
@@ -30,181 +43,184 @@
    "samenvatting": "Het Jeugdjournaal heeft een nieuwe studio en nieuwe muziek. Voor de muziek gebruikten ze speelgoed, zoals een fidget spinner en een knikker.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2640313"
-  },
-  {
-   "titel": "Pijnlijk record voor Willem II",
-   "samenvatting": "Voetbalclub Willem II speelde gelijk tegen Groningen. Daardoor heeft de club al 31 wedstrijden niet gewonnen.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2641349"
-  },
-  {
-   "titel": "Kinderwoord van het jaar: dit zijn de kanshebbers",
-   "samenvatting": "Aura, bro, clock it, faah en tuff: dat zijn de woorden die kans maken om het Kinderwoord van het jaar te worden. Je kan stemmen tot 29 november.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/kinder-en-tienerwoord-van-het-jaar-2026/"
   }
  ],
  "dieren": [
   {
-   "titel": "Puppy's spelen met kleine eendjes",
+   "titel": "Schattige babydieren spelen met hun mama",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=2jiw3XJO7l0",
+   "url": "https://www.youtube.com/watch?v=JFH1a1jTDVE",
    "soort": "video"
   },
   {
-   "titel": "De schattigste babydieren ter wereld",
+   "titel": "Babydieren zo schattig dat het bijna pijn doet",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=tJdz2-d9nw0",
+   "url": "https://www.youtube.com/watch?v=B9hpoZoz8kc",
    "soort": "video"
   },
   {
-   "titel": "Onweerstaanbare babydiertjes",
+   "titel": "Schattige babydieren: de leukste momenten",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=i5JAphsPins",
+   "url": "https://www.youtube.com/watch?v=4425IF6-hCg",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-11-29",
-  "naam": "Kenia",
-  "hoofdstad": "Nairobi",
-  "vlag": "🇰🇪",
-  "iso2": "ke",
-  "iso": "404",
-  "lat": 0.5,
-  "lon": 38.0,
-  "inwoners": "ongeveer 55 miljoen",
+  "datum": "2026-11-30",
+  "naam": "Nieuw-Zeeland",
+  "hoofdstad": "Wellington",
+  "vlag": "🇳🇿",
+  "iso2": "nz",
+  "iso": "554",
+  "lat": -41.0,
+  "lon": 172.0,
+  "inwoners": "ongeveer 5 miljoen",
   "weetjes": [
-   "Kenia ligt in Oost-Afrika en de evenaar loopt dwars door het land. Het grenst aan Ethiopië, Somalië, Tanzania, Oeganda en Zuid-Soedan.",
-   "In Nationaal Park Masai Mara trekken elk jaar miljoenen gnoes over de savanne, en je ziet er ook leeuwen, giraffen en olifanten.",
-   "Kenia heeft heel goede hardlopers: veel wereldrecordhouders op de lange afstand komen uit het hooggebergte van Kenia."
+   "Nieuw-Zeeland ligt ver weg in de Stille Oceaan, ten zuidoosten van Australië, en bestaat vooral uit twee grote eilanden.",
+   "De kiwi is een vogel die niet kan vliegen en 's nachts op zoek gaat naar eten. Ook de inwoners noemen zichzelf 'kiwi's'.",
+   "Er leven in Nieuw-Zeeland veel meer schapen dan mensen, en het land heeft hoge bergen, vulkanen en gletsjers."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb vier poten, maar ik kan niet lopen. Je eet er elke dag aan. Wat ben ik?",
-  "oplossing": "tafel",
-  "uitleg": "Een tafel heeft vier poten, maar loopt nergens heen.",
+  "vraag": "Hoe meer ik je help om droog te worden, hoe natter ik zelf word. Wat ben ik?",
+  "oplossing": "handdoek",
+  "uitleg": "Een handdoek neemt het water van je lichaam op, en wordt dus zelf nat.",
   "opties": [
-   "tafel",
-   "hond",
-   "stoel",
-   "kast"
+   "handdoek",
+   "paraplu",
+   "zeep",
+   "spons"
   ]
  },
  "mensen": [
   {
-   "label": "Pommelien Thijs",
-   "titel": "Kijk de clip van 'Ongewoon'",
-   "samenvatting": "Pommelien zingt 'Ongewoon' in een officiële videoclip.",
+   "label": "Camille",
+   "titel": "Camille zingt 'Magie'",
+   "samenvatting": "Kijk naar de officiële clip van 'Magie' van Camille.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=WAFLYQPPVEg"
+   "video": "https://www.youtube.com/watch?v=OBGMb_Mw79c"
+  },
+  {
+   "label": "Pommelien Thijs",
+   "titel": "Pommelien in de clip van 'Atlas'",
+   "samenvatting": "Bekijk de officiële clip van 'Atlas' van Pommelien Thijs.",
+   "bron": "YouTube",
+   "video": "https://www.youtube.com/watch?v=C0FC1hO8aMc"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'Hoe Zit Het Met Ons?'",
-   "samenvatting": "Kijk naar de clip van 'Hoe Zit Het Met Ons?' van Aaron Blommaert.",
+   "titel": "Aaron Blommaert: 'EGOTRIP'",
+   "samenvatting": "Luister en kijk naar 'EGOTRIP' van Aaron Blommaert.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=AGeuYWa5bBU"
+   "video": "https://www.youtube.com/watch?v=PFjj4H5Etvg"
+  },
+  {
+   "label": "Maksim",
+   "titel": "Hannah Mae en Maksim: 'Ik Wil Dat Je Liegt'",
+   "samenvatting": "Kijk naar de clip waarin Maksim samen zingt met Hannah Mae.",
+   "bron": "YouTube",
+   "video": "https://www.youtube.com/watch?v=1Wvtkgi-3eI"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Jambo, Kenia 🦁",
-   "sub": "Vandaag reis je naar Kenia en knip je een sneeuwvlok.",
+   "titel": "Goeiemorgen, Ida! Kiwi-groetjes 🥝",
+   "sub": "Vandaag reis je naar Nieuw-Zeeland en knip je een kerstboompje.",
    "iconen": [
-    "🦁",
-    "🇰🇪",
-    "❄️",
-    "🥞",
+    "🥝",
+    "🇳🇿",
+    "🎄",
+    "🐑",
     "🌞",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, een fidget-spinner-intro? 🌀",
-   "sub": "Lees het nieuws, kijk naar puppy's met eendjes en los het tafelraadsel op.",
+   "titel": "Hoi Ida, schildpadden op Schiphol? 🐢",
+   "sub": "Lees het nieuws, kijk naar schattige babydieren en probeer het handdoekraadsel.",
    "iconen": [
-    "🦓",
+    "🐢",
     "🐶",
     "📰",
     "✂️",
     "🧩",
-    "🌍"
+    "🌏"
    ]
   },
   "avond": {
-   "titel": "Goeienavond, Ida! Pannenkoeken met groenten 🥞",
-   "sub": "Kook morgen hartige pannenkoeken en kijk nog eens naar de babydiertjes.",
+   "titel": "Goeienavond, Ida! Vol-au-vent met puree 🍽️",
+   "sub": "Kijk wat er op het menu staat en luister naar Camille.",
    "iconen": [
-    "🥞",
-    "🦆",
-    "⭐",
+    "🍽️",
+    "🎶",
     "🌙",
-    "❄️",
-    "📚"
+    "🥝",
+    "🎄",
+    "⭐"
    ]
   },
   "nacht": {
    "titel": "Slaap zacht, Ida 🌙",
-   "sub": "Morgen wacht er weer een nieuw land en een nieuwe knutsel.",
+   "sub": "Morgen wacht er weer een nieuw land en een nieuw raadsel.",
    "iconen": [
     "🌙",
     "⭐",
     "😴",
-    "🦉",
-    "🛌",
-    "💤"
+    "🧸",
+    "🛏️",
+    "✨"
    ]
   }
  },
  "knutsel": {
-  "titel": "Papieren sneeuwvlok",
-  "intro": "Een witte sneeuwvlok voor je raam: elke vlok is anders!",
+  "titel": "3D-kerstboom van papier",
+  "intro": "Een kerstboompje dat rechtop staat, helemaal van papier.",
   "materiaal": [
-   "wit papier",
-   "schaar (met hulp van een volwassene)",
+   "groen papier of karton",
+   "een schaar (met hulp van een volwassene)",
+   "lijm of plakband",
    "een potlood",
-   "een lintje of draad",
-   "eventueel glitterstift"
+   "stickers of glitter om te versieren"
   ],
   "stappen": [
-   "Knip van het papier een vierkant.",
-   "Vouw het vierkant twee keer dubbel tot een kleiner vierkantje.",
-   "Vouw het schuin dubbel tot een driehoek.",
-   "Knip met hulp van een volwassene kleine stukjes en driehoekjes uit de randen.",
-   "Vouw voorzichtig open en strijk de vlok plat.",
-   "Maak een gaatje, knoop een lintje door en hang hem voor het raam."
+   "Teken op het groene papier een kerstboom met brede, rechte takken en knip hem uit.",
+   "Vouw de boom in de lengte precies in twee.",
+   "Knip daarna een tweede boom uit, even groot, en vouw die ook dubbel.",
+   "Plak de twee helften met de rug tegen elkaar, zodat de boom open kan staan.",
+   "Versier de takken met stickers, stippen of een beetje glitter."
   ],
-  "tip": "Hoe meer stukjes je wegknipt, hoe mooier de vlok.",
-  "url": "https://www.unive.nl/inspiratie-en-voordeel/blog/sneeuwvlok-knutselen",
-  "bron": "Univé"
+  "tip": "Gebruik verschillende tinten groen voor een mooier effect.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/940-3d-kerstboom-van-papier",
+  "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Hartige pannenkoeken met groenten en kaas",
-  "intro": "Pannenkoeken voor het avondeten, met verstopte groentjes erin.",
+  "titel": "Vol-au-vent met puree",
+  "intro": "Een warm bordje met zachte kip in een romige saus en lekkere puree.",
   "ingredienten": [
-   "250 g bloem",
-   "5 dl melk",
-   "3 eieren",
-   "1 snuifje zout",
-   "1 courgette, geraspt",
-   "2 wortels, geraspt",
-   "150 g geraspte kaas",
-   "100 g gekookte ham of kip in blokjes",
-   "olie of boter om te bakken"
+   "600 g kipfilet in blokjes",
+   "300 g champignons",
+   "1 ui",
+   "40 g boter",
+   "40 g bloem",
+   "5 dl kippenbouillon",
+   "1 dl room",
+   "1 kg aardappelen voor puree",
+   "1 dl melk en een klontje boter voor de puree",
+   "200 g erwtjes en worteltjes"
   ],
   "stappen": [
-   "Meng bloem, melk, eieren en zout tot een gladde, dunne massa.",
-   "Rasp de courgette en wortel en meng ze door het beslag.",
-   "Laat het beslag 15 minuten rusten.",
-   "Bak met hulp van een volwassene kleine pannenkoeken in een beetje boter of olie.",
-   "Strooi op elke pannenkoek kaas en ham of kip voor je hem omdraait.",
-   "Eet ze warm met een frisse salade ernaast."
+   "Schil de aardappelen en kook ze gaar met hulp van een volwassene.",
+   "Snijd de ui en de champignons klein.",
+   "Bak de kip met de ui in de boter, met hulp van een volwassene, tot de kip wit is.",
+   "Voeg de champignons en de bloem toe en roer goed.",
+   "Giet de bouillon en de room erbij en laat de saus zacht dikker worden.",
+   "Stamp de aardappelen met melk en boter tot een gladde puree.",
+   "Stoom de erwtjes en worteltjes en serveer alles samen."
   ],
-  "tip": "Rol de pannenkoek op als een wrap.",
-  "url": "https://www.kidsproof.nl/utrecht/blog/gezonde-pannenkoeken/",
-  "bron": "Kidsproof"
+  "tip": "Roer de saus de hele tijd, dan krijg je geen klontjes.",
+  "url": "https://njam.tv/recepten/vol-au-vent-met-puree",
+  "bron": "njam!"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -218,6 +234,7 @@
   "Fishsticks van schelvis met preipuree",
   "Rijstschotel uit de oven met kip en veel groentjes",
   "Penne met basilicumsaus, broccoli en kip",
-  "Hartige pannenkoeken met groenten en kaas"
+  "Hartige pannenkoeken met groenten en kaas",
+  "Vol-au-vent met puree"
  ]
 }
