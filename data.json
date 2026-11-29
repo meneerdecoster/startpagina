@@ -1,21 +1,21 @@
 {
- "bijgewerkt": "2026-11-29T04:20:00+07:00",
+ "bijgewerkt": "2026-11-30T04:25:00+07:00",
  "vandaag": [
   {
-   "wanneer": "Zo 29 nov",
-   "wat": "Veldrijden: Wereldbeker Tabor – vrouwen 13:00, mannen 14:30 (BE)"
+   "wanneer": "Ma 30 nov",
+   "wat": "Wall Street en bitcoin starten de laatste maand van het jaar: houdt het AI-herstel stand na de beste beursweek sinds lang?"
   },
   {
-   "wanneer": "Ma 30 nov",
-   "wat": "Wall Street na de beste beursweek sinds 2022: houdt het herstel van AI-aandelen stand?"
+   "wanneer": "Zo 6 dec",
+   "wat": "Croky Cup achtste finale: Antwerp - OH Leuven, 18:30 (BE)"
   },
   {
    "wanneer": "Di 8-9 dec",
    "wat": "Fed-vergadering: markt rekent op een renteverhoging in december"
   },
   {
-   "wanneer": "25-30 mrt 2027",
-   "wat": "Rode Duivels - Duitsland (Klopp), kwartfinale Nations League"
+   "wanneer": "Za 12 dec",
+   "wat": "Jupiler Pro League: RAAL La Louvière - Antwerp, 18:15 (BE)"
   }
  ],
  "markten": [
@@ -46,18 +46,39 @@
  ],
  "tech": [
   {
-   "label": "AI × Beveiliging",
-   "titel": "AlphaProof Code controleert delen van de Signal-code met wiskundig bewijs",
-   "samenvatting": "DeepMinds systeem verifieerde met machinaal gecontroleerde bewijzen enkele beveiligingseigenschappen van de code achter het Signal-protocol. Het gaat niet om de beveiliging van de hele app.",
-   "bron": "Google DeepMind",
-   "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+   "label": "Biotech × AI",
+   "titel": "GPT-6 ontwerpt eiwitten die in het lab écht binden",
+   "samenvatting": "OpenAI meldt dat door AI ontworpen eiwitten in labproeven vastklikten op vijf doelwitten. Een stap richting sneller ontworpen geneesmiddelen.",
+   "bron": "OpenAI",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
   },
   {
-   "label": "Biotech",
-   "titel": "Alzheimer: onderzoekers vinden een verborgen fout in het schoonmaaksysteem van de hersenen",
-   "samenvatting": "Een nieuwe studie wijst op een zwakke plek in hoe de hersenen afvalstoffen opruimen, een mogelijk nieuw aangrijpingspunt voor behandelingen. Het gaat om onderzoek, nog geen therapie.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261120075600.htm"
+   "label": "Wiskunde × AI",
+   "titel": "OpenAI claimt nieuw record voor het vermenigvuldigen van matrices",
+   "samenvatting": "Een preprint stelt dat de exponent voor matrixvermenigvuldiging 9/4 is. Dat bewijs is nog niet onafhankelijk nagekeken, dus voorlopig een claim.",
+   "bron": "The Neuron",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/"
+  },
+  {
+   "label": "Ruimte",
+   "titel": "Amateur-astronomen vinden met AI mogelijke nieuwe exoplaneten",
+   "samenvatting": "Met het hulpmiddel Astra doorzochten hobbyisten oude Kepler- en TESS-data en vonden kandidaat-planeten die nog bevestigd moeten worden.",
+   "bron": "OpenAI",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
+  },
+  {
+   "label": "Quantum",
+   "titel": "DeepMind-agents maken quantumalgoritmen zuiniger",
+   "samenvatting": "AI-agents verlaagden de benodigde qubits voor een fusieberekening van 5.650 naar 4.338, een stap naar bruikbaardere quantumcomputers.",
+   "bron": "Quantum Zeitgeist",
+   "url": "https://quantumzeitgeist.com/google-quantum-circuits-fusion-deepmind-agents/"
+  },
+  {
+   "label": "Geneeskunde",
+   "titel": "NHS test AI-borstkankerscreening bij bijna 700.000 vrouwen",
+   "samenvatting": "De proef moet uitwijzen of AI tumoren vroeger vindt en de werkdruk van radiologen verlaagt.",
+   "bron": "The Neuron",
+   "url": "https://www.theneuron.ai/news/nhs-ai-breast-cancer-screening-trial/"
   },
   {
    "label": "Planeten",
@@ -65,27 +86,6 @@
    "samenvatting": "Wetenschappers bestuderen diepe grotten in Australië om te leren hoe leven en gesteenten in extreme, afgesloten omgevingen werken, nuttig voor de zoektocht naar leven elders.",
    "bron": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm"
-  },
-  {
-   "label": "AI × Muziek",
-   "titel": "Tidal verbiedt volledig door AI gegenereerde muziek",
-   "samenvatting": "Het streamingplatform haalt op 9 december ongeveer 27 miljoen nummers van de dienst, volgens Billboard.",
-   "bron": "Billboard",
-   "url": "https://www.billboard.com/pro/tidal-bans-ai-music-from-platform/"
-  },
-  {
-   "label": "Quantum",
-   "titel": "Microchip maakt 120 keer meer UV-licht uit rood licht",
-   "samenvatting": "Harvard-onderzoekers zetten rood licht op een chip om in ultraviolet, met veel meer opbrengst dan eerdere methodes. Dat kan kleinere quantumcomputers mogelijk maken.",
-   "bron": "ScienceDaily",
-   "url": "https://sciencedaily.com/releases/2026/11/261126063333.htm"
-  },
-  {
-   "label": "Ruimte",
-   "titel": "VS keurt tot een miljoen AI-satellieten van SpaceX goed",
-   "samenvatting": "De Amerikaanse telecomregulator FCC gaf toestemming voor een netwerk van satellieten met rekenkracht voor AI. Wetenschappers twijfelen aan de koeling en de economie ervan.",
-   "bron": "Gizmodo",
-   "url": "https://gizmodo.com/feds-approve-spacexs-ai-data-center-satellites-all-1-million-of-them-2000845526"
   }
  ],
  "podcasts": [
@@ -131,20 +131,26 @@
  "sport": [
   {
    "label": "Veldrijden",
-   "titel": "Thibau Nys wint ook in besneeuwd Ostrava: vijfde zege op vijf",
-   "samenvatting": "Nys won na een spannend slot de Wereldbeker in de sneeuw voor Del Grosso en voert het klassement aan. Zondag volgt Tabor.",
+   "titel": "Thibau Nys pakt zesde zege op rij in Tabor met solo van start tot finish",
+   "samenvatting": "Nys reed de Wereldbeker in de vrieskou van begin tot einde aan de leiding en breidt zijn reeks uit tot zes op zes. Daarna deelde hij ook nog een verlovingsfoto met zijn vriendin.",
    "bron": "Sporza",
-   "url": "https://sporza.be/nl/matches/veldrijden/wereldbeker-veldrijden/2026/wb-ostrava-5e-zege-op-rij-thibau-nys-slaat-ook-toe-in-besneeuwde-wereldbeker-na-zinderend-slot-slipper-nekt-del-grosso-in-ostrava~1789533721324/"
+   "url": "https://sporza.be/nl/matches/veldrijden/wereldbeker-veldrijden/2026/wb-tabor-totale-dominantie-in-tabor-superieure-thibau-nys-pakt-6e-zege-op-een-rij-dankzij-solo-van-start-tot-finish~1789533780264/"
   },
   {
-   "label": "Rode Duivels",
-   "titel": "Witsel over Lukaku's afscheidsspeech",
-   "samenvatting": "Axel Witsel vertelt hoe hij de afscheidsspeech van Lukaku bij de Duivels beleefde; volgens hem zat Lukaku mentaal aan zijn limiet.",
+   "label": "Royal Antwerp FC",
+   "titel": "Compper blijft Antwerp-project verdedigen na nieuwe nederlaag",
+   "samenvatting": "Na het 0-1 verlies tegen Anderlecht wordt de persconferentie van trainer Compper steeds confronterender. Zondag 6 december wacht in de Croky Cup OH Leuven.",
    "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/27/axel-witsel-getuigt-over-afscheidsspeech-van-romelu-lukaku-hij~1795774116090/"
+   "url": "https://sporza.be/nl/2026/11/29/-elke-week-krijg-ik-die-vraag-compper-blijft-project-verdedigen-terwijl-persconferentie-steeds-confronterender-wordt~1795975424944/"
   }
  ],
  "opkomend": [
+  {
+   "titel": "Carmen Forbes brengt nieuwe single 'Unknow You'",
+   "samenvatting": "Nieuwe single van Carmen Forbes, vrijdag verschenen.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-carmen-forbes-unknow-you/"
+  },
   {
    "titel": "RANT. geeft voorproefje van debuutalbum met 'TALK'",
    "samenvatting": "Nieuwe single als voorsmaakje van het eerste album van RANT.",
@@ -162,20 +168,20 @@
    "samenvatting": "Het Antwerpse duo Leonore Spee en Sascha Bornkamp brengt de derde single van debuut 'Geen Therapie' (2 december), met een gastrol van FULCO en een releaseconcert in De Studio.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-teletext-grote-mond/"
-  },
-  {
-   "titel": "Lenny Lenny gaat funky met 'Bitch To Blame'",
-   "samenvatting": "Lennert Coorevits uit Desselgem (ex-Compact Disk Dummies) brengt zijn vierde single: seventies-funk en soul met piano en strijkers, van het album 'The Ballad of Lenny Lenny' (26 februari).",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-lenny-lenny-bitch-to-blame/"
   }
  ],
  "fire": [
   {
-   "titel": "Belgische beleggers willen financiële onafhankelijkheid, maar geven liever vandaag geld uit",
-   "samenvatting": "Een artikel over de kloof tussen de droom van financiële vrijheid en het spaargedrag van Belgische beleggers.",
-   "bron": "Business AM",
-   "url": "https://businessam.be/belgische-beleggers-willen-financiele-onafhankelijkheid-maar-geven-liever-vandaag-geld-uit"
+   "titel": "Financiële vrijheid in België: wat heb je nodig?",
+   "samenvatting": "Een Belgische gids over hoe je met ETF's en een hoge spaarquote financiële vrijheid kan bereiken, inclusief de fiscale kant.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/nl/artikel/financiele-vrijheid-belgie"
+  },
+  {
+   "titel": "De meeste Belgen accepteren dat ze tot 67 werken. Moet dat?",
+   "samenvatting": "Curvo bekijkt het FIRE-principe voor Belgen en wat het vraagt om vroeger te stoppen.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
   },
   {
    "titel": "Op je veertigste met pensioen met FIRE?",
@@ -188,12 +194,6 @@
    "samenvatting": "Overzicht van hoe je FIRE aanpakt met de Belgische fiscaliteit en beleggingsproducten.",
    "bron": "InvestNow",
    "url": "https://investnow.be/fire-strategie-belgie/"
-  },
-  {
-   "titel": "Belgische belegger: met 500.000 tot 750.000 euro ben je vrij",
-   "samenvatting": "In de nieuwe ING-beleggersbarometer kent meer dan de helft van de beleggers het FIRE-principe niet. Wie het wel kent, mikt op een vermogen van 500.000 à 750.000 euro om financieel onafhankelijk te zijn.",
-   "bron": "ING België",
-   "url": "https://newsroom.ing.be/ing-beleggersbarometer-met-een-financieel-vermogen-van-500000-tot-750000-euro-ben-je-financieel-onafhankelijk-volgens-de-belgische-belegger"
   }
  ],
  "optredens": [
@@ -500,11 +500,32 @@
  ],
  "goednieuws": [
   {
+   "label": "Gezondheid",
+   "titel": "Pancreaskankerpil krimpt tumoren bij 60% van de patiënten",
+   "samenvatting": "In een studie met 61 patiënten liet het middel daraxonrasib, naast chemo, bij 60% de tumoren krimpen en stopte de groei bij 90%.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Londen haalt zijn fietsdoel vier jaar te vroeg",
+   "samenvatting": "Er worden dagelijks meer dan 1,6 miljoen fietsritten gemaakt, 58% meer dan in 2019.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/"
+  },
+  {
    "label": "Natuur",
-   "titel": "Zimbabwe: lokale 'guardians' verminderen conflicten met leeuwen met 98%",
-   "samenvatting": "In twee wards zakte het aantal conflicten tussen dorpelingen en leeuwen in zes jaar met 98% dankzij vertrouwde lokale bewakers.",
-   "bron": "Mongabay",
-   "url": "https://news.mongabay.com/podcast/2026/11/in-zimbabwe-trusted-local-guardians-help-communities-coexist-with-lions/"
+   "titel": "Wilde oesters planten zich in Schotland voor het eerst in een eeuw zelf voort",
+   "samenvatting": "In de Dornoch Firth zijn sinds 2017 meer dan 140.000 oesters uitgezet; nu is natuurlijke voortplanting vastgesteld.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/"
+  },
+  {
+   "label": "Wetenschap",
+   "titel": "Eerste zendingen van hiv-preventie-injectie lenacapavir komen aan in Afrika",
+   "samenvatting": "De generieke versie (twee keer per jaar) is in Zambia aangekomen, een tweede zending gaat naar Oeganda.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/"
   },
   {
    "label": "Klimaat",
@@ -514,74 +535,49 @@
    "url": "https://www.euronews.com/2026/11/06/tiny-spanish-island-quits-coal-for-good-amid-renewables-boom-but-country-struggling-to-ele"
   },
   {
-   "label": "Samenleving",
-   "titel": "Kenia: kindersterfte onder vijf jaar met twee derde gedaald sinds 2003",
-   "samenvatting": "Van 1 op 9 kinderen in 2005 naar 1 op 27 in de vijf jaar voor de enquête van 2025-2026.",
-   "bron": "Stats Kenya",
-   "url": "https://statskenya.co.ke/at-stats-kenya/about/child-mortality-in-kenya-under-5-infant-and-newborn-deaths/174"
-  },
-  {
    "label": "Energie",
    "titel": "Zweden bouwt het eerste houten datacenter ter wereld",
    "samenvatting": "Het datacenter in Falun draait op 100% hernieuwbare stroom en heeft ongeveer drie keer minder ingebedde CO2 dan een gebouw van staal en beton.",
    "bron": "The Guardian",
    "url": "https://www.theguardian.com/environment/2026/nov/12/datacentres-unpopular-sweden-ecodatacenter-falun"
-  },
-  {
-   "label": "Dieren",
-   "titel": "Wildbrug in Colorado: 91% minder aanrijdingen met wild",
-   "samenvatting": "In tien maanden tijd zakte het aantal botsingen met wild sterk, en drie elanden gebruikten de brug al.",
-   "bron": "Good Good Good",
-   "url": "https://www.goodgoodgood.co/articles/colorado-wildlife-overpass-elk-crossing"
-  },
-  {
-   "label": "Wetenschap",
-   "titel": "Tiener bouwt toestel dat olifantenstropers in real time opspoort",
-   "samenvatting": "De prijswinnende camera kost zo'n 250 dollar en herkent verdachte personen met meer dan 90% nauwkeurigheid.",
-   "bron": "Good Good Good",
-   "url": "https://www.goodgoodgood.co/articles/teen-invents-device-to-catch-elephant-poachers"
   }
  ],
  "gezondheid": {
-  "streak": 0,
+  "streak": 18,
   "laatste": {
-   "datum": "2026-11-27",
-   "stappen": 5208.0,
-   "slaap": 7.67,
-   "hrv": 50.0,
-   "rhr": 52.0,
-   "water": 3.1,
+   "datum": "2026-11-29",
+   "stappen": 0.0,
+   "slaap": 7.63,
+   "hrv": 80.0,
+   "rhr": null,
+   "water": null,
    "sporttype": null,
-   "bedtijd": "23:13",
+   "bedtijd": "23:03",
    "opstaan": "07:00"
   },
   "week": {
-   "stappen": 9260.5,
-   "slaap": 7.75,
-   "hrv": 56.33,
-   "rhr": 49.67,
-   "water": 2.63,
-   "diep": 39.67,
-   "rem": 135.33,
-   "dagen": 6,
+   "stappen": 7654.71,
+   "slaap": 7.6,
+   "hrv": 57.43,
+   "rhr": 48.83,
+   "water": 2.75,
+   "diep": 46.86,
+   "rem": 126.86,
+   "dagen": 7,
    "sportdagen": 1,
-   "alcoholvrij": 6,
-   "koffie": 0.33,
-   "stappen10k": 3,
+   "alcoholvrij": 7,
+   "koffie": 0.5,
+   "stappen10k": 2,
    "water3l": 2
   },
   "jaar": {
-   "dagen": 79,
-   "sport_pct": 46,
-   "water": 2.62,
-   "alcohol_week": 6.8
+   "dagen": 81,
+   "sport_pct": 44,
+   "water": 2.63,
+   "alcohol_week": 6.7
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-11-15",
-     "v": 9551.0
-    },
     {
      "d": "2026-11-16",
      "v": 15142.0
@@ -628,22 +624,22 @@
     },
     {
      "d": "2026-11-27",
-     "v": 5208.0
+     "v": 5301.0
     },
     {
      "d": "2026-11-28",
-     "v": null
+     "v": 8599.0
     },
     {
      "d": "2026-11-29",
+     "v": 0.0
+    },
+    {
+     "d": "2026-11-30",
      "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-11-15",
-     "v": 6.11
-    },
     {
      "d": "2026-11-16",
      "v": 6.77
@@ -682,7 +678,7 @@
     },
     {
      "d": "2026-11-25",
-     "v": 9.77
+     "v": 7.18
     },
     {
      "d": "2026-11-26",
@@ -694,18 +690,18 @@
     },
     {
      "d": "2026-11-28",
-     "v": null
+     "v": 8.36
     },
     {
      "d": "2026-11-29",
+     "v": 7.63
+    },
+    {
+     "d": "2026-11-30",
      "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-11-15",
-     "v": 54.0
-    },
     {
      "d": "2026-11-16",
      "v": 49.0
@@ -752,23 +748,27 @@
     },
     {
      "d": "2026-11-27",
-     "v": 50.0
+     "v": 48.0
     },
     {
      "d": "2026-11-28",
-     "v": null
+     "v": 44.0
     },
     {
      "d": "2026-11-29",
+     "v": 80.0
+    },
+    {
+     "d": "2026-11-30",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Laatste invoer was 27/11. Even bijwerken?",
-   "Gemiddeld 9.260 stappen per dag; 3 van 6 dagen boven 10.000.",
-   "Water: gemiddeld 2,63 l. Nog 0,37 l per dag tot je doel van 3 l.",
-   "6 van 6 dagen alcoholvrij."
+   "Gemiddeld 7.654 stappen per dag; 2 van 7 dagen boven 10.000.",
+   "Water: gemiddeld 2,75 l. Nog 0,25 l per dag tot je doel van 3 l.",
+   "7 van 7 dagen alcoholvrij.",
+   "HRV laatst gemeten op 80, boven je gemiddelde (57). Goed hersteld."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
