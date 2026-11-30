@@ -1,9 +1,9 @@
 {
- "bijgewerkt": "2026-11-30T11:30:53+07:00",
+ "bijgewerkt": "2026-12-01T04:13:50+07:00",
  "vandaag": [
   {
-   "wanneer": "Ma 30 nov",
-   "wat": "Bitcoin rond 58.500 dollar en de markt prijst een Fed-renteverhoging op 9 december in: de laatste maand van het jaar begint nerveus"
+   "wanneer": "Di 1 dec",
+   "wat": "Wall Street sloot november hoger af; nu richting Fed-vergadering van 8-9 december"
   },
   {
    "wanneer": "Zo 6 dec",
@@ -19,6 +19,12 @@
   }
  ],
  "markten": [
+  {
+   "titel": "Wall Street sluit november af in het groen: Nasdaq +0,9%, S&P 500 +0,5%",
+   "samenvatting": "Raakt je wereld-aandelen-ETF: op de slotdag van november zetten techaandelen het herstel verder, al blijft de maand zelf een van de zwakkere van het jaar.",
+   "bron": "De Aandeelhouder",
+   "url": "https://www.deaandeelhouder.nl/nieuws/2026/11/30/wall-street-hoger-op-slotdag-november/"
+  },
   {
    "titel": "Bitcoin zakt naar ongeveer 58.500 dollar: markt rekent op Fed-renteverhoging van 9 december",
    "samenvatting": "Raakt je bitcoin én je obligatie-ETF: de markt prijst zo'n 95% kans op een verhoging met 0,25 punt. De PCE-inflatie liep in oktober op tot 3,8% en bitcoin staat al meer dan 30% onder de piek.",
@@ -36,35 +42,29 @@
    "samenvatting": "Raakt je zilver: na een diepe daling woensdag (goud raakte een 52-wekenlaagste rond 3.425 dollar) sprong zilver met ongeveer 6 tot 8% omhoog en kwam goud terug rond 3.650 dollar. Een duidelijke aanleiding ontbreekt; het gebeurde in dunne feestdaghandel.",
    "bron": "USAGOLD",
    "url": "https://www.usagold.com/daily-precious-metals-market-report-november-27-2026/"
-  },
-  {
-   "titel": "Markt prijst Fed-renteverhoging in december nagenoeg in",
-   "samenvatting": "Raakt je obligatie-ETF: na sterkere Amerikaanse groei en hogere inflatie rekenen beleggers vrijwel zeker op een renteverhoging, wat de koers van bestaande obligaties onder druk zet.",
-   "bron": "Reuters via MarketScreener",
-   "url": "https://nl.marketscreener.com/beursnieuws/wall-street-sluit-hoger-dankzij-herstel-van-zwaar-afgestrafte-ai-aandelen-in-volatiele-week-ce7851d9d189f520"
   }
  ],
  "tech": [
   {
-   "label": "Biotech",
-   "titel": "Eén eiwit blijkt het herstel van beschadigde zenuwen te remmen",
-   "samenvatting": "Onderzoekers van Mount Sinai ontdekten dat het eiwit AHR zenuwcellen belet opnieuw uit te groeien. Bij muizen herstelden beweging en gevoel beter als ze AHR uitschakelden; het is nog vroeg onderzoek.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
-  },
-  {
-   "label": "Deeltjesfysica",
-   "titel": "CERN vindt na 40 jaar zoeken bewijs voor een verval van één op tien miljard",
-   "samenvatting": "Het LHCb-experiment ziet de eerste aanwijzing voor een extreem zeldzaam deeltjesverval. Het resultaat past bij het Standaardmodel, maar is met 3,2 sigma nog geen echte ontdekking.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261119194530.htm"
-  },
-  {
    "label": "Materialen",
-   "titel": "Een moleculaire kneep geeft glas totaal nieuwe eigenschappen",
-   "samenvatting": "Door tijdens het smelten van metaal-organische kristallen een extra stof toe te voegen, ontstaat glas met een andere atoomomgeving. Dat kan nuttig zijn voor katalyse, sensoren en magnetische materialen.",
+   "titel": "Moeilijk recycleerbaar plastic wordt hoogwaardige smeerolie",
+   "samenvatting": "Onderzoekers zetten een van de lastigst te recycleren plastics om in smeerolie met sterke prestaties: afval dat een tweede leven als industrieel product krijgt.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261103003202.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm"
+  },
+  {
+   "label": "Geneeskunde",
+   "titel": "Nieuwe dagelijkse pil verlaagt 'slecht' cholesterol met tot 65%",
+   "samenvatting": "Een eenmalige dagelijkse pil verlaagt LDL-cholesterol met tot 65%, volgens nieuwe onderzoeksresultaten. Het gaat om studieresultaten, geen goedkeuring in de apotheek.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
+  },
+  {
+   "label": "Biotech",
+   "titel": "Kankermedicijn breekt de 'muren' van tumoren af",
+   "samenvatting": "Een nieuw middel breekt de beschermende omgeving rond tumoren af, zodat het immuunsysteem erbij kan. Nog vroeg onderzoek.",
+   "bron": "ScienceDaily",
+   "url": "https://sciencedaily.com/releases/2026/11/261126063318.htm"
   },
   {
    "label": "Biotech × AI",
@@ -138,36 +138,36 @@
   },
   {
    "label": "Royal Antwerp FC",
-   "titel": "Compper blijft het Antwerp-project verdedigen terwijl de persconferenties kritischer worden",
-   "samenvatting": "Antwerp staat 15e van 18 met 12 punten na 13 speeldagen en trainer Compper krijgt wekelijks vragen over de richting van de club.",
+   "titel": "Antwerp in crisis: 5 basisspelers jonger dan 20, ontslag van Compper 'niet de oplossing'",
+   "samenvatting": "Na de nederlaag tegen Anderlecht blijft de druk op trainer Compper hoog, maar Sporza schetst waarom een ontslag het jonge Antwerp-project niet zomaar redt.",
    "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/29/-elke-week-krijg-ik-die-vraag-compper-blijft-project-verdedigen-terwijl-persconferentie-steeds-confronterender-wordt~1795975424944/"
+   "url": "https://sporza.be/nl/2026/11/30/liefst-5-basisspelers-jonger-dan-20-jaar-waarom-ontslag-van-compper-niet-de-oplossing-is-bij-antwerp~1796040764723/"
   }
  ],
  "opkomend": [
+  {
+   "titel": "Good Wild Gods brengt 'Black Magic'",
+   "samenvatting": "Nieuwe single van de Belgische band Good Wild Gods, vers uit op 30 november.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/30/nieuwe-single-good-wild-gods-black-magic/"
+  },
+  {
+   "titel": "RANT. lanceert 'TALK'",
+   "samenvatting": "Nieuwe single van RANT., een Vlaamse naam om in de gaten te houden.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-rant-talk/"
+  },
+  {
+   "titel": "Slate komt met 'Lantern'",
+   "samenvatting": "Vlaamse nieuwe single van Slate, uitgebracht op 25 november.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/25/nieuwe-single-slate-lantern/"
+  },
   {
    "titel": "Che laat 'I'm So Geeked' los",
    "samenvatting": "Verse single van Che, zaterdag 28 november verschenen.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/11/28/nieuwe-single-che-im-so-geeked/"
-  },
-  {
-   "titel": "Carmen Forbes brengt 'Unknow You'",
-   "samenvatting": "Nieuwe single van Carmen Forbes, vrijdag 27 november uitgebracht.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-carmen-forbes-unknow-you/"
-  },
-  {
-   "titel": "Lenny Lenny brengt nieuwe single 'Bitch To Blame'",
-   "samenvatting": "Verse single van Lenny Lenny, vrijdag 27 november verschenen.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-lenny-lenny-bitch-to-blame/"
-  },
-  {
-   "titel": "Teletext lost 'Grote Mond' voor debuutalbum",
-   "samenvatting": "Het Antwerpse duo Leonore Spee en Sascha Bornkamp brengt de derde single van debuut 'Geen Therapie' (2 december), met een gastrol van FULCO en een releaseconcert in De Studio.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-teletext-grote-mond/"
   }
  ],
  "fire": [
@@ -1000,11 +1000,11 @@
  ],
  "goednieuws": [
   {
-   "label": "Klimaat",
-   "titel": "China stoot in het derde kwartaal 3,1% minder CO2 uit",
-   "samenvatting": "Het is de grootste kwartaaldaling sinds de coronacrisis, schrijft Carbon Brief in zijn analyse.",
-   "bron": "Carbon Brief",
-   "url": "https://www.carbonbrief.org/analysis-chinas-quarterly-co2-falls-3-in-largest-drop-since-covid"
+   "label": "Samenleving",
+   "titel": "Verkeersdoden op een historisch laagtepunt",
+   "samenvatting": "Uit de weekselectie van Good Good Good: het aantal verkeersdoden zakte naar een historisch laag niveau.",
+   "bron": "Good Good Good",
+   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026"
   },
   {
    "label": "Energie",
@@ -1046,42 +1046,38 @@
   "streak": 19,
   "laatste": {
    "datum": "2026-11-30",
-   "stappen": 475.0,
+   "stappen": 7480.0,
    "slaap": 8.75,
-   "hrv": 45.0,
-   "rhr": 46.0,
-   "water": null,
+   "hrv": 57.0,
+   "rhr": 48.0,
+   "water": 2.0,
    "sporttype": null,
    "bedtijd": "23:35",
    "opstaan": "08:22"
   },
   "week": {
-   "stappen": 7652.71,
+   "stappen": 8653.43,
    "slaap": 7.69,
-   "hrv": 51.29,
-   "rhr": 48.71,
-   "water": 2.56,
+   "hrv": 53.0,
+   "rhr": 49.0,
+   "water": 2.48,
    "diep": 42.57,
    "rem": 128.86,
    "dagen": 7,
    "sportdagen": 0,
    "alcoholvrij": 7,
-   "koffie": 0.67,
+   "koffie": 0.57,
    "stappen10k": 2,
    "water3l": 2
   },
   "jaar": {
    "dagen": 82,
    "sport_pct": 44,
-   "water": 2.61,
+   "water": 2.6,
    "alcohol_week": 6.6
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-11-16",
-     "v": 15142.0
-    },
     {
      "d": "2026-11-17",
      "v": 10181.0
@@ -1136,14 +1132,14 @@
     },
     {
      "d": "2026-11-30",
-     "v": 475.0
+     "v": 7480.0
+    },
+    {
+     "d": "2026-12-01",
+     "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-11-16",
-     "v": 6.77
-    },
     {
      "d": "2026-11-17",
      "v": 3.69
@@ -1199,13 +1195,13 @@
     {
      "d": "2026-11-30",
      "v": 8.75
+    },
+    {
+     "d": "2026-12-01",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-11-16",
-     "v": 49.0
-    },
     {
      "d": "2026-11-17",
      "v": 51.0
@@ -1260,13 +1256,17 @@
     },
     {
      "d": "2026-11-30",
-     "v": 45.0
+     "v": 57.0
+    },
+    {
+     "d": "2026-12-01",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Gemiddeld 7.652 stappen per dag; 2 van 7 dagen boven 10.000.",
-   "Water: gemiddeld 2,56 l. Nog 0,44 l per dag tot je doel van 3 l.",
+   "Gemiddeld 8.653 stappen per dag; 2 van 7 dagen boven 10.000.",
+   "Water: gemiddeld 2,48 l. Nog 0,52 l per dag tot je doel van 3 l.",
    "7 van 7 dagen alcoholvrij."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
