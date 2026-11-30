@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T10:59:26+07:00",
+ "bijgewerkt": "2026-11-30T11:01:38+07:00",
  "gezondheid": {
   "streak": 18,
   "laatste": {
@@ -213,19 +213,19 @@
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen, Sévérine",
-   "sub": "Vandaag: treinwandelingen in de Ardennen, een Ottolenghi-salade en winterse trendkleuren."
+   "sub": "Vandaag: wandelen in Limburg, een Ottolenghi-recept en een winterreis in Portugal."
   },
   "middag": {
    "titel": "Fijne middag, Sévérine",
-   "sub": "Droom weg bij Griekenland in de winter of lees over alcoholvrije wijn."
+   "sub": "Droom weg bij Porto of lees over de beste koffiebars van Antwerpen."
   },
   "avond": {
    "titel": "Een mooie avond, Sévérine",
-   "sub": "Lees over filterkoffie, de kerstmarkt van Luik en rustige interieurtrends."
+   "sub": "Lees over opkomende wijnregio's, rustige interieurtrends en een winterse capsule-garderobe."
   },
   "nacht": {
    "titel": "Rustige nacht, Sévérine",
-   "sub": "Geluk is de weg. Adem rustig en slaap zacht."
+   "sub": "Het leven is er nu. Adem rustig en slaap zacht."
   }
  },
  "boek_gebruikt": [
@@ -253,87 +253,87 @@
  "ontdek": [
   {
    "label": "Wandelroute",
-   "titel": "60 heerlijke wandelingen in eigen land",
-   "samenvatting": "Touring zet 60 wandelingen in België op een rij, van korte rondjes tot dagtochten. Kies er een in je buurt en vertrek met een thermos soep.",
-   "bron": "Touring",
-   "url": "https://www.touring.be/nl/node/5279"
+   "titel": "Wandelen in Limburg, het groene hart van Vlaanderen",
+   "samenvatting": "Komoot bundelt wandelingen door heide, bossen en vennen in Limburg. Handig als je een rustige winterwandeling zoekt, met lengte en moeilijkheid per route.",
+   "bron": "Komoot",
+   "url": "https://www.komoot.com/nl-nl/collection/1310119/wandelen-in-limburg-het-groene-hart-van-vlaanderen"
   },
   {
-   "label": "Citytrip",
-   "titel": "Kerstmarkt in Luik met de trein",
-   "samenvatting": "Een dagtrip naar de kerstmarkt van Luik is vanuit Brussel of Antwerpen goed haalbaar met de trein. Combineer de markt met een wandeling door de oude stad en een bezoek aan de trappen van de Montagne de Bueren.",
-   "bron": "NS International",
-   "url": "https://www.nsinternational.com/nl/kerstmarkten/trein-kerstmarkt-luik"
-  },
-  {
-   "label": "Wandelroute",
-   "titel": "Wandelen in Vielsalm in de Ardennen",
-   "samenvatting": "Rond Vielsalm vind je verschillende routes door bossen en langs rivieren, geschikt voor een rustige winterdag. Het overzicht toont lengte en moeilijkheid per wandeling.",
-   "bron": "Decathlon Outdoor",
-   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-vielsalm"
+   "label": "Portugal",
+   "titel": "De mooiste plekken voor een winterreis in Portugal",
+   "samenvatting": "Ook in de winter is Portugal zacht en rustig. Het artikel loopt bestemmingen af waar je zonder drukte kunt wandelen, eten en genieten van de lichte wintersfeer.",
+   "bron": "Culture Trip",
+   "url": "https://theculturetrip.com/europe/portugal/articles/the-best-destinations-for-a-winter-break-in-portugal"
   },
   {
    "label": "Recept",
-   "titel": "Geroosterde bloemkool met hazelnoten",
-   "samenvatting": "Een salade met geroosterde bloemkool en hazelnoten in de stijl van Ottolenghi: plantaardig, seizoensgebonden en vol smaak, zonder gluten.",
+   "titel": "Shawarma-bloemkool met groene tahin",
+   "samenvatting": "Een Ottolenghi-recept met geroosterde bloemkool, kruiden en een frisse groene tahinsaus. Plantaardig, vol smaak en geschikt voor een winterse tafel.",
    "bron": "The Happy Foodie",
-   "url": "https://thehappyfoodie.co.uk/recipes/ottolenghi-roasted-cauliflower-and-hazelnut-salad/"
+   "url": "https://thehappyfoodie.co.uk/recipes/the-ottolenghi-test-kitchens-shawarma-cauliflower-with-green-tahini/"
   },
   {
-   "label": "Koffietrend",
-   "titel": "Waarom filterkoffie de nieuwe standaard wordt",
-   "samenvatting": "Een koffiebranderij legt uit hoe filterkoffie in 2026 zijn plek verovert, met meer aandacht voor herkomst en brewmethode.",
-   "bron": "Bocca Coffee",
-   "url": "https://bocca.nl/en/blogs/news/coffee-trends-2026-why-filter-is-becoming-the-new-standard"
-  },
-  {
-   "label": "Mode",
-   "titel": "De grootste trendkleuren van de catwalks",
-   "samenvatting": "Elle zet de kleuren op een rij die de modehuizen dit winterseizoen laten zien. Handig als je een basisgarderobe met één of twee accenten wilt aanvullen.",
-   "bron": "Elle België",
-   "url": "https://www.elle.be/nl/437558-grootste-trendkleuren-catwalk-herfst-en-winter-2026.html"
-  },
-  {
-   "label": "Gezond leven",
-   "titel": "Gezond door de winter met minder suiker en meer rust",
-   "samenvatting": "Praktische tips om de donkere maanden fit door te komen: bewuster met suiker omgaan en voldoende rust inbouwen.",
-   "bron": "Nieuws.nl",
-   "url": "https://nieuws.nl/economie/gezond-door-de-winter-met-minder-suiker-en-meer-rust"
-  },
-  {
-   "label": "Griekenland",
-   "titel": "Griekenland in de herfst en winter: wat doe je er?",
-   "samenvatting": "Ook buiten het seizoen is Griekenland de moeite: rustige dorpjes, geen drukte en lage prijzen. Een inspiratiestuk over wat je er in de koudere maanden kunt doen.",
-   "bron": "Ferryhopper",
-   "url": "https://www.ferryhopper.com/de/blog/featured/greece-autumn-winter-what-to-do"
-  },
-  {
-   "label": "Wijntrend",
-   "titel": "Alcoholvrije wijn wint terrein",
-   "samenvatting": "Steeds meer wijndrinkers minderen en kiezen alcoholvrij of -arm. Het artikel schetst hoe de markt daarop inspeelt, ook voor wijn bij het eten.",
-   "bron": "Vinetur",
-   "url": "https://vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html"
-  },
-  {
-   "label": "Interieur",
-   "titel": "Ontdek de interieurtrends voor 2026",
-   "samenvatting": "Een overzicht van wat dit seizoen terugkomt in huis: rustige tinten, natuurlijke materialen en spullen met karakter.",
-   "bron": "Nieuws.nl",
-   "url": "https://nieuws.nl/nieuws/ontdek-nu-de-interieurtrends-voor-2026"
-  },
-  {
-   "label": "Wandelroute",
-   "titel": "Wandelen 4 x anders in Nationaal Park Hoge Kempen",
-   "samenvatting": "Vier manieren om het park te ontdekken, van korte rondes tot langere tochten door heide en bos.",
-   "bron": "Nationaal Park Hoge Kempen",
-   "url": "https://nationaalparkhogekempen.be/en/print/62451"
+   "label": "Citytrip",
+   "titel": "Porto vanaf Eindhoven Airport",
+   "samenvatting": "Eindhoven Airport vliegt rechtstreeks naar Porto, een stad van tegelgevels, rivieroevers en portkelders. Een haalbare citytrip voor een lang weekend vanuit Antwerpen.",
+   "bron": "Eindhoven Airport",
+   "url": "https://www.eindhovenairport.nl/en/porto"
   },
   {
    "label": "Antwerpen",
-   "titel": "10 tips tegen de verveling in Antwerpen tijdens de kerstvakantie",
-   "samenvatting": "Elle zet tips op een rij voor de kerstvakantie in Antwerpen: van expo's tot gezellige plekjes in de stad.",
+   "titel": "KMSKA toont retrospectieve van beeldhouwer Philip Aguirre y Otegui",
+   "samenvatting": "Het museum brengt tot 17 januari 2027 een grote overzichtstentoonstelling van de Belgische beeldhouwer. Nog een paar weken te zien.",
+   "bron": "Trip by Trip",
+   "url": "https://tripbytrip.org/2026/09/23/antwerp-kmska-museum-presents-major-retrospective-of-belgian-sculptor-philip-aguirre-y-otegui-from-3-october-2026-to-17-january-2027/"
+  },
+  {
+   "label": "Koffietrend",
+   "titel": "De beste koffiebars van Antwerpen",
+   "samenvatting": "Elle zet de leukste koffieadressen van de stad op een rij, van specialty coffee tot gezellige hoekjes. Ideaal voor een koffiewandeling in de winter.",
    "bron": "Elle België",
-   "url": "https://www.elle.be/nl/422516-10-tips-tegen-de-verveling-tijdens-de-kerstvakantie-in-antwerpen.html"
+   "url": "https://www.elle.be/nl/110772-beste-koffiebars-in-antwerpen.html"
+  },
+  {
+   "label": "Wijntrend",
+   "titel": "Opkomende wijnregio's om te ontdekken",
+   "samenvatting": "Gault&Millau schrijft over wijnstreken die nog geen vaste naam hebben, maar wel interessante flessen maken. Inspiratie als je iets nieuws wilt proeven bij het eten.",
+   "bron": "Gault&Millau",
+   "url": "https://fr.gaultmillau.com/en/news/ces-regions-viticoles-emergentes-a-decouvrir"
+  },
+  {
+   "label": "Mode",
+   "titel": "De winterse capsule-garderobe",
+   "samenvatting": "COS legt uit hoe je met een paar tijdloze stukken een garderobe voor de koude maanden samenstelt, in rustige kleuren die onderling combineren.",
+   "bron": "COS Magazine",
+   "url": "https://cos.com/en_eur/magazine/stories/winter-capsule-wardrobe.html"
+  },
+  {
+   "label": "Interieur",
+   "titel": "De grootste interieurtrends van het moment",
+   "samenvatting": "Living Etc overloopt wat er in huis en op moodboards opduikt: warme materialen, karaktervolle stukken en rustige sfeer.",
+   "bron": "Living Etc",
+   "url": "https://www.livingetc.com/whats-news/the-biggest-interior-trends-195539"
+  },
+  {
+   "label": "Wandelroute",
+   "titel": "Op het ritme van de Westhoek: GR Heuvelland",
+   "samenvatting": "Een Komoot-verzameling met wandelingen in de Westhoek en het Heuvelland, met zachte heuvels en weidse uitzichten dicht bij de kust.",
+   "bron": "Komoot",
+   "url": "https://www.komoot.com/nl-nl/collection/3600418/op-het-ritme-van-de-westhoek-streek-gr-heuvelland"
+  },
+  {
+   "label": "Citytrip",
+   "titel": "Weekendje weg met de trein",
+   "samenvatting": "NS International zet bestemmingen op een rij die je zonder vliegtuig bereikt. Handig om een citytrip vanuit België uit te kiezen.",
+   "bron": "NS International",
+   "url": "https://www.nsinternational.com/nl/weekendje-weg"
+  },
+  {
+   "label": "Gezond leven",
+   "titel": "9 mini-gewoontes tegen een winterdip",
+   "samenvatting": "Kleine dagelijkse gewoontes, zoals dagelijks buitenkomen en vaste slaaptijden, helpen je de donkere maanden door.",
+   "bron": "Univé",
+   "url": "https://www.unive.nl/inspiratie-en-voordeel/blog/9-mini-gewoontes-tegen-een-winterdip"
   }
  ],
  "ontdek_gebruikt": [
@@ -607,6 +607,7 @@
     "Interieur",
     "Koffietrend",
     "Mode",
+    "Portugal",
     "Recept",
     "Wandelroute",
     "Wijntrend"
@@ -623,29 +624,41 @@
     "https://vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html",
     "https://nieuws.nl/nieuws/ontdek-nu-de-interieurtrends-voor-2026",
     "https://nationaalparkhogekempen.be/en/print/62451",
-    "https://www.elle.be/nl/422516-10-tips-tegen-de-verveling-tijdens-de-kerstvakantie-in-antwerpen.html"
+    "https://www.elle.be/nl/422516-10-tips-tegen-de-verveling-tijdens-de-kerstvakantie-in-antwerpen.html",
+    "https://www.komoot.com/nl-nl/collection/1310119/wandelen-in-limburg-het-groene-hart-van-vlaanderen",
+    "https://theculturetrip.com/europe/portugal/articles/the-best-destinations-for-a-winter-break-in-portugal",
+    "https://thehappyfoodie.co.uk/recipes/the-ottolenghi-test-kitchens-shawarma-cauliflower-with-green-tahini/",
+    "https://www.eindhovenairport.nl/en/porto",
+    "https://tripbytrip.org/2026/09/23/antwerp-kmska-museum-presents-major-retrospective-of-belgian-sculptor-philip-aguirre-y-otegui-from-3-october-2026-to-17-january-2027/",
+    "https://www.elle.be/nl/110772-beste-koffiebars-in-antwerpen.html",
+    "https://fr.gaultmillau.com/en/news/ces-regions-viticoles-emergentes-a-decouvrir",
+    "https://cos.com/en_eur/magazine/stories/winter-capsule-wardrobe.html",
+    "https://www.livingetc.com/whats-news/the-biggest-interior-trends-195539",
+    "https://www.komoot.com/nl-nl/collection/3600418/op-het-ritme-van-de-westhoek-streek-gr-heuvelland",
+    "https://www.nsinternational.com/nl/weekendje-weg",
+    "https://www.unive.nl/inspiratie-en-voordeel/blog/9-mini-gewoontes-tegen-een-winterdip"
    ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Een rustige start helpt je om scherp te blijven. Doe vandaag eerst wat het belangrijkste is en laat de rest met gemak volgen.",
-   "stier": "Een vertrouwde plek geeft je vandaag extra energie. Gun jezelf iets lekkers en een moment van stilte.",
-   "tweelingen": "Een gesprek brengt een frisse gedachte. Luister goed, want iemand heeft een handige tip voor je.",
-   "kreeft": "Je gevoel wijst je vandaag de goede kant op. Maak tijd voor mensen die je een warm gevoel geven.",
-   "leeuw": "Je straalt en dat merken anderen. Gebruik die energie om iets af te maken dat al even op je lijstje staat.",
-   "maagd": "Orde en overzicht doen je goed. Kies één klus, doe die rustig en voel de voldoening.",
-   "weegschaal": "Zoek vandaag evenwicht tussen werk en ontspanning. Een korte wandeling kan al helpen om helder te denken.",
-   "schorpioen": "Je diepe aandacht brengt je ver. Vertrouw op je intuïtie en laat een twijfel rustig los.",
-   "boogschutter": "Nieuwsgierigheid brengt je op een leuk idee. Schrijf het op en geef het de tijd om te groeien.",
-   "steenbok": "Stap voor stap kom je vandaag vooruit. Een beetje geduld loont, ook als het even langzaam lijkt.",
-   "waterman": "Een onverwachte ontmoeting of boodschap maakt je dag lichter. Blijf open en speels.",
-   "vissen": "Je fantasie is vandaag een goede metgezel. Een moment van rust, muziek of creativiteit geeft je veel."
+   "ram": "Je durft vandaag een stap te zetten die je al even uitstelt. Houd het klein en concreet, dan voelt het licht.",
+   "stier": "Neem de tijd voor iets wat je met aandacht kunt doen. Een rustig ritme geeft je meer dan haast.",
+   "tweelingen": "Je bent nieuwsgierig en dat opent een deur. Stel een vraag die je anders niet zou stellen.",
+   "kreeft": "Thuis voelt vandaag extra goed. Een warme drank en een kort gesprek doen wonderen.",
+   "leeuw": "Een compliment komt op je pad. Neem het aan en deel de goede stemming met iemand anders.",
+   "maagd": "Een kleine aanpassing in je planning maakt de dag een stuk makkelijker. Laat perfectie even los.",
+   "weegschaal": "Een kleine keuze geeft je vandaag rust. Kies wat voor jou klopt, zonder lang te wikken.",
+   "schorpioen": "Je voelt aan wat er speelt. Gebruik dat om rustig iets uit te spreken wat blijft liggen.",
+   "boogschutter": "Een plan voor later geeft je energie. Schets het vandaag, ook al is het nog vaag.",
+   "steenbok": "Je discipline loont vandaag zachtjes. Gun jezelf daarna een pauze zonder schuldgevoel.",
+   "waterman": "Een frisse invalshoek helpt je verder. Praat erover met iemand die anders naar dingen kijkt.",
+   "vissen": "Je droomt vandaag graag weg. Laat een idee even rijpen en schrijf het op voor later."
   },
-  "bron": "Eigen horoscooptekst voor 30 november, vrij geschreven zonder vaste bron"
+  "bron": "Eigen horoscooptekst voor 30 november (tweede versie van de dag), vrij geschreven zonder vaste bron"
  },
  "quote": {
-  "tekst": "Er is geen weg naar geluk. Geluk is de weg.",
+  "tekst": "Het leven is alleen beschikbaar in het huidige moment.",
   "auteur": "Thich Nhat Hanh",
   "bron": "https://www.bedrock.nl/mooiste-quotes-thich-nhat-hanh/"
  },
@@ -662,6 +675,7 @@
   "Wees vriendelijk wanneer het kan",
   "Gevoelens komen en gaan als wolken",
   "Jij bent je eigen houvast. Wie ande",
-  "Er is geen weg naar geluk. Geluk is"
+  "Er is geen weg naar geluk. Geluk is",
+  "Het leven is alleen beschikbaar in"
  ]
 }
