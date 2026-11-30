@@ -1,16 +1,16 @@
 {
- "bijgewerkt": "2026-11-30T04:21:07+07:00",
+ "bijgewerkt": "2026-11-30T10:59:26+07:00",
  "gezondheid": {
-  "streak": 17,
+  "streak": 18,
   "laatste": {
-   "datum": "2026-11-28",
-   "water": 2.5,
+   "datum": "2026-11-29",
+   "water": 1.0,
    "sporttype": null,
    "notitie": null
   },
   "week": {
    "dagen": 6,
-   "water": 2.82,
+   "water": 2.54,
    "koffie": 0.5,
    "sport": 0,
    "sauna": 0,
@@ -19,22 +19,18 @@
    "fysiek": 2.0,
    "mentaal": 2.0,
    "ziek": 0,
-   "water25": 6
+   "water25": 5
   },
   "jaar": {
-   "dagen": 47,
-   "sport_pct": 30,
-   "water": 2.25,
-   "alcohol_week": 3.3,
+   "dagen": 48,
+   "sport_pct": 29,
+   "water": 2.22,
+   "alcohol_week": 3.2,
    "sauna": 24,
    "oneup": 9
   },
   "reeksen": {
    "water": [
-    {
-     "d": "2026-11-16",
-     "v": 2.66
-    },
     {
      "d": "2026-11-17",
      "v": 1.5
@@ -85,15 +81,15 @@
     },
     {
      "d": "2026-11-29",
+     "v": 1.0
+    },
+    {
+     "d": "2026-11-30",
      "v": null
     }
    ],
    "koffie": [
     {
-     "d": "2026-11-16",
-     "v": 0.0
-    },
-    {
      "d": "2026-11-17",
      "v": 0.0
     },
@@ -143,15 +139,15 @@
     },
     {
      "d": "2026-11-29",
+     "v": 0.0
+    },
+    {
+     "d": "2026-11-30",
      "v": null
     }
    ],
    "alcohol": [
     {
-     "d": "2026-11-16",
-     "v": 0.0
-    },
-    {
      "d": "2026-11-17",
      "v": 0.0
     },
@@ -201,31 +197,35 @@
     },
     {
      "d": "2026-11-29",
+     "v": 0.0
+    },
+    {
+     "d": "2026-11-30",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Water: gemiddeld 2,82 l per dag. Doel van 2,5 l gehaald.",
+   "Water: gemiddeld 2,54 l per dag. Doel van 2,5 l gehaald.",
    "6 van 6 dagen alcoholvrij."
   ]
  },
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen, Sévérine",
-   "sub": "Vandaag: een wandeling bij Houffalize, linzensoep en een kerstmarkt per trein in Brugge."
+   "sub": "Vandaag: treinwandelingen in de Ardennen, een Ottolenghi-salade en winterse trendkleuren."
   },
   "middag": {
    "titel": "Fijne middag, Sévérine",
-   "sub": "Droom weg bij Griekse eilanden in de winter of lees over een gezonde darmflora."
+   "sub": "Droom weg bij Griekenland in de winter of lees over alcoholvrije wijn."
   },
   "avond": {
    "titel": "Een mooie avond, Sévérine",
-   "sub": "Lees over fibermaxxing, wijntrends en winterse kleuren voor in huis."
+   "sub": "Lees over filterkoffie, de kerstmarkt van Luik en rustige interieurtrends."
   },
   "nacht": {
    "titel": "Rustige nacht, Sévérine",
-   "sub": "Jij bent je eigen houvast. Adem rustig en slaap zacht."
+   "sub": "Geluk is de weg. Adem rustig en slaap zacht."
   }
  },
  "boek_gebruikt": [
@@ -253,96 +253,124 @@
  "ontdek": [
   {
    "label": "Wandelroute",
-   "titel": "Houffalize: wandelen tussen bossen en dorpjes",
-   "samenvatting": "Een overzicht van 58 wandelroutes rond Houffalize in de Ardennen. Voor een korte winterdag kies je bv. de route van ongeveer 5 km die vertrekt in Tavigny.",
-   "bron": "Decathlon Outdoor",
-   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-houffalize"
-  },
-  {
-   "label": "Recept",
-   "titel": "Linzen- en bonensoep in de stijl van Ottolenghi",
-   "samenvatting": "Deel 1 van een reeks over peulvruchten: gedroogd of uit blik, en hoe je ze zacht laat garen. Met een soep van linzen, venkel en parmezaan en een romige bonen-cavolo nero-soep.",
-   "bron": "Ottolenghi (Substack)",
-   "url": "https://ottolenghi.substack.com/p/chickpeas-lentils-and-every-bean"
+   "titel": "60 heerlijke wandelingen in eigen land",
+   "samenvatting": "Touring zet 60 wandelingen in België op een rij, van korte rondjes tot dagtochten. Kies er een in je buurt en vertrek met een thermos soep.",
+   "bron": "Touring",
+   "url": "https://www.touring.be/nl/node/5279"
   },
   {
    "label": "Citytrip",
-   "titel": "Kerstmarkt in Brugge met de trein",
-   "samenvatting": "Wintergloed loopt tot 3 januari met een lichtwandeling van 3 km. Met de trein vanuit Antwerpen of Brussel ben je er vlot, en je laat de auto thuis.",
+   "titel": "Kerstmarkt in Luik met de trein",
+   "samenvatting": "Een dagtrip naar de kerstmarkt van Luik is vanuit Brussel of Antwerpen goed haalbaar met de trein. Combineer de markt met een wandeling door de oude stad en een bezoek aan de trappen van de Montagne de Bueren.",
    "bron": "NS International",
-   "url": "https://www.nsinternational.com/nl/kerstmarkten/trein-kerstmarkt-brugge"
+   "url": "https://www.nsinternational.com/nl/kerstmarkten/trein-kerstmarkt-luik"
+  },
+  {
+   "label": "Wandelroute",
+   "titel": "Wandelen in Vielsalm in de Ardennen",
+   "samenvatting": "Rond Vielsalm vind je verschillende routes door bossen en langs rivieren, geschikt voor een rustige winterdag. Het overzicht toont lengte en moeilijkheid per wandeling.",
+   "bron": "Decathlon Outdoor",
+   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-vielsalm"
+  },
+  {
+   "label": "Recept",
+   "titel": "Geroosterde bloemkool met hazelnoten",
+   "samenvatting": "Een salade met geroosterde bloemkool en hazelnoten in de stijl van Ottolenghi: plantaardig, seizoensgebonden en vol smaak, zonder gluten.",
+   "bron": "The Happy Foodie",
+   "url": "https://thehappyfoodie.co.uk/recipes/ottolenghi-roasted-cauliflower-and-hazelnut-salad/"
+  },
+  {
+   "label": "Koffietrend",
+   "titel": "Waarom filterkoffie de nieuwe standaard wordt",
+   "samenvatting": "Een koffiebranderij legt uit hoe filterkoffie in 2026 zijn plek verovert, met meer aandacht voor herkomst en brewmethode.",
+   "bron": "Bocca Coffee",
+   "url": "https://bocca.nl/en/blogs/news/coffee-trends-2026-why-filter-is-becoming-the-new-standard"
+  },
+  {
+   "label": "Mode",
+   "titel": "De grootste trendkleuren van de catwalks",
+   "samenvatting": "Elle zet de kleuren op een rij die de modehuizen dit winterseizoen laten zien. Handig als je een basisgarderobe met één of twee accenten wilt aanvullen.",
+   "bron": "Elle België",
+   "url": "https://www.elle.be/nl/437558-grootste-trendkleuren-catwalk-herfst-en-winter-2026.html"
+  },
+  {
+   "label": "Gezond leven",
+   "titel": "Gezond door de winter met minder suiker en meer rust",
+   "samenvatting": "Praktische tips om de donkere maanden fit door te komen: bewuster met suiker omgaan en voldoende rust inbouwen.",
+   "bron": "Nieuws.nl",
+   "url": "https://nieuws.nl/economie/gezond-door-de-winter-met-minder-suiker-en-meer-rust"
+  },
+  {
+   "label": "Griekenland",
+   "titel": "Griekenland in de herfst en winter: wat doe je er?",
+   "samenvatting": "Ook buiten het seizoen is Griekenland de moeite: rustige dorpjes, geen drukte en lage prijzen. Een inspiratiestuk over wat je er in de koudere maanden kunt doen.",
+   "bron": "Ferryhopper",
+   "url": "https://www.ferryhopper.com/de/blog/featured/greece-autumn-winter-what-to-do"
   },
   {
    "label": "Wijntrend",
    "titel": "Alcoholvrije wijn wint terrein",
-   "samenvatting": "Alcoholvrije wijn groeit in restaurants en winkels, terwijl de gewone wijnverkoop daalt. De categorie is nog klein en worstelt nog met smaak.",
+   "samenvatting": "Steeds meer wijndrinkers minderen en kiezen alcoholvrij of -arm. Het artikel schetst hoe de markt daarop inspeelt, ook voor wijn bij het eten.",
    "bron": "Vinetur",
-   "url": "https://www.vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html"
+   "url": "https://vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html"
   },
   {
    "label": "Interieur",
-   "titel": "Interieurtrends van 2026: rust, kleur en karakter",
-   "samenvatting": "Een overzicht van de woontrends van dit jaar: rustige basis, doordachte kleuraccenten en meer karakter in huis.",
+   "titel": "Ontdek de interieurtrends voor 2026",
+   "samenvatting": "Een overzicht van wat dit seizoen terugkomt in huis: rustige tinten, natuurlijke materialen en spullen met karakter.",
    "bron": "Nieuws.nl",
-   "url": "https://nieuws.nl/lifestyle/de-interieurtrends-van-2026-rust-kleur-en-karakter"
+   "url": "https://nieuws.nl/nieuws/ontdek-nu-de-interieurtrends-voor-2026"
   },
   {
-   "label": "Koffietrend",
-   "titel": "World of Coffee Brussels 2026: wat is er nieuw?",
-   "samenvatting": "Het wereldcongres van specialty coffee was voor het eerst in België. Een Maleisische barista werd wereldkampioen Brewers Cup en er is steeds meer aandacht voor niet-koffiedranken en nieuwe apparatuur.",
-   "bron": "Barista Magazine",
-   "url": "https://www.baristamagazine.com/highlights-from-world-of-coffee-brussels-2026-part-one/"
-  },
-  {
-   "label": "Griekenland",
-   "titel": "Wat doe je in Griekenland in de winter?",
-   "samenvatting": "Lonely Planet zet vijf dingen op een rij die je in de winter in Griekenland kan doen, wanneer het rustig en mild is. Een tip voor een reis buiten het seizoen.",
-   "bron": "Lonely Planet",
-   "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-greece-in-winter"
-  },
-  {
-   "label": "Mode",
-   "titel": "Zeven microtrends voor de winter",
-   "samenvatting": "Pillbox-hoedjes, hoge V-halstruien, broches en gelaagde riemen: kleine accenten waarmee je je wintergarderobe opfrist zonder veel te kopen.",
-   "bron": "Who What Wear",
-   "url": "https://www.whowhatwear.com/fashion/trends/winter-microtrends-2026"
-  },
-  {
-   "label": "Gezond leven",
-   "titel": "Fibermaxxing: meer vezels eten, maar slim",
-   "samenvatting": "Belgen eten gemiddeld ongeveer 16 gram vezels per dag, het doel is 30 gram. Een voedingsdeskundige waarschuwt voor toegevoegde vezels in bewerkte producten en raadt aan om rustig op te bouwen met voldoende vocht.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/fibermaxxing-vezels-sociale-media-voeding-tips"
-  },
-  {
-   "label": "Wonen",
-   "titel": "Winterse kleurcombinaties voor in huis",
-   "samenvatting": "Diepblauw met warm wit of donkergroen met goud: vijf kleurcombinaties die je interieur winterklaar maken, met zachte materialen zoals wol en fluweel.",
-   "bron": "Rodi",
-   "url": "https://www.rodi.nl/wonen/huis/421849/winterse-kleurcombinaties-zo-maak-je-jouw-interieur-winterproof"
-  },
-  {
-   "label": "Gezond leven",
-   "titel": "Een gezonde darmflora: diversiteit is de sleutel",
-   "samenvatting": "Een UGent-professor legt uit dat er niet één gezond microbioom bestaat. Gevarieerd eten, vezels, slaap en beweging helpen, dure darmtests zijn vaak geldverspilling.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/een-gezond-darmmicrobioom-denk-aan-een-goed-functionerend-dorp/"
+   "label": "Wandelroute",
+   "titel": "Wandelen 4 x anders in Nationaal Park Hoge Kempen",
+   "samenvatting": "Vier manieren om het park te ontdekken, van korte rondes tot langere tochten door heide en bos.",
+   "bron": "Nationaal Park Hoge Kempen",
+   "url": "https://nationaalparkhogekempen.be/en/print/62451"
   },
   {
    "label": "Antwerpen",
-   "titel": "Weekendtips met onder meer het KMSKA",
-   "samenvatting": "De weekendtips van VRT NWS voor 28 en 29 november, met onder meer het KMSKA in Antwerpen en winterpret.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/weekendtips-28-29-november-kanal-winterpret-kmska-ganda/"
+   "titel": "10 tips tegen de verveling in Antwerpen tijdens de kerstvakantie",
+   "samenvatting": "Elle zet tips op een rij voor de kerstvakantie in Antwerpen: van expo's tot gezellige plekjes in de stad.",
+   "bron": "Elle België",
+   "url": "https://www.elle.be/nl/422516-10-tips-tegen-de-verveling-tijdens-de-kerstvakantie-in-antwerpen.html"
   }
  ],
  "ontdek_gebruikt": [
   {
-   "datum": "2026-11-29",
+   "datum": "2026-11-20",
    "onderwerpen": [
+    "Antwerpen",
     "Citytrip",
     "Gezond leven",
-    "Griekenland",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend"
+   ],
+   "urls": [
+    "https://ottolenghi.co.uk/pages/recipes/confit-tandoori-chickpeas",
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/norbertijnenwandeling",
+    "https://www.elle.be/nl/437406-herfst-2026-modetrends.html",
+    "https://www.vrt.be/vrtnws/nl/2026/10/13/sterrenchef-johan-segers-t-fornuis-heropening-overkant-straat-a/",
+    "https://www.forbes.be/nl/van-commodity-naar-craft-hoe-specialty-coffee-de-koffiemarkt-verandert/",
+    "https://www.vtwonen.be/woontrends/kleurtrends-2026-interieur-merken~b94d054",
+    "https://www.elle.be/nl/442250-naar-deze-kerstmarkten-kan-je-vanuit-belgie-met-de-trein-naartoe.html",
+    "https://gezond.be/peulvruchten-zijn-gezonde-superfoods",
+    "https://perfectewijn.nl/en/blogs/wijn-weetjes/wijntrend-2026-betere-wijn-minder-volume",
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-haspengouw-de-alden-biesen-wandelroute",
+    "https://ottolenghi.co.uk/pages/recipes/tamarind-tomato-braised-chickpeas",
+    "https://www.vrt.be/vrtnws/nl/2026/10/28/ossip-zadkine-kmska-expo-beeldhouwkunst-sculptuur-antwerpen/"
+   ]
+  },
+  {
+   "datum": "2026-11-21",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
     "Interieur",
     "Koffietrend",
     "Mode",
@@ -352,28 +380,28 @@
     "Wonen"
    ],
    "urls": [
-    "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-rochefort",
-    "https://www.welingelichtekringen.nl/gezondheid/wat-is-de-nieuwe-norm-van-darmgezondheid-en-wat-heb-jij-daar-aan",
-    "https://www.inkl.com/news/yotam-ottolenghi-s-lentil-recipes",
-    "https://www.eurostar.com/be-nl/bestemmingen/kerstmarkten-europa",
-    "https://www.whowhatwear.com/fashion/trends/luxury-fashion-trends-winter-2026",
-    "https://www.ferryhopper.com/en/blog/featured/greece-autumn-winter-what-to-do",
-    "https://www.elle.be/nl/422915-5-grote-interieurtrends-voor-2026.html",
-    "https://www.finedininglovers.com/explore/articles/wine-trends-will-define-2026",
-    "https://thehappyfoodie.co.uk/articles/ultimate-vegetarian-ottolenghi-recipes/",
-    "https://www.foodnavigator.com/Article/2026/01/28/top-coffee-trends-functional-coffee-rtd-specialty-coffee-cold-brew/",
-    "https://www.decathlon-outdoor.com/nl-be/inspire/natural-park-two-ourthes",
-    "https://www.hornbach.nl/projecten/woontrend-terra-lux/"
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/westhoekwandelroute",
+    "https://ottolenghi.co.uk/pages/recipes/red-lentil-dal-butternut-squash",
+    "https://www.whowhatwear.com/fashion/european-fashion-trends-winter-2026",
+    "https://www.touring.be/nl/artikels/10-tips-voor-je-citytrip-naar-wenen",
+    "https://www.elle.be/nl/438147-interieurtrends-najaar-deco-experts.html",
+    "https://www.forbes.be/nl/belg-kroont-zich-tot-wereldkampioen-koffiebranden/",
+    "https://tripbytrip.org/2026/11/13/winter-in-antwerp-from-4-december-2026-to-3-january-2027/",
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/bulskampveldwandelroute",
+    "https://www.torres.es/en/blog/wine-planet/wine-world-trends-2026",
+    "https://ottolenghi.co.uk/pages/recipes/lentil-fennel-and-parmesan-stoup-with-charred-tomato-salsa",
+    "https://www.debeterewereld.nl/wonen-leven/tips-voor-een-gezellig-interieur-in-de-winter/",
+    "https://www.debeterewereld.nl/wonen-leven/zo-kom-jij-gezond-de-winter-door/"
    ]
   },
   {
-   "datum": "2026-11-28",
+   "datum": "2026-11-22",
    "onderwerpen": [
     "Antwerpen",
     "Citytrip",
     "Gezond leven",
-    "Griekenland",
     "Interieur",
+    "Koffietrend",
     "Mode",
     "Recept",
     "Wandelroute",
@@ -381,18 +409,75 @@
     "Wonen"
    ],
    "urls": [
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-langs-de-kleine-nete-ontdekkingstocht-herentals",
-    "https://ottolenghi.co.uk/recipes/winter-recipes",
-    "https://www.ferryhopper.com/en/blog/featured/top-greek-islands-visit-winter",
-    "https://www.touring.be/nl/node/5351",
-    "https://www.residence.nl/het-hart-van-je-huis",
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-nationaal-park-hoge-kempen-duinengordelroute-paars",
-    "https://www.wur.nl/nl/longread/wur-onderzoekt-wat-je-je-microbioom-het-beste-voert",
-    "https://www.elle.be/nl/438489-statement-oorringen-trend.html",
-    "https://visit.antwerpen.be/en/winter-in-antwerp-much-more-than-a-christmas-market",
-    "https://www.residence.nl/Warme-Items-thuis",
-    "https://www.vinetur.com/en/amp/20260723104741/younger-drinkers-propel-a-global-surge-in-no-alcohol-wine.html",
-    "https://www.27vakantiedagen.nl/stedentrip-winter-beste-steden/"
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-rivierpark-maasvallei-leut-wandelroute",
+    "https://ottolenghi.co.uk/pages/recipes/roasted-squash-miso-soup-pearl-barley-cavolo-nero",
+    "https://www.vrt.be/vrtnws/nl/2026/11/20/renovatie-museum-plantin-moretus-antwerpen-poetswerk-keuken/",
+    "https://www.jan-magazine.nl/mode/g74107014/sleek-boots-trend-herfst-winter-2026-2027/",
+    "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
+    "https://www.elle.be/nl/216404-chique-minimalistische-decoratie-kerstversiering.html",
+    "https://newsmonkey.be/dit-zijn-de-beste-belgische-wijnen-van-2026/",
+    "https://www.citytrip.be/favorieten/citytrips-met-de-trein-vanuit-belgie/",
+    "https://purepascale.com/en/recipes/wilde-paddenstoelen-met-wintergroenten",
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/muziekbos-wandelroute",
+    "https://www.gezondheidenwetenschap.be/in-de-kijker/doe-de-vezeltest",
+    "https://www.vtwonen.be/binnenkijken/binnenkijken-bij-verschillende-stylisten~d8f4e999"
+   ]
+  },
+  {
+   "datum": "2026-11-24",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/op-verkenning-de-kalmthoutse-heide",
+    "https://ottolenghi.co.uk/pages/recipes/brussels-sprouts-slaw-baharat-hazelnut-dressing",
+    "https://www.brusselstimes.com/2401870/antwerps-royal-museum-of-fine-arts-unveils-its-2027-programme",
+    "https://www.elle.be/nl/442525-martine-rose-creatief-directeur-balenciaga.html",
+    "https://www.b-europe.com/NL/Blog/Straatsburg",
+    "https://www.residence.nl/monumentaal-huis-1928-even-eleven",
+    "https://dailycoffeenews.com/2026/11/20/weekly-coffee-news-rocket-showroom-in-geneva-new-labor-abuse-case/",
+    "https://www.welingelichtekringen.nl/gezondheid/we-eten-veel-te-weinig-vezels-maar-de-oplossing-is-eenvoudig",
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-nationaal-park-hoge-kempen-thorparkroute",
+    "https://www.residence.nl/give-a-pon-flokati-kleden",
+    "https://ottolenghi.co.uk/pages/recipes/raw-root-vegetables",
+    "https://www.vinetur.com/en/20261120111535/golden-vines-report-finds-fine-wine-buyers-are-turning-more-selective.html"
+   ]
+  },
+  {
+   "datum": "2026-11-25",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-het-hageland-broekemwandeling",
+    "https://ottolenghi.co.uk/pages/recipes/butternut-squash-orange-oil-burnt-honey",
+    "https://www.elle.be/nl/442992-pilar-in-antwerpen-laat-je-anders-overnachten.html",
+    "https://www.elle.be/nl/442598-5-nieuwe-belgische-merken-om-als-eerste-te-ontdekken.html",
+    "https://hetisdemerckx.be/nl/kerstmarkt-keulen/",
+    "https://www.residence.nl/binnenkijken-rotterdam-linda-lagrand",
+    "https://purepascale.com/en/recipes/groenten-in-de-oven-met-ricotta-en-een-sesamsausje",
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-nationaal-park-hoge-kempen-terhillsroute",
+    "https://www.residence.nl/lichtplan-gelaagde-verlichting",
+    "https://dailycoffeenews.com/2026/11/23/meta-analysis-links-coffee-to-lower-odds-of-depression/",
+    "https://www.vinetur.com/en/20261116111151/a-cup-of-mulled-wine-is-expected-to-cost-about-euro5-at-many-large-german-christmas-markets-in-2026.html",
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-nationaal-park-hoge-kempen-mechelse-heide"
    ]
   },
   {
@@ -426,149 +511,6 @@
    ]
   },
   {
-   "datum": "2026-11-25",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-het-hageland-broekemwandeling",
-    "https://ottolenghi.co.uk/pages/recipes/butternut-squash-orange-oil-burnt-honey",
-    "https://www.elle.be/nl/442992-pilar-in-antwerpen-laat-je-anders-overnachten.html",
-    "https://www.elle.be/nl/442598-5-nieuwe-belgische-merken-om-als-eerste-te-ontdekken.html",
-    "https://hetisdemerckx.be/nl/kerstmarkt-keulen/",
-    "https://www.residence.nl/binnenkijken-rotterdam-linda-lagrand",
-    "https://purepascale.com/en/recipes/groenten-in-de-oven-met-ricotta-en-een-sesamsausje",
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-nationaal-park-hoge-kempen-terhillsroute",
-    "https://www.residence.nl/lichtplan-gelaagde-verlichting",
-    "https://dailycoffeenews.com/2026/11/23/meta-analysis-links-coffee-to-lower-odds-of-depression/",
-    "https://www.vinetur.com/en/20261116111151/a-cup-of-mulled-wine-is-expected-to-cost-about-euro5-at-many-large-german-christmas-markets-in-2026.html",
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-nationaal-park-hoge-kempen-mechelse-heide"
-   ]
-  },
-  {
-   "datum": "2026-11-24",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/op-verkenning-de-kalmthoutse-heide",
-    "https://ottolenghi.co.uk/pages/recipes/brussels-sprouts-slaw-baharat-hazelnut-dressing",
-    "https://www.brusselstimes.com/2401870/antwerps-royal-museum-of-fine-arts-unveils-its-2027-programme",
-    "https://www.elle.be/nl/442525-martine-rose-creatief-directeur-balenciaga.html",
-    "https://www.b-europe.com/NL/Blog/Straatsburg",
-    "https://www.residence.nl/monumentaal-huis-1928-even-eleven",
-    "https://dailycoffeenews.com/2026/11/20/weekly-coffee-news-rocket-showroom-in-geneva-new-labor-abuse-case/",
-    "https://www.welingelichtekringen.nl/gezondheid/we-eten-veel-te-weinig-vezels-maar-de-oplossing-is-eenvoudig",
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-nationaal-park-hoge-kempen-thorparkroute",
-    "https://www.residence.nl/give-a-pon-flokati-kleden",
-    "https://ottolenghi.co.uk/pages/recipes/raw-root-vegetables",
-    "https://www.vinetur.com/en/20261120111535/golden-vines-report-finds-fine-wine-buyers-are-turning-more-selective.html"
-   ]
-  },
-  {
-   "datum": "2026-11-22",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-rivierpark-maasvallei-leut-wandelroute",
-    "https://ottolenghi.co.uk/pages/recipes/roasted-squash-miso-soup-pearl-barley-cavolo-nero",
-    "https://www.vrt.be/vrtnws/nl/2026/11/20/renovatie-museum-plantin-moretus-antwerpen-poetswerk-keuken/",
-    "https://www.jan-magazine.nl/mode/g74107014/sleek-boots-trend-herfst-winter-2026-2027/",
-    "https://dailycoffeenews.com/2026/11/19/brazils-record-coffee-harvest-comes-with-quality-and-stock-concerns/",
-    "https://www.elle.be/nl/216404-chique-minimalistische-decoratie-kerstversiering.html",
-    "https://newsmonkey.be/dit-zijn-de-beste-belgische-wijnen-van-2026/",
-    "https://www.citytrip.be/favorieten/citytrips-met-de-trein-vanuit-belgie/",
-    "https://purepascale.com/en/recipes/wilde-paddenstoelen-met-wintergroenten",
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/muziekbos-wandelroute",
-    "https://www.gezondheidenwetenschap.be/in-de-kijker/doe-de-vezeltest",
-    "https://www.vtwonen.be/binnenkijken/binnenkijken-bij-verschillende-stylisten~d8f4e999"
-   ]
-  },
-  {
-   "datum": "2026-11-21",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/westhoekwandelroute",
-    "https://ottolenghi.co.uk/pages/recipes/red-lentil-dal-butternut-squash",
-    "https://www.whowhatwear.com/fashion/european-fashion-trends-winter-2026",
-    "https://www.touring.be/nl/artikels/10-tips-voor-je-citytrip-naar-wenen",
-    "https://www.elle.be/nl/438147-interieurtrends-najaar-deco-experts.html",
-    "https://www.forbes.be/nl/belg-kroont-zich-tot-wereldkampioen-koffiebranden/",
-    "https://tripbytrip.org/2026/11/13/winter-in-antwerp-from-4-december-2026-to-3-january-2027/",
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/bulskampveldwandelroute",
-    "https://www.torres.es/en/blog/wine-planet/wine-world-trends-2026",
-    "https://ottolenghi.co.uk/pages/recipes/lentil-fennel-and-parmesan-stoup-with-charred-tomato-salsa",
-    "https://www.debeterewereld.nl/wonen-leven/tips-voor-een-gezellig-interieur-in-de-winter/",
-    "https://www.debeterewereld.nl/wonen-leven/zo-kom-jij-gezond-de-winter-door/"
-   ]
-  },
-  {
-   "datum": "2026-11-20",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend"
-   ],
-   "urls": [
-    "https://ottolenghi.co.uk/pages/recipes/confit-tandoori-chickpeas",
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/norbertijnenwandeling",
-    "https://www.elle.be/nl/437406-herfst-2026-modetrends.html",
-    "https://www.vrt.be/vrtnws/nl/2026/10/13/sterrenchef-johan-segers-t-fornuis-heropening-overkant-straat-a/",
-    "https://www.forbes.be/nl/van-commodity-naar-craft-hoe-specialty-coffee-de-koffiemarkt-verandert/",
-    "https://www.vtwonen.be/woontrends/kleurtrends-2026-interieur-merken~b94d054",
-    "https://www.elle.be/nl/442250-naar-deze-kerstmarkten-kan-je-vanuit-belgie-met-de-trein-naartoe.html",
-    "https://gezond.be/peulvruchten-zijn-gezonde-superfoods",
-    "https://perfectewijn.nl/en/blogs/wijn-weetjes/wijntrend-2026-betere-wijn-minder-volume",
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-haspengouw-de-alden-biesen-wandelroute",
-    "https://ottolenghi.co.uk/pages/recipes/tamarind-tomato-braised-chickpeas",
-    "https://www.vrt.be/vrtnws/nl/2026/10/28/ossip-zadkine-kmska-expo-beeldhouwkunst-sculptuur-antwerpen/"
-   ]
-  },
-  {
    "datum": "2026-11-27",
    "onderwerpen": [
     "Antwerpen",
@@ -598,9 +540,37 @@
    ]
   },
   {
-   "datum": "2026-11-30",
+   "datum": "2026-11-28",
    "onderwerpen": [
     "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Griekenland",
+    "Interieur",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-langs-de-kleine-nete-ontdekkingstocht-herentals",
+    "https://ottolenghi.co.uk/recipes/winter-recipes",
+    "https://www.ferryhopper.com/en/blog/featured/top-greek-islands-visit-winter",
+    "https://www.touring.be/nl/node/5351",
+    "https://www.residence.nl/het-hart-van-je-huis",
+    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/wandelen-nationaal-park-hoge-kempen-duinengordelroute-paars",
+    "https://www.wur.nl/nl/longread/wur-onderzoekt-wat-je-je-microbioom-het-beste-voert",
+    "https://www.elle.be/nl/438489-statement-oorringen-trend.html",
+    "https://visit.antwerpen.be/en/winter-in-antwerp-much-more-than-a-christmas-market",
+    "https://www.residence.nl/Warme-Items-thuis",
+    "https://www.vinetur.com/en/amp/20260723104741/younger-drinkers-propel-a-global-surge-in-no-alcohol-wine.html",
+    "https://www.27vakantiedagen.nl/stedentrip-winter-beste-steden/"
+   ]
+  },
+  {
+   "datum": "2026-11-29",
+   "onderwerpen": [
     "Citytrip",
     "Gezond leven",
     "Griekenland",
@@ -613,42 +583,71 @@
     "Wonen"
    ],
    "urls": [
-    "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-houffalize",
-    "https://ottolenghi.substack.com/p/chickpeas-lentils-and-every-bean",
-    "https://www.nsinternational.com/nl/kerstmarkten/trein-kerstmarkt-brugge",
-    "https://www.vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html",
-    "https://nieuws.nl/lifestyle/de-interieurtrends-van-2026-rust-kleur-en-karakter",
-    "https://www.baristamagazine.com/highlights-from-world-of-coffee-brussels-2026-part-one/",
-    "https://www.lonelyplanet.com/articles/top-things-to-do-in-greece-in-winter",
-    "https://www.whowhatwear.com/fashion/trends/winter-microtrends-2026",
-    "https://www.vrt.be/vrtnws/nl/2026/11/27/fibermaxxing-vezels-sociale-media-voeding-tips",
-    "https://www.rodi.nl/wonen/huis/421849/winterse-kleurcombinaties-zo-maak-je-jouw-interieur-winterproof",
-    "https://www.vrt.be/vrtnws/nl/2026/11/24/een-gezond-darmmicrobioom-denk-aan-een-goed-functionerend-dorp/",
-    "https://www.vrt.be/vrtnws/nl/2026/11/25/weekendtips-28-29-november-kanal-winterpret-kmska-ganda/"
+    "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-rochefort",
+    "https://www.welingelichtekringen.nl/gezondheid/wat-is-de-nieuwe-norm-van-darmgezondheid-en-wat-heb-jij-daar-aan",
+    "https://www.inkl.com/news/yotam-ottolenghi-s-lentil-recipes",
+    "https://www.eurostar.com/be-nl/bestemmingen/kerstmarkten-europa",
+    "https://www.whowhatwear.com/fashion/trends/luxury-fashion-trends-winter-2026",
+    "https://www.ferryhopper.com/en/blog/featured/greece-autumn-winter-what-to-do",
+    "https://www.elle.be/nl/422915-5-grote-interieurtrends-voor-2026.html",
+    "https://www.finedininglovers.com/explore/articles/wine-trends-will-define-2026",
+    "https://thehappyfoodie.co.uk/articles/ultimate-vegetarian-ottolenghi-recipes/",
+    "https://www.foodnavigator.com/Article/2026/01/28/top-coffee-trends-functional-coffee-rtd-specialty-coffee-cold-brew/",
+    "https://www.decathlon-outdoor.com/nl-be/inspire/natural-park-two-ourthes",
+    "https://www.hornbach.nl/projecten/woontrend-terra-lux/"
+   ]
+  },
+  {
+   "datum": "2026-11-30",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Griekenland",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend"
+   ],
+   "urls": [
+    "https://www.touring.be/nl/node/5279",
+    "https://www.nsinternational.com/nl/kerstmarkten/trein-kerstmarkt-luik",
+    "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-vielsalm",
+    "https://thehappyfoodie.co.uk/recipes/ottolenghi-roasted-cauliflower-and-hazelnut-salad/",
+    "https://bocca.nl/en/blogs/news/coffee-trends-2026-why-filter-is-becoming-the-new-standard",
+    "https://www.elle.be/nl/437558-grootste-trendkleuren-catwalk-herfst-en-winter-2026.html",
+    "https://nieuws.nl/economie/gezond-door-de-winter-met-minder-suiker-en-meer-rust",
+    "https://www.ferryhopper.com/de/blog/featured/greece-autumn-winter-what-to-do",
+    "https://vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html",
+    "https://nieuws.nl/nieuws/ontdek-nu-de-interieurtrends-voor-2026",
+    "https://nationaalparkhogekempen.be/en/print/62451",
+    "https://www.elle.be/nl/422516-10-tips-tegen-de-verveling-tijdens-de-kerstvakantie-in-antwerpen.html"
    ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Gebruik je energie om iets uitdagends aan te pakken. Wees open voor een onverwachte wending in je dag.",
-   "stier": "Kijk of je langetermijnplannen nog bij je passen. Kleine, stabiele stappen brengen je rust.",
-   "tweelingen": "Je communiceert vandaag extra helder. Een eerlijk gesprek kan veel deugd doen.",
-   "kreeft": "Vertrouw je intuïtie als het over thuis en familie gaat. Geef je gevoelens de ruimte zonder haast.",
-   "leeuw": "Pak wat je graag doet rustig aan. Kleine, regelmatige stappen werken beter dan hollen.",
-   "maagd": "Je hoofd is helder en dat helpt bij keuzes op het werk. Laat ook je gevoel meespreken.",
-   "weegschaal": "Er kan iets onverwachts gebeuren in een relatie of je plannen. Hou je uitgaven overzichtelijk.",
-   "schorpioen": "Overloop je to-dolijst en zeg gewoon wat je denkt. Hou het rustig en vermijd gewaagde keuzes.",
-   "boogschutter": "Vertrouw je eigen instinct en durf nee zeggen tegen extra verplichtingen. In de liefde mag het spontaan zijn.",
-   "steenbok": "Het is een dag van vooruitgang. Hou vast aan je plan en beslis niet onder druk.",
-   "waterman": "Geef de dingen tijd en stel betere vragen in plaats van snelle antwoorden. Wees alert voor wie dingen wil sturen.",
-   "vissen": "Neem een uitgesteld project weer op met frisse energie. Luister naar je innerlijke stem."
+   "ram": "Een rustige start helpt je om scherp te blijven. Doe vandaag eerst wat het belangrijkste is en laat de rest met gemak volgen.",
+   "stier": "Een vertrouwde plek geeft je vandaag extra energie. Gun jezelf iets lekkers en een moment van stilte.",
+   "tweelingen": "Een gesprek brengt een frisse gedachte. Luister goed, want iemand heeft een handige tip voor je.",
+   "kreeft": "Je gevoel wijst je vandaag de goede kant op. Maak tijd voor mensen die je een warm gevoel geven.",
+   "leeuw": "Je straalt en dat merken anderen. Gebruik die energie om iets af te maken dat al even op je lijstje staat.",
+   "maagd": "Orde en overzicht doen je goed. Kies één klus, doe die rustig en voel de voldoening.",
+   "weegschaal": "Zoek vandaag evenwicht tussen werk en ontspanning. Een korte wandeling kan al helpen om helder te denken.",
+   "schorpioen": "Je diepe aandacht brengt je ver. Vertrouw op je intuïtie en laat een twijfel rustig los.",
+   "boogschutter": "Nieuwsgierigheid brengt je op een leuk idee. Schrijf het op en geef het de tijd om te groeien.",
+   "steenbok": "Stap voor stap kom je vandaag vooruit. Een beetje geduld loont, ook als het even langzaam lijkt.",
+   "waterman": "Een onverwachte ontmoeting of boodschap maakt je dag lichter. Blijf open en speels.",
+   "vissen": "Je fantasie is vandaag een goede metgezel. Een moment van rust, muziek of creativiteit geeft je veel."
   },
-  "bron": "AOL / MediaFeed, daghoroscoop van 30 november, herschreven in eigen woorden"
+  "bron": "Eigen horoscooptekst voor 30 november, vrij geschreven zonder vaste bron"
  },
  "quote": {
-  "tekst": "Jij bent je eigen houvast. Wie anders zou dat kunnen zijn?",
-  "auteur": "Dhammapada",
-  "bron": "https://boeddhistischdagblad.nl/tag/dhammapada"
+  "tekst": "Er is geen weg naar geluk. Geluk is de weg.",
+  "auteur": "Thich Nhat Hanh",
+  "bron": "https://www.bedrock.nl/mooiste-quotes-thich-nhat-hanh/"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -662,6 +661,7 @@
   "Glimlach, adem en ga langzaam",
   "Wees vriendelijk wanneer het kan",
   "Gevoelens komen en gaan als wolken",
-  "Jij bent je eigen houvast. Wie ande"
+  "Jij bent je eigen houvast. Wie ande",
+  "Er is geen weg naar geluk. Geluk is"
  ]
 }

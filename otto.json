@@ -1,11 +1,17 @@
 {
- "bijgewerkt": "2026-11-30T04:21:07+07:00",
+ "bijgewerkt": "2026-11-30T10:59:26+07:00",
  "nieuws": [
   {
-   "titel": "26 zeldzame schildpadden gevonden op Schiphol",
-   "samenvatting": "Op het vliegveld lagen schildpadden verstopt in een tas. Ze zijn gered en maken het goed.",
+   "titel": "Eeuwenoude bomen worden opnieuw geplant",
+   "samenvatting": "Er worden oude bomen opnieuw geplant. Dat is goed voor de natuur.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2641355"
+   "url": "https://jeugdjournaal.nl/artikel/2641553-eeuwenoude-bomen-worden-opnieuw-geplant-belangrijk-voor-de-natuur"
+  },
+  {
+   "titel": "Wout slaapt al maanden in een tent voor zijn oma",
+   "samenvatting": "Wout slaapt in een tent voor zijn oma. Hij houdt heel veel van haar.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2641579"
   },
   {
    "titel": "Wat wordt het Kinderwoord van het jaar?",
@@ -18,120 +24,114 @@
    "samenvatting": "De voetbalploeg speelde weer gelijk, in de allerlaatste minuut. Dat is een recordreeks zonder winst.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2641349"
-  },
-  {
-   "titel": "Jeugdjournaal-muziek van speelgoed",
-   "samenvatting": "De nieuwe tune is gemaakt met een fidget spinner en een knikker.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2640313"
   }
  ],
  "wetenschap": [
   {
-   "emoji": "🐑",
-   "titel": "Een schaap onthoudt gezichten",
-   "tekst": "Schapen kunnen heel wat andere schapen en ook mensen herkennen aan hun gezicht. Ze vergeten ze niet snel."
+   "emoji": "🕷️",
+   "titel": "Een spin is geen insect",
+   "tekst": "Een spin heeft acht poten, een insect heeft er zes. Daarom zijn spinnen geen insecten."
   },
   {
-   "emoji": "🐴",
-   "titel": "Een paard slaapt staand",
-   "tekst": "Een paard kan staand dutten, want zijn benen kunnen vastklikken. Voor een diepe slaap gaat het wel liggen."
+   "emoji": "🐞",
+   "titel": "Een lieveheersbeestje eet luizen",
+   "tekst": "Een lieveheersbeestje eet heel veel kleine bladluizen op. Tuinmannen vinden dat fijn, want zo blijven de planten gezond."
   },
   {
-   "emoji": "🧊",
-   "titel": "IJs drijft op water",
-   "tekst": "Als water bevriest, neemt het meer plaats in. Daarom drijft een ijsblokje bovenaan in je glas."
+   "emoji": "🦓",
+   "titel": "Elke zebra heeft eigen strepen",
+   "tekst": "De strepen van elke zebra zijn anders, net als jouw vingerafdruk. Zo is elke zebra uniek."
   },
   {
-   "emoji": "🫧",
-   "titel": "Zeepbellen zijn altijd rond",
-   "tekst": "Het zeepvliesje trekt zich samen zo klein mogelijk. Een bol is de vorm met het kleinste oppervlak."
+   "emoji": "🐰",
+   "titel": "Een konijn kijkt bijna rondom",
+   "tekst": "Een konijn heeft ogen aan de zijkant van zijn kop. Daardoor kan het bijna overal tegelijk kijken."
   },
   {
-   "emoji": "🐿️",
-   "titel": "Eekhoorns planten bomen",
-   "tekst": "Eekhoorns begraven noten voor de winter. Soms vinden ze die niet meer terug, en dan groeit er een nieuwe boom."
+   "emoji": "⛰️",
+   "titel": "Water kookt sneller op een berg",
+   "tekst": "Hoog op een berg is de lucht ijler. Daardoor kookt water al bij minder dan 100 graden."
   }
  ],
  "duivels": [
+  {
+   "titel": "Vietnam verrast de jonge Duivels met een hakje",
+   "samenvatting": "Bij een jeugdwedstrijd scoorde Vietnam met een olympische goal uit een hoekschop. De jonge Duivels keken ervan op.",
+   "bron": "Sporza",
+   "url": "https://sporza.be/nl/2026/11/20/eerst-het-hakje-dan-de-olympische-goal-vietnam-verrast-jonge-duivels-met-heerlijke-nummertjes-op-hoekschop~1795187318836/"
+  },
+  {
+   "titel": "De baas van de Duivels reageert op het afscheid van Lukaku",
+   "samenvatting": "CEO Vincent Mannaert zegt dat er genoeg respect was toen Romelu Lukaku stopte bij de Duivels.",
+   "bron": "Sporza",
+   "url": "https://sporza.be/nl/2026/11/24/-zie-niet-in-waarom-er-gebrek-aan-respect-zou-zijn-ceo-vincent-mannaert-countert-kritiek-rond-afscheid-lukaku~1795476026708/"
+  },
   {
    "titel": "Witsel vertelt over Lukaku's afscheid",
    "samenvatting": "Axel Witsel vertelt hoe hij de afscheidsspeech van Romelu Lukaku bij de Duivels beleefde.",
    "bron": "Sporza",
    "url": "https://sporza.be/nl/2026/11/27/axel-witsel-getuigt-over-afscheidsspeech-van-romelu-lukaku-hij~1795774116090/"
-  },
-  {
-   "titel": "Kompany reageert op het afscheid van Lukaku",
-   "samenvatting": "Trainer Vincent Kompany viel een beetje uit de lucht en looft ook jonge spelers.",
-   "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/24/-is-dat-volledig-officieel-kompany-valt-een-beetje-uit-de-lucht-na-afscheid-lukaku-en-looft-ook-ngoy~1795554476460/"
-  },
-  {
-   "titel": "Duivels treffen Duitsland in de kwartfinale",
-   "samenvatting": "In de Nations League speelt België tegen Duitsland met trainer Jürgen Klopp. Dat wordt een topwedstrijd!",
-   "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/19/belgie-neemt-het-in-de-kwartfinales-van-de-nations-league-op-tegen-het-duitsland-van-jurgen-klopp-magnifieke-affiche~1795078297561/"
   }
  ],
  "raadsel": {
-  "vraag": "Een boer heeft 17 schapen. Alle schapen behalve 9 lopen weg. Hoeveel schapen blijven er over?",
-  "oplossing": "9",
-  "uitleg": "'Alle behalve 9' betekent dat er 9 blijven staan."
+  "vraag": "Lisa heeft 12 stickers. Ze geeft de helft aan Tom en krijgt er daarna 5 bij. Hoeveel stickers heeft Lisa nu?",
+  "oplossing": "11",
+  "uitleg": "De helft van 12 is 6. Dan heeft Lisa er 6, en met 5 erbij zijn dat er 11."
  },
  "mop": {
-  "vraag": "Wat is het lievelingsvak van een slang?",
-  "antwoord": "Sssscheikunde!"
+  "vraag": "Wat is het lievelingsfruit van een vampier?",
+  "antwoord": "Een bloedsinaasappel!"
  },
  "land": {
   "datum": "2026-11-30",
-  "naam": "Nieuw-Zeeland",
-  "hoofdstad": "Wellington",
-  "vlag": "🇳🇿",
-  "iso2": "nz",
-  "iso": "554",
-  "lat": -41.0,
-  "lon": 172.0,
-  "inwoners": "ongeveer 5 miljoen",
+  "naam": "Marokko",
+  "hoofdstad": "Rabat",
+  "vlag": "🇲🇦",
+  "iso2": "ma",
+  "iso": "504",
+  "lat": 31.8,
+  "lon": -7.1,
+  "inwoners": "ongeveer 37 miljoen",
   "weetjes": [
-   "Nieuw-Zeeland ligt in de Stille Oceaan, ver van andere landen. Het bestaat uit twee grote eilanden.",
-   "De kiwi is een bruine vogel die niet kan vliegen. Hij komt alleen daar voor.",
-   "Er wonen veel meer schapen dan mensen in Nieuw-Zeeland."
+   "Marokko ligt in Afrika, vlak bij Spanje. Het land heeft zee en woestijn.",
+   "In Marokko kun je op een kameel rijden in de Sahara.",
+   "Marokkanen drinken graag muntthee. Die is heel zoet."
   ]
  },
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Otto! Kiwi's roepen 🥝",
-   "sub": "Vandaag leer je over Nieuw-Zeeland, de dino Gallimimus en zwarte gaten.",
+   "titel": "Goeiemorgen, Otto! Hallo uit Marokko 🐪",
+   "sub": "Vandaag leer je over Marokko, de dino Compsognathus en de planeet Mercurius.",
    "iconen": [
-    "🥝",
+    "🐪",
     "🦖",
-    "🕳️",
-    "🐍",
+    "☿",
+    "🕷️",
     "🇬🇧",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Otto, een dino als een struisvogel! 🦖",
-   "sub": "Lees over Gallimimus en los het schapenraadsel op.",
+   "titel": "Hoi Otto, een dino zo groot als een kalkoen! 🦖",
+   "sub": "Lees over Compsognathus en los de stickers-som op.",
    "iconen": [
     "🦖",
-    "🐑",
-    "🪞",
+    "🪐",
+    "🫖",
     "🧩",
     "⚽",
-    "🌏"
+    "🌍"
    ]
   },
   "avond": {
-   "titel": "Goeienavond, Otto! Wat is het lievelingsvak van een slang? 🐍",
+   "titel": "Goeienavond, Otto! Wat eet een vampier graag? 🧛",
    "sub": "Lees de mop en kijk naar het nieuws van de Duivels.",
    "iconen": [
-    "🐍",
+    "🧛",
     "⚽",
     "🌙",
-    "🕳️",
-    "🥝",
+    "☿",
+    "🐪",
     "⭐"
    ]
   },
@@ -142,57 +142,55 @@
     "🌙",
     "⭐",
     "😴",
-    "🦖",
     "🛏️",
-    "✨"
+    "🧸",
+    "💤"
    ]
   }
  },
  "heelal": {
-  "emoji": "🕳️",
-  "titel": "Wat is een zwart gat?",
-  "tekst": "Een zwart gat is een plek in de ruimte met supersterke zwaartekracht. Zelfs licht kan er niet meer uit ontsnappen, daarom zie je het niet. Veel zwarte gaten ontstaan als een hele zware ster ontploft. Midden in onze Melkweg zit er een, met miljoenen keren de massa van de zon.",
-  "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-black-hole-grades-k-4",
-  "bron": "NASA"
+  "emoji": "☿",
+  "titel": "Mercurius: de kleinste planeet",
+  "tekst": "Mercurius is de kleinste planeet van ons zonnestelsel en staat het dichtst bij de zon. Een jaar duurt er maar 88 dagen, want hij draait snel rond de zon. Overdag is het er heel heet, zo'n 430 graden. 's Nachts is het er ijskoud, ongeveer 180 graden onder nul. Mercurius heeft geen maan."
  },
  "dino": {
   "emoji": "🦖",
-  "naam": "Gallimimus",
-  "betekenis": "Betekent 'kippenimitator'",
-  "periode": "Laat-Krijt, ongeveer 70 miljoen jaar geleden",
-  "dieet": "Alleseter",
-  "grootte": "ongeveer 6 meter lang",
-  "gewicht": "ongeveer 400 kilo",
-  "plaats": "Azië (Mongolië)",
-  "tekst": "Gallimimus leek een beetje op een grote struisvogel. Hij had een lange nek, lange poten en een bek zonder tanden. Hij kon waarschijnlijk heel snel rennen. Hij at planten, insecten en kleine diertjes.",
-  "weetje": "Zijn naam verwijst naar een kip of haan, omdat hij daar een beetje op leek.",
+  "naam": "Compsognathus",
+  "betekenis": "Betekent 'sierlijke kaak'",
+  "periode": "Laat-Jura, ongeveer 150 miljoen jaar geleden",
+  "dieet": "Vleeseter",
+  "grootte": "ongeveer 1 meter lang",
+  "gewicht": "ongeveer 3 kilo",
+  "plaats": "Europa (Duitsland en Frankrijk)",
+  "tekst": "Compsognathus was ongeveer zo groot als een kalkoen. Hij liep op twee lange, dunne achterpoten en had een lange staart om te balanceren. Hij at kleine diertjes, zoals hagedissen en insecten. Dankzij zijn lichte lijf kon hij snel rennen.",
+  "weetje": "Het is een van de kleinste dinosaurussen die we kennen.",
   "bron": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Gallimimus"
+  "url": "https://en.wikipedia.org/wiki/Compsognathus"
  },
  "engels": [
   {
-   "emoji": "🪞",
-   "en": "mirror",
-   "uitspraak": "MIR-er",
-   "nl": "spiegel",
-   "voorbeeld": "I look in the mirror.",
-   "voorbeeld_nl": "Ik kijk in de spiegel."
+   "emoji": "🫖",
+   "en": "kettle",
+   "uitspraak": "KET-ul",
+   "nl": "waterkoker",
+   "voorbeeld": "The kettle is boiling.",
+   "voorbeeld_nl": "De waterkoker kookt."
   },
   {
-   "emoji": "🤗",
-   "en": "to hug",
-   "uitspraak": "too HUG",
-   "nl": "knuffelen",
-   "voorbeeld": "I hug my dog.",
-   "voorbeeld_nl": "Ik knuffel mijn hond."
+   "emoji": "🎒",
+   "en": "to carry",
+   "uitspraak": "too KA-ree",
+   "nl": "dragen",
+   "voorbeeld": "I carry my bag to school.",
+   "voorbeeld_nl": "Ik draag mijn tas naar school."
   },
   {
-   "emoji": "🏠",
-   "en": "chimney",
-   "uitspraak": "CHIM-nee",
-   "nl": "schoorsteen",
-   "voorbeeld": "Smoke comes out of the chimney.",
-   "voorbeeld_nl": "Er komt rook uit de schoorsteen."
+   "emoji": "⛑️",
+   "en": "helmet",
+   "uitspraak": "HEL-mit",
+   "nl": "helm",
+   "voorbeeld": "Wear your helmet on the bike.",
+   "voorbeeld_nl": "Draag je helm op de fiets."
   }
  ],
  "dino_gebruikt": [
@@ -209,7 +207,8 @@
   "Therizinosaurus",
   "Pachycephalosaurus",
   "Carnotaurus",
-  "Gallimimus"
+  "Gallimimus",
+  "Compsognathus"
  ],
  "engels_gebruikt": [
   "umbrella",
@@ -253,7 +252,10 @@
   "bathtub",
   "mirror",
   "to hug",
-  "chimney"
+  "chimney",
+  "kettle",
+  "to carry",
+  "helmet"
  ],
  "mop_gebruikt": [
   "Waarom is een spin zo goed met computers?",
@@ -273,7 +275,8 @@
   "Wat is het lievelingsgerecht van een spook?",
   "Wat is groter dan een olifant, maar weegt niets?",
   "Wat zegt de zee tegen het strand?",
-  "Wat is het lievelingsvak van een slang?"
+  "Wat is het lievelingsvak van een slang?",
+  "Wat is het lievelingsfruit van een vampier?"
  ],
  "wetenschap_gebruikt": [
   "Een octopus heeft drie harten",
@@ -345,6 +348,11 @@
   "Een paard slaapt staand",
   "IJs drijft op water",
   "Zeepbellen zijn altijd rond",
-  "Eekhoorns planten bomen"
+  "Eekhoorns planten bomen",
+  "Een spin is geen insect",
+  "Een lieveheersbeestje eet luizen",
+  "Elke zebra heeft eigen strepen",
+  "Een konijn kijkt bijna rondom",
+  "Water kookt sneller op een berg"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T04:21:07+07:00",
+ "bijgewerkt": "2026-11-30T10:59:26+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -17,14 +17,21 @@
   "Ghana",
   "Peru",
   "Kenia",
-  "Nieuw-Zeeland"
+  "Nieuw-Zeeland",
+  "Marokko"
  ],
  "nieuws": [
   {
-   "titel": "Super-zeldzame schildpadden gevonden op Schiphol",
-   "samenvatting": "Op het vliegveld zijn 26 heel zeldzame schildpadden in beslag genomen. Alle diertjes hebben de reis overleefd.",
+   "titel": "Eeuwenoude bomen worden opnieuw geplant",
+   "samenvatting": "Er worden weer eeuwenoude bomen geplant. Dat is belangrijk voor de natuur.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2641355"
+   "url": "https://jeugdjournaal.nl/artikel/2641553-eeuwenoude-bomen-worden-opnieuw-geplant-belangrijk-voor-de-natuur"
+  },
+  {
+   "titel": "Wout slaapt al maanden in een tent voor zijn oma",
+   "samenvatting": "Wout slaapt al maanden in een tent. Hij doet dat voor zijn oma, want hij geeft heel veel om haar.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2641579"
   },
   {
    "titel": "Welk woord wordt het Kinderwoord van het jaar?",
@@ -37,190 +44,185 @@
    "samenvatting": "Het was ijskoud in Nederland. In Enschede vroor het zelfs 8 graden. Blijf altijd van dun ijs af!",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2641200"
-  },
-  {
-   "titel": "De nieuwe Jeugdjournaal-intro is gemaakt met speelgoed",
-   "samenvatting": "Het Jeugdjournaal heeft een nieuwe studio en nieuwe muziek. Voor de muziek gebruikten ze speelgoed, zoals een fidget spinner en een knikker.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2640313"
   }
  ],
  "dieren": [
   {
-   "titel": "Schattige babydieren spelen met hun mama",
+   "titel": "Babyotters spelen in de dierentuin van Londen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=JFH1a1jTDVE",
+   "url": "https://www.youtube.com/watch?v=G2xAHB-L6do",
    "soort": "video"
   },
   {
-   "titel": "Babydieren zo schattig dat het bijna pijn doet",
+   "titel": "Pinguïnkuikens leren zwemmen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=B9hpoZoz8kc",
+   "url": "https://www.youtube.com/watch?v=0k_BWnzXe44",
    "soort": "video"
   },
   {
-   "titel": "Schattige babydieren: de leukste momenten",
+   "titel": "Babyotters leren zwemmen in Chester Zoo",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=4425IF6-hCg",
+   "url": "https://www.youtube.com/watch?v=g9VYOfkyRLo",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
   "datum": "2026-11-30",
-  "naam": "Nieuw-Zeeland",
-  "hoofdstad": "Wellington",
-  "vlag": "🇳🇿",
-  "iso2": "nz",
-  "iso": "554",
-  "lat": -41.0,
-  "lon": 172.0,
-  "inwoners": "ongeveer 5 miljoen",
+  "naam": "Marokko",
+  "hoofdstad": "Rabat",
+  "vlag": "🇲🇦",
+  "iso2": "ma",
+  "iso": "504",
+  "lat": 31.8,
+  "lon": -7.1,
+  "inwoners": "ongeveer 37 miljoen",
   "weetjes": [
-   "Nieuw-Zeeland ligt ver weg in de Stille Oceaan, ten zuidoosten van Australië, en bestaat vooral uit twee grote eilanden.",
-   "De kiwi is een vogel die niet kan vliegen en 's nachts op zoek gaat naar eten. Ook de inwoners noemen zichzelf 'kiwi's'.",
-   "Er leven in Nieuw-Zeeland veel meer schapen dan mensen, en het land heeft hoge bergen, vulkanen en gletsjers."
+   "Marokko ligt in het noordwesten van Afrika. Het land grenst aan de Atlantische Oceaan en aan de Middellandse Zee en ligt vlak bij Spanje.",
+   "In het zuiden van Marokko begint de Sahara, de grootste hete woestijn ter wereld. Daar kun je op een kameel rijden.",
+   "In de oude stad Fez staat een van de oudste scholen ter wereld die nog open is, al meer dan 1.100 jaar."
   ]
  },
  "raadsel": {
-  "vraag": "Hoe meer ik je help om droog te worden, hoe natter ik zelf word. Wat ben ik?",
-  "oplossing": "handdoek",
-  "uitleg": "Een handdoek neemt het water van je lichaam op, en wordt dus zelf nat.",
+  "vraag": "Ik heb steden maar geen huizen, bergen maar geen bomen en water maar geen vissen. Wat ben ik?",
+  "oplossing": "kaart",
+  "uitleg": "Op een landkaart staan steden, bergen en water getekend, maar het is niet echt.",
   "opties": [
-   "handdoek",
-   "paraplu",
-   "zeep",
-   "spons"
+   "kaart",
+   "droom",
+   "foto",
+   "spiegel"
   ]
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille zingt 'Magie'",
-   "samenvatting": "Kijk naar de officiële clip van 'Magie' van Camille.",
+   "titel": "Camille zingt 'Oostende'",
+   "samenvatting": "Kijk naar de officiële clip van 'Oostende' van Camille.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=OBGMb_Mw79c"
+   "video": "https://www.youtube.com/watch?v=_uT_zhur7Rk"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien in de clip van 'Atlas'",
-   "samenvatting": "Bekijk de officiële clip van 'Atlas' van Pommelien Thijs.",
+   "titel": "Pommelien Thijs: 'Onomatopee'",
+   "samenvatting": "Luister en kijk naar 'Onomatopee' van Pommelien Thijs.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=C0FC1hO8aMc"
+   "video": "https://www.youtube.com/watch?v=l9e4V8ht5Ek"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'EGOTRIP'",
-   "samenvatting": "Luister en kijk naar 'EGOTRIP' van Aaron Blommaert.",
+   "titel": "Aaron Blommaert: 'Hoe zit het met ons?'",
+   "samenvatting": "Kijk en luister naar 'Hoe zit het met ons?' van Aaron Blommaert.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=PFjj4H5Etvg"
+   "video": "https://www.youtube.com/watch?v=M-BTdd1mWh4"
   },
   {
    "label": "Maksim",
-   "titel": "Hannah Mae en Maksim: 'Ik Wil Dat Je Liegt'",
-   "samenvatting": "Kijk naar de clip waarin Maksim samen zingt met Hannah Mae.",
+   "titel": "Maksim en Babet: 'Hoe dan ook'",
+   "samenvatting": "Bekijk de clip van 'Hoe dan ook' van Maksim en Babet.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=1Wvtkgi-3eI"
+   "video": "https://www.youtube.com/watch?v=1Hq4TaP2sgY"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Kiwi-groetjes 🥝",
-   "sub": "Vandaag reis je naar Nieuw-Zeeland en knip je een kerstboompje.",
+   "titel": "Goeiemorgen, Ida! Salaam uit Marokko 🐪",
+   "sub": "Vandaag reis je naar Marokko en maak je een rendier van een wc-rol.",
    "iconen": [
-    "🥝",
-    "🇳🇿",
-    "🎄",
-    "🐑",
-    "🌞",
-    "🧩"
+    "🐪",
+    "🇲🇦",
+    "🦌",
+    "☀️",
+    "🧩",
+    "🎄"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, schildpadden op Schiphol? 🐢",
-   "sub": "Lees het nieuws, kijk naar schattige babydieren en probeer het handdoekraadsel.",
+   "titel": "Hoi Ida, babyotters in actie! 🦦",
+   "sub": "Kijk naar de schattige dieren en los het kaartraadsel op.",
    "iconen": [
-    "🐢",
-    "🐶",
+    "🦦",
+    "🐧",
     "📰",
-    "✂️",
     "🧩",
-    "🌏"
+    "✂️",
+    "🌍"
    ]
   },
   "avond": {
-   "titel": "Goeienavond, Ida! Vol-au-vent met puree 🍽️",
-   "sub": "Kijk wat er op het menu staat en luister naar Camille.",
+   "titel": "Goeienavond, Ida! Ovenschotel met prei 🍽️",
+   "sub": "Kijk wat er op het menu staat en luister naar Aaron en Camille.",
    "iconen": [
     "🍽️",
     "🎶",
     "🌙",
-    "🥝",
+    "🐪",
     "🎄",
     "⭐"
    ]
   },
   "nacht": {
    "titel": "Slaap zacht, Ida 🌙",
-   "sub": "Morgen wacht er weer een nieuw land en een nieuw raadsel.",
+   "sub": "Morgen wacht er weer een nieuw land, een knutsel en een raadsel.",
    "iconen": [
     "🌙",
     "⭐",
     "😴",
-    "🧸",
     "🛏️",
-    "✨"
+    "🧸",
+    "💤"
    ]
   }
  },
  "knutsel": {
-  "titel": "3D-kerstboom van papier",
-  "intro": "Een kerstboompje dat rechtop staat, helemaal van papier.",
+  "titel": "Rendier van een wc-rol",
+  "intro": "Van een lege kartonnen rol maak je een lief rendier met gewei.",
   "materiaal": [
-   "groen papier of karton",
-   "een schaar (met hulp van een volwassene)",
-   "lijm of plakband",
-   "een potlood",
-   "stickers of glitter om te versieren"
+   "een lege wc-rol",
+   "bruine verf of bruin papier",
+   "bruin karton voor het gewei",
+   "wiebelogen of stiften",
+   "een rode pompon of rood papier voor de neus"
   ],
   "stappen": [
-   "Teken op het groene papier een kerstboom met brede, rechte takken en knip hem uit.",
-   "Vouw de boom in de lengte precies in twee.",
-   "Knip daarna een tweede boom uit, even groot, en vouw die ook dubbel.",
-   "Plak de twee helften met de rug tegen elkaar, zodat de boom open kan staan.",
-   "Versier de takken met stickers, stippen of een beetje glitter."
+   "Verf de wc-rol bruin of plak er bruin papier omheen en laat het drogen.",
+   "Teken twee geweien op het bruine karton en knip ze uit, met hulp van een volwassene.",
+   "Plak de geweien aan de binnenkant bovenaan de rol.",
+   "Plak twee ogen op de rol.",
+   "Plak de rode neus onder de ogen.",
+   "Teken een lachende mond en je rendier is klaar."
   ],
-  "tip": "Gebruik verschillende tinten groen voor een mooier effect.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/940-3d-kerstboom-van-papier",
-  "bron": "Tutkit"
+  "tip": "Maak er meerdere en laat ze een rij vormen als het rendierteam van de kerstman.",
+  "url": "https://www.redtedart.com/reindeer-toilet-roll-gift-box/",
+  "bron": "Red Ted Art"
  },
  "eten": {
-  "titel": "Vol-au-vent met puree",
-  "intro": "Een warm bordje met zachte kip in een romige saus en lekkere puree.",
+  "titel": "Ovenschotel met puree, prei en kaassaus",
+  "intro": "Zachte prei in een romige kaassaus onder een laagje puree, heerlijk warm in de winter.",
   "ingredienten": [
-   "600 g kipfilet in blokjes",
-   "300 g champignons",
-   "1 ui",
+   "1 kg aardappelen",
+   "1 dl melk en een klontje boter voor de puree",
+   "3 preien",
+   "200 g gekookte ham in blokjes",
    "40 g boter",
    "40 g bloem",
-   "5 dl kippenbouillon",
-   "1 dl room",
-   "1 kg aardappelen voor puree",
-   "1 dl melk en een klontje boter voor de puree",
-   "200 g erwtjes en worteltjes"
+   "5 dl melk",
+   "100 g geraspte kaas",
+   "een snuifje nootmuscaat",
+   "2 wortels in schijfjes"
   ],
   "stappen": [
+   "Zet de oven aan op 200 graden, met hulp van een volwassene.",
    "Schil de aardappelen en kook ze gaar met hulp van een volwassene.",
-   "Snijd de ui en de champignons klein.",
-   "Bak de kip met de ui in de boter, met hulp van een volwassene, tot de kip wit is.",
-   "Voeg de champignons en de bloem toe en roer goed.",
-   "Giet de bouillon en de room erbij en laat de saus zacht dikker worden.",
-   "Stamp de aardappelen met melk en boter tot een gladde puree.",
-   "Stoom de erwtjes en worteltjes en serveer alles samen."
+   "Snijd de prei in ringen en kook ze samen met de wortel kort mee.",
+   "Maak de saus: smelt de boter, roer de bloem erdoor en voeg beetje bij beetje de melk toe, met hulp van een volwassene.",
+   "Roer de helft van de kaas, de nootmuscaat en de ham door de saus en meng met de prei.",
+   "Stamp de aardappelen fijn met melk en boter tot puree.",
+   "Schep de prei in een ovenschaal, verdeel de puree erover en strooi de rest van de kaas erop. Bak 20 minuten in de oven."
   ],
-  "tip": "Roer de saus de hele tijd, dan krijg je geen klontjes.",
-  "url": "https://njam.tv/recepten/vol-au-vent-met-puree",
-  "bron": "njam!"
+  "tip": "Zonder ham is het ook lekker, dan heb je een vegetarische schotel.",
+  "url": "https://dagelijksekost.vrt.be/gerechten/ovenschotel-met-puree-prei-kaassaus/kookmodus",
+  "bron": "Dagelijkse kost"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -235,6 +237,7 @@
   "Rijstschotel uit de oven met kip en veel groentjes",
   "Penne met basilicumsaus, broccoli en kip",
   "Hartige pannenkoeken met groenten en kaas",
-  "Vol-au-vent met puree"
+  "Vol-au-vent met puree",
+  "Ovenschotel met puree, prei en kaassaus"
  ]
 }
