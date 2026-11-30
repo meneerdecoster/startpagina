@@ -1,9 +1,9 @@
 {
- "bijgewerkt": "2026-11-30T04:25:00+07:00",
+ "bijgewerkt": "2026-11-30T10:55:25+07:00",
  "vandaag": [
   {
    "wanneer": "Ma 30 nov",
-   "wat": "Wall Street en bitcoin starten de laatste maand van het jaar: houdt het AI-herstel stand na de beste beursweek sinds lang?"
+   "wat": "Bitcoin rond 59.500 dollar en Wall Street na de beste beursweek in jaren: de laatste maand van het jaar begint nerveus"
   },
   {
    "wanneer": "Zo 6 dec",
@@ -20,16 +20,16 @@
  ],
  "markten": [
   {
+   "titel": "Bitcoin zakt op Black Friday naar ongeveer 59.500 dollar, weekwinst weg",
+   "samenvatting": "Raakt je bitcoin: de eerste weekwinst na zeven verliesweken verdween vrijdag toen de koers van zo'n 61.400 naar 59.200 dollar zakte. Spot-ETF's verloren over 20 handelsdagen netto 4,3 miljard dollar en de volgende grote impuls is de Fed-beslissing op 9 december.",
+   "bron": "Cryptoticker",
+   "url": "https://cryptoticker.io/nl/bitcoin-verwachting-weekwinst-wankelt-black-friday-58500/"
+  },
+  {
    "titel": "Wall Street sluit de beste week in jaren af dankzij AI-herstel",
    "samenvatting": "Raakt je wereld-aandelen-ETF: de S&P 500 sloot vrijdag 1,6% hoger op 7.297 punten en won over de week ruim 5%, de grootste weekwinst sinds april 2025. Chip- en AI-aandelen trokken de beurs, al blijft november er een van de slechtste sinds 2008.",
    "bron": "Reuters via MarketScreener",
    "url": "https://nl.marketscreener.com/beursnieuws/wall-street-sluit-hoger-dankzij-herstel-van-zwaar-afgestrafte-ai-aandelen-in-volatiele-week-ce7851d9d189f520"
-  },
-  {
-   "titel": "Bitcoin zakt naar ongeveer 59.600 dollar, achtste dag ETF-uitstroom",
-   "samenvatting": "Raakt je bitcoin: de koers verloor vrijdag in korte tijd zo'n 2.300 dollar en bitcoin-ETF's zagen voor de achtste dag op rij geld wegvloeien (netto ongeveer 389 miljoen dollar). De angstindex staat op 10 van 100.",
-   "bron": "CryptoTicker",
-   "url": "https://cryptoticker.io/nl/bitcoin-koers-59600-dollar-achtste-dag-etf-uitstroom/"
   },
   {
    "titel": "Markt prijst Fed-renteverhoging in december nagenoeg in",
@@ -68,10 +68,10 @@
   },
   {
    "label": "Quantum",
-   "titel": "DeepMind-agents maken quantumalgoritmen zuiniger",
-   "samenvatting": "AI-agents verlaagden de benodigde qubits voor een fusieberekening van 5.650 naar 4.338, een stap naar bruikbaardere quantumcomputers.",
+   "titel": "Google haalt een extreem lage foutkans in quantum-foutcorrectie",
+   "samenvatting": "Op een chip met 105 qubits bleef de kans op een logische fout over 60 cycli rond 3,2 × 10⁻⁸, mede door minder opwarming van de data-qubits. Nog laboratoriumwerk, maar een stap richting bruikbare quantumcomputers.",
    "bron": "Quantum Zeitgeist",
-   "url": "https://quantumzeitgeist.com/google-quantum-circuits-fusion-deepmind-agents/"
+   "url": "https://quantumzeitgeist.com/google-quantum-walking-stability-circuit-logical/"
   },
   {
    "label": "Geneeskunde",
@@ -137,19 +137,19 @@
    "url": "https://sporza.be/nl/matches/veldrijden/wereldbeker-veldrijden/2026/wb-tabor-totale-dominantie-in-tabor-superieure-thibau-nys-pakt-6e-zege-op-een-rij-dankzij-solo-van-start-tot-finish~1789533780264/"
   },
   {
-   "label": "Royal Antwerp FC",
-   "titel": "Compper blijft Antwerp-project verdedigen na nieuwe nederlaag",
-   "samenvatting": "Na het 0-1 verlies tegen Anderlecht wordt de persconferentie van trainer Compper steeds confronterender. Zondag 6 december wacht in de Croky Cup OH Leuven.",
+   "label": "Rode Duivels",
+   "titel": "Witsel getuigt over het afscheid van Lukaku bij de Duivels",
+   "samenvatting": "Axel Witsel vertelt over de afscheidsspeech van Romelu Lukaku, die volgens hem zei mentaal moe te zijn. Intussen blijft het nasleep van zijn onverwachte afscheid het gesprek bij de Duivels bepalen.",
    "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/29/-elke-week-krijg-ik-die-vraag-compper-blijft-project-verdedigen-terwijl-persconferentie-steeds-confronterender-wordt~1795975424944/"
+   "url": "https://sporza.be/nl/2026/11/27/axel-witsel-getuigt-over-afscheidsspeech-van-romelu-lukaku-hij~1795774116090/"
   }
  ],
  "opkomend": [
   {
-   "titel": "Carmen Forbes brengt nieuwe single 'Unknow You'",
-   "samenvatting": "Nieuwe single van Carmen Forbes, vrijdag verschenen.",
+   "titel": "Lenny Lenny brengt nieuwe single 'Bitch To Blame'",
+   "samenvatting": "Verse single van Lenny Lenny, vrijdag 27 november verschenen.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-carmen-forbes-unknow-you/"
+   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-lenny-lenny-bitch-to-blame/"
   },
   {
    "titel": "RANT. geeft voorproefje van debuutalbum met 'TALK'",
@@ -508,17 +508,17 @@
   },
   {
    "label": "Samenleving",
-   "titel": "Londen haalt zijn fietsdoel vier jaar te vroeg",
-   "samenvatting": "Er worden dagelijks meer dan 1,6 miljoen fietsritten gemaakt, 58% meer dan in 2019.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/"
+   "titel": "Verkeersdoden in de VS op laagste niveau sinds 2015",
+   "samenvatting": "In de eerste helft van 2026 daalde het aantal verkeersdoden met 2,5% tot 16.750, en ook het sterfterisico per gereden kilometer daalde.",
+   "bron": "Reuters",
+   "url": "https://www.reuters.com/world/us/us-traffic-deaths-fall-first-half-2026-lowest-rate-since-2014-2026-11-10/"
   },
   {
-   "label": "Natuur",
-   "titel": "Wilde oesters planten zich in Schotland voor het eerst in een eeuw zelf voort",
-   "samenvatting": "In de Dornoch Firth zijn sinds 2017 meer dan 140.000 oesters uitgezet; nu is natuurlijke voortplanting vastgesteld.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/"
+   "label": "Dieren",
+   "titel": "Wildviaduct in Colorado: 91% minder ongelukken met elanden",
+   "samenvatting": "Tien maanden na de opening van de wildoverpas werden nog maar twee aanrijdingen met elanden gemeld.",
+   "bron": "Good Good Good",
+   "url": "https://www.goodgoodgood.co/articles/colorado-wildlife-overpass-elk-crossing"
   },
   {
    "label": "Wetenschap",
@@ -528,11 +528,11 @@
    "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/"
   },
   {
-   "label": "Klimaat",
-   "titel": "Klein Spaans eiland sluit laatste kolencentrales, vier jaar eerder dan gepland",
-   "samenvatting": "Het eiland stapt definitief af van steenkool dankzij een snelle groei van hernieuwbare energie.",
-   "bron": "Euronews",
-   "url": "https://www.euronews.com/2026/11/06/tiny-spanish-island-quits-coal-for-good-amid-renewables-boom-but-country-struggling-to-ele"
+   "label": "Gezondheid",
+   "titel": "Kindersterfte in Kenia sinds 2003 met twee derde gedaald",
+   "samenvatting": "Ongeveer 1 op 9 kinderen overleefde vijf jaar niet in 2005, nu is dat ongeveer 1 op 27.",
+   "bron": "Stats Kenya",
+   "url": "https://statskenya.co.ke/at-stats-kenya/about/child-mortality-in-kenya-under-5-infant-and-newborn-deaths/174"
   },
   {
    "label": "Energie",
@@ -543,38 +543,38 @@
   }
  ],
  "gezondheid": {
-  "streak": 18,
+  "streak": 19,
   "laatste": {
-   "datum": "2026-11-29",
-   "stappen": 0.0,
-   "slaap": 7.63,
-   "hrv": 80.0,
-   "rhr": null,
+   "datum": "2026-11-30",
+   "stappen": 475.0,
+   "slaap": 8.75,
+   "hrv": 45.0,
+   "rhr": 46.0,
    "water": null,
    "sporttype": null,
-   "bedtijd": "23:03",
-   "opstaan": "07:00"
+   "bedtijd": "23:35",
+   "opstaan": "08:22"
   },
   "week": {
-   "stappen": 7654.71,
-   "slaap": 7.6,
-   "hrv": 57.43,
-   "rhr": 48.83,
-   "water": 2.75,
-   "diep": 46.86,
-   "rem": 126.86,
+   "stappen": 7652.71,
+   "slaap": 7.69,
+   "hrv": 51.29,
+   "rhr": 48.71,
+   "water": 2.56,
+   "diep": 42.57,
+   "rem": 128.86,
    "dagen": 7,
-   "sportdagen": 1,
+   "sportdagen": 0,
    "alcoholvrij": 7,
-   "koffie": 0.5,
+   "koffie": 0.67,
    "stappen10k": 2,
    "water3l": 2
   },
   "jaar": {
-   "dagen": 81,
+   "dagen": 82,
    "sport_pct": 44,
-   "water": 2.63,
-   "alcohol_week": 6.7
+   "water": 2.61,
+   "alcohol_week": 6.6
   },
   "reeksen": {
    "stappen": [
@@ -632,11 +632,11 @@
     },
     {
      "d": "2026-11-29",
-     "v": 0.0
+     "v": 11247.0
     },
     {
      "d": "2026-11-30",
-     "v": null
+     "v": 475.0
     }
    ],
    "slaap": [
@@ -682,7 +682,7 @@
     },
     {
      "d": "2026-11-26",
-     "v": 7.67
+     "v": 6.76
     },
     {
      "d": "2026-11-27",
@@ -698,7 +698,7 @@
     },
     {
      "d": "2026-11-30",
-     "v": null
+     "v": 8.75
     }
    ],
    "hrv": [
@@ -756,19 +756,18 @@
     },
     {
      "d": "2026-11-29",
-     "v": 80.0
+     "v": 61.0
     },
     {
      "d": "2026-11-30",
-     "v": null
+     "v": 45.0
     }
    ]
   },
   "inzichten": [
-   "Gemiddeld 7.654 stappen per dag; 2 van 7 dagen boven 10.000.",
-   "Water: gemiddeld 2,75 l. Nog 0,25 l per dag tot je doel van 3 l.",
-   "7 van 7 dagen alcoholvrij.",
-   "HRV laatst gemeten op 80, boven je gemiddelde (57). Goed hersteld."
+   "Gemiddeld 7.652 stappen per dag; 2 van 7 dagen boven 10.000.",
+   "Water: gemiddeld 2,56 l. Nog 0,44 l per dag tot je doel van 3 l.",
+   "7 van 7 dagen alcoholvrij."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
