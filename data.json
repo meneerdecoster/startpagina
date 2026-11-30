@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T10:55:25+07:00",
+ "bijgewerkt": "2026-11-30T11:01:06+07:00",
  "vandaag": [
   {
    "wanneer": "Ma 30 nov",
@@ -228,6 +228,16 @@
    "url": "https://www.deroma.be/nl/event/triggerfinger-15"
   },
   {
+   "datum": "2027-01-14",
+   "artiest": "Floor Jansen",
+   "titel": "HYTRESS TOUR",
+   "soort": "muziek",
+   "zaal": "TRIX (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/concerts/43298305-floor-jansen-at-trix"
+  },
+  {
    "datum": "2027-01-23",
    "artiest": "Radio Guga",
    "titel": "Ondersteboven (ook 5 feb in Stadsschouwburg Antwerpen)",
@@ -268,6 +278,16 @@
    "url": "https://www.stadsschouwburg-antwerpen.be/en/event/yannick-noben-419d4c34"
   },
   {
+   "datum": "2027-01-31",
+   "artiest": "Johan Verminnen",
+   "titel": "Afscheid van een zanger",
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/concerts/43261043-johan-verminnen-at-de-roma"
+  },
+  {
    "datum": "2027-02-05",
    "artiest": "Bart Peeters & De Ideale Mannen",
    "titel": "Ook 6 feb",
@@ -276,6 +296,16 @@
    "uur": "20:00",
    "status": "uitverkocht",
    "url": "https://www.deroma.be/nl/event/bart-peeters-de-ideale-mannen"
+  },
+  {
+   "datum": "2027-02-05",
+   "artiest": "Dagny",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "TRIX (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/concerts/43225965-dagny-at-trix"
   },
   {
    "datum": "2027-02-13",
@@ -438,6 +468,16 @@
    "url": "https://www.deroma.be/en/event/bluai-8"
   },
   {
+   "datum": "2027-03-26",
+   "artiest": "Teddy Swims",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "AFAS Dome / Sportpaleis (Merksem)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.stereoboard.com/teddy-swims-tickets/antwerp/2027-03-26"
+  },
+  {
    "datum": "2027-04-05",
    "artiest": "The Flaming Lips",
    "titel": "The Teardrop Throbs Tour",
@@ -456,6 +496,16 @@
    "uur": null,
    "status": null,
    "url": "https://www.songkick.com/concerts/43483889-absynthe-minded-at-de-roma"
+  },
+  {
+   "datum": "2027-04-09",
+   "artiest": "Hindley Street Country Club",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Stadsschouwburg Antwerpen",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43304336-hindley-street-country-club-at-stadsschouwburg-antwerpen"
   },
   {
    "datum": "2027-04-11",
@@ -488,6 +538,26 @@
    "url": "https://www.schouwburgnoord.be/nl/event/william-boeva-1"
   },
   {
+   "datum": "2027-04-23",
+   "artiest": "Thirty Seconds to Mars",
+   "titel": "A Beautiful Lie vs This Is War",
+   "soort": "muziek",
+   "zaal": "Lotto Arena (Merksem)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.livenation.be/event/thirty-seconds-to-mars-presents-a-beautiful-lie-vs-this-is-war-antwerpen-tickets-edp1662788"
+  },
+  {
+   "datum": "2027-04-28",
+   "artiest": "Morgan Jay",
+   "titel": "La Dolce Vita Tour (ook 29 apr)",
+   "soort": "comedy",
+   "zaal": "Stadsschouwburg Antwerpen",
+   "uur": null,
+   "status": null,
+   "url": "https://www.stadsschouwburg-antwerpen.be/en/event/morgan-jay-cd39b5aa"
+  },
+  {
    "datum": "2027-04-29",
    "artiest": "Michael Van Peel",
    "titel": "FARCE MAJEURE (ook 30 apr)",
@@ -496,6 +566,26 @@
    "uur": null,
    "status": null,
    "url": "https://www.comedyshows.be/kalender/michael-van-peel/2027-04-29/"
+  },
+  {
+   "datum": "2027-05-05",
+   "artiest": "Metejoor",
+   "titel": "10 jaar Metejoor",
+   "soort": "muziek",
+   "zaal": "AFAS Dome / Sportpaleis (Merksem)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43090394-metejoor-at-afas-dome"
+  },
+  {
+   "datum": "2027-05-28",
+   "artiest": "William Boeva",
+   "titel": "Drift",
+   "soort": "comedy",
+   "zaal": "Stadsschouwburg Antwerpen",
+   "uur": null,
+   "status": null,
+   "url": "https://www.stadsschouwburg-antwerpen.be/en/event/william-boeva-f48ecd3c"
   }
  ],
  "goednieuws": [
