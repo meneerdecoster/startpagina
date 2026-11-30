@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T11:27:10+07:00",
+ "bijgewerkt": "2026-11-30T11:31:25+07:00",
  "gezondheid": {
   "streak": 18,
   "laatste": {
@@ -213,15 +213,15 @@
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen, Sévérine",
-   "sub": "Vandaag: de interieurtrends van 2027, een winterse couscous en winter in Antwerpen."
+   "sub": "Vandaag: interieurtrends voor 2027, een linzensoep van Ottolenghi en een wandeling in het Pays des Collines."
   },
   "middag": {
    "titel": "Fijne middag, Sévérine",
-   "sub": "Droom weg bij Pelion en de Mani of lees waarom filterkoffie in opmars is."
+   "sub": "Droom weg in de Alentejo of lees over de opmars van specialty coffee."
   },
   "avond": {
    "titel": "Een mooie avond, Sévérine",
-   "sub": "Lees over alcoholvrije wijn, een wandeling met de trein en een nieuw boek van Rebecca Yarros."
+   "sub": "Lees over biologische wijn, een Antwerpse topchef en een nieuw boek uit de Goodreads Choice Awards."
   },
   "nacht": {
    "titel": "Rustige nacht, Sévérine",
@@ -239,102 +239,103 @@
   "The Calamity Club",
   "The Witch",
   "A Court of Splintered Harmony",
-  "Threshing Day"
+  "Threshing Day",
+  "We Who Will Die"
  ],
  "boek": {
-  "titel": "Threshing Day",
-  "auteur": "Rebecca Yarros",
-  "samenvatting": "Een novelle in de Empyrean-reeks rond dertien personages op hun Threshing Day, de dodelijke proef waarin je probeert een draak te binden. Je ontmoet bekende en nieuwe gezichten en krijgt een kijkje in de wereld van Navarre. Spoilervrij: het draait om moed, keuzes en wie de proef overleeft.",
-  "waarom": "Met bijna 32.000 lezers in één week stond het in de top 3 van de meest gelezen boeken op Goodreads.",
-  "sterren": 4.4,
-  "aantal": "bijna 32.000 lezers in één week",
+  "titel": "We Who Will Die",
+  "auteur": "Stacia Stark",
+  "samenvatting": "Arvelle vecht in een wrede, Romeins geïnspireerde wereld om haar broers te beschermen. Ze sluit een magisch bindende eed om de vampierkeizer te doden, maar eerst moet ze de gladiatorenarena overleven. Daar raakt ze verstrikt in een samenzwering en in haar gevoelens voor twee vampiers.",
+  "waarom": "Het boek staat bij de genomineerden van de Goodreads Choice Awards 2026 in de categorie Romantasy; de winnaars worden op 3 december bekendgemaakt.",
+  "sterren": 4.06,
+  "aantal": "98.227 beoordelingen",
   "bron": "Goodreads",
-  "url": "https://bookriot.com/most-read-books-on-goodreads-november-13-2026/"
+  "url": "https://www.goodreads.com/book/show/219467745"
  },
  "ontdek": [
   {
    "label": "Interieur",
-   "titel": "Dit zijn de interieurtrends die 2027 bepalen",
-   "samenvatting": "Livingetc bundelt de verwachtingen van trendvoorspellers voor het nieuwe jaar. Handig als je ideeën zoekt voor kleuren, materialen en sfeer in huis.",
-   "bron": "Livingetc",
-   "url": "https://www.livingetc.com/whats-news/unique-homeware-231973"
-  },
-  {
-   "label": "Citytrip",
-   "titel": "Oud en nieuw in Brussel 2026",
-   "samenvatting": "NS International zet voor oudejaarsnacht in Brussel de mogelijkheden op een rij en hoe je er met de trein geraakt. Handig voor een korte stedentrip aan het einde van het jaar.",
-   "bron": "NS International",
-   "url": "https://www.nsinternational.com/nl/oud-en-nieuw/oud-en-nieuw-in-brussel"
-  },
-  {
-   "label": "Koffietrend",
-   "titel": "Koffie, maar anders: de trends van 2026 tot nu toe",
-   "samenvatting": "Falstaff overloopt wat er in 2026 in onze koffiekopjes opduikt, van nieuwe smaken tot andere manieren van zetten. Leuk om te weten voor je volgende koffiebar.",
-   "bron": "Falstaff",
-   "url": "https://www.falstaff.com/nordics/news/coffee-but-different-these-trends-took-over-our-cups-in-2026-so-far/amp"
-  },
-  {
-   "label": "Recept",
-   "titel": "De ultieme winter-couscous",
-   "samenvatting": "Een winters couscousgerecht met veel groenten, in de geest van Ottolenghi. Een stevige maaltijd voor koude dagen.",
-   "bron": "The Happy Foodie",
-   "url": "https://thehappyfoodie.co.uk/recipes/the-ultimate-winter-couscous/"
-  },
-  {
-   "label": "Griekenland",
-   "titel": "Tijdloze hoekjes van Griekenland voor het hele jaar",
-   "samenvatting": "Het artikel loopt plekken af als Pelion, de Mani en Kreta, ook mooi buiten het zomerseizoen. Handig als je een rustige Griekse reis plant met wandelingen en kleine dorpjes.",
-   "bron": "Elxis",
-   "url": "https://elxis.com/nl/timeless-corners-of-greece-to-visit-year-round"
-  },
-  {
-   "label": "Antwerpen",
-   "titel": "Weekendtips: KMSKA en winterpret",
-   "samenvatting": "VRT NWS zet vijf weekendtips op een rij, met onder meer een tip rond het KMSKA in Antwerpen en winterpret. Handig als je nog een uitstap zoekt.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/weekendtips-28-29-november-kanal-winterpret-kmska-ganda/"
+   "titel": "De grootste interieurtrends voor 2027",
+   "samenvatting": "Homes & Gardens zet de belangrijkste woontrends voor het nieuwe jaar op een rij, met aandacht voor een bewuster en authentieker interieur. Veel inspiratie voor wie in 2027 iets wil veranderen.",
+   "bron": "Homes & Gardens",
+   "url": "https://www.homesandgardens.com/decor/interior-design-trends-2027"
   },
   {
    "label": "Mode",
-   "titel": "Zes winterbasics die dit seizoen het meest gedragen worden",
-   "samenvatting": "Who What Wear zet de basisstukken op een rij die modeprofessionals nu steeds aantrekken. Een idee voor een compacte winterse capsule-garderobe.",
+   "titel": "Zes alternatieve kleurtrends voor de winter",
+   "samenvatting": "Who What Wear stelt zes kleuren voor als alternatief voor bordeaux in de winter. Een idee om je garderobe frisser te maken.",
    "bron": "Who What Wear",
-   "url": "https://www.whowhatwear.com/fashion/shopping/fashion-people-winter-basics-2026"
-  },
-  {
-   "label": "Wijntrend",
-   "titel": "Alcoholvrije wijn wint terrein",
-   "samenvatting": "Steeds meer drinkers minderen en kiezen voor wijn zonder alcohol. Vinetur beschrijft hoe die markt in 2026 groeit.",
-   "bron": "Vinetur",
-   "url": "https://www.vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html"
+   "url": "https://www.whowhatwear.com/fashion/winter/winter-fashion-colour-trends-2026"
   },
   {
    "label": "Wonen",
-   "titel": "Zo maak je je woning winterklaar",
-   "samenvatting": "Test Aankoop geeft tips om je huis klaar te maken voor de koude maanden, met aandacht voor verwarming en energie.",
-   "bron": "Test Aankoop",
-   "url": "https://www.test-aankoop.be/woning-energie/huis-water-verwarmen/nieuws/woning-winterklaar-maken"
+   "titel": "Isoleren loont dubbel",
+   "samenvatting": "KBC legt uit hoe isoleren je energiefactuur verlaagt en de waarde van je woning verhoogt. Praktisch als je aan renovatie denkt.",
+   "bron": "KBC",
+   "url": "https://www.kbc.be/particulieren/nl/thema/myhome/artikels/isoleren-loont-dubbel-lagere-energiefactuur-en-hogere-woningwaarde.html"
+  },
+  {
+   "label": "Recept",
+   "titel": "Ottolenghi's linzen-venkelsoep met parmezaan",
+   "samenvatting": "Een stevige 'stoup' (iets tussen soep en stoofpot) met linzen, venkel en een gegrilde tomatensalsa. Een warm peulvruchtengerecht voor koude dagen.",
+   "bron": "Lemon Salt",
+   "url": "https://www.lemonsalt.co.uk/blogs/recipes/ottolenghi-lentil-fennel-and-parmesan-stoup-with-charred-tomato-salsa"
   },
   {
    "label": "Gezond leven",
-   "titel": "Daglicht: waarom het in de winter zo belangrijk is",
-   "samenvatting": "De Consumentenbond legt uit wat daglicht doet voor je energie en stemming, en hoe je er in de donkere maanden toch genoeg van krijgt.",
-   "bron": "Consumentenbond",
-   "url": "https://www.consumentenbond.nl/gezondgids/gezondgids-uitgelicht/daglicht"
+   "titel": "Winterdip: wat helpt écht?",
+   "samenvatting": "Etos zet tips op een rij tegen een lagere stemming in de donkere maanden. Handig om je dagritme en energie vast te houden.",
+   "bron": "Etos",
+   "url": "https://www.etos.nl/advies/mentale-gezondheid/winterdip/"
+  },
+  {
+   "label": "Antwerpen",
+   "titel": "Gault&Millau 2027: dit zijn de beste restaurants van België",
+   "samenvatting": "Gault&Millau maakte zijn nieuwe gids bekend, met Boury opnieuw op de eerste plaats en Gert De Mangeleer als beste chef. Handig om een restaurant uit te kiezen, ook in Antwerpen.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/08/nieuwe-gault-millau-bekend/"
   },
   {
    "label": "Wandelroute",
-   "titel": "Lange wandelroutes in België met de trein",
-   "samenvatting": "NMBS zet wandelingen op een rij die je vanaf het station start, bijvoorbeeld door het groene landschap rond Theux. Handig voor een dagtocht zonder auto.",
-   "bron": "NMBS",
-   "url": "https://www.belgiantrain.be/nl/travel-ideas/inspiration/discover-belgium/walks/long-trails"
+   "titel": "Wandelen in het Pays des Collines",
+   "samenvatting": "Decathlon Outdoor beschrijft een gemakkelijke wandeling in het natuurpark Pays des Collines in Henegouwen. Geschikt voor een rustige dagtocht met gewone sportschoenen.",
+   "bron": "Decathlon Outdoor",
+   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/natural-park-pays-des-collines"
   },
   {
    "label": "Citytrip",
-   "titel": "Citytrips vanaf Eindhoven Airport",
-   "samenvatting": "Eindhoven Airport geeft een overzicht van steden die je rechtstreeks bereikt, met onder meer Barcelona, Praag en Dublin. Handig als je snel een korte reis wilt boeken.",
-   "bron": "Eindhoven Airport",
-   "url": "https://eindhovenairport.nl/en/city-trips"
+   "titel": "Een weekendje Brussel met de trein",
+   "samenvatting": "NS International biedt weekendjes Brussel aan vanaf 25 euro met de trein. Handig voor een korte, makkelijke stedentrip.",
+   "bron": "NS International",
+   "url": "https://www.nsinternational.com/nl/weekendje-weg/weekendje-brussel"
+  },
+  {
+   "label": "Koffietrend",
+   "titel": "Specialty coffee: trends om in 2026 in de gaten te houden",
+   "samenvatting": "De Londense brander Climpson & Sons zet de belangrijkste specialty-koffietrends van 2026 op een rij. Leuk om te weten wat er in koffiebars opduikt.",
+   "bron": "Climpson & Sons",
+   "url": "https://climpsonandsons.com/blogs/journal/2026-specialty-coffee-trends-to-watch"
+  },
+  {
+   "label": "Wijntrend",
+   "titel": "Biologische wijn blijft groeien terwijl de wijnmarkt krimpt",
+   "samenvatting": "Vinetur meldt dat de verkoop van biologische wijn blijft stijgen, terwijl de wereldwijde wijnmarkt kleiner wordt.",
+   "bron": "Vinetur",
+   "url": "https://www.vinetur.com/en/20260618102941/organic-wine-sales-keep-rising-as-the-global-wine-market-shrinks.html"
+  },
+  {
+   "label": "Portugal",
+   "titel": "Alentejo: het verborgen juweel van Portugal",
+   "samenvatting": "Het artikel stelt de Alentejo voor met wijngaarden, landgoederen en een kust van 165 km, op ongeveer twee uur van Lissabon. Denk aan wijnlandgoederen als São Lourenço do Barrocal bij Monsaraz.",
+   "bron": "TTG Media",
+   "url": "https://www.ttgmedia.com/luxury-travel-news/inside-alentejo-portugals-secret-gem-every-luxury-agent-needs-know"
+  },
+  {
+   "label": "Recept",
+   "titel": "Bonenpuree met muhammara",
+   "samenvatting": "Een plantaardig recept met bonenpuree en de pittige Syrische notenpaprikadip muhammara. Typisch Midden-Oosters en makkelijk te combineren met groenten.",
+   "bron": "Penguin",
+   "url": "https://www.penguin.com.au/recipes/5405-butterbean-mash-with-muhammara"
   }
  ],
  "ontdek_gebruikt": [
@@ -669,29 +670,59 @@
     "https://www.belgiantrain.be/nl/travel-ideas/inspiration/discover-belgium/walks/long-trails",
     "https://eindhovenairport.nl/en/city-trips"
    ]
+  },
+  {
+   "datum": "2026-11-30",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Portugal",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.homesandgardens.com/decor/interior-design-trends-2027",
+    "https://www.whowhatwear.com/fashion/winter/winter-fashion-colour-trends-2026",
+    "https://www.kbc.be/particulieren/nl/thema/myhome/artikels/isoleren-loont-dubbel-lagere-energiefactuur-en-hogere-woningwaarde.html",
+    "https://www.lemonsalt.co.uk/blogs/recipes/ottolenghi-lentil-fennel-and-parmesan-stoup-with-charred-tomato-salsa",
+    "https://www.etos.nl/advies/mentale-gezondheid/winterdip/",
+    "https://www.vrt.be/vrtnws/nl/2026/11/08/nieuwe-gault-millau-bekend/",
+    "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/natural-park-pays-des-collines",
+    "https://www.nsinternational.com/nl/weekendje-weg/weekendje-brussel",
+    "https://climpsonandsons.com/blogs/journal/2026-specialty-coffee-trends-to-watch",
+    "https://www.vinetur.com/en/20260618102941/organic-wine-sales-keep-rising-as-the-global-wine-market-shrinks.html",
+    "https://www.ttgmedia.com/luxury-travel-news/inside-alentejo-portugals-secret-gem-every-luxury-agent-needs-know",
+    "https://www.penguin.com.au/recipes/5405-butterbean-mash-with-muhammara"
+   ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Je zet vandaag een eerste stap in iets wat je al even bezighoudt. Houd het klein, dan voelt het licht.",
-   "stier": "Neem de tijd voor iets wat je met aandacht kunt doen. Een rustig tempo brengt je verder dan haast.",
-   "tweelingen": "Je nieuwsgierigheid opent een deur. Stel een vraag die je anders niet zou stellen.",
-   "kreeft": "Thuis voelt vandaag extra warm. Een kop thee en een kort gesprek doen deugd.",
-   "leeuw": "Je straalt zonder moeite. Deel die goede stemming met iemand in je buurt.",
-   "maagd": "Een kleine aanpassing in je planning maakt de dag makkelijker. Laat perfectie even los.",
-   "weegschaal": "Een evenwichtige keuze ligt binnen handbereik. Vertrouw op wat je zelf voelt.",
-   "schorpioen": "Je intuïtie is scherp. Luister ernaar en neem rustig je tijd voor een beslissing.",
-   "boogschutter": "Een plan voor later krijgt vandaag meer vorm. Geniet van het vooruitkijken.",
-   "steenbok": "Je doorzettingsvermogen wordt opgemerkt. Gun jezelf tussendoor een pauze.",
-   "waterman": "Een frisse invalshoek helpt je verder. Praat erover met iemand die je vertrouwt.",
-   "vissen": "Je creatieve kant vraagt aandacht. Een rustig moment voor jezelf geeft nieuwe energie."
+   "ram": "Je energie klopt vandaag met je plannen. Kies één ding en werk het rustig af.",
+   "stier": "Een vertrouwde plek geeft je rust. Gun jezelf een pauze zonder haast.",
+   "tweelingen": "Een gesprek brengt je een nieuwe gedachte. Luister even langer dan je gewend bent.",
+   "kreeft": "Je voelt aan wat anderen nodig hebben. Vergeet jezelf daarbij niet.",
+   "leeuw": "Je warmte wordt opgemerkt. Een klein gebaar maakt meer indruk dan je denkt.",
+   "maagd": "Orde in een hoekje van je huis geeft hoofdruimte. Begin klein.",
+   "weegschaal": "Schoonheid vind je vandaag in kleine dingen. Neem er bewust even de tijd voor.",
+   "schorpioen": "Je focus is sterk. Kies waar je die voor inzet en laat de rest even rusten.",
+   "boogschutter": "Een idee voor een reis of uitstap prikkelt je. Noteer het, de rest komt later.",
+   "steenbok": "Stap voor stap kom je ver. Waardeer wat al gelukt is.",
+   "waterman": "Je originele inval wordt gewaardeerd. Deel hem met iemand die openstaat.",
+   "vissen": "Je gevoel wijst de weg. Neem een rustig moment om te luisteren."
   },
   "bron": "Eigen tekst, gebaseerd op algemene daghoroscopen"
  },
  "quote": {
-  "tekst": "Als je wilt dat anderen gelukkig zijn, beoefen dan mededogen. Als je zelf gelukkig wilt zijn, beoefen dan ook mededogen.",
-  "auteur": "Dalai Lama",
-  "bron": "https://bedrock.nl/quotes-dalai-lama"
+  "tekst": "Je bent de lucht. Al het andere is gewoon het weer.",
+  "auteur": "Pema Chödrön",
+  "bron": "https://en.wikiquote.org/wiki/Pema_Ch%C3%B6dr%C3%B6n"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -708,6 +739,7 @@
   "Jij bent je eigen houvast. Wie ande",
   "Er is geen weg naar geluk. Geluk is",
   "Het leven is alleen beschikbaar in",
-  "Als je wilt dat anderen gelukkig zijn,"
+  "Als je wilt dat anderen gelukkig zijn,",
+  "Je bent de lucht. Al het andere"
  ]
 }
