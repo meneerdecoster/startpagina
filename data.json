@@ -238,6 +238,16 @@
    "url": "https://www.songkick.com/concerts/43298305-floor-jansen-at-trix"
   },
   {
+   "datum": "2027-01-22",
+   "artiest": "J. Bernardt",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Muziekgieterij (Maastricht)",
+   "uur": null,
+   "status": null,
+   "url": "https://tickets.songkick.com/concerts/43265563-j-bernardt-at-muziekgieterij"
+  },
+  {
    "datum": "2027-01-23",
    "artiest": "Radio Guga",
    "titel": "Ondersteboven (ook 5 feb in Stadsschouwburg Antwerpen)",
@@ -246,6 +256,26 @@
    "uur": null,
    "status": "uitverkocht",
    "url": "https://www.schouwburgnoord.be/nl/event/radio-guga"
+  },
+  {
+   "datum": "2027-01-23",
+   "artiest": "J. Bernardt",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://tickets.songkick.com/concerts/43265566-j-bernardt-at-mezz-breda"
+  },
+  {
+   "datum": "2027-01-25",
+   "artiest": "J. Bernardt",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Ancienne Belgique (Brussel)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.livenation.be/event/j-bernardt-brussels-tickets-edp1679713"
   },
   {
    "datum": "2027-01-27",
