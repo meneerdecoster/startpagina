@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T11:21:50+07:00",
+ "bijgewerkt": "2026-11-30T11:30:53+07:00",
  "vandaag": [
   {
    "wanneer": "Ma 30 nov",
@@ -228,6 +228,16 @@
    "url": "https://www.deroma.be/nl/event/triggerfinger-15"
   },
   {
+   "datum": "2026-12-28",
+   "artiest": "Morrissey",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "013 (Tilburg)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/fr/concerts/43183770-morrissey-at-013-poppodium"
+  },
+  {
    "datum": "2027-01-14",
    "artiest": "Floor Jansen",
    "titel": "HYTRESS TOUR",
@@ -236,6 +246,36 @@
    "uur": null,
    "status": null,
    "url": "https://www.songkick.com/concerts/43298305-floor-jansen-at-trix"
+  },
+  {
+   "datum": "2027-01-15",
+   "artiest": "The Notwist",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Doornroosje (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43174891-notwist-at-doornroosje"
+  },
+  {
+   "datum": "2027-01-16",
+   "artiest": "New Cool Collective",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Doornroosje (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43285198-new-cool-collective-at-doornroosje"
+  },
+  {
+   "datum": "2027-01-22",
+   "artiest": "DeWolff",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Concertgebouw de Vereeniging (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43118391-dewolff-at-concertgebouw-de-vereeniging"
   },
   {
    "datum": "2027-01-22",
@@ -249,6 +289,16 @@
   },
   {
    "datum": "2027-01-23",
+   "artiest": "J. Bernardt",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://tickets.songkick.com/concerts/43265566-j-bernardt-at-mezz-breda"
+  },
+  {
+   "datum": "2027-01-23",
    "artiest": "Radio Guga",
    "titel": "Ondersteboven (ook 5 feb in Stadsschouwburg Antwerpen)",
    "soort": "comedy",
@@ -258,14 +308,14 @@
    "url": "https://www.schouwburgnoord.be/nl/event/radio-guga"
   },
   {
-   "datum": "2027-01-23",
-   "artiest": "J. Bernardt",
+   "datum": "2027-01-24",
+   "artiest": "Too Many Zooz",
    "titel": null,
    "soort": "muziek",
-   "zaal": "Mezz (Breda)",
+   "zaal": "TRIX (Antwerpen)",
    "uur": null,
    "status": null,
-   "url": "https://tickets.songkick.com/concerts/43265566-j-bernardt-at-mezz-breda"
+   "url": "https://songkick.com/concerts/43427819-too-many-zooz-at-trix"
   },
   {
    "datum": "2027-01-25",
@@ -279,6 +329,16 @@
   },
   {
    "datum": "2027-01-27",
+   "artiest": "Isolde Lasoen",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43460465-isolde-lasoen-at-mezz-breda"
+  },
+  {
+   "datum": "2027-01-27",
    "artiest": "Madou",
    "titel": null,
    "soort": "muziek",
@@ -286,6 +346,26 @@
    "uur": "20:00",
    "status": null,
    "url": "https://www.deroma.be/nl/event/madou-12"
+  },
+  {
+   "datum": "2027-01-28",
+   "artiest": "The Mary Wallopers",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43425662-mary-wallopers-at-de-roma"
+  },
+  {
+   "datum": "2027-01-29",
+   "artiest": "DeWolff",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Chassé Theater x Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43118397-dewolff-at-chasse-theater-x-mezz"
   },
   {
    "datum": "2027-01-30",
@@ -318,6 +398,36 @@
    "url": "https://www.songkick.com/concerts/43261043-johan-verminnen-at-de-roma"
   },
   {
+   "datum": "2027-01-31",
+   "artiest": "Nothing But Thieves",
+   "titel": "Met Tom A Smith en Gang of Youths",
+   "soort": "muziek",
+   "zaal": "AFAS Dome / Sportpaleis (Merksem)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43237520-nothing-but-thieves-at-afas-dome"
+  },
+  {
+   "datum": "2027-02-03",
+   "artiest": "Yonaka",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Dynamo (Eindhoven)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43522748-yonaka-at-dynamo"
+  },
+  {
+   "datum": "2027-02-04",
+   "artiest": "Milolaathetlukken",
+   "titel": "Ook 5 feb",
+   "soort": "muziek",
+   "zaal": "TRIX (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43384472-milolaathetlukken-at-trix"
+  },
+  {
    "datum": "2027-02-05",
    "artiest": "Bart Peeters & De Ideale Mannen",
    "titel": "Ook 6 feb",
@@ -338,6 +448,36 @@
    "url": "https://www.songkick.com/concerts/43225965-dagny-at-trix"
   },
   {
+   "datum": "2027-02-05",
+   "artiest": "Radio Guga",
+   "titel": null,
+   "soort": "comedy",
+   "zaal": "Stadsschouwburg Antwerpen",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/42920509-radio-guga-at-stadsschouwburg-antwerpen"
+  },
+  {
+   "datum": "2027-02-07",
+   "artiest": "Heather Nova",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43221509-heather-nova-at-de-roma"
+  },
+  {
+   "datum": "2027-02-09",
+   "artiest": "Dead Poet Society",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "TRIX (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43298286-dead-poet-society-at-trix"
+  },
+  {
    "datum": "2027-02-13",
    "artiest": "Cage The Elephant",
    "titel": null,
@@ -346,6 +486,16 @@
    "uur": "20:00",
    "status": "uitverkocht",
    "url": "https://www.deroma.be/nl/event/cage-the-elephant"
+  },
+  {
+   "datum": "2027-02-13",
+   "artiest": "Floor Jansen",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "013 (Tilburg)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/fr/concerts/43298332-floor-jansen-at-013"
   },
   {
    "datum": "2027-02-18",
@@ -398,6 +548,16 @@
    "url": "https://www.deroma.be/nl/event/charlotte-adigery-bolis-pupul"
   },
   {
+   "datum": "2027-02-24",
+   "artiest": "Marissa Nadler",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43477657-marissa-nadler-at-mezz"
+  },
+  {
    "datum": "2027-02-25",
    "artiest": "Royal Blood",
    "titel": null,
@@ -418,6 +578,16 @@
    "url": "https://www.deroma.be/nl/event/abel-ghekiere-3"
   },
   {
+   "datum": "2027-03-02",
+   "artiest": "Robert Finley",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Doornroosje (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43515894-robert-finley-at-doornroosje"
+  },
+  {
    "datum": "2027-03-10",
    "artiest": "The Haunted Youth",
    "titel": null,
@@ -428,6 +598,16 @@
    "url": "https://www.eventworld.com/the-haunted-youth-eindhoven-tickets-10-03-2027/event/514325"
   },
   {
+   "datum": "2027-03-11",
+   "artiest": "Turnover",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "013 (Tilburg)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/fr/concerts/43491470-turnover-at-013"
+  },
+  {
    "datum": "2027-03-12",
    "artiest": "Black Box Revelation",
    "titel": null,
@@ -436,6 +616,16 @@
    "uur": "20:00",
    "status": null,
    "url": "https://www.deroma.be/nl/event/black-box-revelation-7"
+  },
+  {
+   "datum": "2027-03-12",
+   "artiest": "Trixie Whitley",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43473993-trixie-whitley-at-mezz-breda"
   },
   {
    "datum": "2027-03-13",
@@ -458,6 +648,26 @@
    "url": "https://www.deroma.be/nl/event/dressed-like-boys-3"
   },
   {
+   "datum": "2027-03-13",
+   "artiest": "Man/Woman/Chainsaw",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "TRIX (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43516262-manwomanchainsaw-at-trix"
+  },
+  {
+   "datum": "2027-03-15",
+   "artiest": "Mamas Gun",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43479011-mamas-gun-at-mezz-breda"
+  },
+  {
    "datum": "2027-03-16",
    "artiest": "Tash Sultana",
    "titel": null,
@@ -466,6 +676,16 @@
    "uur": null,
    "status": null,
    "url": "https://concertje.be/en/concert/2027-03-16/antwerpen-lotto-arena/tash-sultana-10709"
+  },
+  {
+   "datum": "2027-03-17",
+   "artiest": "The Haunted Youth",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Doornroosje (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/de/concerts/43308550-haunted-youth-at-doornroosje"
   },
   {
    "datum": "2027-03-19",
@@ -518,6 +738,16 @@
    "url": "https://www.stereoboard.com/teddy-swims-tickets/antwerp/2027-03-26"
   },
   {
+   "datum": "2027-04-02",
+   "artiest": "Jake Xerxes Fussell",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43525247-jake-xerxes-fussell-at-de-roma"
+  },
+  {
    "datum": "2027-04-05",
    "artiest": "The Flaming Lips",
    "titel": "The Teardrop Throbs Tour",
@@ -536,6 +766,16 @@
    "uur": null,
    "status": null,
    "url": "https://www.eventworld.com/the-hindley-street-country-club-eindhoven-tickets-07-04-2027/event/465011"
+  },
+  {
+   "datum": "2027-04-08",
+   "artiest": "Laura Gibson",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Thiemeloods (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43494347-laura-gibson-at-thiemeloods"
   },
   {
    "datum": "2027-04-09",
@@ -558,6 +798,16 @@
    "url": "https://songkick.com/concerts/43304336-hindley-street-country-club-at-stadsschouwburg-antwerpen"
   },
   {
+   "datum": "2027-04-10",
+   "artiest": "Frans Kalf",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43498951-frans-kalf-at-mezz-breda"
+  },
+  {
    "datum": "2027-04-11",
    "artiest": "Jordan Rakei",
    "titel": "A Safe Place To Be Wild (support: Olive Jones)",
@@ -566,6 +816,26 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43323699-jordan-rakei-at-de-roma"
+  },
+  {
+   "datum": "2027-04-14",
+   "artiest": "16 Horsepower",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "013 (Tilburg)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/fr/concerts/43456387-16-horsepower-at-013"
+  },
+  {
+   "datum": "2027-04-17",
+   "artiest": "Islandman",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Doornroosje (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43503215-islandman-at-doornroosje"
   },
   {
    "datum": "2027-04-20",
@@ -579,16 +849,6 @@
   },
   {
    "datum": "2027-04-23",
-   "artiest": "William Boeva",
-   "titel": "DRIFT (ook 24 apr)",
-   "soort": "comedy",
-   "zaal": "Schouwburg Noord (Merksem)",
-   "uur": null,
-   "status": null,
-   "url": "https://www.schouwburgnoord.be/nl/event/william-boeva-1"
-  },
-  {
-   "datum": "2027-04-23",
    "artiest": "Thirty Seconds to Mars",
    "titel": "A Beautiful Lie vs This Is War",
    "soort": "muziek",
@@ -596,6 +856,16 @@
    "uur": null,
    "status": null,
    "url": "https://www.livenation.be/event/thirty-seconds-to-mars-presents-a-beautiful-lie-vs-this-is-war-antwerpen-tickets-edp1662788"
+  },
+  {
+   "datum": "2027-04-23",
+   "artiest": "William Boeva",
+   "titel": "DRIFT (ook 24 apr)",
+   "soort": "comedy",
+   "zaal": "Schouwburg Noord (Merksem)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.schouwburgnoord.be/nl/event/william-boeva-1"
   },
   {
    "datum": "2027-04-28",
@@ -628,6 +898,36 @@
    "url": "https://songkick.com/concerts/43090394-metejoor-at-afas-dome"
   },
   {
+   "datum": "2027-05-20",
+   "artiest": "Jack Savoretti",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Muziekgebouw Eindhoven",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43520165-jack-savoretti-at-muziekgebouw-eindhoven"
+  },
+  {
+   "datum": "2027-05-21",
+   "artiest": "BDRMM",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Doornroosje (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43521777-bdrmm-at-doornroosje"
+  },
+  {
+   "datum": "2027-05-21",
+   "artiest": "Bombino",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43127315-bombino-at-mezz-breda"
+  },
+  {
    "datum": "2027-05-28",
    "artiest": "William Boeva",
    "titel": "Drift",
@@ -636,6 +936,66 @@
    "uur": null,
    "status": null,
    "url": "https://www.stadsschouwburg-antwerpen.be/en/event/william-boeva-f48ecd3c"
+  },
+  {
+   "datum": "2027-06-08",
+   "artiest": "Cake",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Doornroosje (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43537718-cake-at-doornroosje"
+  },
+  {
+   "datum": "2027-06-11",
+   "artiest": "blackwave.",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "OLT Rivierenhof (Deurne)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43509765-blackwave-at-olt-rivierenhof"
+  },
+  {
+   "datum": "2027-06-13",
+   "artiest": "Dan Mangan",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Arenberg (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43525441-dan-mangan-at-arenberg"
+  },
+  {
+   "datum": "2027-06-25",
+   "artiest": "The Pogues",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "013 (Tilburg)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/fr/concerts/43541619-pogues-at-013-poppodium"
+  },
+  {
+   "datum": "2027-07-10",
+   "artiest": "Beth Gibbons",
+   "titel": "Cactusfestival 9-11 juli",
+   "soort": "muziek",
+   "zaal": "Cactusfestival (Brugge)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.festivalinfo.nl/news/59665/alt-J-toegevoegd-aan-programma-Cactusfestival-2027/"
+  },
+  {
+   "datum": "2027-07-11",
+   "artiest": "alt-J",
+   "titel": "Cactusfestival 9-11 juli",
+   "soort": "muziek",
+   "zaal": "Cactusfestival (Brugge)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.festivalinfo.nl/news/59665/alt-J-toegevoegd-aan-programma-Cactusfestival-2027/"
   }
  ],
  "goednieuws": [
