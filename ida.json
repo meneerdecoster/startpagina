@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T11:27:10+07:00",
+ "bijgewerkt": "2026-12-01T04:16:42+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -19,81 +19,76 @@
   "Kenia",
   "Nieuw-Zeeland",
   "Marokko",
-  "Egypte"
+  "Egypte",
+  "Brazilië"
  ],
  "nieuws": [
   {
-   "titel": "Auto probeert 868 keer in te parkeren",
-   "samenvatting": "In China probeert een auto het meer dan 800 keer om in te parkeren en het lukt nog steeds niet. In de video zie je waarom.",
+   "titel": "Daan bedenkt muziekstukken en is kinder-componist van Nederland",
+   "samenvatting": "Daan schrijft zelf muziek en is uitgeroepen tot kinder-componist van Nederland.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2640814"
+   "url": "https://jeugdjournaal.nl/l/2641393"
   },
   {
-   "titel": "Mag de K3-nadoeband zijn naam houden?",
-   "samenvatting": "Een groep die K3 nadoet mag de naam 'K3 met de baard in de keel' niet meer gebruiken.",
+   "titel": "Wat is jouw Kinderwoord van 2026?",
+   "samenvatting": "Kinderen kunnen hun favoriete woord van het jaar insturen.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2641051"
+   "url": "https://jeugdjournaal.nl/l/2641614"
   },
   {
-   "titel": "Welke game wint een Game Award?",
-   "samenvatting": "GTA 6 is de grootste kanshebber bij de Game Awards. Ook praten ze in Noord-Holland over een nieuw provincielied.",
+   "titel": "Steeds meer kinderen doen mee aan kortebroeken-actie",
+   "samenvatting": "Meer en meer kinderen doen mee aan de kortebroeken-actie.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2639961"
+   "url": "https://jeugdjournaal.nl/l/2641137"
   },
   {
-   "titel": "Wout slaapt al maanden in een tent voor zijn oma",
-   "samenvatting": "Wout slaapt al maanden in een tent. Hij doet dat voor zijn oma, want hij geeft heel veel om haar.",
+   "titel": "Nieuwswekker: Verstappen op plek 2 + heel veel lichtjes",
+   "samenvatting": "Het nieuws van de ochtend in het kort, met onder meer Max Verstappen en heel veel lichtjes.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2641579"
+   "url": "https://jeugdjournaal.nl/l/2641619"
   }
  ],
  "dieren": [
   {
-   "titel": "Twee babypanda's beleven hun eerste buitenavontuur",
+   "titel": "De 5 schattigste babydieren",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=lZxnPd4MLAA",
+   "url": "https://www.youtube.com/watch?v=8X-M5D8xFZQ",
    "soort": "video"
   },
   {
-   "titel": "Pandajongen ontdekken hun nieuwe speelplek in Berlijn",
+   "titel": "Het schattigste baby-otterjong",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=yzll6g3n5Mg",
+   "url": "https://www.youtube.com/watch?v=tcb4FhiFcYw",
    "soort": "video"
   },
   {
-   "titel": "Kittens spelen samen en springen rond",
+   "titel": "Schattige baby-otters die je hart doen smelten",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=xeM790ODiYM",
+   "url": "https://www.youtube.com/watch?v=WyTe9TVksJo",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-11-30",
-  "naam": "Egypte",
-  "hoofdstad": "Caïro",
-  "vlag": "🇪🇬",
-  "iso2": "eg",
-  "iso": "818",
-  "lat": 26.8,
-  "lon": 30.8,
-  "inwoners": "ongeveer 110 miljoen",
+  "datum": "2026-12-01",
+  "naam": "Brazilië",
+  "hoofdstad": "Brasília",
+  "vlag": "🇧🇷",
+  "iso2": "br",
+  "iso": "076",
+  "lat": -10.0,
+  "lon": -52.0,
+  "inwoners": "ongeveer 215 miljoen",
   "weetjes": [
-   "Egypte ligt in het noordoosten van Afrika. Het land grenst aan Libië, Soedan en de Middellandse Zee en de Rode Zee.",
-   "Bij Caïro staan de beroemde piramides van Gizeh. Ze zijn duizenden jaren geleden gebouwd als graf voor farao's.",
-   "Bijna alle Egyptenaren wonen vlak bij de Nijl, een van de langste rivieren ter wereld. Daarbuiten is het vooral woestijn."
+   "Een groot deel van het Amazone-regenwoud, het grootste regenwoud ter wereld, ligt in Brazilië.",
+   "In Brazilië spreken ze Portugees, het enige land in Zuid-Amerika waar dat de hoofdtaal is.",
+   "Grenst aan bijna alle andere landen van Zuid-Amerika; alleen Chili en Ecuador raken Brazilië niet."
   ]
  },
  "raadsel": {
-  "vraag": "Wat gaat altijd omhoog, maar komt nooit meer omlaag?",
-  "oplossing": "leeftijd",
-  "uitleg": "Elk jaar word je een jaartje ouder, en jonger worden kan niet.",
-  "opties": [
-   "leeftijd",
-   "ballon",
-   "vliegtuig",
-   "regen"
-  ]
+  "vraag": "Ik ga de hele wereld rond, maar blijf altijd in mijn hoekje zitten. Wat ben ik?",
+  "oplossing": "postzegel",
+  "uitleg": "Een postzegel reist mee met de brief naar ver weg, maar zit zelf altijd in de hoek van de enveloppe."
  },
  "mensen": [
   {
@@ -127,48 +122,48 @@
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hallo uit Egypte 🏺",
-   "sub": "Vandaag reis je naar Egypte en vouw je een kerstboompje van papier.",
+   "titel": "Goeiemorgen, Ida! Bom dia uit Brazilië 🌞",
+   "sub": "Vandaag ontdek je Brazilië, een schattig dierenfilmpje en een knutsel met koffiefilters.",
    "iconen": [
-    "🏺",
-    "🇪🇬",
-    "🎄",
-    "☀️",
-    "🐼",
+    "🌞",
+    "🇧🇷",
+    "🦦",
+    "✂️",
+    "🍲",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, babypanda's op avontuur! 🐼",
-   "sub": "Kijk naar de pandajongen en kittens en raad het leeftijdsraadsel.",
+   "titel": "Hoi Ida! Tijd voor een pauze 🍲",
+   "sub": "Kijk naar het soepje van de dag en los het raadsel op.",
    "iconen": [
-    "🐼",
-    "🐱",
-    "📰",
+    "🍲",
     "🧩",
-    "✂️",
-    "🌍"
+    "🇧🇷",
+    "🦦",
+    "📰",
+    "✨"
    ]
   },
   "avond": {
-   "titel": "Goeienavond, Ida! Wraps met kip 🌯",
-   "sub": "Lees het recept voor wraps en luister naar Maksim en Camille.",
+   "titel": "Fijne avond, Ida 🌙",
+   "sub": "Nog even de schattige otterjes bekijken en een nieuwtje lezen?",
    "iconen": [
-    "🌯",
-    "🎶",
     "🌙",
-    "🏺",
-    "🎄",
-    "⭐"
+    "🦦",
+    "📰",
+    "⭐",
+    "🇧🇷",
+    "📚"
    ]
   },
   "nacht": {
-   "titel": "Slaap zacht, Ida 🌙",
-   "sub": "Morgen wacht er weer een nieuw land, een knutsel en een raadsel.",
+   "titel": "Slaap lekker, Ida 😴",
+   "sub": "Morgen staat er weer een nieuw land en een nieuw raadsel klaar.",
    "iconen": [
+    "😴",
     "🌙",
     "⭐",
-    "😴",
     "🛏️",
     "🧸",
     "💤"
@@ -176,53 +171,51 @@
   }
  },
  "knutsel": {
-  "titel": "Kerstboompje van papier",
-  "intro": "Van groen papier vouw je een mooi kerstboompje voor op je kamer.",
+  "titel": "Sneeuwvlokken van koffiefilters",
+  "intro": "Knip je eigen sneeuwvlok en hang hem voor het raam.",
   "materiaal": [
-   "groen papier of karton",
-   "een schaar",
-   "lijm of plakband",
-   "gekleurd papier voor sterretjes",
-   "stiften of glitterstiften"
+   "Koffiefilters (wit, rond)",
+   "Een schaar",
+   "Stiften of waterverf (mag)",
+   "Draadje of plakband",
+   "Een raam om ze aan op te hangen"
   ],
   "stappen": [
-   "Knip drie vierkanten van groen papier uit, elk een beetje kleiner dan de vorige, met hulp van een volwassene.",
-   "Vouw elk vierkant dubbel en knip er een rand met punten in.",
-   "Rol het grootste stuk tot een kegel en plak hem vast.",
-   "Maak zo ook de andere twee kegels en zet ze op elkaar.",
-   "Knip een sterretje van geel papier en plak het bovenop.",
-   "Versier je boompje met stippen of glitter."
+   "Leg een koffiefilter plat op tafel.",
+   "Vouw hem in de helft, en nog eens in de helft, en nog eens tot een kleine driehoek.",
+   "Knip met de schaar kleine stukjes uit de randen en hoeken.",
+   "Vouw voorzichtig open en kijk naar je sneeuwvlok.",
+   "Kleur hem eventueel met stiften of waterverf en laat drogen.",
+   "Hang hem met draad of plakband aan het raam."
   ],
-  "tip": "Maak er meerdere in verschillende groentinten en zet ze samen als een klein bos.",
-  "url": "https://www.kruidvat.nl/blog/knutselen-voor-kerst-van-kerstboom-tot-sneeuwbol/",
-  "bron": "Kruidvat"
+  "tip": "Hoe meer stukjes je uitknipt, hoe mooier de sneeuwvlok wordt. Vraag een volwassene om hulp met de schaar als dat nodig is.",
+  "url": "https://artfulparent.com/coffee-filters-make-the-best-snowflakes/",
+  "bron": "Artful Parent"
  },
  "eten": {
-  "titel": "Wraps met kip, wortel en rode kool",
-  "intro": "Knapperige groentjes en sappige kip in een zachte wrap, vers en snel klaar.",
+  "titel": "Pompoensoep met broodjes",
+  "intro": "Warme, zachte soep die lekker is op een koude winterdag.",
   "ingredienten": [
-   "4 grote tortillavellen",
-   "2 kipfilets",
-   "4 wortelen",
-   "1 rode paprika",
-   "1/2 rode kool",
-   "2 handenvol spinazie",
-   "4 stengels lente-ui",
-   "1 handvol amandelen",
-   "250 g natuuryoghurt",
-   "2 tl mosterd en 2 tl honing voor de saus"
+   "1 kleine pompoen (ongeveer 800 g)",
+   "1 ui",
+   "2 aardappelen",
+   "1 el olijfolie",
+   "1 liter groentebouillon",
+   "peper en zout",
+   "een scheutje room (mag)",
+   "4 broodjes of 4 sneden brood"
   ],
   "stappen": [
-   "Snijd de kip in reepjes en bak ze gaar in olijfolie met paprikapoeder, tijm, peper en zout, met hulp van een volwassene.",
-   "Rasp de wortelen en snijd de paprika en rode kool heel dun, met hulp van een volwassene.",
-   "Snijd de lente-ui in schijfjes en hak de amandelen grof.",
-   "Meng de yoghurt met mosterd, honing, tijm, peper en zout tot een saus.",
-   "Leg de groenten, de kip en de amandelen op een tortilla en schep de saus erover.",
-   "Rol de wrap op en snijd hem doormidden."
+   "Schil de pompoen, de ui en de aardappelen en snijd alles in blokjes (met hulp van een volwassene).",
+   "Bak de ui even zacht in de olijfolie in een grote pot (met hulp van een volwassene).",
+   "Doe de pompoen en de aardappelen erbij en giet de bouillon erover.",
+   "Laat alles ongeveer 20 minuten zachtjes koken tot het zacht is.",
+   "Mix de soep glad met de staafmixer (met hulp van een volwassene).",
+   "Proef, doe er peper en zout bij en eventueel een scheutje room. Eet met een broodje."
   ],
-  "tip": "Zet alles op tafel en laat iedereen zijn eigen wrap vullen.",
-  "url": "https://njam.tv/recepten/wraps-met-kip-wortel-en-rode-kool",
-  "bron": "Njam!"
+  "tip": "Strooi er wat geroosterde pompoenpitjes over voor extra krokant.",
+  "url": "https://go-kids.nl/utrecht-en-amersfoort/Pompoensoep-voor-kids",
+  "bron": "Go-Kids"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -239,6 +232,7 @@
   "Hartige pannenkoeken met groenten en kaas",
   "Vol-au-vent met puree",
   "Ovenschotel met puree, prei en kaassaus",
-  "Wraps met kip, wortel en rode kool"
+  "Wraps met kip, wortel en rode kool",
+  "Pompoensoep met broodjes"
  ]
 }
