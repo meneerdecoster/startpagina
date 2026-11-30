@@ -1,9 +1,9 @@
 {
- "bijgewerkt": "2026-11-30T11:01:06+07:00",
+ "bijgewerkt": "2026-11-30T11:21:50+07:00",
  "vandaag": [
   {
    "wanneer": "Ma 30 nov",
-   "wat": "Bitcoin rond 59.500 dollar en Wall Street na de beste beursweek in jaren: de laatste maand van het jaar begint nerveus"
+   "wat": "Bitcoin rond 58.500 dollar en de markt prijst een Fed-renteverhoging op 9 december in: de laatste maand van het jaar begint nerveus"
   },
   {
    "wanneer": "Zo 6 dec",
@@ -20,10 +20,10 @@
  ],
  "markten": [
   {
-   "titel": "Bitcoin zakt op Black Friday naar ongeveer 59.500 dollar, weekwinst weg",
-   "samenvatting": "Raakt je bitcoin: de eerste weekwinst na zeven verliesweken verdween vrijdag toen de koers van zo'n 61.400 naar 59.200 dollar zakte. Spot-ETF's verloren over 20 handelsdagen netto 4,3 miljard dollar en de volgende grote impuls is de Fed-beslissing op 9 december.",
+   "titel": "Bitcoin zakt naar ongeveer 58.500 dollar: markt rekent op Fed-renteverhoging van 9 december",
+   "samenvatting": "Raakt je bitcoin én je obligatie-ETF: de markt prijst zo'n 95% kans op een verhoging met 0,25 punt. De PCE-inflatie liep in oktober op tot 3,8% en bitcoin staat al meer dan 30% onder de piek.",
    "bron": "Cryptoticker",
-   "url": "https://cryptoticker.io/nl/bitcoin-verwachting-weekwinst-wankelt-black-friday-58500/"
+   "url": "https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price/"
   },
   {
    "titel": "Wall Street sluit de beste week in jaren af dankzij AI-herstel",
@@ -32,39 +32,46 @@
    "url": "https://nl.marketscreener.com/beursnieuws/wall-street-sluit-hoger-dankzij-herstel-van-zwaar-afgestrafte-ai-aandelen-in-volatiele-week-ce7851d9d189f520"
   },
   {
-   "titel": "Markt prijst Fed-renteverhoging in december nagenoeg in",
-   "samenvatting": "Raakt je obligatie-ETF: na sterkere Amerikaanse groei en hogere inflatie rekenen beleggers vrijwel zeker op een renteverhoging, wat de koers van bestaande obligaties onder druk zet.",
-   "bron": "Reuters via MarketScreener",
-   "url": "https://nl.marketscreener.com/beursnieuws/wall-street-sluit-hoger-dankzij-herstel-van-zwaar-afgestrafte-ai-aandelen-in-volatiele-week-ce7851d9d189f520"
-  },
-  {
    "titel": "Zilver veert fors op na scherpe dip: rond 43,7 dollar",
    "samenvatting": "Raakt je zilver: na een diepe daling woensdag (goud raakte een 52-wekenlaagste rond 3.425 dollar) sprong zilver met ongeveer 6 tot 8% omhoog en kwam goud terug rond 3.650 dollar. Een duidelijke aanleiding ontbreekt; het gebeurde in dunne feestdaghandel.",
    "bron": "USAGOLD",
    "url": "https://www.usagold.com/daily-precious-metals-market-report-november-27-2026/"
+  },
+  {
+   "titel": "Markt prijst Fed-renteverhoging in december nagenoeg in",
+   "samenvatting": "Raakt je obligatie-ETF: na sterkere Amerikaanse groei en hogere inflatie rekenen beleggers vrijwel zeker op een renteverhoging, wat de koers van bestaande obligaties onder druk zet.",
+   "bron": "Reuters via MarketScreener",
+   "url": "https://nl.marketscreener.com/beursnieuws/wall-street-sluit-hoger-dankzij-herstel-van-zwaar-afgestrafte-ai-aandelen-in-volatiele-week-ce7851d9d189f520"
   }
  ],
  "tech": [
+  {
+   "label": "Biotech",
+   "titel": "Eén eiwit blijkt het herstel van beschadigde zenuwen te remmen",
+   "samenvatting": "Onderzoekers van Mount Sinai ontdekten dat het eiwit AHR zenuwcellen belet opnieuw uit te groeien. Bij muizen herstelden beweging en gevoel beter als ze AHR uitschakelden; het is nog vroeg onderzoek.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm"
+  },
+  {
+   "label": "Deeltjesfysica",
+   "titel": "CERN vindt na 40 jaar zoeken bewijs voor een verval van één op tien miljard",
+   "samenvatting": "Het LHCb-experiment ziet de eerste aanwijzing voor een extreem zeldzaam deeltjesverval. Het resultaat past bij het Standaardmodel, maar is met 3,2 sigma nog geen echte ontdekking.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261119194530.htm"
+  },
+  {
+   "label": "Materialen",
+   "titel": "Een moleculaire kneep geeft glas totaal nieuwe eigenschappen",
+   "samenvatting": "Door tijdens het smelten van metaal-organische kristallen een extra stof toe te voegen, ontstaat glas met een andere atoomomgeving. Dat kan nuttig zijn voor katalyse, sensoren en magnetische materialen.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261103003202.htm"
+  },
   {
    "label": "Biotech × AI",
    "titel": "GPT-6 ontwerpt eiwitten die in het lab écht binden",
    "samenvatting": "OpenAI meldt dat door AI ontworpen eiwitten in labproeven vastklikten op vijf doelwitten. Een stap richting sneller ontworpen geneesmiddelen.",
    "bron": "OpenAI",
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"
-  },
-  {
-   "label": "Wiskunde × AI",
-   "titel": "OpenAI claimt nieuw record voor het vermenigvuldigen van matrices",
-   "samenvatting": "Een preprint stelt dat de exponent voor matrixvermenigvuldiging 9/4 is. Dat bewijs is nog niet onafhankelijk nagekeken, dus voorlopig een claim.",
-   "bron": "The Neuron",
-   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/"
-  },
-  {
-   "label": "Ruimte",
-   "titel": "Amateur-astronomen vinden met AI mogelijke nieuwe exoplaneten",
-   "samenvatting": "Met het hulpmiddel Astra doorzochten hobbyisten oude Kepler- en TESS-data en vonden kandidaat-planeten die nog bevestigd moeten worden.",
-   "bron": "OpenAI",
-   "url": "https://openai.com/index/searching-for-distant-planets-with-astra/"
   },
   {
    "label": "Quantum",
@@ -79,13 +86,6 @@
    "samenvatting": "De proef moet uitwijzen of AI tumoren vroeger vindt en de werkdruk van radiologen verlaagt.",
    "bron": "The Neuron",
    "url": "https://www.theneuron.ai/news/nhs-ai-breast-cancer-screening-trial/"
-  },
-  {
-   "label": "Planeten",
-   "titel": "Verborgen grotten onder Australië als oefenterrein voor buitenaardse werelden",
-   "samenvatting": "Wetenschappers bestuderen diepe grotten in Australië om te leren hoe leven en gesteenten in extreme, afgesloten omgevingen werken, nuttig voor de zoektocht naar leven elders.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm"
   }
  ],
  "podcasts": [
@@ -137,31 +137,31 @@
    "url": "https://sporza.be/nl/matches/veldrijden/wereldbeker-veldrijden/2026/wb-tabor-totale-dominantie-in-tabor-superieure-thibau-nys-pakt-6e-zege-op-een-rij-dankzij-solo-van-start-tot-finish~1789533780264/"
   },
   {
-   "label": "Rode Duivels",
-   "titel": "Witsel getuigt over het afscheid van Lukaku bij de Duivels",
-   "samenvatting": "Axel Witsel vertelt over de afscheidsspeech van Romelu Lukaku, die volgens hem zei mentaal moe te zijn. Intussen blijft het nasleep van zijn onverwachte afscheid het gesprek bij de Duivels bepalen.",
+   "label": "Royal Antwerp FC",
+   "titel": "Compper blijft het Antwerp-project verdedigen terwijl de persconferenties kritischer worden",
+   "samenvatting": "Antwerp staat 15e van 18 met 12 punten na 13 speeldagen en trainer Compper krijgt wekelijks vragen over de richting van de club.",
    "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/27/axel-witsel-getuigt-over-afscheidsspeech-van-romelu-lukaku-hij~1795774116090/"
+   "url": "https://sporza.be/nl/2026/11/29/-elke-week-krijg-ik-die-vraag-compper-blijft-project-verdedigen-terwijl-persconferentie-steeds-confronterender-wordt~1795975424944/"
   }
  ],
  "opkomend": [
+  {
+   "titel": "Che laat 'I'm So Geeked' los",
+   "samenvatting": "Verse single van Che, zaterdag 28 november verschenen.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/28/nieuwe-single-che-im-so-geeked/"
+  },
+  {
+   "titel": "Carmen Forbes brengt 'Unknow You'",
+   "samenvatting": "Nieuwe single van Carmen Forbes, vrijdag 27 november uitgebracht.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-carmen-forbes-unknow-you/"
+  },
   {
    "titel": "Lenny Lenny brengt nieuwe single 'Bitch To Blame'",
    "samenvatting": "Verse single van Lenny Lenny, vrijdag 27 november verschenen.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-lenny-lenny-bitch-to-blame/"
-  },
-  {
-   "titel": "RANT. geeft voorproefje van debuutalbum met 'TALK'",
-   "samenvatting": "Nieuwe single als voorsmaakje van het eerste album van RANT.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-rant-talk/"
-  },
-  {
-   "titel": "Marble Sounds brengt nieuwe single 'Shoulders'",
-   "samenvatting": "De Antwerpse band laat met 'Shoulders' opnieuw nieuw werk horen.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/26/nieuwe-single-marble-sounds-shoulders/"
   },
   {
    "titel": "Teletext lost 'Grote Mond' voor debuutalbum",
@@ -418,6 +418,16 @@
    "url": "https://www.deroma.be/nl/event/abel-ghekiere-3"
   },
   {
+   "datum": "2027-03-10",
+   "artiest": "The Haunted Youth",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Effenaar (Eindhoven)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.eventworld.com/the-haunted-youth-eindhoven-tickets-10-03-2027/event/514325"
+  },
+  {
    "datum": "2027-03-12",
    "artiest": "Black Box Revelation",
    "titel": null,
@@ -516,6 +526,16 @@
    "uur": "20:00",
    "status": null,
    "url": "https://www.deroma.be/nl/event/the-flaming-lips-6"
+  },
+  {
+   "datum": "2027-04-07",
+   "artiest": "Hindley Street Country Club",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Effenaar (Eindhoven)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.eventworld.com/the-hindley-street-country-club-eindhoven-tickets-07-04-2027/event/465011"
   },
   {
    "datum": "2027-04-09",
@@ -620,6 +640,27 @@
  ],
  "goednieuws": [
   {
+   "label": "Klimaat",
+   "titel": "China stoot in het derde kwartaal 3,1% minder CO2 uit",
+   "samenvatting": "Het is de grootste kwartaaldaling sinds de coronacrisis, schrijft Carbon Brief in zijn analyse.",
+   "bron": "Carbon Brief",
+   "url": "https://www.carbonbrief.org/analysis-chinas-quarterly-co2-falls-3-in-largest-drop-since-covid"
+  },
+  {
+   "label": "Energie",
+   "titel": "In China is de helft van de verkochte zware vrachtwagens elektrisch",
+   "samenvatting": "In september ging 50% van de zware trucks die in China werden verkocht op stroom, wat de vraag naar diesel merkbaar drukt.",
+   "bron": "Electrek",
+   "url": "https://electrek.co/2026/11/02/electric-trucks-50-percent-china-heavy-truck-sales-diesel-demand/"
+  },
+  {
+   "label": "Gezondheid",
+   "titel": "Malariasterfte is sinds 2000 bijna gehalveerd",
+   "samenvatting": "Een langetermijnoverzicht van Our World in Data toont hoe de sterfte door malaria gestaag daalde.",
+   "bron": "Our World in Data",
+   "url": "https://ourworldindata.org/data-insights/a-long-term-perspective-on-humanitys-battle-against-malaria"
+  },
+  {
    "label": "Gezondheid",
    "titel": "Pancreaskankerpil krimpt tumoren bij 60% van de patiënten",
    "samenvatting": "In een studie met 61 patiënten liet het middel daraxonrasib, naast chemo, bij 60% de tumoren krimpen en stopte de groei bij 90%.",
@@ -627,32 +668,11 @@
    "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/"
   },
   {
-   "label": "Samenleving",
-   "titel": "Verkeersdoden in de VS op laagste niveau sinds 2015",
-   "samenvatting": "In de eerste helft van 2026 daalde het aantal verkeersdoden met 2,5% tot 16.750, en ook het sterfterisico per gereden kilometer daalde.",
-   "bron": "Reuters",
-   "url": "https://www.reuters.com/world/us/us-traffic-deaths-fall-first-half-2026-lowest-rate-since-2014-2026-11-10/"
-  },
-  {
    "label": "Dieren",
    "titel": "Wildviaduct in Colorado: 91% minder ongelukken met elanden",
    "samenvatting": "Tien maanden na de opening van de wildoverpas werden nog maar twee aanrijdingen met elanden gemeld.",
    "bron": "Good Good Good",
    "url": "https://www.goodgoodgood.co/articles/colorado-wildlife-overpass-elk-crossing"
-  },
-  {
-   "label": "Wetenschap",
-   "titel": "Eerste zendingen van hiv-preventie-injectie lenacapavir komen aan in Afrika",
-   "samenvatting": "De generieke versie (twee keer per jaar) is in Zambia aangekomen, een tweede zending gaat naar Oeganda.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/"
-  },
-  {
-   "label": "Gezondheid",
-   "titel": "Kindersterfte in Kenia sinds 2003 met twee derde gedaald",
-   "samenvatting": "Ongeveer 1 op 9 kinderen overleefde vijf jaar niet in 2005, nu is dat ongeveer 1 op 27.",
-   "bron": "Stats Kenya",
-   "url": "https://statskenya.co.ke/at-stats-kenya/about/child-mortality-in-kenya-under-5-infant-and-newborn-deaths/174"
   },
   {
    "label": "Energie",
