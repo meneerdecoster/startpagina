@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T10:59:26+07:00",
+ "bijgewerkt": "2026-11-30T11:27:10+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -18,80 +18,81 @@
   "Peru",
   "Kenia",
   "Nieuw-Zeeland",
-  "Marokko"
+  "Marokko",
+  "Egypte"
  ],
  "nieuws": [
   {
-   "titel": "Eeuwenoude bomen worden opnieuw geplant",
-   "samenvatting": "Er worden weer eeuwenoude bomen geplant. Dat is belangrijk voor de natuur.",
+   "titel": "Auto probeert 868 keer in te parkeren",
+   "samenvatting": "In China probeert een auto het meer dan 800 keer om in te parkeren en het lukt nog steeds niet. In de video zie je waarom.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2641553-eeuwenoude-bomen-worden-opnieuw-geplant-belangrijk-voor-de-natuur"
+   "url": "https://jeugdjournaal.nl/l/2640814"
+  },
+  {
+   "titel": "Mag de K3-nadoeband zijn naam houden?",
+   "samenvatting": "Een groep die K3 nadoet mag de naam 'K3 met de baard in de keel' niet meer gebruiken.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2641051"
+  },
+  {
+   "titel": "Welke game wint een Game Award?",
+   "samenvatting": "GTA 6 is de grootste kanshebber bij de Game Awards. Ook praten ze in Noord-Holland over een nieuw provincielied.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2639961"
   },
   {
    "titel": "Wout slaapt al maanden in een tent voor zijn oma",
    "samenvatting": "Wout slaapt al maanden in een tent. Hij doet dat voor zijn oma, want hij geeft heel veel om haar.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2641579"
-  },
-  {
-   "titel": "Welk woord wordt het Kinderwoord van het jaar?",
-   "samenvatting": "Karrewiet heeft vijf kanshebbers: aura, bro, clock it, faah en tuff. Maandag 30 november weten we de winnaar!",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/11/23/kinder-en-tienerwoord-van-het-jaar-2026/"
-  },
-  {
-   "titel": "Brrr: koudste 27 november in Enschede",
-   "samenvatting": "Het was ijskoud in Nederland. In Enschede vroor het zelfs 8 graden. Blijf altijd van dun ijs af!",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2641200"
   }
  ],
  "dieren": [
   {
-   "titel": "Babyotters spelen in de dierentuin van Londen",
+   "titel": "Twee babypanda's beleven hun eerste buitenavontuur",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=G2xAHB-L6do",
+   "url": "https://www.youtube.com/watch?v=lZxnPd4MLAA",
    "soort": "video"
   },
   {
-   "titel": "Pinguïnkuikens leren zwemmen",
+   "titel": "Pandajongen ontdekken hun nieuwe speelplek in Berlijn",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=0k_BWnzXe44",
+   "url": "https://www.youtube.com/watch?v=yzll6g3n5Mg",
    "soort": "video"
   },
   {
-   "titel": "Babyotters leren zwemmen in Chester Zoo",
+   "titel": "Kittens spelen samen en springen rond",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=g9VYOfkyRLo",
+   "url": "https://www.youtube.com/watch?v=xeM790ODiYM",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
   "datum": "2026-11-30",
-  "naam": "Marokko",
-  "hoofdstad": "Rabat",
-  "vlag": "🇲🇦",
-  "iso2": "ma",
-  "iso": "504",
-  "lat": 31.8,
-  "lon": -7.1,
-  "inwoners": "ongeveer 37 miljoen",
+  "naam": "Egypte",
+  "hoofdstad": "Caïro",
+  "vlag": "🇪🇬",
+  "iso2": "eg",
+  "iso": "818",
+  "lat": 26.8,
+  "lon": 30.8,
+  "inwoners": "ongeveer 110 miljoen",
   "weetjes": [
-   "Marokko ligt in het noordwesten van Afrika. Het land grenst aan de Atlantische Oceaan en aan de Middellandse Zee en ligt vlak bij Spanje.",
-   "In het zuiden van Marokko begint de Sahara, de grootste hete woestijn ter wereld. Daar kun je op een kameel rijden.",
-   "In de oude stad Fez staat een van de oudste scholen ter wereld die nog open is, al meer dan 1.100 jaar."
+   "Egypte ligt in het noordoosten van Afrika. Het land grenst aan Libië, Soedan en de Middellandse Zee en de Rode Zee.",
+   "Bij Caïro staan de beroemde piramides van Gizeh. Ze zijn duizenden jaren geleden gebouwd als graf voor farao's.",
+   "Bijna alle Egyptenaren wonen vlak bij de Nijl, een van de langste rivieren ter wereld. Daarbuiten is het vooral woestijn."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb steden maar geen huizen, bergen maar geen bomen en water maar geen vissen. Wat ben ik?",
-  "oplossing": "kaart",
-  "uitleg": "Op een landkaart staan steden, bergen en water getekend, maar het is niet echt.",
+  "vraag": "Wat gaat altijd omhoog, maar komt nooit meer omlaag?",
+  "oplossing": "leeftijd",
+  "uitleg": "Elk jaar word je een jaartje ouder, en jonger worden kan niet.",
   "opties": [
-   "kaart",
-   "droom",
-   "foto",
-   "spiegel"
+   "leeftijd",
+   "ballon",
+   "vliegtuig",
+   "regen"
   ]
  },
  "mensen": [
@@ -118,31 +119,31 @@
   },
   {
    "label": "Maksim",
-   "titel": "Maksim en Babet: 'Hoe dan ook'",
-   "samenvatting": "Bekijk de clip van 'Hoe dan ook' van Maksim en Babet.",
-   "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=1Hq4TaP2sgY"
+   "titel": "Maksim op Night of the Proms",
+   "samenvatting": "Maksim zingt mee met een groot symfonisch orkest en koor in de AFAS Dome.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/09/17/maksim-night-of-the-proms-afas-dome-klassiek-koor-symfonisch-ork/"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Salaam uit Marokko 🐪",
-   "sub": "Vandaag reis je naar Marokko en maak je een rendier van een wc-rol.",
+   "titel": "Goeiemorgen, Ida! Hallo uit Egypte 🏺",
+   "sub": "Vandaag reis je naar Egypte en vouw je een kerstboompje van papier.",
    "iconen": [
-    "🐪",
-    "🇲🇦",
-    "🦌",
+    "🏺",
+    "🇪🇬",
+    "🎄",
     "☀️",
-    "🧩",
-    "🎄"
+    "🐼",
+    "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, babyotters in actie! 🦦",
-   "sub": "Kijk naar de schattige dieren en los het kaartraadsel op.",
+   "titel": "Hoi Ida, babypanda's op avontuur! 🐼",
+   "sub": "Kijk naar de pandajongen en kittens en raad het leeftijdsraadsel.",
    "iconen": [
-    "🦦",
-    "🐧",
+    "🐼",
+    "🐱",
     "📰",
     "🧩",
     "✂️",
@@ -150,13 +151,13 @@
    ]
   },
   "avond": {
-   "titel": "Goeienavond, Ida! Ovenschotel met prei 🍽️",
-   "sub": "Kijk wat er op het menu staat en luister naar Aaron en Camille.",
+   "titel": "Goeienavond, Ida! Wraps met kip 🌯",
+   "sub": "Lees het recept voor wraps en luister naar Maksim en Camille.",
    "iconen": [
-    "🍽️",
+    "🌯",
     "🎶",
     "🌙",
-    "🐪",
+    "🏺",
     "🎄",
     "⭐"
    ]
@@ -175,54 +176,53 @@
   }
  },
  "knutsel": {
-  "titel": "Rendier van een wc-rol",
-  "intro": "Van een lege kartonnen rol maak je een lief rendier met gewei.",
+  "titel": "Kerstboompje van papier",
+  "intro": "Van groen papier vouw je een mooi kerstboompje voor op je kamer.",
   "materiaal": [
-   "een lege wc-rol",
-   "bruine verf of bruin papier",
-   "bruin karton voor het gewei",
-   "wiebelogen of stiften",
-   "een rode pompon of rood papier voor de neus"
+   "groen papier of karton",
+   "een schaar",
+   "lijm of plakband",
+   "gekleurd papier voor sterretjes",
+   "stiften of glitterstiften"
   ],
   "stappen": [
-   "Verf de wc-rol bruin of plak er bruin papier omheen en laat het drogen.",
-   "Teken twee geweien op het bruine karton en knip ze uit, met hulp van een volwassene.",
-   "Plak de geweien aan de binnenkant bovenaan de rol.",
-   "Plak twee ogen op de rol.",
-   "Plak de rode neus onder de ogen.",
-   "Teken een lachende mond en je rendier is klaar."
+   "Knip drie vierkanten van groen papier uit, elk een beetje kleiner dan de vorige, met hulp van een volwassene.",
+   "Vouw elk vierkant dubbel en knip er een rand met punten in.",
+   "Rol het grootste stuk tot een kegel en plak hem vast.",
+   "Maak zo ook de andere twee kegels en zet ze op elkaar.",
+   "Knip een sterretje van geel papier en plak het bovenop.",
+   "Versier je boompje met stippen of glitter."
   ],
-  "tip": "Maak er meerdere en laat ze een rij vormen als het rendierteam van de kerstman.",
-  "url": "https://www.redtedart.com/reindeer-toilet-roll-gift-box/",
-  "bron": "Red Ted Art"
+  "tip": "Maak er meerdere in verschillende groentinten en zet ze samen als een klein bos.",
+  "url": "https://www.kruidvat.nl/blog/knutselen-voor-kerst-van-kerstboom-tot-sneeuwbol/",
+  "bron": "Kruidvat"
  },
  "eten": {
-  "titel": "Ovenschotel met puree, prei en kaassaus",
-  "intro": "Zachte prei in een romige kaassaus onder een laagje puree, heerlijk warm in de winter.",
+  "titel": "Wraps met kip, wortel en rode kool",
+  "intro": "Knapperige groentjes en sappige kip in een zachte wrap, vers en snel klaar.",
   "ingredienten": [
-   "1 kg aardappelen",
-   "1 dl melk en een klontje boter voor de puree",
-   "3 preien",
-   "200 g gekookte ham in blokjes",
-   "40 g boter",
-   "40 g bloem",
-   "5 dl melk",
-   "100 g geraspte kaas",
-   "een snuifje nootmuscaat",
-   "2 wortels in schijfjes"
+   "4 grote tortillavellen",
+   "2 kipfilets",
+   "4 wortelen",
+   "1 rode paprika",
+   "1/2 rode kool",
+   "2 handenvol spinazie",
+   "4 stengels lente-ui",
+   "1 handvol amandelen",
+   "250 g natuuryoghurt",
+   "2 tl mosterd en 2 tl honing voor de saus"
   ],
   "stappen": [
-   "Zet de oven aan op 200 graden, met hulp van een volwassene.",
-   "Schil de aardappelen en kook ze gaar met hulp van een volwassene.",
-   "Snijd de prei in ringen en kook ze samen met de wortel kort mee.",
-   "Maak de saus: smelt de boter, roer de bloem erdoor en voeg beetje bij beetje de melk toe, met hulp van een volwassene.",
-   "Roer de helft van de kaas, de nootmuscaat en de ham door de saus en meng met de prei.",
-   "Stamp de aardappelen fijn met melk en boter tot puree.",
-   "Schep de prei in een ovenschaal, verdeel de puree erover en strooi de rest van de kaas erop. Bak 20 minuten in de oven."
+   "Snijd de kip in reepjes en bak ze gaar in olijfolie met paprikapoeder, tijm, peper en zout, met hulp van een volwassene.",
+   "Rasp de wortelen en snijd de paprika en rode kool heel dun, met hulp van een volwassene.",
+   "Snijd de lente-ui in schijfjes en hak de amandelen grof.",
+   "Meng de yoghurt met mosterd, honing, tijm, peper en zout tot een saus.",
+   "Leg de groenten, de kip en de amandelen op een tortilla en schep de saus erover.",
+   "Rol de wrap op en snijd hem doormidden."
   ],
-  "tip": "Zonder ham is het ook lekker, dan heb je een vegetarische schotel.",
-  "url": "https://dagelijksekost.vrt.be/gerechten/ovenschotel-met-puree-prei-kaassaus/kookmodus",
-  "bron": "Dagelijkse kost"
+  "tip": "Zet alles op tafel en laat iedereen zijn eigen wrap vullen.",
+  "url": "https://njam.tv/recepten/wraps-met-kip-wortel-en-rode-kool",
+  "bron": "Njam!"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -238,6 +238,7 @@
   "Penne met basilicumsaus, broccoli en kip",
   "Hartige pannenkoeken met groenten en kaas",
   "Vol-au-vent met puree",
-  "Ovenschotel met puree, prei en kaassaus"
+  "Ovenschotel met puree, prei en kaassaus",
+  "Wraps met kip, wortel en rode kool"
  ]
 }

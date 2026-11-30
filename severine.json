@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T11:01:38+07:00",
+ "bijgewerkt": "2026-11-30T11:27:10+07:00",
  "gezondheid": {
   "streak": 18,
   "laatste": {
@@ -213,15 +213,15 @@
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen, Sévérine",
-   "sub": "Vandaag: wandelen in Limburg, een Ottolenghi-recept en een winterreis in Portugal."
+   "sub": "Vandaag: de interieurtrends van 2027, een winterse couscous en winter in Antwerpen."
   },
   "middag": {
    "titel": "Fijne middag, Sévérine",
-   "sub": "Droom weg bij Porto of lees over de beste koffiebars van Antwerpen."
+   "sub": "Droom weg bij Pelion en de Mani of lees waarom filterkoffie in opmars is."
   },
   "avond": {
    "titel": "Een mooie avond, Sévérine",
-   "sub": "Lees over opkomende wijnregio's, rustige interieurtrends en een winterse capsule-garderobe."
+   "sub": "Lees over alcoholvrije wijn, een wandeling met de trein en een nieuw boek van Rebecca Yarros."
   },
   "nacht": {
    "titel": "Rustige nacht, Sévérine",
@@ -238,102 +238,103 @@
   "Sunrise on the Reaping",
   "The Calamity Club",
   "The Witch",
-  "A Court of Splintered Harmony"
+  "A Court of Splintered Harmony",
+  "Threshing Day"
  ],
  "boek": {
-  "titel": "A Court of Splintered Harmony",
-  "auteur": "Sarah J. Maas",
-  "samenvatting": "Zesde deel in de Court of Thorns and Roses-reeks en tegelijk het eerste van de Valkyrie Cycle. De Night Court moet het opnemen tegen de terugkeer van Koschei the Deathless. Fantasy en romantiek met veel bekende personages.",
-  "waarom": "Met ongeveer 119.000 lezers in één week stond het in de week van 13 november bovenaan de meest gelezen boeken op Goodreads.",
-  "sterren": 3.9,
-  "aantal": "ca. 119.000 lezers in één week",
+  "titel": "Threshing Day",
+  "auteur": "Rebecca Yarros",
+  "samenvatting": "Een novelle in de Empyrean-reeks rond dertien personages op hun Threshing Day, de dodelijke proef waarin je probeert een draak te binden. Je ontmoet bekende en nieuwe gezichten en krijgt een kijkje in de wereld van Navarre. Spoilervrij: het draait om moed, keuzes en wie de proef overleeft.",
+  "waarom": "Met bijna 32.000 lezers in één week stond het in de top 3 van de meest gelezen boeken op Goodreads.",
+  "sterren": 4.4,
+  "aantal": "bijna 32.000 lezers in één week",
   "bron": "Goodreads",
   "url": "https://bookriot.com/most-read-books-on-goodreads-november-13-2026/"
  },
  "ontdek": [
   {
-   "label": "Wandelroute",
-   "titel": "Wandelen in Limburg, het groene hart van Vlaanderen",
-   "samenvatting": "Komoot bundelt wandelingen door heide, bossen en vennen in Limburg. Handig als je een rustige winterwandeling zoekt, met lengte en moeilijkheid per route.",
-   "bron": "Komoot",
-   "url": "https://www.komoot.com/nl-nl/collection/1310119/wandelen-in-limburg-het-groene-hart-van-vlaanderen"
-  },
-  {
-   "label": "Portugal",
-   "titel": "De mooiste plekken voor een winterreis in Portugal",
-   "samenvatting": "Ook in de winter is Portugal zacht en rustig. Het artikel loopt bestemmingen af waar je zonder drukte kunt wandelen, eten en genieten van de lichte wintersfeer.",
-   "bron": "Culture Trip",
-   "url": "https://theculturetrip.com/europe/portugal/articles/the-best-destinations-for-a-winter-break-in-portugal"
-  },
-  {
-   "label": "Recept",
-   "titel": "Shawarma-bloemkool met groene tahin",
-   "samenvatting": "Een Ottolenghi-recept met geroosterde bloemkool, kruiden en een frisse groene tahinsaus. Plantaardig, vol smaak en geschikt voor een winterse tafel.",
-   "bron": "The Happy Foodie",
-   "url": "https://thehappyfoodie.co.uk/recipes/the-ottolenghi-test-kitchens-shawarma-cauliflower-with-green-tahini/"
+   "label": "Interieur",
+   "titel": "Dit zijn de interieurtrends die 2027 bepalen",
+   "samenvatting": "Livingetc bundelt de verwachtingen van trendvoorspellers voor het nieuwe jaar. Handig als je ideeën zoekt voor kleuren, materialen en sfeer in huis.",
+   "bron": "Livingetc",
+   "url": "https://www.livingetc.com/whats-news/unique-homeware-231973"
   },
   {
    "label": "Citytrip",
-   "titel": "Porto vanaf Eindhoven Airport",
-   "samenvatting": "Eindhoven Airport vliegt rechtstreeks naar Porto, een stad van tegelgevels, rivieroevers en portkelders. Een haalbare citytrip voor een lang weekend vanuit Antwerpen.",
-   "bron": "Eindhoven Airport",
-   "url": "https://www.eindhovenairport.nl/en/porto"
-  },
-  {
-   "label": "Antwerpen",
-   "titel": "KMSKA toont retrospectieve van beeldhouwer Philip Aguirre y Otegui",
-   "samenvatting": "Het museum brengt tot 17 januari 2027 een grote overzichtstentoonstelling van de Belgische beeldhouwer. Nog een paar weken te zien.",
-   "bron": "Trip by Trip",
-   "url": "https://tripbytrip.org/2026/09/23/antwerp-kmska-museum-presents-major-retrospective-of-belgian-sculptor-philip-aguirre-y-otegui-from-3-october-2026-to-17-january-2027/"
+   "titel": "Oud en nieuw in Brussel 2026",
+   "samenvatting": "NS International zet voor oudejaarsnacht in Brussel de mogelijkheden op een rij en hoe je er met de trein geraakt. Handig voor een korte stedentrip aan het einde van het jaar.",
+   "bron": "NS International",
+   "url": "https://www.nsinternational.com/nl/oud-en-nieuw/oud-en-nieuw-in-brussel"
   },
   {
    "label": "Koffietrend",
-   "titel": "De beste koffiebars van Antwerpen",
-   "samenvatting": "Elle zet de leukste koffieadressen van de stad op een rij, van specialty coffee tot gezellige hoekjes. Ideaal voor een koffiewandeling in de winter.",
-   "bron": "Elle België",
-   "url": "https://www.elle.be/nl/110772-beste-koffiebars-in-antwerpen.html"
+   "titel": "Koffie, maar anders: de trends van 2026 tot nu toe",
+   "samenvatting": "Falstaff overloopt wat er in 2026 in onze koffiekopjes opduikt, van nieuwe smaken tot andere manieren van zetten. Leuk om te weten voor je volgende koffiebar.",
+   "bron": "Falstaff",
+   "url": "https://www.falstaff.com/nordics/news/coffee-but-different-these-trends-took-over-our-cups-in-2026-so-far/amp"
   },
   {
-   "label": "Wijntrend",
-   "titel": "Opkomende wijnregio's om te ontdekken",
-   "samenvatting": "Gault&Millau schrijft over wijnstreken die nog geen vaste naam hebben, maar wel interessante flessen maken. Inspiratie als je iets nieuws wilt proeven bij het eten.",
-   "bron": "Gault&Millau",
-   "url": "https://fr.gaultmillau.com/en/news/ces-regions-viticoles-emergentes-a-decouvrir"
+   "label": "Recept",
+   "titel": "De ultieme winter-couscous",
+   "samenvatting": "Een winters couscousgerecht met veel groenten, in de geest van Ottolenghi. Een stevige maaltijd voor koude dagen.",
+   "bron": "The Happy Foodie",
+   "url": "https://thehappyfoodie.co.uk/recipes/the-ultimate-winter-couscous/"
+  },
+  {
+   "label": "Griekenland",
+   "titel": "Tijdloze hoekjes van Griekenland voor het hele jaar",
+   "samenvatting": "Het artikel loopt plekken af als Pelion, de Mani en Kreta, ook mooi buiten het zomerseizoen. Handig als je een rustige Griekse reis plant met wandelingen en kleine dorpjes.",
+   "bron": "Elxis",
+   "url": "https://elxis.com/nl/timeless-corners-of-greece-to-visit-year-round"
+  },
+  {
+   "label": "Antwerpen",
+   "titel": "Weekendtips: KMSKA en winterpret",
+   "samenvatting": "VRT NWS zet vijf weekendtips op een rij, met onder meer een tip rond het KMSKA in Antwerpen en winterpret. Handig als je nog een uitstap zoekt.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/11/25/weekendtips-28-29-november-kanal-winterpret-kmska-ganda/"
   },
   {
    "label": "Mode",
-   "titel": "De winterse capsule-garderobe",
-   "samenvatting": "COS legt uit hoe je met een paar tijdloze stukken een garderobe voor de koude maanden samenstelt, in rustige kleuren die onderling combineren.",
-   "bron": "COS Magazine",
-   "url": "https://cos.com/en_eur/magazine/stories/winter-capsule-wardrobe.html"
+   "titel": "Zes winterbasics die dit seizoen het meest gedragen worden",
+   "samenvatting": "Who What Wear zet de basisstukken op een rij die modeprofessionals nu steeds aantrekken. Een idee voor een compacte winterse capsule-garderobe.",
+   "bron": "Who What Wear",
+   "url": "https://www.whowhatwear.com/fashion/shopping/fashion-people-winter-basics-2026"
   },
   {
-   "label": "Interieur",
-   "titel": "De grootste interieurtrends van het moment",
-   "samenvatting": "Living Etc overloopt wat er in huis en op moodboards opduikt: warme materialen, karaktervolle stukken en rustige sfeer.",
-   "bron": "Living Etc",
-   "url": "https://www.livingetc.com/whats-news/the-biggest-interior-trends-195539"
+   "label": "Wijntrend",
+   "titel": "Alcoholvrije wijn wint terrein",
+   "samenvatting": "Steeds meer drinkers minderen en kiezen voor wijn zonder alcohol. Vinetur beschrijft hoe die markt in 2026 groeit.",
+   "bron": "Vinetur",
+   "url": "https://www.vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html"
   },
   {
-   "label": "Wandelroute",
-   "titel": "Op het ritme van de Westhoek: GR Heuvelland",
-   "samenvatting": "Een Komoot-verzameling met wandelingen in de Westhoek en het Heuvelland, met zachte heuvels en weidse uitzichten dicht bij de kust.",
-   "bron": "Komoot",
-   "url": "https://www.komoot.com/nl-nl/collection/3600418/op-het-ritme-van-de-westhoek-streek-gr-heuvelland"
-  },
-  {
-   "label": "Citytrip",
-   "titel": "Weekendje weg met de trein",
-   "samenvatting": "NS International zet bestemmingen op een rij die je zonder vliegtuig bereikt. Handig om een citytrip vanuit België uit te kiezen.",
-   "bron": "NS International",
-   "url": "https://www.nsinternational.com/nl/weekendje-weg"
+   "label": "Wonen",
+   "titel": "Zo maak je je woning winterklaar",
+   "samenvatting": "Test Aankoop geeft tips om je huis klaar te maken voor de koude maanden, met aandacht voor verwarming en energie.",
+   "bron": "Test Aankoop",
+   "url": "https://www.test-aankoop.be/woning-energie/huis-water-verwarmen/nieuws/woning-winterklaar-maken"
   },
   {
    "label": "Gezond leven",
-   "titel": "9 mini-gewoontes tegen een winterdip",
-   "samenvatting": "Kleine dagelijkse gewoontes, zoals dagelijks buitenkomen en vaste slaaptijden, helpen je de donkere maanden door.",
-   "bron": "Univé",
-   "url": "https://www.unive.nl/inspiratie-en-voordeel/blog/9-mini-gewoontes-tegen-een-winterdip"
+   "titel": "Daglicht: waarom het in de winter zo belangrijk is",
+   "samenvatting": "De Consumentenbond legt uit wat daglicht doet voor je energie en stemming, en hoe je er in de donkere maanden toch genoeg van krijgt.",
+   "bron": "Consumentenbond",
+   "url": "https://www.consumentenbond.nl/gezondgids/gezondgids-uitgelicht/daglicht"
+  },
+  {
+   "label": "Wandelroute",
+   "titel": "Lange wandelroutes in België met de trein",
+   "samenvatting": "NMBS zet wandelingen op een rij die je vanaf het station start, bijvoorbeeld door het groene landschap rond Theux. Handig voor een dagtocht zonder auto.",
+   "bron": "NMBS",
+   "url": "https://www.belgiantrain.be/nl/travel-ideas/inspiration/discover-belgium/walks/long-trails"
+  },
+  {
+   "label": "Citytrip",
+   "titel": "Citytrips vanaf Eindhoven Airport",
+   "samenvatting": "Eindhoven Airport geeft een overzicht van steden die je rechtstreeks bereikt, met onder meer Barcelona, Praag en Dublin. Handig als je snel een korte reis wilt boeken.",
+   "bron": "Eindhoven Airport",
+   "url": "https://eindhovenairport.nl/en/city-trips"
   }
  ],
  "ontdek_gebruikt": [
@@ -638,29 +639,59 @@
     "https://www.nsinternational.com/nl/weekendje-weg",
     "https://www.unive.nl/inspiratie-en-voordeel/blog/9-mini-gewoontes-tegen-een-winterdip"
    ]
+  },
+  {
+   "datum": "2026-11-30",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Griekenland",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.livingetc.com/whats-news/unique-homeware-231973",
+    "https://www.nsinternational.com/nl/oud-en-nieuw/oud-en-nieuw-in-brussel",
+    "https://www.falstaff.com/nordics/news/coffee-but-different-these-trends-took-over-our-cups-in-2026-so-far/amp",
+    "https://thehappyfoodie.co.uk/recipes/the-ultimate-winter-couscous/",
+    "https://elxis.com/nl/timeless-corners-of-greece-to-visit-year-round",
+    "https://www.vrt.be/vrtnws/nl/2026/11/25/weekendtips-28-29-november-kanal-winterpret-kmska-ganda/",
+    "https://www.whowhatwear.com/fashion/shopping/fashion-people-winter-basics-2026",
+    "https://www.vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html",
+    "https://www.test-aankoop.be/woning-energie/huis-water-verwarmen/nieuws/woning-winterklaar-maken",
+    "https://www.consumentenbond.nl/gezondgids/gezondgids-uitgelicht/daglicht",
+    "https://www.belgiantrain.be/nl/travel-ideas/inspiration/discover-belgium/walks/long-trails",
+    "https://eindhovenairport.nl/en/city-trips"
+   ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Je durft vandaag een stap te zetten die je al even uitstelt. Houd het klein en concreet, dan voelt het licht.",
-   "stier": "Neem de tijd voor iets wat je met aandacht kunt doen. Een rustig ritme geeft je meer dan haast.",
-   "tweelingen": "Je bent nieuwsgierig en dat opent een deur. Stel een vraag die je anders niet zou stellen.",
-   "kreeft": "Thuis voelt vandaag extra goed. Een warme drank en een kort gesprek doen wonderen.",
-   "leeuw": "Een compliment komt op je pad. Neem het aan en deel de goede stemming met iemand anders.",
-   "maagd": "Een kleine aanpassing in je planning maakt de dag een stuk makkelijker. Laat perfectie even los.",
-   "weegschaal": "Een kleine keuze geeft je vandaag rust. Kies wat voor jou klopt, zonder lang te wikken.",
-   "schorpioen": "Je voelt aan wat er speelt. Gebruik dat om rustig iets uit te spreken wat blijft liggen.",
-   "boogschutter": "Een plan voor later geeft je energie. Schets het vandaag, ook al is het nog vaag.",
-   "steenbok": "Je discipline loont vandaag zachtjes. Gun jezelf daarna een pauze zonder schuldgevoel.",
-   "waterman": "Een frisse invalshoek helpt je verder. Praat erover met iemand die anders naar dingen kijkt.",
-   "vissen": "Je droomt vandaag graag weg. Laat een idee even rijpen en schrijf het op voor later."
+   "ram": "Je zet vandaag een eerste stap in iets wat je al even bezighoudt. Houd het klein, dan voelt het licht.",
+   "stier": "Neem de tijd voor iets wat je met aandacht kunt doen. Een rustig tempo brengt je verder dan haast.",
+   "tweelingen": "Je nieuwsgierigheid opent een deur. Stel een vraag die je anders niet zou stellen.",
+   "kreeft": "Thuis voelt vandaag extra warm. Een kop thee en een kort gesprek doen deugd.",
+   "leeuw": "Je straalt zonder moeite. Deel die goede stemming met iemand in je buurt.",
+   "maagd": "Een kleine aanpassing in je planning maakt de dag makkelijker. Laat perfectie even los.",
+   "weegschaal": "Een evenwichtige keuze ligt binnen handbereik. Vertrouw op wat je zelf voelt.",
+   "schorpioen": "Je intuïtie is scherp. Luister ernaar en neem rustig je tijd voor een beslissing.",
+   "boogschutter": "Een plan voor later krijgt vandaag meer vorm. Geniet van het vooruitkijken.",
+   "steenbok": "Je doorzettingsvermogen wordt opgemerkt. Gun jezelf tussendoor een pauze.",
+   "waterman": "Een frisse invalshoek helpt je verder. Praat erover met iemand die je vertrouwt.",
+   "vissen": "Je creatieve kant vraagt aandacht. Een rustig moment voor jezelf geeft nieuwe energie."
   },
-  "bron": "Eigen horoscooptekst voor 30 november (tweede versie van de dag), vrij geschreven zonder vaste bron"
+  "bron": "Eigen tekst, gebaseerd op algemene daghoroscopen"
  },
  "quote": {
-  "tekst": "Het leven is alleen beschikbaar in het huidige moment.",
-  "auteur": "Thich Nhat Hanh",
-  "bron": "https://www.bedrock.nl/mooiste-quotes-thich-nhat-hanh/"
+  "tekst": "Als je wilt dat anderen gelukkig zijn, beoefen dan mededogen. Als je zelf gelukkig wilt zijn, beoefen dan ook mededogen.",
+  "auteur": "Dalai Lama",
+  "bron": "https://bedrock.nl/quotes-dalai-lama"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -676,6 +707,7 @@
   "Gevoelens komen en gaan als wolken",
   "Jij bent je eigen houvast. Wie ande",
   "Er is geen weg naar geluk. Geluk is",
-  "Het leven is alleen beschikbaar in"
+  "Het leven is alleen beschikbaar in",
+  "Als je wilt dat anderen gelukkig zijn,"
  ]
 }
