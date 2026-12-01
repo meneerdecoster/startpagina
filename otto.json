@@ -101,7 +101,7 @@
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen, Otto! Hola uit Argentinië 💃",
-   "sub": "Vandaag lees je over Argentinië, de dino Ouranosaurus en de planeet Mercurius.",
+   "sub": "Vandaag lees je over Argentinië, de dino Ouranosaurus en de planeet Uranus.",
    "iconen": [
     "💃",
     "🦕",
@@ -125,7 +125,7 @@
   },
   "avond": {
    "titel": "Fijne avond, Otto 🌙",
-   "sub": "Lees nog snel de kaasjesmop en een weetje over Mercurius.",
+   "sub": "Lees nog snel de kaasjesmop en een weetje over Uranus.",
    "iconen": [
     "🌙",
     "😄",
@@ -149,9 +149,9 @@
   }
  },
  "heelal": {
-  "emoji": "☿️",
-  "titel": "Mercurius: een jaar duurt maar 88 dagen",
-  "tekst": "Mercurius is de planeet die het dichtst bij de zon staat. Hij is ook de kleinste planeet, nauwelijks groter dan onze maan. Hij draait zo snel rond de zon dat een jaar er maar 88 dagen duurt. Overdag is het er wel 430 graden warm, maar 's nachts kan het meer dan 150 graden onder nul worden."
+  "emoji": "🔵",
+  "titel": "Uranus rolt op zijn zij",
+  "tekst": "Uranus is een blauwgroene planeet van gas en ijs. Hij ligt als het ware op zijn zij en rolt zo rond de zon, als een bal. Een jaar op Uranus duurt wel 84 aardse jaren. Zo lang duurt het voor hij één keer rond de zon is geweest!"
  },
  "dino": {
   "emoji": "🦕",
