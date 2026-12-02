@@ -1,13 +1,13 @@
 {
- "bijgewerkt": "2026-12-02T04:14:50+07:00",
+ "bijgewerkt": "2026-12-03T04:30:00+07:00",
  "vandaag": [
   {
-   "wanneer": "Wo 2 dec",
-   "wat": "Wall Street herstelt na de slechtste november sinds 2008; AI-aandelen trekken de markt"
+   "wanneer": "Do 3 dec",
+   "wat": "Hugo Cuypers (Rode Duivel): onzeker of hij speelt in de halve finale van Monterrey tegen Chivas"
   },
   {
    "wanneer": "Do 3 dec",
-   "wat": "Hugo Cuypers (Rode Duivel): onzeker of hij speelt in de halve finale van Monterrey"
+   "wat": "Wall Street onder druk van nieuwe controle op chipexport naar China; Nvidia -3%"
   },
   {
    "wanneer": "Zo 6 dec",
@@ -20,72 +20,72 @@
  ],
  "markten": [
   {
-   "titel": "Wall Street herstelt na slechtste november sinds 2008: S&P 500 +0,76%, Nasdaq +1,06%",
-   "samenvatting": "Raakt je wereld-aandelen-ETF: AI-aandelen trokken de beurs op 1 december omhoog. Tegelijk zit de kerninflatie op 3,3% en staat de 10-jaarsrente op 5,05%, wat ook je obligatie-ETF raakt vóór de Fed van 9 december.",
+   "titel": "Wall Street verdeeld: Dow +0,8%, Nasdaq zakt door vlucht uit techaandelen",
+   "samenvatting": "Raakt je wereld-aandelen-ETF en je obligatie-ETF: beleggers stapten uit tech vanwege hoge waarderingen en oplopende rentes. De 10-jaarsrente steeg naar 5,06% vóór de Fed-beslissing van 9 december, waar een renteverhoging van 0,25 punt breed verwacht wordt.",
    "bron": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-midday-dec-1-markets-edge-higher-as-stocks-attempt-recovery-from-worst-november-since-2008/"
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
+  },
+  {
+   "titel": "Nvidia verliest 3% door nieuwe controle op chipexport naar China",
+   "samenvatting": "Raakt je wereld-aandelen-ETF: de chipreus drukte de Nasdaq, terwijl defensieve sectoren zoals nutsbedrijven en gezondheidszorg het goed deden.",
+   "bron": "Kitco (Reuters)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-02/wall-street-mixed-nvidia-weighs-nasdaq"
+  },
+  {
+   "titel": "Goud klimt 1,3% naar ruim 3.670 dollar ondanks stijgende rente",
+   "samenvatting": "Raakt je zilver: edelmetalen veerden op terwijl de markt een Fed-renteverhoging inprijst; zilver volgt doorgaans de beweging van goud, al blijft het volatieler.",
+   "bron": "The Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
   },
   {
    "titel": "Bitcoin zakt naar ongeveer 58.500 dollar: markt rekent op Fed-renteverhoging van 9 december",
    "samenvatting": "Raakt je bitcoin én je obligatie-ETF: de markt prijst zo'n 95% kans op een verhoging met 0,25 punt. De PCE-inflatie liep in oktober op tot 3,8% en bitcoin staat al meer dan 30% onder de piek.",
    "bron": "Cryptoticker",
    "url": "https://cryptoticker.io/en/fed-rate-hike-december-bitcoin-price/"
-  },
-  {
-   "titel": "Wall Street sluit de beste week in jaren af dankzij AI-herstel",
-   "samenvatting": "Raakt je wereld-aandelen-ETF: de S&P 500 sloot vrijdag 1,6% hoger op 7.297 punten en won over de week ruim 5%, de grootste weekwinst sinds april 2025. Chip- en AI-aandelen trokken de beurs, al blijft november er een van de slechtste sinds 2008.",
-   "bron": "Reuters via MarketScreener",
-   "url": "https://nl.marketscreener.com/beursnieuws/wall-street-sluit-hoger-dankzij-herstel-van-zwaar-afgestrafte-ai-aandelen-in-volatiele-week-ce7851d9d189f520"
-  },
-  {
-   "titel": "Zilver veert fors op na scherpe dip: rond 43,7 dollar",
-   "samenvatting": "Raakt je zilver: na een diepe daling woensdag (goud raakte een 52-wekenlaagste rond 3.425 dollar) sprong zilver met ongeveer 6 tot 8% omhoog en kwam goud terug rond 3.650 dollar. Een duidelijke aanleiding ontbreekt; het gebeurde in dunne feestdaghandel.",
-   "bron": "USAGOLD",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-november-27-2026/"
   }
  ],
  "tech": [
   {
-   "label": "AI",
-   "titel": "Anthropic stelt zijn volgende model minstens zes weken uit",
-   "samenvatting": "Het bedrijf vertraagt de training om de modelgewichten beter te beveiligen en de betrouwbaarheid te verbeteren, terwijl de CEO pleit voor wetten die de frontier afremmen.",
-   "bron": "TechCrunch",
-   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+   "label": "Biocomputing",
+   "titel": "Princeton bouwt een computer met levende hersencellen",
+   "samenvatting": "Tienduizenden levende hersencellen, gekoppeld aan piepkleine elektronica, leerden verschillende patronen van elektrische signalen herkennen. Een vroege stap richting biologische computers die AI zuiniger zouden kunnen maken; het blijft labwerk.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
   },
   {
-   "label": "Chips",
-   "titel": "Klein elektronisch onderdeel leert zoals een brein",
-   "samenvatting": "Onderzoekers presenteren een piepklein apparaatje dat leert zoals hersenen en AI-hardware veel zuiniger zou kunnen maken. Het gaat om labonderzoek.",
+   "label": "Materialen",
+   "titel": "Gewoon ijs bijna zo sterk als beton",
+   "samenvatting": "Met plantaardige kristallen en een speciaal eiwit, geïnspireerd op een vergeten uitvinding uit de Tweede Wereldoorlog, maakten onderzoekers ijs veel taaier.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm"
-  },
-  {
-   "label": "Biotech",
-   "titel": "Nieuw medicijn verbrandt vet, zelfs bij vet en suiker eten",
-   "samenvatting": "In dierproeven verbrandt een nieuw middel vet, ook als de voeding vol vet en suiker zit. Nog ver van een pil in de apotheek.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm"
   },
   {
    "label": "Ruimte",
-   "titel": "Een ster explodeerde bijna 850 jaar geleden, maar overleefde",
-   "samenvatting": "Astronomen vonden een ster die een supernova-achtige explosie overleefde. Een zeldzame kijk op hoe sterren sterven (of net niet).",
+   "titel": "Aardappels groeien in nagebootste maangrond",
+   "samenvatting": "Met 30% vermicompost in de maangrond groeiden aardappels even goed als in gewone grond. Goed nieuws voor toekomstige maankolonisten.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
   },
   {
-   "label": "Datacenters",
-   "titel": "AI-datacenters van 11 tot 13 verdiepingen naar de stad?",
-   "samenvatting": "Ontwikkelaars stellen rekencentra in stedelijke torens voor, maar vloeren moeten versterkt worden en het stroomnet staat onder druk.",
-   "bron": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-are-moving-into-downtown-skyscrapers-developers-propose-11-to-13-story-urban-towers-despite-heavy-floor-retrofits-and-electrical-grid-strain"
+   "label": "Biotech",
+   "titel": "'Onzichtbaarheidsmantel' beschermt cellen voor diabetesbehandeling",
+   "samenvatting": "Een ultradunne laag, geïnspireerd door eicellen, beschermt getransplanteerde insulineproducerende cellen tegen het afweersysteem. Nog onderzoek in de fase van het laboratorium.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128014310.htm"
+  },
+  {
+   "label": "Energie",
+   "titel": "Microtrillingen in vliegtuigvleugels kunnen brandstof besparen",
+   "samenvatting": "Speciaal ontworpen materialen met microscopische trillingen onderdrukken turbulentie en verminderen zo de luchtweerstand, zonder de vorm van het toestel te veranderen.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm"
   },
   {
    "label": "Geneeskunde",
-   "titel": "Nieuwe dagelijkse pil verlaagt 'slecht' cholesterol met tot 65%",
-   "samenvatting": "Een eenmalige dagelijkse pil verlaagt LDL-cholesterol met tot 65%, volgens nieuwe onderzoeksresultaten. Het gaat om studieresultaten, geen goedkeuring in de apotheek.",
+   "titel": "Nieuwe pil verlaagt hardnekkige hoge bloeddruk en beschermt de nieren",
+   "samenvatting": "In een proef van 26 weken verlaagde baxdrostat de bloeddruk en daalde een nierschademarker met 55% ten opzichte van placebo.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm"
   }
  ],
  "podcasts": [
@@ -131,69 +131,69 @@
  "sport": [
   {
    "label": "Rode Duivels",
-   "titel": "Zorgen om Hugo Cuypers na terugkeer bij de Rode Duivels",
-   "samenvatting": "Cuypers debuteerde tegen Turkije, maar kampt nu met een lichte scheur in zijn rechterbeen. Of hij donderdag met Monterrey in de halve finale tegen Chivas kan spelen, is onzeker.",
+   "titel": "Napoli laat optie op De Bruyne vallen: vertrek in januari mogelijk",
+   "samenvatting": "Volgens Il Mattino verlengt Napoli het contract van Kevin De Bruyne niet en zou het hem in januari voor 3 tot 5 miljoen laten gaan. PSV kan hem anders in de zomer transfervrij halen.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-01/zorgen-om-hugo-cuypers-na-terugkeer-bij-de-rode-duivels"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-01/napoli-lijkt-definitief-knoop-door-te-hakken-over-kevin-de-bruyne-rode-duivel-zou-al-ingelicht-zijn"
   },
   {
    "label": "Royal Antwerp FC",
-   "titel": "Antwerp in crisis: 5 basisspelers jonger dan 20, ontslag van Compper 'niet de oplossing'",
-   "samenvatting": "Na de nederlaag tegen Anderlecht blijft de druk op trainer Compper hoog, maar Sporza schetst waarom een ontslag het jonge Antwerp-project niet zomaar redt.",
-   "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/11/30/liefst-5-basisspelers-jonger-dan-20-jaar-waarom-ontslag-van-compper-niet-de-oplossing-is-bij-antwerp~1796040764723/"
+   "titel": "Compper blijft voorlopig trainer van Antwerp",
+   "samenvatting": "Ondanks 12 punten uit 13 wedstrijden krijgt Compper meer geduld dan zijn voorgangers, dankzij een jonge kern en de steun van de clubleiding.",
+   "bron": "Voetbalkrant",
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-01/waarom-krijgt-marvin-compper-zoveel-krediet-bij-antwerp-deze-vier-factoren-houden-hem-voorlopig-recht"
   }
  ],
  "opkomend": [
   {
-   "titel": "Good Wild Gods brengt 'Black Magic'",
-   "samenvatting": "Nieuwe single van de Belgische band Good Wild Gods, vers uit op 30 november.",
+   "titel": "Dressed Like Boys met 'Human Life'",
+   "samenvatting": "Nieuwe single van de Belgische band, vers uit op 2 december. In maart spelen ze in De Roma (uitverkocht).",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/30/nieuwe-single-good-wild-gods-black-magic/"
+   "url": "https://www.dansendeberen.be/2026/12/02/nieuwe-single-dressed-like-boys-human-life/"
   },
   {
-   "titel": "RANT. lanceert 'TALK'",
-   "samenvatting": "Nieuwe single van RANT., een Vlaamse naam om in de gaten te houden.",
+   "titel": "One Step Closer deelt 'About a Boy'",
+   "samenvatting": "Verse single van One Step Closer, verschenen op 2 december.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-rant-talk/"
+   "url": "https://www.dansendeberen.be/2026/12/02/nieuwe-single-one-step-closer-about-a-boy/"
   },
   {
-   "titel": "Teletext deelt 'Grote mond'",
-   "samenvatting": "Nieuwe single van Teletext, vers uit op 27 november.",
+   "titel": "Esmeralda Road laat 'Bleak' los",
+   "samenvatting": "Nieuwe single van Esmeralda Road, uit op 2 december.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/27/nieuwe-single-teletext-grote-mond/"
+   "url": "https://www.dansendeberen.be/2026/12/02/nieuwe-single-esmeralda-road-bleak/"
   },
   {
-   "titel": "Che laat 'I'm So Geeked' los",
-   "samenvatting": "Verse single van Che, zaterdag 28 november verschenen.",
+   "titel": "MGNA Crrrta met 'Undiscovered Tragedies & Nameless Stars'",
+   "samenvatting": "Nieuwe single van MGNA Crrrta, verschenen op 30 november.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/28/nieuwe-single-che-im-so-geeked/"
+   "url": "https://www.dansendeberen.be/2026/11/30/nieuwe-single-mgna-crrrta-undiscovered-tragedies-nameless-stars/"
   }
  ],
  "fire": [
   {
-   "titel": "Financiële vrijheid in België: wat heb je nodig?",
-   "samenvatting": "Een Belgische gids over hoe je met ETF's en een hoge spaarquote financiële vrijheid kan bereiken, inclusief de fiscale kant.",
+   "titel": "De meeste Belgen accepteren dat ze werken tot hun 67ste. Zo gaat dat toch?",
+   "samenvatting": "Curvo legt FIRE (Financial Independence, Retire Early) uit voor België: hoe spaarquote en ETF's je vroeger vrij kunnen maken.",
    "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/financiele-vrijheid-belgie"
+   "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
   },
   {
-   "titel": "Met pensioen op je veertigste: een praktische gids",
-   "samenvatting": "Saxo legt uit hoe je vanaf je twintigerjaren met spaarquote en beleggen kan werken naar vroeg stoppen met werken.",
+   "titel": "Financiële onafhankelijkheid, vroeg met pensioen (FIRE): een gids",
+   "samenvatting": "Saxo overloopt de basis van FIRE: spaarquote, het 4%-principe en de varianten van lean tot fat FIRE.",
    "bron": "Saxo",
-   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-at-40-start-in-your-20s"
+   "url": "https://www.home.saxo/nl-be/learn/guides/trading-strategies/financial-independence-retire-early-fire-a-guide"
   },
   {
-   "titel": "Op je veertigste met pensioen met FIRE?",
-   "samenvatting": "Fokus Online bekijkt wat het FIRE-principe in de praktijk vraagt als je vroeg wilt stoppen met werken.",
-   "bron": "Fokus Online",
-   "url": "https://www.fokus-online.be/business/finance/op-je-veertigste-met-pensioen-met-fire/"
+   "titel": "Tips om je geld goed en veilig te laten renderen: ontdek FIRE",
+   "samenvatting": "Student.be introduceert FIRE voor jongeren die vroeg met beleggen willen starten.",
+   "bron": "Student.be",
+   "url": "https://www.student.be/nl/student-life/tips-om-je-geld-goed-en-veilig-te-laten-renderen-ontdek-fire/"
   },
   {
-   "titel": "FIRE-strategie in België: financiële onafhankelijkheid",
-   "samenvatting": "Overzicht van hoe je FIRE aanpakt met de Belgische fiscaliteit en beleggingsproducten.",
-   "bron": "InvestNow",
-   "url": "https://investnow.be/fire-strategie-belgie/"
+   "titel": "FIRE-beweging: financieel vrij voor je pensioen",
+   "samenvatting": "De Belegger legt uit wat de FIRE-beweging inhoudt en hoe je ernaartoe werkt.",
+   "bron": "De Belegger",
+   "url": "https://www.debelegger.nl/post/fire-beweging-financieel-vrij-voor-je-pensioen"
   }
  ],
  "optredens": [
@@ -418,6 +418,16 @@
    "url": "https://songkick.com/concerts/43522748-yonaka-at-dynamo"
   },
   {
+   "datum": "2027-02-03",
+   "artiest": "IJSLAND",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "TRIX (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43372029-ijsland-at-trix"
+  },
+  {
    "datum": "2027-02-04",
    "artiest": "Milolaathetlukken",
    "titel": "Ook 5 feb",
@@ -456,6 +466,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/42920509-radio-guga-at-stadsschouwburg-antwerpen"
+  },
+  {
+   "datum": "2027-02-06",
+   "artiest": "Bart Peeters & De Ideale Mannen",
+   "titel": "extra datum",
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43221506-bart-peeters-at-de-roma"
   },
   {
    "datum": "2027-02-07",
@@ -1000,88 +1020,84 @@
  ],
  "goednieuws": [
   {
-   "label": "Klimaat",
-   "titel": "De uitstoot van China is gekrompen",
-   "samenvatting": "In de weekselectie van Positive News: de CO2-uitstoot van China daalde, een belangrijk signaal voor het wereldwijde klimaat.",
+   "label": "Gezondheid",
+   "titel": "Leukemievaccin verlengt levens: 24 maanden tegenover 14,7",
+   "samenvatting": "In een studie met 126 patiënten leefden mensen met het vaccin gemiddeld bijna 10 maanden langer en daalde het overlijdensrisico met 41%.",
    "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-46-of-2026/"
-  },
-  {
-   "label": "België",
-   "titel": "'Faah' en 'huss huss huss' zijn het Kinder- en Tienerwoord van 2026",
-   "samenvatting": "Vlaamse kinderen en tieners kozen zelf hun woorden van het jaar, een vrolijk stukje taalcultuur uit eigen land.",
-   "bron": "VRT NWS",
-   "url": "https://vrt.be/vrtnws/nl/2026/11/30/kinderwoord-en-tienerwoord-van-het-jaar"
+   "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/"
   },
   {
    "label": "Samenleving",
-   "titel": "Verkeersdoden op een historisch laagtepunt",
-   "samenvatting": "Uit de weekselectie van Good Good Good: het aantal verkeersdoden zakte naar een historisch laag niveau.",
-   "bron": "Good Good Good",
-   "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026"
+   "titel": "Bangladesh en India verbieden het giftige pesticide paraquat",
+   "samenvatting": "Ze sluiten zich aan bij meer dan 70 landen; de WHO verwacht dat het verbod duizenden levens zal redden.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/"
+  },
+  {
+   "label": "Natuur",
+   "titel": "Wilde oesters planten zich in Schotland voor het eerst in een eeuw weer voort",
+   "samenvatting": "Na de uitzetting van meer dan 140.000 oesters sinds 2017 is het doel ongeveer 4 miljoen oesters tegen 2031.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/"
+  },
+  {
+   "label": "Klimaat",
+   "titel": "30% minder PFAS in Engelse rivieren",
+   "samenvatting": "Tussen 2016 en 2025 daalde PFOS in rivieren met 30% en in vissen met 49%.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/"
   },
   {
    "label": "Gezondheid",
-   "titel": "Pancreaskankerpil krimpt tumoren bij 60% van de patiënten",
-   "samenvatting": "In een studie met 61 patiënten liet het middel daraxonrasib, naast chemo, bij 60% de tumoren krimpen en stopte de groei bij 90%.",
+   "titel": "Eritrea verslaat trachoom",
+   "samenvatting": "Het 34e land ter wereld dat de oogziekte als volksgezondheidsprobleem elimineert; het aantal mensen met risico daalde sinds 2002 met 94%.",
    "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/"
+   "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/"
   },
   {
-   "label": "Dieren",
-   "titel": "Wildviaduct in Colorado: 91% minder ongelukken met elanden",
-   "samenvatting": "Tien maanden na de opening van de wildoverpas werden nog maar twee aanrijdingen met elanden gemeld.",
-   "bron": "Good Good Good",
-   "url": "https://www.goodgoodgood.co/articles/colorado-wildlife-overpass-elk-crossing"
-  },
-  {
-   "label": "Energie",
-   "titel": "Zweden bouwt het eerste houten datacenter ter wereld",
-   "samenvatting": "Het datacenter in Falun draait op 100% hernieuwbare stroom en heeft ongeveer drie keer minder ingebedde CO2 dan een gebouw van staal en beton.",
-   "bron": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/nov/12/datacentres-unpopular-sweden-ecodatacenter-falun"
+   "label": "Wetenschap",
+   "titel": "Geneeskunde: Viagra kan uitzaaiing van kanker mogelijk afremmen",
+   "samenvatting": "Onderzoekers ontdekten dat het middel kankercellen de toegang tot cholesterol afsnijdt. Nog preklinisch onderzoek.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm"
   }
  ],
  "gezondheid": {
-  "streak": 20,
+  "streak": 21,
   "laatste": {
-   "datum": "2026-12-01",
-   "stappen": 12034.0,
-   "slaap": 8.61,
-   "hrv": 63.0,
-   "rhr": 50.0,
-   "water": 2.16,
+   "datum": "2026-12-02",
+   "stappen": 2337.0,
+   "slaap": 7.17,
+   "hrv": 56.0,
+   "rhr": 47.0,
+   "water": null,
    "sporttype": null,
-   "bedtijd": "21:47",
-   "opstaan": "07:12"
+   "bedtijd": "23:12",
+   "opstaan": "06:25"
   },
   "week": {
-   "stappen": 8666.43,
-   "slaap": 7.74,
-   "hrv": 54.86,
+   "stappen": 7867.43,
+   "slaap": 7.46,
+   "hrv": 54.0,
    "rhr": 49.71,
-   "water": 2.33,
-   "diep": 39.71,
-   "rem": 132.29,
+   "water": 2.3,
+   "diep": 39.86,
+   "rem": 122.57,
    "dagen": 7,
    "sportdagen": 0,
    "alcoholvrij": 7,
-   "koffie": 0.57,
+   "koffie": 0.67,
    "stappen10k": 2,
    "water3l": 1
   },
   "jaar": {
-   "dagen": 83,
+   "dagen": 84,
    "sport_pct": 43,
    "water": 2.6,
-   "alcohol_week": 6.5
+   "alcohol_week": 6.4
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-11-18",
-     "v": 8046.0
-    },
     {
      "d": "2026-11-19",
      "v": 10115.0
@@ -1132,18 +1148,18 @@
     },
     {
      "d": "2026-12-01",
-     "v": 12034.0
+     "v": 12051.0
     },
     {
      "d": "2026-12-02",
+     "v": 2337.0
+    },
+    {
+     "d": "2026-12-03",
      "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-11-18",
-     "v": 6.41
-    },
     {
      "d": "2026-11-19",
      "v": 6.46
@@ -1182,7 +1198,7 @@
     },
     {
      "d": "2026-11-28",
-     "v": 8.36
+     "v": 6.4
     },
     {
      "d": "2026-11-29",
@@ -1198,14 +1214,14 @@
     },
     {
      "d": "2026-12-02",
+     "v": 7.17
+    },
+    {
+     "d": "2026-12-03",
      "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-11-18",
-     "v": 62.0
-    },
     {
      "d": "2026-11-19",
      "v": 57.0
@@ -1256,19 +1272,22 @@
     },
     {
      "d": "2026-12-01",
-     "v": 63.0
+     "v": 57.0
     },
     {
      "d": "2026-12-02",
+     "v": 56.0
+    },
+    {
+     "d": "2026-12-03",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Gemiddeld 8.666 stappen per dag; 2 van 7 dagen boven 10.000.",
-   "Water: gemiddeld 2,33 l. Nog 0,67 l per dag tot je doel van 3 l.",
-   "7 van 7 dagen alcoholvrij.",
-   "HRV laatst gemeten op 63, boven je gemiddelde (54). Goed hersteld."
+   "Gemiddeld 7.867 stappen per dag; 2 van 7 dagen boven 10.000.",
+   "Water: gemiddeld 2,3 l. Nog 0,7 l per dag tot je doel van 3 l.",
+   "7 van 7 dagen alcoholvrij."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
