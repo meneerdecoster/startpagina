@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02T04:20:46+07:00",
+ "bijgewerkt": "2026-12-03T05:10:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -21,140 +21,141 @@
   "Marokko",
   "Egypte",
   "Brazilië",
-  "Argentinië"
+  "Argentinië",
+  "Japan"
  ],
  "nieuws": [
   {
-   "titel": "Eeuwenoud prentenboekje van 11-jarige in museum te zien",
-   "samenvatting": "Een heel oud prentenboekje, gemaakt door een meisje van 11, ligt nu in een museum. Mensen noemen haar een wonderkind.",
+   "titel": "11-jarig meisje breekt wereldrecord hoelahoepen",
+   "samenvatting": "Een meisje van 11 uit India deed een wereldrecord met hoelahoepen om haar knot. Echt knap!",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2641795"
+   "url": "https://jeugdjournaal.nl/artikel/2641813-11-jarig-meisje-uit-india-breekt-wereldrecord-hoelahoepen-om-haar-knot"
   },
   {
-   "titel": "'Faah' en 'huss huss huss' zijn de woorden van het jaar",
-   "samenvatting": "Kinderen en tieners kozen zelf hun favoriete woorden van 2026. Het zijn 'faah' en 'huss huss huss'.",
-   "bron": "VRT NWS",
-   "url": "https://vrt.be/vrtnws/nl/2026/11/30/kinderwoord-en-tienerwoord-van-het-jaar"
+   "titel": "Dylan heeft een zingende robot",
+   "samenvatting": "De Amerikaanse Dylan heeft een robot die kan zingen. Zou jij er ook een willen?",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/artikel/2641808-de-amerikaanse-dylan-heeft-een-zingende-robot"
   },
   {
-   "titel": "Kinderen in asielzoekerscentrum vieren voor het eerst Sinterklaas",
-   "samenvatting": "In een asielzoekerscentrum kwam Sinterklaas op bezoek. Voor veel kinderen was het de eerste keer.",
+   "titel": "Kip kiest een onhandige plek om te broeden",
+   "samenvatting": "Een kip zocht een heel rare plek uit om haar eieren uit te broeden.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2641772-kinderen-in-asielzoekerscentrum-vieren-voor-het-eerst-sinterklaas"
+   "url": "https://jeugdjournaal.nl/artikel/2641807-toktok-kip-kiest-voor-een-onhandige-plek-om-te-broeden"
   },
   {
-   "titel": "Daan bedenkt muziekstukken en is kinder-componist van Nederland",
-   "samenvatting": "Daan schrijft zelf muziek en is uitgeroepen tot kinder-componist van Nederland.",
+   "titel": "Oranje wint met 4-1 van Slovenië",
+   "samenvatting": "Het Nederlandse voetbalelftal won met 4-1 en komt een stapje dichter bij het WK.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2641393"
+   "url": "https://jeugdjournaal.nl/artikel/2641859-oranje-wint-met-4-1-van-slovenie-en-is-stapje-dichterbij-wk"
   }
  ],
  "dieren": [
   {
-   "titel": "Baby-panda's spelen samen",
+   "titel": "Babyotters spelen samen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=8EXqXN6MWb0",
+   "url": "https://www.youtube.com/watch?v=QjO5mWoenfI",
    "soort": "video"
   },
   {
-   "titel": "Schattige katjes, konijntjes en puppy's",
+   "titel": "Babygeitjes springen en rennen rond",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=qQMpXMBaWtU",
+   "url": "https://www.youtube.com/watch?v=CShY3z5LVK0",
    "soort": "video"
   },
   {
-   "titel": "Katjes, puppy's, konijntjes en kalfjes spelen samen",
+   "titel": "Pinguïnkuikentjes in de dierentuin",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=zgvAMqiykCU",
+   "url": "https://www.youtube.com/watch?v=e9Dy2CdjehY",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-02",
-  "naam": "Argentinië",
-  "hoofdstad": "Buenos Aires",
-  "vlag": "🇦🇷",
-  "iso2": "ar",
-  "iso": "032",
-  "lat": -34.0,
-  "lon": -64.0,
-  "inwoners": "ongeveer 46 miljoen",
+  "datum": "2026-12-03",
+  "naam": "Japan",
+  "hoofdstad": "Tokio",
+  "vlag": "🇯🇵",
+  "iso2": "jp",
+  "iso": "392",
+  "lat": 36.2,
+  "lon": 138.3,
+  "inwoners": "ongeveer 124 miljoen",
   "weetjes": [
-   "De tango, een dans en een soort muziek, komt uit Buenos Aires, de hoofdstad.",
-   "In Argentinië ligt de Aconcagua, de hoogste berg buiten Azië: bijna 7 kilometer hoog.",
-   "Grenst aan Chili, Bolivia, Paraguay, Brazilië en Uruguay. Ze spreken er Spaans."
+   "Japan bestaat uit meer dan 6.000 eilanden. De vier grootste heten Hokkaido, Honshu, Shikoku en Kyushu.",
+   "De hoogste berg is de Fuji, bijna 3,8 kilometer hoog. Het is een slapende vulkaan met een sneeuwtop.",
+   "De supersnelle trein heet shinkansen en rijdt wel 300 kilometer per uur. Japan ligt in de Grote Oceaan, ten oosten van China en Korea."
   ]
  },
  "raadsel": {
-  "vraag": "Wat wordt natter terwijl het droogt?",
-  "oplossing": "handdoek",
-  "uitleg": "Een handdoek droogt jou af en wordt daardoor zelf nat."
+  "vraag": "Wat heeft tanden maar kan niet bijten?",
+  "oplossing": "kam",
+  "uitleg": "Een kam heeft tanden, maar hij bijt niet. Hij maakt je haar netjes."
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille zingt 'Oostende'",
-   "samenvatting": "Kijk naar de officiële clip van 'Oostende' van Camille.",
+   "titel": "Camille zingt 'Isabella'",
+   "samenvatting": "Kijk naar de officiële clip van 'Isabella' van Camille.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=_uT_zhur7Rk"
+   "video": "https://www.youtube.com/watch?v=Ju4o4_zpVTA"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Onomatopee'",
-   "samenvatting": "Luister en kijk naar 'Onomatopee' van Pommelien Thijs.",
+   "titel": "Pommelien Thijs: 'Atlas'",
+   "samenvatting": "Luister en kijk naar 'Atlas' van Pommelien Thijs.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=l9e4V8ht5Ek"
+   "video": "https://www.youtube.com/watch?v=C0FC1hO8aMc"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'Hoe zit het met ons?'",
-   "samenvatting": "Kijk en luister naar 'Hoe zit het met ons?' van Aaron Blommaert.",
+   "titel": "Aaron Blommaert: 'Zuurstof'",
+   "samenvatting": "Kijk en luister naar 'Zuurstof' van Aaron Blommaert.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=M-BTdd1mWh4"
+   "video": "https://www.youtube.com/watch?v=vY2UspX-UQw"
   },
   {
    "label": "Maksim",
-   "titel": "Maksim op Night of the Proms",
-   "samenvatting": "Maksim zingt mee met een groot symfonisch orkest en koor in de AFAS Dome.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/09/17/maksim-night-of-the-proms-afas-dome-klassiek-koor-symfonisch-ork/"
+   "titel": "Hannah Mae & Maksim: 'Ik wil dat je liegt'",
+   "samenvatting": "Kijk naar de clip van de Zomerhit-winnaar met Maksim.",
+   "bron": "YouTube",
+   "video": "https://www.youtube.com/watch?v=1Wvtkgi-3eI"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Buenos días uit Argentinië 💃",
-   "sub": "Vandaag ontdek je Argentinië, babydieren en een knutsel met een pinguïn.",
+   "titel": "Goeiemorgen, Ida! Konnichiwa uit Japan 🗾",
+   "sub": "Vandaag ontdek je Japan, schattige otters en een knutsel met een kerstboom van papier.",
    "iconen": [
-    "💃",
-    "🇦🇷",
-    "🐼",
-    "🐧",
-    "🍲",
+    "🗾",
+    "🌸",
+    "🦦",
+    "❄️",
+    "🍝",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida! Tijd voor een pauze 🐧",
-   "sub": "Kijk naar het eten van de dag en los het raadsel over de handdoek op.",
+   "titel": "Hoi Ida! Tijd voor een pauze 🍝",
+   "sub": "Kijk naar het eten van de dag en los het raadsel over de kam op.",
    "iconen": [
-    "🐧",
-    "🍲",
+    "🍝",
     "🧩",
-    "🇦🇷",
-    "🐼",
+    "🗾",
+    "🦦",
+    "❄️",
     "📰"
    ]
   },
   "avond": {
    "titel": "Fijne avond, Ida 🌙",
-   "sub": "Nog even kijken naar de baby-panda's en lezen over het wonderkind met het prentenboek?",
+   "sub": "Nog even kijken naar de babygeitjes en lezen over het meisje met het wereldrecord hoelahoepen?",
    "iconen": [
     "🌙",
-    "🐼",
+    "🐐",
     "📰",
     "⭐",
-    "🇦🇷",
+    "🗾",
     "📚"
    ]
   },
@@ -172,54 +173,53 @@
   }
  },
  "knutsel": {
-  "titel": "Pinguïn van een toiletrol",
-  "intro": "Maak een lief pinguïntje van een lege toiletrol.",
+  "titel": "Kerstboom van een papieren kegel",
+  "intro": "Rol een halve cirkel van groen papier op tot een kerstboompje en versier het.",
   "materiaal": [
-   "Een lege toiletrol",
-   "Zwart en wit papier (of verf)",
-   "Een stukje oranje papier",
-   "Schaar en lijm",
-   "Stiften of wiebelogen"
+   "Groen papier of karton",
+   "Een schaar en lijm",
+   "Stickers, stiften of kleine pompons",
+   "Een stukje geel papier voor de ster"
   ],
   "stappen": [
-   "Bedek de toiletrol met zwart papier, of schilder hem zwart.",
-   "Knip een witte ovaal en plak die op de voorkant als buikje.",
-   "Teken twee ogen, of plak wiebelogen op het buikje.",
-   "Knip een klein oranje driehoekje en plak het als snaveltje.",
-   "Knip twee zwarte vleugeltjes en plak ze aan de zijkanten.",
-   "Knip twee oranje voetjes en plak ze onderaan de rol.",
-   "Maak er nog een paar en zet ze in een rijtje op de vensterbank."
+   "Knip uit het groene papier een halve cirkel (je kan een bord als voorbeeld gebruiken).",
+   "Rol de halve cirkel op tot een kegel en plak de rand dicht met lijm.",
+   "Knip een kleine ster uit het gele papier.",
+   "Plak de ster op de top van de kegel.",
+   "Versier je boompje met stickers, stiftstippen of pompons.",
+   "Maak er nog een paar in andere groottes en zet ze samen op de vensterbank."
   ],
-  "tip": "Een muts van rood papier maakt er een kerstpinguïn van. Vraag een volwassene om hulp met de schaar als dat nodig is.",
-  "url": "https://www.hometalk.com/24851026/diy",
-  "bron": "Hometalk"
+  "tip": "Vraag een volwassene om hulp met de schaar als dat nodig is.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/939-kerst-papieren-kerstboom",
+  "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Visovenschotel met spinazie en aardappelschijfjes",
-  "intro": "Een zachte vis-schotel met spinazie en krokant gebakken aardappelschijfjes bovenop.",
+  "titel": "Groentelasagne",
+  "intro": "Een lasagne met veel groentjes en een zachte, romige saus.",
   "ingredienten": [
-   "500 g witvisfilet (bv. koolvis)",
-   "600 g aardappelen",
-   "300 g spinazie",
+   "250 g lasagnebladen",
+   "1 courgette",
+   "2 wortels",
+   "1 rode paprika",
    "1 ui",
-   "25 g boter",
-   "25 g bloem",
-   "300 ml melk",
-   "50 g geraspte kaas",
-   "peper, zout en een snuifje nootmuskaat"
+   "400 g tomatenblokjes (blik)",
+   "40 g boter",
+   "40 g bloem",
+   "500 ml melk",
+   "100 g geraspte kaas",
+   "olijfolie, peper, zout en oregano"
   ],
   "stappen": [
    "Zet de oven aan op 200 graden (met hulp van een volwassene).",
-   "Snijd de aardappelen in dunne schijfjes en kook ze 5 minuten voor, samen met een volwassene.",
-   "Snij de ui fijn en stoof hem met de boter in een pan, met hulp van een volwassene.",
-   "Roer de bloem erdoor en giet er beetje bij beetje de melk bij tot een gladde saus. Voeg peper, zout en nootmuskaat toe.",
-   "Leg de vis en de spinazie in een ovenschaal en giet de saus erover.",
-   "Leg de aardappelschijfjes er als dakpannen bovenop en strooi de kaas erover.",
-   "Bak 25 minuten in de oven tot het goudbruin is (met hulp van een volwassene)."
+   "Snijd de groenten in kleine blokjes. Een volwassene helpt met het mes.",
+   "Stoof de ui en de groenten in een pan met olie, met hulp van een volwassene. Voeg de tomaat, oregano, peper en zout toe.",
+   "Smelt de boter in een pan, roer de bloem erdoor en giet er beetje bij beetje de melk bij tot een gladde saus (met hulp van een volwassene).",
+   "Leg afwisselend lasagnebladen, groentesaus en witte saus in een ovenschaal.",
+   "Strooi de kaas bovenop en bak de lasagne 30 minuten in de oven (met hulp van een volwassene)."
   ],
-  "tip": "Gebruik diepvriesspinazie als je geen verse hebt: laat die goed uitlekken.",
-  "url": "https://www.plus.nl/recept/visovenschotel-met-aardappelschijfjes-r-lml5266",
-  "bron": "PLUS"
+  "tip": "Laat de lasagne 10 minuten rusten, dan snijdt ze makkelijker.",
+  "url": "https://www.kidsproof.nl/gooi/blog/kidsproof-recept-vega-lasagne-makkelijk-en-snel/",
+  "bron": "Kidsproof"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -238,6 +238,7 @@
   "Ovenschotel met puree, prei en kaassaus",
   "Wraps met kip, wortel en rode kool",
   "Pompoensoep met broodjes",
-  "Visovenschotel met spinazie en aardappelschijfjes"
+  "Visovenschotel met spinazie en aardappelschijfjes",
+  "Groentelasagne"
  ]
 }
