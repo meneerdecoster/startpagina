@@ -2,20 +2,24 @@
  "bijgewerkt": "2026-12-03T17:50:12+07:00",
  "vandaag": [
   {
-   "wanneer": "Do 3 dec",
-   "wat": "Agenda: nieuw verblijf in Phuket (Panwa Beach), t/m 5 dec"
+   "bron": "Mich",
+   "wanneer": "Do 3 – Za 5 dec",
+   "wat": "Verblijf in Phuket (Panwa Beach / Phuket Town)"
   },
   {
+   "bron": "ETF",
    "wanneer": "Do 3 dec",
-   "wat": "ETF: nieuwe chipexportcontrole drukt Nasdaq (Nvidia -3%); 10-jaarsrente 5,06%"
+   "wat": "Nieuwe chipexportcontrole drukt Nasdaq (Nvidia -3%); 10-jaarsrente 5,06%"
   },
   {
+   "bron": "ETF",
    "wanneer": "Vr 4 dec",
-   "wat": "ETF: VS-werkgelegenheidscijfers (normaal eerste vrijdag), richtinggevend voor de Fed"
+   "wat": "VS-werkgelegenheidscijfers (normaal eerste vrijdag), richtinggevend voor de Fed"
   },
   {
+   "bron": "ETF",
    "wanneer": "Wo 9 dec",
-   "wat": "ETF: Fed-beslissing, renteverhoging van 0,25 punt breed verwacht"
+   "wat": "Fed-beslissing: renteverhoging van 0,25 punt breed verwacht"
   }
  ],
  "markten": [
