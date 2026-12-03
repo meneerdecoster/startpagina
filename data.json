@@ -1,21 +1,21 @@
 {
- "bijgewerkt": "2026-12-03T04:30:00+07:00",
+ "bijgewerkt": "2026-12-03T17:50:12+07:00",
  "vandaag": [
   {
    "wanneer": "Do 3 dec",
-   "wat": "Hugo Cuypers (Rode Duivel): onzeker of hij speelt in de halve finale van Monterrey tegen Chivas"
+   "wat": "Agenda: nieuw verblijf in Phuket (Panwa Beach), t/m 5 dec"
   },
   {
    "wanneer": "Do 3 dec",
-   "wat": "Wall Street onder druk van nieuwe controle op chipexport naar China; Nvidia -3%"
+   "wat": "ETF: nieuwe chipexportcontrole drukt Nasdaq (Nvidia -3%); 10-jaarsrente 5,06%"
   },
   {
-   "wanneer": "Zo 6 dec",
-   "wat": "Croky Cup achtste finale: Antwerp - OH Leuven, 18:30 (BE)"
+   "wanneer": "Vr 4 dec",
+   "wat": "ETF: VS-werkgelegenheidscijfers (normaal eerste vrijdag), richtinggevend voor de Fed"
   },
   {
-   "wanneer": "Di 8-9 dec",
-   "wat": "Fed-vergadering: markt rekent op een renteverhoging van 0,25 punt"
+   "wanneer": "Wo 9 dec",
+   "wat": "ETF: Fed-beslissing, renteverhoging van 0,25 punt breed verwacht"
   }
  ],
  "markten": [
@@ -172,28 +172,58 @@
  ],
  "fire": [
   {
-   "titel": "De meeste Belgen accepteren dat ze werken tot hun 67ste. Zo gaat dat toch?",
-   "samenvatting": "Curvo legt FIRE (Financial Independence, Retire Early) uit voor België: hoe spaarquote en ETF's je vroeger vrij kunnen maken.",
+   "titel": "FIRE: impact van stoppen met werken op je pensioen",
+   "samenvatting": "Spaarvarkens bekijkt wat vroeger stoppen met werken betekent voor je wettelijk pensioen, en waarmee je rekening moet houden.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/fire-impact-van-stoppen-met-werken-op-je-pensioen"
+  },
+  {
+   "titel": "Financieel onafhankelijk: hoeveel moet je sparen?",
+   "samenvatting": "Een Belgische rekenoefening over hoeveel kapitaal en welke spaarquote je nodig hebt om van je vermogen te kunnen leven.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/financieel-onafhankelijk-hoeveel-sparen"
+  },
+  {
+   "titel": "“Ik geloof dat FIRE haalbaar is voor Jan Modaal”",
+   "samenvatting": "Een Belgisch interview over de vraag of je ook met een gewoon loon vroeg financieel vrij kan worden.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
+  },
+  {
+   "titel": "Rentenieren in het buitenland en dividendaristocraten",
+   "samenvatting": "Interview met Patrick Verlee over een vroeg pensioen, wonen in het buitenland en beleggen in dividendaandelen.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/interview-patrick-verlee-over-rentenieren-in-het-buitenland-en-dividendaristocraten"
+  },
+  {
+   "titel": "Mijn FIRE-doop: lessen over financiële onafhankelijkheid",
+   "samenvatting": "Morningstar deelt een persoonlijk verhaal en de lessen die iemand trok op de weg naar financiële onafhankelijkheid.",
+   "bron": "Morningstar",
+   "url": "https://global.morningstar.com/nl/personal-finance/mijn-fire-doop-lessen-financile-onafhankelijkheid"
+  },
+  {
+   "titel": "Nieuwe meerwaardebelasting in België: wat verandert er?",
+   "samenvatting": "Test-Aankoop legt de nieuwe belasting op meerwaarden uit en wat ze betekent voor wie met ETF's en aandelen aan vermogen bouwt.",
+   "bron": "Test-Aankoop",
+   "url": "https://www.test-aankoop.be/invest/beleggen/fiscaliteit-and-rechten/artikels/2025/12/nieuwe-meerwaardebelasting-belgie-31-december-2025"
+  },
+  {
+   "titel": "Pensioensparen met ETF's: een langetermijnstrategie",
+   "samenvatting": "Test-Aankoop bekijkt hoe je met ETF's in je pensioenspaarpotje op lange termijn kan bouwen aan extra inkomen.",
+   "bron": "Test-Aankoop",
+   "url": "https://www.test-aankoop.be/invest/sparen/pensioensparen/artikels/pensioensparen-etf-langetermijnsparen-strategie"
+  },
+  {
+   "titel": "Pensioensparen en belastingen",
+   "samenvatting": "Curvo legt de fiscale kant van pensioensparen uit: wat je terugkrijgt en wat je later betaalt.",
    "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
+   "url": "https://curvo.eu/nl/artikel/pensioensparen-belastingen"
   },
   {
-   "titel": "Financiële onafhankelijkheid, vroeg met pensioen (FIRE): een gids",
-   "samenvatting": "Saxo overloopt de basis van FIRE: spaarquote, het 4%-principe en de varianten van lean tot fat FIRE.",
-   "bron": "Saxo",
-   "url": "https://www.home.saxo/nl-be/learn/guides/trading-strategies/financial-independence-retire-early-fire-a-guide"
-  },
-  {
-   "titel": "Tips om je geld goed en veilig te laten renderen: ontdek FIRE",
-   "samenvatting": "Student.be introduceert FIRE voor jongeren die vroeg met beleggen willen starten.",
-   "bron": "Student.be",
-   "url": "https://www.student.be/nl/student-life/tips-om-je-geld-goed-en-veilig-te-laten-renderen-ontdek-fire/"
-  },
-  {
-   "titel": "FIRE-beweging: financieel vrij voor je pensioen",
-   "samenvatting": "De Belegger legt uit wat de FIRE-beweging inhoudt en hoe je ernaartoe werkt.",
-   "bron": "De Belegger",
-   "url": "https://www.debelegger.nl/post/fire-beweging-financieel-vrij-voor-je-pensioen"
+   "titel": "Zij gingen heel vroeg met pensioen: 'Het kan echt, ook met weinig geld'",
+   "samenvatting": "Nieuwsuur praat met mensen die al jong stopten met werken en toont hoe ze dat deden.",
+   "bron": "NOS Nieuwsuur",
+   "url": "https://nos.nl/nieuwsuur/artikel/2298130-zij-gingen-heel-vroeg-met-pensioen-het-kan-echt-ook-met-weinig-geld"
   }
  ],
  "optredens": [
@@ -1076,19 +1106,19 @@
    "opstaan": "06:25"
   },
   "week": {
-   "stappen": 7867.43,
-   "slaap": 7.46,
-   "hrv": 54.0,
-   "rhr": 49.71,
-   "water": 2.3,
-   "diep": 39.86,
+   "stappen": 9169.93,
+   "slaap": 7.15,
+   "hrv": 55.86,
+   "rhr": 49.5,
+   "water": 2.45,
+   "diep": 34.57,
    "rem": 122.57,
-   "dagen": 7,
-   "sportdagen": 0,
-   "alcoholvrij": 7,
-   "koffie": 0.67,
-   "stappen10k": 2,
-   "water3l": 1
+   "dagen": 14,
+   "sportdagen": 3,
+   "alcoholvrij": 14,
+   "koffie": 0.31,
+   "stappen10k": 8,
+   "water3l": 2
   },
   "jaar": {
    "dagen": 84,
@@ -1285,9 +1315,11 @@
    ]
   },
   "inzichten": [
-   "Gemiddeld 7.867 stappen per dag; 2 van 7 dagen boven 10.000.",
-   "Water: gemiddeld 2,3 l. Nog 0,7 l per dag tot je doel van 3 l.",
-   "7 van 7 dagen alcoholvrij."
+   "Slaap: de laatste week gemiddeld ruim 7,4 u tegenover ongeveer 6,7 u de week ervoor. Na de reisdag naar Phuket (29 nov, 2 vluchten) sliep je 8,75 en 8,61 u: je lichaam haalde slaap in.",
+   "HRV: dips naar 44-48 ms op 24, 27 en 28 nov (op 28 nov een busrit naar Phnom Penh), daarna herstel naar 55-61. Je 14-daagse gemiddelde is 56 ms bij een rusthartslag van 50.",
+   "Stappen: de eerste week telkens boven 10.000 (uitstapjes in Kampot), daarna rustiger met hotel- en zwembaddagen, laagste op 27 nov (5.301). Gemiddeld 9.170, 8 van 14 dagen boven 10k.",
+   "Water: gemiddeld 2,45 l, nog 0,55 l onder je doel van 3 l. Het laagst (1,2 l) op de reisdag met twee vluchten.",
+   "Fysiek en mentaal elke dag 2/2 genoteerd en 14 van 14 dagen alcoholvrij: vakantie doet je duidelijk goed, zonder stress in je notities."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }

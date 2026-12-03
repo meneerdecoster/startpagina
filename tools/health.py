@@ -95,7 +95,7 @@ def main():
         cursor -= dt.timedelta(days=1)
 
     w7 = [d for d in days if (today - d["date"]).days < 7 and d["date"] < today or d["date"] == today and d["logged"]]
-    w7 = [d for d in days if 0 <= (today - d["date"]).days <= 7 and d["logged"]][-7:]
+    w7 = [d for d in days if 0 <= (today - d["date"]).days <= 14 and d["logged"]][-14:]  # 14 dagen (feedback Michaël)
     w14 = [d for d in days if 0 <= (today - d["date"]).days <= 14]
 
     def series(key):
@@ -125,7 +125,7 @@ def main():
     insights = []
     if kpi["dagen"]:
         if kpi["stappen10k"] == kpi["dagen"]:
-            insights.append(f"Elke ingevulde dag deze week boven de 10.000 stappen (gemiddeld {int(kpi['stappen']):,}).".replace(",", "."))
+            insights.append(f"Elke ingevulde dag de laatste 14 dagen boven de 10.000 stappen (gemiddeld {int(kpi['stappen']):,}).".replace(",", "."))
         elif kpi["stappen"]:
             insights.append(f"Gemiddeld {int(kpi['stappen']):,} stappen per dag; {kpi['stappen10k']} van {kpi['dagen']} dagen boven 10.000.".replace(",", "."))
         if kpi["water"] is not None:
@@ -134,7 +134,7 @@ def main():
         if kpi["alcoholvrij"] == kpi["dagen"]:
             insights.append(f"{kpi['dagen']} van {kpi['dagen']} dagen alcoholvrij.")
         if last and num(last.get("slaap")) and kpi["slaap"] and num(last.get("slaap")) < kpi["slaap"] - 0.5:
-            insights.append(f"Afgelopen nacht {str(num(last.get('slaap'))).replace('.', ',')} u slaap, onder je weekgemiddelde van {str(kpi['slaap']).replace('.', ',')} u. Bedtijd was {last.get('bedtijd')}.")
+            insights.append(f"Afgelopen nacht {str(num(last.get('slaap'))).replace('.', ',')} u slaap, onder je 14-daagse gemiddelde van {str(kpi['slaap']).replace('.', ',')} u. Bedtijd was {last.get('bedtijd')}.")
         if last and num(last.get("hrv")) and kpi["hrv"] and num(last.get("hrv")) > kpi["hrv"] * 1.08:
             insights.append(f"HRV laatst gemeten op {int(num(last.get('hrv')))}, boven je gemiddelde ({int(kpi['hrv'])}). Goed hersteld.")
     if last and (today - last["date"]).days >= 2:
