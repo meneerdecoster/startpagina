@@ -70,6 +70,16 @@ def main():
             if c: ins.append(c)
         sa, sb = sum(1 for d in wa if d.get("sport") in TRUTHY), sum(1 for d in wb_ if d.get("sport") in TRUTHY)
         if sa != sb: ins.append(f"Sport: {sa} dagen de laatste week, {sb} de week ervoor.")
+    wl = [d for d in w7 if num(d.get("water")) is not None]
+    if len(wl) >= 5:
+        hi = max(wl, key=lambda d: num(d["water"])); lo = min(wl, key=lambda d: num(d["water"]))
+        f = lambda d: d["date"].strftime("%d/%m")
+        ins.append(f"Uitschieters water: hoogst op {f(hi)} ({nl(num(hi['water']))} l), laagst op {f(lo)} ({nl(num(lo['water']))} l).")
+    kw = sum(1 for d in wa if (num(d.get("koffie")) or 0) > 0); kb = sum(1 for d in wb_ if (num(d.get("koffie")) or 0) > 0)
+    if kw != kb and (len(wa) >= 3 and len(wb_) >= 3): ins.append(f"Koffie: op {kw} van de laatste {len(wa)} dagen, tegenover {kb} van {len(wb_)} de week ervoor.")
+    sp = [d for d in logged if d.get("sport") in TRUTHY]
+    if sp and not w["sport"]:
+        ins.append(f"Geen sportdag in de laatste 14 dagen; de laatste was {sp[-1]['date'].strftime('%d/%m')} ({(sp[-1].get('sporttype') or 'sport').lower()}).")
     if last and (today - last["date"]).days >= 2:
         ins.insert(0, f"Laatste invoer was {last['date'].strftime('%d/%m')}. Even bijwerken?")
     if not logged: ins.append("Nog niets ingevuld dit jaar.")

@@ -9,17 +9,17 @@
    "notitie": null
   },
   "week": {
-   "dagen": 7,
-   "water": 2.22,
-   "koffie": 0.57,
+   "dagen": 13,
+   "water": 2.32,
+   "koffie": 0.31,
    "sport": 0,
    "sauna": 0,
-   "alcoholvrij": 7,
+   "alcoholvrij": 13,
    "alcohol": 0,
    "fysiek": 2.0,
    "mentaal": 2.0,
    "ziek": 0,
-   "water25": 4
+   "water25": 8
   },
   "jaar": {
    "dagen": 51,
@@ -31,10 +31,6 @@
   },
   "reeksen": {
    "water": [
-    {
-     "d": "2026-11-19",
-     "v": 2.49
-    },
     {
      "d": "2026-11-20",
      "v": 1.33
@@ -86,14 +82,14 @@
     {
      "d": "2026-12-02",
      "v": 1.66
+    },
+    {
+     "d": "2026-12-03",
+     "v": null
     }
    ],
    "koffie": [
     {
-     "d": "2026-11-19",
-     "v": 0.0
-    },
-    {
      "d": "2026-11-20",
      "v": 0.0
     },
@@ -144,14 +140,14 @@
     {
      "d": "2026-12-02",
      "v": 1.0
+    },
+    {
+     "d": "2026-12-03",
+     "v": null
     }
    ],
    "alcohol": [
     {
-     "d": "2026-11-19",
-     "v": 0.0
-    },
-    {
      "d": "2026-11-20",
      "v": 0.0
     },
@@ -202,12 +198,20 @@
     {
      "d": "2026-12-02",
      "v": 0.0
+    },
+    {
+     "d": "2026-12-03",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Water: gemiddeld 2,22 l per dag. Nog 0,28 l tot je doel van 2,5 l.",
-   "7 van 7 dagen alcoholvrij."
+   "Water: gemiddeld 2,32 l per dag over 14 dagen (doel 2,5 l).",
+   "De laatste 7 dagen zat je met 2,22 l lager dan de week ervoor (2,45 l); in beide weken haalde je op 4 van de 7 dagen de 2,5 l.",
+   "Uitschieters: 24/11 was je beste dag (3,43 l), 29/11 de laagste (1,0 l).",
+   "Koffie: je dronk de laatste 7 dagen op 4 dagen een kop, de week ervoor geen enkele.",
+   "Alcoholvrij: alle 13 ingevulde dagen.",
+   "Sport: geen sportdag in 14 dagen, de laatste was 16/11 (wandelen). Conclusie: goed gehydrateerd en alcoholvrij, maar beweging ontbreekt."
   ]
  },
  "header": {
