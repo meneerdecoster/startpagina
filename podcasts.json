@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02T16:06:05+01:00",
+ "bijgewerkt": "2026-12-03T12:05:19+01:00",
  "podcasts": [
   {
    "show": "De Lange Termijn",
@@ -54,9 +54,22 @@
    "show_url": "https://open.spotify.com/search/De%20Beursvoyeurs/podcasts",
    "afleveringen": [
     {
-     "titel": "Hongkong-trader Brecht Van de Vyvere: 'Voor mij staan alle AI-lichten nog op groen'",
+     "titel": "Hongkong-trader Brecht Van de Vyvere: ‘Voor mij staan alle AI-lichten nog op groen’",
+     "datum": "2026-12-02",
      "url": "https://omny.fm/shows/de-beursvoyeurs/hongkong-trader-brecht-van-de-vyvere-voor-mij-staan-alle-ai-lichten-nog-op-groen",
-     "kort": "Live special van Finance Avenue: panel over de volatiele markt en of er een eindejaarsrally komt, met Hongkong-trader en ex-Beursrally-winnaar Brecht Van de Vyvere."
+     "kort": "Komt er nog een eindejaarsrally? Het was zaterdag een van de meest gestelde vragen onder het publiek op de beleggersbeurs Finance Avenue. In een speciale live-editie van De Beursvoyeurs buigen we ons over het grillige beursklimaat en zoeken we samen met…"
+    },
+    {
+     "titel": "Clip \"BONUS | Beursrally LIVE: ‘Op 8 december zie ik een grote trigger voor Booking’",
+     "datum": "2026-12-02",
+     "url": "https://omny.fm/shows/de-beursvoyeurs/clip-bonus-beursrally-live-op-8-december-zie-ik-een-grote-trigger-voor-booking",
+     "kort": "Tijdens de tiende editie van de Beursrally schuiven we elke woensdag van 12 tot 12.30 uur aan tafel met een van de koplopers van onze beurswedstrijd. Samen met De Tijd-journaliste Ellen Vermorgen en Gert Bakelants van De Belegger bespreken we hun aanpak en…"
+    },
+    {
+     "titel": "Ex-judoka Heidi Rakels: ‘Ik versla al een paar jaar de Nasdaq, maar doe vooral niet wat ik doe’",
+     "datum": "2026-11-25",
+     "url": "https://omny.fm/shows/de-beursvoyeurs/ex-judoka-heidi-rakels-ik-versla-al-een-paar-jaar-de-nasdaq-maar-doe-vooral-niet-wat-ik-doe",
+     "kort": "Nvidia-topman Jensen Huang keert terug als CEO. Van een plottwist gesproken! Heidi Rakels, voormalig judoka en medeoprichtster van cybersecuritybedrijf GuardSquare, is te gast bij De Beursvoyeurs. Na de verkoop van haar bedrijf keerde ze terug naar twee oude…"
     }
    ]
   }
