@@ -1,10 +1,16 @@
 {
- "bijgewerkt": "2026-12-03T12:05:19+01:00",
+ "bijgewerkt": "2026-12-03T12:12:00+01:00",
  "podcasts": [
   {
    "show": "De Lange Termijn",
    "show_url": "https://open.spotify.com/show/2s8EwhUs3YoaU5mnjtkBWz",
    "afleveringen": [
+    {
+     "titel": "#212 - Lessen van Buffett, en waarom cybersecurity wint",
+     "datum": "2026-12-03",
+     "url": "https://podcasters.spotify.com/pod/show/jasper-oelers6/episodes/212---Lessen-van-Buffett--en-waarom-cybersecurity-wint-e3te7lj",
+     "kort": "Warren Buffett is overleden, op zijn 96e. Twan en Jasper kiezen de lessen die blijven: van 2.000 automerken die er drie werden tot zijn allerlaatste brief over vriendelijkheid. Daarnaast: waarom steeg cybersecurity dwars door de crash, en wat vertelde de CEO…"
+    },
     {
      "titel": "#211 - De zeldzaamste beursweek in 30 jaar: wat nu?",
      "datum": "2026-11-26",
@@ -16,12 +22,6 @@
      "datum": "2026-11-19",
      "url": "https://podcasters.spotify.com/pod/show/jasper-oelers6/episodes/210---NVIDIA-zonder-Jensen-voor-10x-de-winst--Een-koopje-e3skon1",
      "kort": "Nvidia zonder Jensen Huang, maar mét Jasper, want hij is nu eindelijk Team Nvidia. Het aandeel is in 14 jaar niet zo goedkoop geweest, en dat was het moment om een positie te openen. Twan en Jasper bespreken of de chippers na de daling een kans zijn, en…"
-    },
-    {
-     "titel": "#209 - Stealth bear market: waarom Twan en Jasper kopen",
-     "datum": "2026-11-12",
-     "url": "https://podcasters.spotify.com/pod/show/jasper-oelers6/episodes/209---Stealth-bear-market-waarom-Twan-en-Jasper-kopen-e3s5c7d",
-     "kort": "Op donderdag 5 november zakte de Nasdaq 100 6,5% op één dag. Zo'n dag zie je maar op 0,3% van alle beursdagen. Toch staat de S&P 500 nog maar 3% van de top. Twan en Jasper leggen uit waarom dit een stealth bear market is: geld vlucht naar veilige namen als…"
     }
    ]
   },
@@ -58,12 +58,6 @@
      "datum": "2026-12-02",
      "url": "https://omny.fm/shows/de-beursvoyeurs/hongkong-trader-brecht-van-de-vyvere-voor-mij-staan-alle-ai-lichten-nog-op-groen",
      "kort": "Komt er nog een eindejaarsrally? Het was zaterdag een van de meest gestelde vragen onder het publiek op de beleggersbeurs Finance Avenue. In een speciale live-editie van De Beursvoyeurs buigen we ons over het grillige beursklimaat en zoeken we samen met…"
-    },
-    {
-     "titel": "Clip \"BONUS | Beursrally LIVE: ‘Op 8 december zie ik een grote trigger voor Booking’",
-     "datum": "2026-12-02",
-     "url": "https://omny.fm/shows/de-beursvoyeurs/clip-bonus-beursrally-live-op-8-december-zie-ik-een-grote-trigger-voor-booking",
-     "kort": "Tijdens de tiende editie van de Beursrally schuiven we elke woensdag van 12 tot 12.30 uur aan tafel met een van de koplopers van onze beurswedstrijd. Samen met De Tijd-journaliste Ellen Vermorgen en Gert Bakelants van De Belegger bespreken we hun aanpak en…"
     },
     {
      "titel": "Ex-judoka Heidi Rakels: ‘Ik versla al een paar jaar de Nasdaq, maar doe vooral niet wat ik doe’",
