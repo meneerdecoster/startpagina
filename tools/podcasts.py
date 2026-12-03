@@ -13,6 +13,8 @@ SHOWS = [
   {"show": "Mind to Invest", "term": "Mind to Invest", "terms": ["Mind to Invest", "Mind to Invest Archer", "Archer Academy", "Mind to Invest podcast"], "match": "mind to invest",
    "yt": "UCyYqCWGMWLWyoaGNIrO_Dag", "yt_re": r"EP\s?\d+",
    "show_url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts"},
+  {"show": "De Beursvoyeurs", "term": "De Beursvoyeurs", "terms": ["De Beursvoyeurs", "Beursvoyeurs De Tijd"], "match": "beursvoyeurs",
+   "show_url": "https://open.spotify.com/search/De%20Beursvoyeurs/podcasts"},
 ]
 UA = {"User-Agent": "Mozilla/5.0 (startpagina podcasts)"}
 
