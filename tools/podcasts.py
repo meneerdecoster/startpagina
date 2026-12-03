@@ -9,7 +9,7 @@ from zoneinfo import ZoneInfo
 
 SHOWS = [
   {"show": "De Lange Termijn", "term": "De Lange Termijn", "match": "lange termijn",
-   "show_url": "https://open.spotify.com/show/2s8EwhUs3YoaU5mnjtkBWz"},
+   "show_url": "https://open.spotify.com/show/2s8EwhUs3YoaU5mnjtkBWz", "spotify_id": "2s8EwhUs3YoaU5mnjtkBWz"},
   {"show": "Mind to Invest", "term": "Mind to Invest", "terms": ["Mind to Invest", "Mind to Invest Archer", "Archer Academy", "Mind to Invest podcast"], "match": "mind to invest",
    "yt": "UCyYqCWGMWLWyoaGNIrO_Dag", "yt_re": r"EP\s?\d+",
    "show_url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts"},
@@ -67,6 +67,46 @@ def episodes(feed, n=3):
     for e in out: e.pop("_ts")
     return out[:n]
 
+def _walk(o, out):
+    if isinstance(o, dict):
+        u = str(o.get("uri") or "")
+        if u.startswith("spotify:episode:"):
+            out.append(o)
+        for v in o.values(): _walk(v, out)
+    elif isinstance(o, list):
+        for v in o: _walk(v, out)
+
+def spotify_latest(sid, n=3):
+    """Controle rechtstreeks bij Spotify (embed-pagina van de show, nieuwste bovenaan). Geeft [] bij elk probleem."""
+    try:
+        h = get("https://open.spotify.com/embed/show/" + sid).decode("utf-8", "replace")
+        m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', h, re.S)
+        raw = []; _walk(json.loads(m.group(1)), raw)
+    except Exception as ex:
+        print("spotify-controle mislukt:", ex); return []
+    out, seen = [], set()
+    for o in raw:
+        eid = o["uri"].split(":")[-1]
+        if eid in seen: continue
+        seen.add(eid)
+        t = o.get("title") or o.get("name") or ""
+        rd = o.get("releaseDate")
+        iso = str((rd.get("isoString") if isinstance(rd, dict) else rd) or o.get("isoReleaseDate") or "")[:10]
+        if not t: continue
+        out.append({"titel": clean(t, 160), "datum": iso if re.match(r"\d{4}-\d\d-\d\d$", iso) else "",
+                    "url": "https://open.spotify.com/episode/" + eid, "kort": clean(o.get("description") or o.get("subtitle") or "")})
+    return out[:n]
+
+def norm(t): return re.sub(r"[^a-z0-9]", "", (t or "").lower())[:40]
+
+def merge_spotify(eps, sp):
+    """Staat de nieuwste Spotify-aflevering niet in de RSS-lijst, zet ze dan vooraan."""
+    if not sp: return eps
+    known = {norm(e["titel"]) for e in eps}
+    new = [e for e in sp[:1] if norm(e["titel"]) not in known and not (e["datum"] and eps and e["datum"] < eps[0]["datum"])]
+    for e in new: print("nieuwer op Spotify dan in RSS:", e["titel"])
+    return new + eps
+
 def main():
     old = {}
     try: old = {p["show"]: p for p in json.load(open("podcasts.json", encoding="utf-8")).get("podcasts", [])}
@@ -79,6 +119,8 @@ def main():
                 if not s.get("yt"): raise
                 print("terugval YouTube-feed:", ex); eps = yt_episodes(s["yt"], s["yt_re"])
                 if not eps: raise
+            eps = [e for e in eps if not re.match(r"(?i)^\s*(clip|trailer)\b", e["titel"])] or eps
+            if s.get("spotify_id"): eps = merge_spotify(eps, spotify_latest(s["spotify_id"]))
             for e in eps:
                 if not e["url"]: e["url"] = s["show_url"]
             pods.append({"show": s["show"], "show_url": s["show_url"], "afleveringen": eps})
