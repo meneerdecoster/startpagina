@@ -25,7 +25,9 @@ def main():
     streak, cur = 0, (today if last and last["date"] == today else today - dt.timedelta(days=1))
     while by.get(cur, {}).get("logged"):
         streak += 1; cur -= dt.timedelta(days=1)
-    w7 = [d for d in logged if 0 <= (today - d["date"]).days <= 6]
+    w7 = [d for d in logged if 0 <= (today - d["date"]).days <= 13]
+    wa = [d for d in logged if 0 <= (today - d["date"]).days <= 6]
+    wb_ = [d for d in logged if 7 <= (today - d["date"]).days <= 13]
     w14 = [d for d in days if 0 <= (today - d["date"]).days <= 13]
     series = lambda k: [{"d": d["date"].isoformat(), "v": num(d.get(k)) if d["logged"] else None} for d in w14]
     k = lambda key: [num(d.get(key)) for d in w7]
@@ -52,9 +54,22 @@ def main():
             ins.append(f"Water: gemiddeld {nl(w['water'])} l per dag. " + (f"Nog {nl(gap)} l tot je doel van 2,5 l." if gap > 0 else "Doel van 2,5 l gehaald."))
         if w["alcoholvrij"] == w["dagen"]: ins.append(f"{w['dagen']} van {w['dagen']} dagen alcoholvrij.")
         elif w["alcohol"]: ins.append(f"{nl(w['alcohol'])} glazen alcohol in {w['dagen']} dagen.")
-        if w["sport"]: ins.append(f"{w['sport']} sportdag{'en' if w['sport'] != 1 else ''} deze week.")
-        if w["sauna"]: ins.append(f"{w['sauna']}× in de sauna deze week.")
+        if w["sport"]: ins.append(f"{w['sport']} sportdag{'en' if w['sport'] != 1 else ''} in 14 dagen.")
+        if w["sauna"]: ins.append(f"{w['sauna']}× in de sauna in 14 dagen.")
         if w["ziek"]: ins.append(f"{w['ziek']} dag{'en' if w['ziek'] != 1 else ''} ziek gemeld.")
+    # conclusies: laatste 7 dagen vs de 7 daarvoor (enkel cijfers; notities worden nooit gebruikt)
+    def cmp(key, label, unit, hi_good=True, thr=0.15):
+        a = avg([num(d.get(key)) for d in wa]); b = avg([num(d.get(key)) for d in wb_])
+        if a is None or b is None or not b: return None
+        ch = (a - b) / abs(b)
+        if abs(ch) < thr: return None
+        up = ch > 0
+        return f"{label}: gemiddeld {nl(a)}{unit} de laatste 7 dagen tegenover {nl(b)}{unit} de week ervoor ({'hoger' if up else 'lager'}" + (", goed bezig)." if up == hi_good else ")." )
+    if len(wa) >= 3 and len(wb_) >= 3:
+        for c in (cmp("water", "Water", " l"), cmp("koffie", "Koffie", "", hi_good=False), cmp("fysiek", "Fysiek gevoel", ""), cmp("mentaal", "Mentaal gevoel", "")):
+            if c: ins.append(c)
+        sa, sb = sum(1 for d in wa if d.get("sport") in TRUTHY), sum(1 for d in wb_ if d.get("sport") in TRUTHY)
+        if sa != sb: ins.append(f"Sport: {sa} dagen de laatste week, {sb} de week ervoor.")
     if last and (today - last["date"]).days >= 2:
         ins.insert(0, f"Laatste invoer was {last['date'].strftime('%d/%m')}. Even bijwerken?")
     if not logged: ins.append("Nog niets ingevuld dit jaar.")
