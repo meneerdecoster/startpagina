@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04T04:27:01+07:00",
+ "bijgewerkt": "2026-12-05T05:10:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -23,195 +23,211 @@
   "Brazilië",
   "Argentinië",
   "Japan",
-  "Ethiopië"
+  "Ethiopië",
+  "Madagaskar"
  ],
  "nieuws": [
   {
-   "titel": "940 nieuwe planten en dieren ontdekt in Oost-Afrika",
-   "samenvatting": "Onderzoekers vonden in tien jaar tijd bijna duizend nieuwe soorten. Er zit zelfs een vleermuis bij die eruitziet alsof hij lacht!",
+   "titel": "Daan uit Vlissingen maakt de mooiste surprise van Nederland",
+   "samenvatting": "Voor Sinterklaas maakte Daan een surprise die uitgeroepen werd tot de mooiste van het land. Wat zou erin zitten?",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642084-bijna-duizend-nieuwe-planten-en-dieren-ontdekt"
+   "url": "https://jeugdjournaal.nl/l/2642203"
   },
   {
-   "titel": "Kinderen demonstreren: hun klas dreigt te verdwijnen",
-   "samenvatting": "Kinderen komen in actie omdat hun klas weg moet. Ze laten luid horen wat ze ervan vinden.",
+   "titel": "Een man neemt het wiel van een maanwagentje mee",
+   "samenvatting": "Iemand die bij NASA werkte nam een wiel van een maanwagentje mee en wilde het verkopen. Dat mocht natuurlijk niet.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642004-kinderen-demonstreren-tegen-het-verdwijnen-van-hun-klas"
+   "url": "https://jeugdjournaal.nl/artikel/2642260-nasa-medewerker-steelt-wiel-van-maanwagentje-en-zet-het-te-koop"
   },
   {
-   "titel": "Faah en huss huss huss zijn de woorden van het jaar",
-   "samenvatting": "'Faah' is het Kinderwoord van 2026 en 'huss huss huss' het Tienerwoord. Ken jij ze al?",
-   "bron": "VRT",
-   "url": "https://vrt.be/nl/over-ons/nieuws-over-vrt/faah-en-huss-huss-huss-verkozen-als-kinder-en-tienerwoord-van-2026"
+   "titel": "Vrienden rijden rond met duizenden kerstlichtjes op hun auto's",
+   "samenvatting": "Een groep vrienden versierde hun auto's met duizenden lichtjes. Wat een feestelijk gezicht!",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2642200"
   },
   {
-   "titel": "De best beluisterde muziek van 2026",
-   "samenvatting": "Spotify maakte bekend welke muziek dit jaar het meest werd beluisterd. Zat jouw lievelingsnummer erbij?",
+   "titel": "Een man vindt een zeldzame Lego-octopus op het strand",
+   "samenvatting": "Een Engelsman vond tussen het zand een zeldzame Lego-octopus. Verzamelaars kennen dat speeltje goed.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2641964-de-best-beluisterde-muziek-van-2026-is"
+   "url": "https://jeugdjournaal.nl/l/2641953"
   }
  ],
  "dieren": [
   {
-   "titel": "Babycapibara's spelen in de dierentuin",
+   "titel": "Babyotters spelen in de dierentuin",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=0EBIi3Fo-PU",
+   "url": "https://www.youtube.com/watch?v=92q1wAcB_Cw",
    "soort": "video"
   },
   {
-   "titel": "Een rode-pandajong speelt in de dierentuin",
+   "titel": "Drie schattige babykonijntjes spelen samen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=jU6Y407x3jo",
+   "url": "https://www.youtube.com/watch?v=rZB06p7SaMc",
    "soort": "video"
   },
   {
-   "titel": "Pandajongen spelen samen in de bomen",
+   "titel": "Kuikentjes, eendjes en lammetjes in de wei",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=QJMNKimCwbw",
+   "url": "https://www.youtube.com/watch?v=mI23EyJz49s",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-04",
-  "naam": "Ethiopië",
-  "hoofdstad": "Addis Abeba",
-  "vlag": "🇪🇹",
-  "iso2": "et",
-  "iso": "231",
-  "lat": 9.1,
-  "lon": 40.5,
-  "inwoners": "ongeveer 130 miljoen",
+  "datum": "2026-12-05",
+  "naam": "Madagaskar",
+  "hoofdstad": "Antananarivo",
+  "vlag": "🇲🇬",
+  "iso2": "mg",
+  "iso": "450",
+  "lat": -18.8,
+  "lon": 47.0,
+  "inwoners": "ongeveer 31 miljoen",
   "weetjes": [
-   "Ethiopië ligt in Oost-Afrika en heeft geen kust: er is geen zee. De hoofdstad Addis Abeba ligt zo hoog in de bergen dat het er ook overdag fris kan zijn.",
-   "Koffie komt oorspronkelijk uit Ethiopië! Een oude legende vertelt dat een geitenhoeder merkte dat zijn geiten heel energiek werden van de rode besjes van de koffieplant.",
-   "In Ethiopië gebruiken ze een eigen kalender met 13 maanden. Twaalf maanden duren 30 dagen en de dertiende is heel kort."
+   "Madagaskar is een enorm eiland in de Indische Oceaan, voor de kust van Afrika. Het is het op drie na grootste eiland van de wereld.",
+   "Veel dieren en planten leven alleen op Madagaskar, zoals de ringstaartmaki. Die hebben een lange gestreepte staart en zitten graag in de zon.",
+   "Op Madagaskar groeien reuzachtige baobabbomen met een superdikke stam. Het land is ook beroemd om zijn vanille."
   ]
  },
  "raadsel": {
-  "vraag": "Wat is van jou, maar gebruiken anderen het vaker dan jij?",
-  "oplossing": "naam",
-  "uitleg": "Anderen gebruiken je naam om jou te roepen, veel vaker dan jijzelf.",
+  "vraag": "Ik heb twee wijzers en een gezicht, maar geen mond of ogen. Wat ben ik?",
+  "oplossing": "klok",
+  "uitleg": "Een klok heeft een wijzerplaat, die je het 'gezicht' van de klok noemt, en twee wijzers.",
   "opties": [
-   "naam",
-   "fiets",
-   "jas"
+   "klok",
+   "kompas",
+   "kaart"
   ]
  },
  "mensen": [
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Ben je klaar?'",
-   "samenvatting": "Kijk en luister naar de officiële clip van 'Ben je klaar?'.",
+   "titel": "Pommelien Thijs deelt 'Wachten op Gedoe'",
+   "samenvatting": "Pommelien Thijs bracht een nieuwe single uit. Lees er meer over.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/04/nieuwe-singles-pommelien-thijs-wachten-op-gedoe/"
+  },
+  {
+   "label": "Camille",
+   "titel": "Camille: 'Kleur'",
+   "samenvatting": "Kijk en luister naar de officiële clip van 'Kleur'.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=oZM8Y3dBNTM"
+   "video": "https://www.youtube.com/watch?v=_d-EDhZWQsw"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'Zonde'",
-   "samenvatting": "Kijk en luister naar 'Zonde' van Aaron Blommaert.",
+   "titel": "Aaron Blommaert: 'Donderdag'",
+   "samenvatting": "Kijk en luister naar 'Donderdag' van Aaron Blommaert.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=TUFuwAodh9c"
+   "video": "https://www.youtube.com/watch?v=H0_o8x_JXHI"
+  },
+  {
+   "label": "Maksim",
+   "titel": "Maksim: 'Ik Mis Je Elke Dag'",
+   "samenvatting": "Kijk en luister naar Maksim.",
+   "bron": "YouTube",
+   "video": "https://www.youtube.com/watch?v=jjQ7WQFws1g"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Selam uit Ethiopië 🇪🇹",
-   "sub": "Vandaag ontdek je Ethiopië, schattige pandajongen en een vlinder van papier.",
+   "titel": "Goeiemorgen, Ida! Hallo uit Madagaskar 🇲🇬",
+   "sub": "Vandaag ontdek je Madagaskar, babyotters en een kerstkaart met een handenboom.",
    "iconen": [
-    "🇪🇹",
-    "☕",
-    "🐼",
-    "🦋",
+    "🇲🇬",
+    "🦦",
+    "🎄",
+    "🍲",
     "📰",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida! Tijd voor een pauze 🍚",
-   "sub": "Bekijk het eten van de dag en los het raadsel over je naam op.",
+   "titel": "Hoi Ida! Tijd voor een pauze 🍲",
+   "sub": "Bekijk de rode linzensoep van de dag en kraak het raadsel over het gat.",
    "iconen": [
-    "🍚",
+    "🍲",
     "🧩",
-    "🇪🇹",
-    "🐼",
-    "🦋",
-    "📰"
+    "🇲🇬",
+    "🐰",
+    "🎄",
+    "🎵"
    ]
   },
   "avond": {
-   "titel": "Fijne avond, Ida 🌙",
-   "sub": "Nog even kijken naar de babycapibara's en lezen over de lachende vleermuis?",
+   "titel": "Goeienavond, Ida! 🌙",
+   "sub": "Kijk nog even naar de babykonijntjes en lees het nieuws over de mooiste surprise.",
    "iconen": [
     "🌙",
-    "🦇",
+    "🐰",
     "📰",
-    "⭐",
-    "🇪🇹",
-    "📚"
+    "🎵",
+    "🎄",
+    "⭐"
    ]
   },
   "nacht": {
-   "titel": "Slaap lekker, Ida 😴",
-   "sub": "Morgen staat er weer een nieuw land en een nieuw raadsel klaar.",
+   "titel": "Slaap lekker, Ida! 🌟",
+   "sub": "Morgen wachten er weer een nieuw land, nieuwe diertjes en een nieuwe knutsel.",
    "iconen": [
+    "🌟",
     "😴",
     "🌙",
-    "⭐",
-    "🛏️",
-    "🧸",
-    "💤"
+    "🦦",
+    "🇲🇬",
+    "🎄"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een vlinder van gevouwen papier",
-  "intro": "Vouw gekleurd papier als een accordeon en maak er een vrolijke vlinder van.",
+  "titel": "Een kerstkaart met een boom van handafdrukken",
+  "intro": "Met je eigen handen maak je een kerstboom die je kan opsturen of weggeven.",
   "materiaal": [
-   "Een vel gekleurd papier",
+   "Een stuk wit of gekleurd karton",
+   "Groen papier",
    "Een schaar",
-   "Een wasknijper",
-   "Een stift of stickers om te versieren"
+   "Lijm",
+   "Stiften of een gele ster van papier"
   ],
   "stappen": [
-   "Vouw het papier als een accordeon: telkens ongeveer 2 cm omplooien, heen en weer.",
-   "Knijp het gevouwen papier in het midden vast met de wasknijper.",
-   "Spreid de twee kanten open tot twee waaiervormige vleugels.",
-   "Knip de uiteinden van de vleugels rond of in een golfje.",
-   "Versier de vleugels met stippen, strepen of stickers.",
-   "Teken twee voelsprieten op een stukje papier en klem ze achter de wasknijper."
+   "Vouw het karton dubbel, zodat je een kaart krijgt.",
+   "Trek je hand vijf keer over op het groene papier.",
+   "Knip de vijf handen uit.",
+   "Plak ze op de kaart: twee onderaan, twee in het midden, één bovenaan, zodat het een boom lijkt.",
+   "Teken een bruine stam, een gele ster en bolletjes met je stiften.",
+   "Schrijf binnen een lieve boodschap en geef de kaart aan iemand."
   ],
-  "tip": "Gebruik papier met twee kleuren voor een extra mooie vlinder.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/1135-3d-vlinder-van-papier",
-  "bron": "Tutkit"
+  "tip": "Gebruik handen van verschillende groottes voor een boom die er extra vrolijk uitziet.",
+  "url": "https://www.kidsproof.nl/utrecht/blog/10-x-kerstknutsels-met-kinderen",
+  "bron": "Kidsproof"
  },
  "eten": {
-  "titel": "Traybake met kip, rijst en bonen",
-  "intro": "Alles gaat samen in één schaal in de oven: een vullend, gezond gerecht met kip, rijst en bonen.",
+  "titel": "Rode linzensoep met wortel en tomaat",
+  "intro": "Een warme, gezonde soep die je met een stukje brood op tafel zet.",
   "ingredienten": [
-   "450 g kippenbouten zonder bot en vel",
-   "270 g basmatirijst",
-   "200 g maïs uit blik",
-   "270 g witte bonen uit blik",
-   "270 g kidneybonen uit blik",
-   "1 bussel lente-ui",
-   "550 ml kokend water + 50 ml extra",
-   "2 kippenbouillonblokjes",
-   "80 g tomatenpuree",
-   "1 el knoflookpoeder, 1,5 el currypoeder, 1 tl kurkuma",
-   "2 el olijfolie, peper en zout"
+   "250 g rode linzen",
+   "1 ui",
+   "2 wortels",
+   "1 teentje look",
+   "1 el olijfolie",
+   "1 blik tomatenblokjes (400 g)",
+   "1 l groentebouillon",
+   "1 tl komijnpoeder (naar smaak)",
+   "1 schep yoghurt per kom",
+   "4 stukken brood"
   ],
   "stappen": [
-   "Zet de oven op 200 graden (met hulp van een volwassene).",
-   "Snijd de kip in hapklare stukjes (met hulp van een volwassene) en leg ze met de rijst, maïs, bonen en lente-ui in een grote ovenschaal.",
-   "Los de bouillonblokjes op in het kokende water en roer er de tomatenpuree, de kruiden en de olie door (met hulp van een volwassene).",
-   "Giet het mengsel over de schaal, roer goed en dek af met aluminiumfolie.",
-   "Laat 45 minuten garen, haal de folie eraf, voeg het extra water toe en laat nog 15 minuten bakken (met hulp van een volwassene).",
-   "Dek weer af en laat 10 minuten rusten. Maak de rijst los met een vork."
+   "Pel de ui en de look en snijd ze klein, met hulp van een volwassene.",
+   "Schil de wortels en snijd ze in kleine stukjes.",
+   "Verwarm de olijfolie in een pan en bak de ui, de look en de wortel 5 minuten, met hulp van een volwassene.",
+   "Voeg de gespoelde linzen, de tomatenblokjes, de bouillon en de komijn toe.",
+   "Laat de soep 20 minuten zachtjes koken tot de linzen zacht zijn.",
+   "Mix de soep met hulp van een volwassene fijn of laat ze met stukjes.",
+   "Schep ze in kommen met een lepel yoghurt en brood erbij."
   ],
-  "tip": "Heb je het liever niet kruidig? Gebruik dan minder currypoeder.",
-  "url": "https://njam.tv/recepten/traybake-met-kip-rijst-en-bonen",
-  "bron": "njam!"
+  "tip": "Pas de komijn aan: wie het liever mild heeft, laat ze weg.",
+  "url": "https://www.mindyourfeed.nl/recepten/diner/rode-linzensoep-met-kikkererwten",
+  "bron": "Mind Your Feed"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -232,6 +248,7 @@
   "Pompoensoep met broodjes",
   "Visovenschotel met spinazie en aardappelschijfjes",
   "Groentelasagne",
-  "Traybake met kip, rijst en bonen"
+  "Traybake met kip, rijst en bonen",
+  "Rode linzensoep met wortel en tomaat"
  ]
 }
