@@ -1,33 +1,34 @@
 {
- "bijgewerkt": "2026-12-04T04:16:25+07:00",
+ "bijgewerkt": "2026-12-05T04:20:00+07:00",
  "vandaag": [
   {
    "bron": "Mich",
-   "wanneer": "Vr 4 – Zo 6 dec",
-   "wat": "Verblijf in Phuket (Panwa Beach en HOMA Phuket Town) t/m zondag 6 dec"
+   "wanneer": "Za 5 – Vr 11 dec",
+   "wat": "Verblijf in Phuket: vandaag nog HOMA Phuket Town, vanaf zondag 6 dec een villa in Chalong t/m 11 dec"
   },
   {
    "bron": "ETF",
    "wanneer": "Vr 4 dec",
-   "wat": "VS-werkgelegenheidscijfers om 14:30 (BE): richtinggevend voor de Fed-beslissing van volgende week"
-  },
-  {
-   "bron": "ETF",
-   "wanneer": "Do 3 dec",
-   "wat": "Bitcoin kelderde ruim 10% naar ± 53.500 dollar na een NSA-waarschuwing over cryptografie; zilver steeg 2,8%"
+   "wat": "Bitcoin zakte voor het eerst sinds augustus 2024 tot rond 50.000 dollar; amper 6.000 banen minder in de VS in november"
   },
   {
    "bron": "ETF",
    "wanneer": "Wo 9 dec",
-   "wat": "Fed-beslissing: een renteverhoging van 0,25 punt wordt breed verwacht, 10-jaarsrente staat boven 5%"
+   "wat": "Fed-beslissing volgende week: een renteverhoging van minstens 0,25 punt zit volledig ingeprijsd"
   }
  ],
  "markten": [
   {
-   "titel": "Bitcoin zakt ruim 10% naar ongeveer 53.500 dollar na NSA-waarschuwing over cryptografie",
-   "samenvatting": "Raakt je bitcoin: analisten linken de uitverkoop aan de oproep van de Amerikaanse NSA om snel over te stappen op quantumbestendige cryptografie. Ze noemen 57.700 en 60.000 dollar als weerstand en 50.000 dollar als mogelijk volgend doel naar beneden.",
-   "bron": "Kitco",
-   "url": "https://www.kitco.com/news/article/2026-12-03/gold-pushes-above-3750-bitcoin-drops-11-cybersecurity-threats"
+   "titel": "Bitcoin zakt tot rond 50.000 dollar, eerste keer sinds augustus 2024",
+   "samenvatting": "Raakt je bitcoin: een slide van 6% tot ongeveer 50.330 dollar brengt het verlies over 48 uur op zo'n 15%. Beleggers verkopen tokens die kwetsbaar lijken voor AI en quantum-aanvallen op encryptie, terwijl 'quantumveilige' tokens stijgen.",
+   "bron": "Kitco (Reuters)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/bitcoin-slides-towards-50000-ai-threat-encryption-sends-investors"
+  },
+  {
+   "titel": "Amerikaanse banenmarkt krimpt met 6.000 banen: Fed-renteverhoging volgende week blijft rond",
+   "samenvatting": "Raakt je obligatie-ETF en je aandelen-ETF: de payrolls zakten in november met 6.000 terwijl analisten +90.000 verwachtten. Markten prijzen volgende week toch een renteverhoging van minstens 0,25 punt in; de dollarindex zakte 0,22% tot 104,86.",
+   "bron": "Kitco (Reuters)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
   },
   {
    "titel": "Wall Street: Nasdaq zakt door Nvidia, cybersecurity-aandelen schieten omhoog",
@@ -36,123 +37,135 @@
    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
   },
   {
-   "titel": "Zilver stijgt 2,8% naar 46 dollar na zwakke Amerikaanse banencijfers",
-   "samenvatting": "Raakt je zilver: ADP meldde maar 76.000 nieuwe banen in november, wat de kans op een agressieve Fed verkleint. Zilver deed het beter dan goud (3.679 dollar), de goud-zilververhouding zakte naar ongeveer 80.",
-   "bron": "USAGOLD",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-3-2026/"
-  },
-  {
-   "titel": "Amerikaanse 10-jaarsrente boven 5%: markt rekent op renteverhoging op 9 december",
-   "samenvatting": "Raakt je obligatie-ETF: sterke vacature- en industriecijfers duwden de rente omhoog; een verhoging van 0,25 punt is het meest verwacht, met een kleine kans (11%) op 0,50 punt.",
-   "bron": "InvestingLive",
-   "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+   "titel": "Zilver zakt van boven 45 naar ongeveer 43 dollar",
+   "samenvatting": "Raakt je zilver: na een opmars boven 45 dollar op donderdag zoekt zilver vrijdag houvast rond 43 dollar, terwijl het in de dagen ervoor nog steeg op zwakke Amerikaanse banencijfers.",
+   "bron": "FXStreet",
+   "url": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-struggles-to-find-footing-near-4300-202612040921"
   }
  ],
  "tech": [
   {
    "label": "AI × Cryptografie",
-   "titel": "AI-onderzoeksmodel vindt quantumalgoritme dat aan post-quantumstandaarden raakt",
-   "samenvatting": "Anthropic publiceerde vier papers over een quantumalgoritme tegen gestructureerde roostercryptografie, ontdekt door een intern onderzoeksmodel. Volgens evaluatoren breekt het de standaarden ML-KEM en ML-DSA niet: je hebt nog steeds een grote quantumcomputer nodig, al kan vervolgonderzoek efficiëntere aanvallen opleveren.",
-   "bron": "CIO",
-   "url": "https://www.cio.com/article/4255098/anthropics-ai-driven-cryptography-breakthrough-puts-enterprise-crypto-agility-to-the-test-2.html"
-  },
-  {
-   "label": "Ruimte",
-   "titel": "SpaceX droomt van een miljoen datacenter-satellieten",
-   "samenvatting": "Voor het Starmind-project zou SpaceX met Nvidia een chipsysteem in een baan om de aarde willen brengen; de chips zouden zowat 19 miljard dollar per jaar kosten. De kostenraming, de planning (Musk noemt het derde kwartaal van 2027) en de eigen chipfabriek zijn niet bevestigd.",
-   "bron": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+   "titel": "Anthropic-AI vindt theoretische zwakte in post-quantumstandaarden, maar encryptie is niet gebroken",
+   "samenvatting": "Modellen van Anthropic hielpen een wiskundige zwakte op te sporen in het rooster-wiskundewerk achter de NIST-standaarden ML-KEM en ML-DSA. Het effect geldt enkel bij zeer grote sleutels en vormt geen praktische dreiging; geruchten dat een AI-lab encryptie brak, bleken onjuist.",
+   "bron": "gHacks",
+   "url": "https://www.ghacks.net/2026/12/01/anthropics-ai-found-a-theoretical-weakness-in-post-quantum-encryption-but-encryption-is-not-broken/"
   },
   {
    "label": "Energie",
-   "titel": "Oxford-onderzoekers vinden materiaal dat een basisregel van zonne-energie breekt",
-   "samenvatting": "Volgens ScienceDaily ontdekten Oxfordse wetenschappers een materiaal dat een fundamentele beperking van zonnecellen omzeilt. Het is labonderzoek: of het ook in echte panelen werkt, is nog niet bewezen.",
-   "bron": "ScienceDaily",
-   "url": "http://www.sciencedaily.com/releases/2026/12/261202080901.htm"
+   "titel": "Solid-state laser die 10 keer per seconde vuurt kan Amerikaanse fusiecentrale aandrijven",
+   "samenvatting": "Volgens Interesting Engineering zou zo'n krachtige solid-state laser een essentiële bouwsteen kunnen zijn voor een fusiecentrale op laserbasis in de VS. Het gaat nog om een ontwerp en onderzoek, niet om stroom op het net.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/energy/us-solid-state-lasers-power-fusion"
   },
   {
-   "label": "AI",
-   "titel": "Amazon lanceert Ergo, zijn eerste open-weight model",
-   "samenvatting": "Het model heeft 1,1 biljoen parameters en is bedoeld voor langlopende agent-taken op Amazons eigen chips. Bedrijven zouden zo hun prompts en data beter onder eigen controle houden.",
-   "bron": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+   "label": "Quantum",
+   "titel": "Spins op kamertemperatuur verstrengeld: quantumstabiliteit 100 keer langer",
+   "samenvatting": "Amerikaanse wetenschappers zouden spins bij kamertemperatuur hebben verstrengeld, met een honderdvoud langere quantumstabiliteit. Dat zou quantumtechnologie minder afhankelijk maken van extreme koeling.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/science/room-temperature-quantum-entanglement"
+  },
+  {
+   "label": "Biotech",
+   "titel": "Yale-onderzoekers laten je videogames spelen met je gedachten",
+   "samenvatting": "Een nieuw hersen-computerinterface van Yale laat gebruikers een videogame besturen met enkel hersenactiviteit, een stap richting betere hulpmiddelen voor mensen met een beperking.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
   },
   {
    "label": "Ruimte",
-   "titel": "Aardappels groeien in nagebootste maangrond",
-   "samenvatting": "Met 30% vermicompost in de maangrond groeiden aardappels even goed als in gewone grond. Goed nieuws voor toekomstige maankolonisten.",
+   "titel": "Astronomen ontdekken op 28 lichtjaar een drievoudig sterrenstelsel dat niet zou mogen bestaan",
+   "samenvatting": "Het systeem bestaat uit twee uitgebrande sterren en een rode dwerg en past niet bij de huidige ideeën over hoe zulke systemen ontstaan.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
   },
   {
-   "label": "Biocomputing",
-   "titel": "Princeton bouwt een computer met levende hersencellen",
-   "samenvatting": "Tienduizenden levende hersencellen, gekoppeld aan piepkleine elektronica, leerden verschillende patronen van elektrische signalen herkennen. Een vroege stap richting biologische computers die AI zuiniger zouden kunnen maken; het blijft labwerk.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm"
+   "label": "Chips",
+   "titel": "Amazon belooft met nieuwe chips 5 keer snellere inferentie",
+   "samenvatting": "Amazon kondigt Trainium3-varianten en een Trainium4-plan aan met volgens het bedrijf 5 keer snellere inferentie en 10 keer meer rekenkracht. De cijfers komen van Amazon zelf en zijn nog niet onafhankelijk getest.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/amazon-trainium3sr-trainium4-5x-faster-inference-chips"
   }
  ],
  "goednieuws": [
   {
-   "label": "België",
-   "titel": "West-Vlaanderen: nog 200.000 inwoners met afwijkend drinkwater, tegenover 600.000",
-   "samenvatting": "In de Westhoek daalde het aantal inwoners met drinkwater boven de norm sterk, meldt VRT NWS.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/02/200-000-inwoners-in-westhoek-krijgen-nog-te-maken-met-afwijking/"
-  },
-  {
-   "label": "Samenleving",
-   "titel": "San Diego brengt Dolly Partons boekenprogramma naar 170.000 kinderen",
-   "samenvatting": "De county keurde 600.000 dollar goed voor drie jaar gratis boeken voor kinderen van 0 tot 5 jaar.",
-   "bron": "KPBS",
-   "url": "https://www.kpbs.org/news/arts-culture/2026/11/20/sd-county-supervisors-approve-funding-for-parton-library-program"
-  },
-  {
-   "label": "Dieren",
-   "titel": "Kakapo-populatie bereikt een nieuwe mijlpaal",
-   "samenvatting": "Het Nieuw-Zeelandse natuurbeheer meldt een nieuwe mijlpaal voor de zeldzame nachtpapegaai kakapo.",
-   "bron": "DOC New Zealand",
-   "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/kakapo-population-reaches-new-milestone/"
-  },
-  {
-   "label": "Samenleving",
-   "titel": "Eerste geamputeerde die Dancing with the Stars wint",
-   "samenvatting": "Ezra Frech won de finale op 24 november, nadat hij midden in de dans zijn prothese terug aandeed en een perfecte score kreeg.",
-   "bron": "KTLA",
-   "url": "https://ktla.com/entertainment/ezra-frech-makes-dwts-history-during-finale-i-kind-of-blacked-out/"
+   "label": "Gezondheid",
+   "titel": "Pil tegen alvleesklierkanker: tumorgroei gestopt bij 90% van de patiënten",
+   "samenvatting": "Een dagelijkse pil (daraxonrasib) samen met chemo stopte de groei van tumoren bij 90% van 61 patiënten en liet ze bij 60% krimpen. Het gaat om een kleine groep, maar onderzoekers spreken van een doorbraak.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#alvleesklier"
   },
   {
    "label": "Gezondheid",
-   "titel": "Leukemievaccin verlengt levens: 24 maanden tegenover 14,7",
-   "samenvatting": "In een studie met 126 patiënten leefden mensen met het vaccin gemiddeld bijna 10 maanden langer en daalde het overlijdensrisico met 41%.",
+   "titel": "Eerste goedkope hiv-spuit die twee keer per jaar beschermt komt aan in Afrika",
+   "samenvatting": "De eerste zendingen generiek lenacapavir kwamen aan in Zambia, een tweede gaat naar Oeganda. De spuit werkt bijna 100% tegen hiv-besmetting.",
    "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/"
+   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#hiv"
+  },
+  {
+   "label": "Dieren",
+   "titel": "Een van de zeldzaamste vissen ter wereld: populatie Devils Hole-pupfish verdubbeld",
+   "samenvatting": "Bij de laatste telling in Death Valley waren er 137 exemplaren, tegenover 77 in 2025.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#pupfish"
   },
   {
    "label": "Natuur",
-   "titel": "Wilde oesters planten zich in Schotland voor het eerst in een eeuw weer voort",
-   "samenvatting": "Na de uitzetting van meer dan 140.000 oesters sinds 2017 is het doel ongeveer 4 miljoen oesters tegen 2031.",
+   "titel": "Verwilderde boerderijen op het Isle of Wight: vogels bijna verdrievoudigd",
+   "samenvatting": "Na vijf jaar herstel van twee voormalige intensieve boerderijen stegen de vogelaantallen bijna naar het driedubbele, vlinders met 117% en hommels met 64%.",
    "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-47-of-2026/"
+   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#rewilding"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Londen haalt zijn fietsdoel van 2030 al vier jaar vroeger",
+   "samenvatting": "Londenaars maken nu meer dan 1,6 miljoen fietsritten per dag, 58% meer dan in 2019.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#fietsen"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Een lied van mensen met een ongeneeslijke ziekte beleeft zijn première in een hospice",
+   "samenvatting": "Na een zesweekse schrijfreeks met patiënten en familie werd een nieuw lied uitgevoerd in het Marie Curie Hospice in Penarth.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/lifestyle/arts/song-of-hope-written-by-people-touched-by-terminal-illness-gets-its-debut/"
   }
  ],
  "sport": [
   {
    "label": "Rode Duivels",
-   "titel": "Doku en City kregen gelijk: scheidsrechtersorganisatie oordeelt over 2-2 tegen Arsenal",
-   "samenvatting": "Pro Ref vindt dat de VAR had moeten ingrijpen bij de handsbal van Gyökeres in de slotfase. Aan de uitslag verandert dat niets; het haartrekken aan Doku blijft onbestraft.",
+   "titel": "Philippe Albert over Courtois: 'privileges' die hij verdiend heeft",
+   "samenvatting": "Albert steunt de op voorhand aangekondigde regeling voor Courtois in de Nations League: een speler die alles gegeven heeft voor zijn land mag een eigen regime krijgen, ook al dacht Witsel er anders over.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-03/woede-van-jeremy-doku-en-co-was-terecht-scheidsrechtersorganisatie-velt-pijnlijk-oordeel"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-04/philippe-albert-durft-gevoelige-kwestie-bij-rode-duivels-aan-te-kaarten-die-heeft-hij-verdiend"
   },
   {
    "label": "Royal Antwerp FC",
-   "titel": "Antwerp-supporters investeren 250.000 euro in hun club",
-   "samenvatting": "Volgens Voetbalkrant stoppen supporters 250.000 euro in Antwerp. Compper blijft intussen voorlopig coach.",
+   "titel": "Compper reageert op het krediet dat hij nog kreeg van het bestuur",
+   "samenvatting": "Antwerp-coach Marvin Compper laat weten hoe hij het vertrouwen van het bestuur ervaart, terwijl de druk op de Great Old blijft.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-03/antwerp-supporters-tonen-clubliefde-en-investeren-250000-euro"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-04/antwerp-trainer-compper-reageert-op-krediet-dat-hij-nog-kreeg-van-bestuur"
   }
  ],
  "opkomend": [
+  {
+   "titel": "Pommelien Thijs deelt 'Wachten op Gedoe'",
+   "samenvatting": "Nieuwe single van Pommelien Thijs, na haar concerten in de Ziggo Dome.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/04/nieuwe-singles-pommelien-thijs-wachten-op-gedoe/"
+  },
+  {
+   "titel": "PREKOWSKI met 'The Conclusion of the Death.'",
+   "samenvatting": "Nieuwe single van PREKOWSKI, vrijdag voorgesteld op Dansende Beren.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/04/nieuwe-single-prekowski-the-conclusion-of-the-death/"
+  },
+  {
+   "titel": "Esmeralda Road laat 'Bleak' horen",
+   "samenvatting": "Nieuwe single 'Bleak' van Esmeralda Road.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/02/nieuwe-single-esmeralda-road-bleak/"
+  },
   {
    "titel": "Michiel Libberecht (ex-Mooneye) debuteert solo met 'Adrienne'",
    "samenvatting": "De West-Vlaming die in 2019 De Nieuwe Lichting won met Mooneye zingt nu in het dialect van zijn jeugd. Op 17 december speelt hij een gratis show in AB Salon.",
@@ -164,32 +177,50 @@
    "samenvatting": "De band rond Mads D'Hulster kondigt met de single het album 'Boy Get Smarter' aan, dat op 3 maart 2027 uitkomt.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/03/nieuwe-single-kookaburra-alfred/"
-  },
-  {
-   "titel": "De Nieuwe Lichting-winnaar ILA laat 'Live To Love' op je los",
-   "samenvatting": "StuBru stelt de single voor als een nummer over woede en wanhoop in de liefde.",
-   "bron": "Studio Brussel",
-   "url": "https://stubru.be/lees/woede-en-wanhoop-over-de-liefde-de-nieuwe-lichting-winnaar-ila-laat-live-to-love-op-je-los"
-  },
-  {
-   "titel": "Dressed Like Boys met 'Human Life'",
-   "samenvatting": "Nieuwe single van de Belgische band, vers uit op 2 december. In maart spelen ze in De Roma (uitverkocht).",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/02/nieuwe-single-dressed-like-boys-human-life/"
-  },
-  {
-   "titel": "One Step Closer deelt 'About a Boy'",
-   "samenvatting": "Verse single van One Step Closer, verschenen op 2 december.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/02/nieuwe-single-one-step-closer-about-a-boy/"
   }
  ],
  "fire": [
   {
-   "titel": "Stefan Willems: rondkomen met minder dan 1.000 euro per maand",
-   "samenvatting": "De Belgische FIRE-ambassadeur bouwde op zijn 27ste een buffer van acht jaar op met een weekendjob en een uitgavenlimiet onder 1.000 euro. Hij overweegt zelfs een goedkoop appartement in Bulgarije.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/financiele-vrijheid-hoe-ik-wil-ontsnappen-uit-de-belgische-slavernij"
+   "titel": "FIRE in België 2026: hoeveel heb je nodig?",
+   "samenvatting": "Een Belgische gids over hoeveel kapitaal je nodig hebt om vroeg te stoppen, met aandacht voor pensioensparen en roerende voorheffing.",
+   "bron": "Freenance",
+   "url": "https://freenance.io/fire/fire-in-belgium-2026-how-much-needed-pensioensparen-roerende-voorheffing-portfolio-strategy-brussels-rural/"
+  },
+  {
+   "titel": "FIRE: vroeg op pensioen",
+   "samenvatting": "VRT NWS bekijkt wat het FIRE-principe inhoudt en hoe mensen het in de praktijk brengen.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2022/08/30/fire-vroeg-op-pensioen/"
+  },
+  {
+   "titel": "Op je 40ste met pensioen: zo doen extreme spaarders het",
+   "samenvatting": "Over wat extreme spaarders doen om al rond hun veertigste te stoppen met werken, en wat ze daarvoor laten.",
+   "bron": "Welingelichte Kringen",
+   "url": "https://www.welingelichtekringen.nl/samenleving/op-je-40ste-met-pensioen-zo-doen-deze-extreme-spaarders-het-en-dit-moet-je-er-allemaal-voor-laten"
+  },
+  {
+   "titel": "Met pensioen op je 40ste: een praktische gids",
+   "samenvatting": "Saxo legt uit hoe je al in je twintigers begint om op je veertigste financieel onafhankelijk te zijn.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-at-40-start-in-your-20s"
+  },
+  {
+   "titel": "De FIRE-beweging: je pad naar financiële vrijheid",
+   "samenvatting": "Een overzicht van de FIRE-varianten en hoe je spaarquote en beleggingen je weg naar financiële vrijheid bepalen.",
+   "bron": "Northern Finance",
+   "url": "https://northern.finance/nl/financiele-vrijheid/fire-beweging/"
+  },
+  {
+   "titel": "Pensioensparen in ETF's vergeleken",
+   "samenvatting": "Test-Aankoop vergelijkt pensioensparen via ETF's met klassieke pensioenspaarfondsen.",
+   "bron": "Test-Aankoop",
+   "url": "https://www.test-aankoop.be/invest/beleggen/etf/artikels/pensioen-sparen-etf-vergelijking"
+  },
+  {
+   "titel": "FIRE: financieel onafhankelijk worden",
+   "samenvatting": "Raisin legt uit hoe je financieel onafhankelijk wordt en welke stappen daarbij horen.",
+   "bron": "Raisin",
+   "url": "https://www.raisin.com/nl-nl/financieel-onafhankelijk/"
   },
   {
    "titel": "F.I.R.E. en het belang van je spaarpercentage",
@@ -202,93 +233,6 @@
    "samenvatting": "In de eerste aflevering vertelt hij over minimalisme, rondkomen met ongeveer 800 euro per maand en zijn wereldreis; ook werkt hij aan een boek.",
    "bron": "Spaarvarkens",
    "url": "https://spaarvarkens.be/stefan-willems-op-vrt-over-fire"
-  },
-  {
-   "titel": "FIRE in een recessie: een interview met Sébastien Aguilar",
-   "samenvatting": "Aguilar bereikte financiële onafhankelijkheid op zijn 33ste en vertelt in een videointerview hoe hij tijdens dalende beurskoersen zijn tijd besteedt.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/hoe-ga-je-om-met-jouw-geinvesteerde-geld-tijdens-een-crisis"
-  },
-  {
-   "titel": "Spaarvarken is 'held van de dag' op Radio 1",
-   "samenvatting": "Een Spaarvarkens-auteur kreeg de aandacht van Radio 1 voor zijn spaar- en FIRE-verhaal.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/spaarvarken-is-held-van-de-dag-op-radio-1"
-  },
-  {
-   "titel": "Interview: over de FAANG-aandelen als winnaars van de vorige cyclus",
-   "samenvatting": "Een belegger vertelt in een interview op Spaarvarkens hoe hij naar de aandelenmarkt en zijn langetermijnstrategie kijkt.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/voor-mij-zijn-de-faang-aandelen-de-winnaars-van-de-vorige-cyclus"
-  },
-  {
-   "titel": "“Ik geloof dat FIRE haalbaar is voor Jan Modaal”",
-   "samenvatting": "Een Belgisch interview over de vraag of je ook met een gewoon loon vroeg financieel vrij kan worden.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
-  },
-  {
-   "titel": "Pensioensparen en belastingen",
-   "samenvatting": "Curvo legt de fiscale kant van pensioensparen uit: wat je terugkrijgt en wat je later betaalt.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/pensioensparen-belastingen"
-  },
-  {
-   "titel": "Zij gingen heel vroeg met pensioen: 'Het kan echt, ook met weinig geld'",
-   "samenvatting": "Nieuwsuur praat met mensen die al jong stopten met werken en toont hoe ze dat deden.",
-   "bron": "NOS Nieuwsuur",
-   "url": "https://nos.nl/nieuwsuur/artikel/2298130-zij-gingen-heel-vroeg-met-pensioen-het-kan-echt-ook-met-weinig-geld"
-  }
- ],
- "podcasts": [
-  {
-   "show": "De Lange Termijn",
-   "show_url": "https://open.spotify.com/show/2s8EwhUs3YoaU5mnjtkBWz",
-   "afleveringen": [
-    {
-     "titel": "#210 · NVIDIA zonder Jensen voor 10x de winst? Een koopje.",
-     "datum": "2026-11-19",
-     "url": "https://www.delangetermijn.nl/210-nvidia-wat-grote-beleggers-doen-met-ai/",
-     "kort": "Na het vertrek van Jensen Huang noteert Nvidia aan zo'n 10 keer de verwachte winst: Jasper nam een positie van 3,5%, Twan blijft bij zijn ETF's. Ook: hoe grote fondsen hun AI-wedden verschuiven naar geheugenchips en AI-gebruikers."
-    },
-    {
-     "titel": "#209 · Stealth bear market: waarom Twan en Jasper kopen",
-     "datum": "2026-11-12",
-     "url": "https://www.delangetermijn.nl/209-stealth-bear-market-waarom-twan-en-jasper-kopen/",
-     "kort": "Waarom de grote index amper zakte terwijl veel aandelen hard onderuit gingen, en waarom Jasper en Twan net bijkochten. Jasper overloopt zijn 110 posities."
-    }
-   ],
-   "opmerking": "Nieuwere aflevering kon niet geverifieerd worden. Check Spotify."
-  },
-  {
-   "show": "Mind to Invest",
-   "show_url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
-   "afleveringen": [
-    {
-     "titel": "MTI EP86 · België zit in een schuldencrisis: hoe bereid je je voor?",
-     "datum": "2026-11-16",
-     "url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
-     "kort": "België zoekt 10 miljard en vindt geen begrotingsakkoord, terwijl de rentelast op de staatsschuld volgens een prognose tegen 2031 sterk kan oplopen. Wat betekent dat voor je geld en hoe bereid je je voor?"
-    },
-    {
-     "titel": "MTI EP85 · Trump verliest de midterms: dit verandert er aan je portefeuille",
-     "datum": "2026-11-09",
-     "url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
-     "kort": "De Democraten winnen de midterms zo overtuigend dat zelfs Trump zijn verlies moest erkennen, en de beurs reageert opvallend kalm."
-    }
-   ],
-   "opmerking": "Nieuwere aflevering kon niet geverifieerd worden. Check Spotify."
-  },
-  {
-   "show": "De Beursvoyeurs",
-   "show_url": "https://open.spotify.com/search/De%20Beursvoyeurs/podcasts",
-   "afleveringen": [
-    {
-     "titel": "Hongkong-trader Brecht Van de Vyvere: 'Voor mij staan alle AI-lichten nog op groen'",
-     "url": "https://omny.fm/shows/de-beursvoyeurs/hongkong-trader-brecht-van-de-vyvere-voor-mij-staan-alle-ai-lichten-nog-op-groen",
-     "kort": "Live special van Finance Avenue: panel over de volatiele markt en of er een eindejaarsrally komt, met Hongkong-trader en ex-Beursrally-winnaar Brecht Van de Vyvere."
-    }
-   ]
   }
  ],
  "optredens": [
@@ -341,6 +285,16 @@
    "uur": null,
    "status": null,
    "url": "https://www.songkick.com/concerts/43298305-floor-jansen-at-trix"
+  },
+  {
+   "datum": "2027-01-14",
+   "artiest": "Dave Hause and The Mermaid",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Kavka Oudaan (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43181214-dave-hause-and-the-mermaid-at-kavka-oudaan"
   },
   {
    "datum": "2027-01-15",
@@ -463,6 +417,16 @@
    "url": "https://songkick.com/concerts/43118397-dewolff-at-chasse-theater-x-mezz"
   },
   {
+   "datum": "2027-01-29",
+   "artiest": "Almost Monday",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "TRIX (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43413261-almost-monday-at-trix"
+  },
+  {
    "datum": "2027-01-30",
    "artiest": "SONS",
    "titel": null,
@@ -501,6 +465,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43237520-nothing-but-thieves-at-afas-dome"
+  },
+  {
+   "datum": "2027-01-31",
+   "artiest": "Dirty Honey",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Kavka Oudaan (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43427034-dirty-honey-at-kavka-oudaan"
   },
   {
    "datum": "2027-02-03",
@@ -1113,46 +1087,93 @@
    "url": "https://www.festivalinfo.nl/news/59665/alt-J-toegevoegd-aan-programma-Cactusfestival-2027/"
   }
  ],
+ "podcasts": [
+  {
+   "show": "De Lange Termijn",
+   "show_url": "https://open.spotify.com/show/2s8EwhUs3YoaU5mnjtkBWz",
+   "afleveringen": [
+    {
+     "titel": "#210 · NVIDIA zonder Jensen voor 10x de winst? Een koopje.",
+     "datum": "2026-11-19",
+     "url": "https://www.delangetermijn.nl/210-nvidia-wat-grote-beleggers-doen-met-ai/",
+     "kort": "Na het vertrek van Jensen Huang noteert Nvidia aan zo'n 10 keer de verwachte winst: Jasper nam een positie van 3,5%, Twan blijft bij zijn ETF's. Ook: hoe grote fondsen hun AI-wedden verschuiven naar geheugenchips en AI-gebruikers."
+    },
+    {
+     "titel": "#209 · Stealth bear market: waarom Twan en Jasper kopen",
+     "datum": "2026-11-12",
+     "url": "https://www.delangetermijn.nl/209-stealth-bear-market-waarom-twan-en-jasper-kopen/",
+     "kort": "Waarom de grote index amper zakte terwijl veel aandelen hard onderuit gingen, en waarom Jasper en Twan net bijkochten. Jasper overloopt zijn 110 posities."
+    }
+   ],
+   "opmerking": "Nieuwere aflevering kon niet geverifieerd worden. Check Spotify."
+  },
+  {
+   "show": "Mind to Invest",
+   "show_url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
+   "afleveringen": [
+    {
+     "titel": "MTI EP86 · België zit in een schuldencrisis: hoe bereid je je voor?",
+     "datum": "2026-11-16",
+     "url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
+     "kort": "België zoekt 10 miljard en vindt geen begrotingsakkoord, terwijl de rentelast op de staatsschuld volgens een prognose tegen 2031 sterk kan oplopen. Wat betekent dat voor je geld en hoe bereid je je voor?"
+    },
+    {
+     "titel": "MTI EP85 · Trump verliest de midterms: dit verandert er aan je portefeuille",
+     "datum": "2026-11-09",
+     "url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
+     "kort": "De Democraten winnen de midterms zo overtuigend dat zelfs Trump zijn verlies moest erkennen, en de beurs reageert opvallend kalm."
+    }
+   ],
+   "opmerking": "Nieuwere aflevering kon niet geverifieerd worden. Check Spotify."
+  },
+  {
+   "show": "De Beursvoyeurs",
+   "show_url": "https://open.spotify.com/search/De%20Beursvoyeurs/podcasts",
+   "afleveringen": [
+    {
+     "titel": "Hongkong-trader Brecht Van de Vyvere: 'Voor mij staan alle AI-lichten nog op groen'",
+     "url": "https://omny.fm/shows/de-beursvoyeurs/hongkong-trader-brecht-van-de-vyvere-voor-mij-staan-alle-ai-lichten-nog-op-groen",
+     "kort": "Live special van Finance Avenue: panel over de volatiele markt en of er een eindejaarsrally komt, met Hongkong-trader en ex-Beursrally-winnaar Brecht Van de Vyvere."
+    }
+   ]
+  }
+ ],
  "gezondheid": {
-  "streak": 22,
+  "streak": 23,
   "laatste": {
-   "datum": "2026-12-03",
-   "stappen": 15000.0,
-   "slaap": 6.42,
-   "hrv": 54.0,
-   "rhr": 49.0,
-   "water": 2.33,
+   "datum": "2026-12-04",
+   "stappen": 8343.0,
+   "slaap": 8.51,
+   "hrv": 127.0,
+   "rhr": 40.0,
+   "water": 2.16,
    "sporttype": null,
-   "bedtijd": "00:23",
-   "opstaan": "06:57"
+   "bedtijd": "22:18",
+   "opstaan": "06:52"
   },
   "week": {
-   "stappen": 10209.07,
-   "slaap": 7.07,
-   "hrv": 55.57,
-   "rhr": 49.36,
-   "water": 2.39,
-   "diep": 36.0,
-   "rem": 120.21,
+   "stappen": 10062.5,
+   "slaap": 7.24,
+   "hrv": 60.5,
+   "rhr": 48.79,
+   "water": 2.35,
+   "diep": 37.86,
+   "rem": 122.21,
    "dagen": 14,
-   "sportdagen": 3,
+   "sportdagen": 2,
    "alcoholvrij": 14,
-   "koffie": 0.43,
-   "stappen10k": 9,
+   "koffie": 0.5,
+   "stappen10k": 8,
    "water3l": 2
   },
   "jaar": {
-   "dagen": 85,
+   "dagen": 86,
    "sport_pct": 42,
    "water": 2.58,
    "alcohol_week": 6.3
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-11-20",
-     "v": 10395.0
-    },
     {
      "d": "2026-11-21",
      "v": 10307.0
@@ -1207,14 +1228,14 @@
     },
     {
      "d": "2026-12-04",
+     "v": 8343.0
+    },
+    {
+     "d": "2026-12-05",
      "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-11-20",
-     "v": 5.65
-    },
     {
      "d": "2026-11-21",
      "v": 7.13
@@ -1253,7 +1274,7 @@
     },
     {
      "d": "2026-11-30",
-     "v": 8.75
+     "v": 8.28
     },
     {
      "d": "2026-12-01",
@@ -1269,14 +1290,14 @@
     },
     {
      "d": "2026-12-04",
+     "v": 8.51
+    },
+    {
+     "d": "2026-12-05",
      "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-11-20",
-     "v": 54.0
-    },
     {
      "d": "2026-11-21",
      "v": 62.0
@@ -1327,21 +1348,25 @@
     },
     {
      "d": "2026-12-03",
-     "v": 54.0
+     "v": 50.0
     },
     {
      "d": "2026-12-04",
+     "v": 127.0
+    },
+    {
+     "d": "2026-12-05",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Slaap: de laatste 7 dagen gemiddeld 7,3 u tegenover 6,9 u de week daarvoor; je beste nachten (8,8 u op 30 nov en 8,6 u op 1 dec) kwamen na de reisdag van Cambodja naar Phuket met 2 vluchten, toen je rustig aan deed.",
-   "Afgelopen nacht 6,4 u, de laagste sinds 28 nov (6,4 u, de nacht voor de busrit naar Phnom Penh) en 20 nov (5,7 u, de verhuisdag in Kampot).",
-   "HRV zakte van gemiddeld 58 naar 53 ms; het laagste punt was 44 ms op 28 nov, de dag van de busrit naar Phnom Penh. Rusthartslag bleef stabiel rond 49-50 slagen per minuut.",
-   "Water: 2,2 l per dag de laatste week tegenover 2,6 l daarvoor; de uitschieters zijn 3,2 l op 24 nov (rustige zwembaddag in Kep) en slechts 1,2 l op de reisdag van 29 nov, de enige dag onder de 1,8 l.",
-   "Beweging: gemiddeld ruim 10.200 stappen, met een piek van 15.000 op 3 dec (strand en naar Zuid-Phuket) en een dip van 5.300 op 27 nov. Sporten deed je de laatste week niet meer (laatst op 23 nov: zwemmen en wandelen); dat verklaart wel dat de dagen vooral op stappen draaien.",
-   "Alcoholvrij alle 14 dagen en koffie slechts op 5 dagen. Conclusie: goede herstelweek met meer slaap, maar water en HRV zijn wat gezakt, dus extra drinken en een sportmoment zijn de makkelijke winst."
+   "Vergeleken met de week ervoor (21–27 nov) sliep je de afgelopen 7 dagen gemiddeld iets langer (7,4 u tegenover 7,1 u) en liep je gemiddelde stappental op van ongeveer 9.400 naar 10.700 per dag.",
+   "Je water zakte van gemiddeld 2,6 l naar 2,1 l; het laagste punt was 1,2 l op 29 nov, de reisdag van Cambodja naar Phuket met twee vluchten, het hoogste 3,2 l op 24 nov (rustige zwembaddag in Kep).",
+   "Sport ontbrak de laatste 7 dagen helemaal, terwijl er de week ervoor twee sportdagen waren (hardlopen op 21 nov, zwemmen en wandelen op 23 nov); beweging zat er wel in via stappen, met een piek van 15.000 op 3 dec.",
+   "Je rusthartslag dook op 4 dec naar 40 en je HRV schoot die dag naar 127, ver boven je gewone 45–70. Je sliep ook 8,5 u en noteerde 'zaligste dag ooit' met kajakken en wandelen, maar zo'n uitschieter kan ook een meetfout zijn.",
+   "De laagste HRV (44) viel op 28 nov, de dag van het busritje naar Phnom Penh na een nacht van 6,4 u slaap; op 3 dec sliep je 6,4 u en lag je HRV op 50, lager dan je gemiddelde.",
+   "Je bleef 14 van 14 dagen alcoholvrij. Conclusie: herstel en beweging staan goed, het water en de sport zijn de aandachtspunten."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
