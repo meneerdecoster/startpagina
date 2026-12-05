@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05T05:10:00+07:00",
+ "bijgewerkt": "2026-12-06T04:24:58+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -24,142 +24,143 @@
   "Argentinië",
   "Japan",
   "Ethiopië",
-  "Madagaskar"
+  "Madagaskar",
+  "Chili"
  ],
  "nieuws": [
   {
-   "titel": "Daan uit Vlissingen maakt de mooiste surprise van Nederland",
-   "samenvatting": "Voor Sinterklaas maakte Daan een surprise die uitgeroepen werd tot de mooiste van het land. Wat zou erin zitten?",
+   "titel": "Ontsnapte rode panda duikt op bij een school in Slovenië",
+   "samenvatting": "Een rode panda was ontsnapt en liep ineens bij een school rond. Wat een verrassing voor de kinderen!",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642203"
+   "url": "https://jeugdjournaal.nl/artikel/2642210-ontsnapte-rode-panda-duikt-op-bij-een-school-in-slovenie"
   },
   {
-   "titel": "Een man neemt het wiel van een maanwagentje mee",
-   "samenvatting": "Iemand die bij NASA werkte nam een wiel van een maanwagentje mee en wilde het verkopen. Dat mocht natuurlijk niet.",
+   "titel": "Grote hoeveelheid water stroomt door winkelcentrum in Rotterdam",
+   "samenvatting": "Sprinklers gaven duizenden liters water af in een groot winkelcentrum. Een deel is dicht en niemand raakte gewond.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642260-nasa-medewerker-steelt-wiel-van-maanwagentje-en-zet-het-te-koop"
+   "url": "https://jeugdjournaal.nl/l/2642403"
   },
   {
-   "titel": "Vrienden rijden rond met duizenden kerstlichtjes op hun auto's",
-   "samenvatting": "Een groep vrienden versierde hun auto's met duizenden lichtjes. Wat een feestelijk gezicht!",
+   "titel": "Koor van politici gaat samen kerstliedjes zingen",
+   "samenvatting": "Een groep politici zingt samen in een koor kerstliedjes. Zo'n koor klinkt vast gezellig!",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642200"
+   "url": "https://jeugdjournaal.nl/artikel/2642264-koor-van-politici-gaat-samen-kerstliedjes-zingen"
   },
   {
-   "titel": "Een man vindt een zeldzame Lego-octopus op het strand",
-   "samenvatting": "Een Engelsman vond tussen het zand een zeldzame Lego-octopus. Verzamelaars kennen dat speeltje goed.",
+   "titel": "Minder geld voor makers van AI-muziek op YouTube",
+   "samenvatting": "YouTube geeft minder geld aan mensen die muziek laten maken door een computer.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2641953"
+   "url": "https://jeugdjournaal.nl/artikel/2642386-minder-geld-voor-makers-van-ai-muziek-op-youtube"
   }
  ],
  "dieren": [
   {
-   "titel": "Babyotters spelen in de dierentuin",
+   "titel": "Superschattige babycapibara's van minder dan 24 uur oud",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=92q1wAcB_Cw",
+   "url": "https://www.youtube.com/watch?v=kd8cq1PlcEw",
    "soort": "video"
   },
   {
-   "titel": "Drie schattige babykonijntjes spelen samen",
+   "titel": "Babypanda's spelen met hun verzorger",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=rZB06p7SaMc",
+   "url": "https://www.youtube.com/watch?v=l73rmrLTHQc",
    "soort": "video"
   },
   {
-   "titel": "Kuikentjes, eendjes en lammetjes in de wei",
+   "titel": "Kittens spelen met geitjes, eendjes en konijntjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=mI23EyJz49s",
+   "url": "https://www.youtube.com/watch?v=NzneNqXCngk",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-05",
-  "naam": "Madagaskar",
-  "hoofdstad": "Antananarivo",
-  "vlag": "🇲🇬",
-  "iso2": "mg",
-  "iso": "450",
-  "lat": -18.8,
-  "lon": 47.0,
-  "inwoners": "ongeveer 31 miljoen",
+  "datum": "2026-12-06",
+  "naam": "Chili",
+  "hoofdstad": "Santiago",
+  "vlag": "🇨🇱",
+  "iso2": "cl",
+  "iso": "152",
+  "lat": -30.0,
+  "lon": -71.0,
+  "inwoners": "ongeveer 19,5 miljoen",
   "weetjes": [
-   "Madagaskar is een enorm eiland in de Indische Oceaan, voor de kust van Afrika. Het is het op drie na grootste eiland van de wereld.",
-   "Veel dieren en planten leven alleen op Madagaskar, zoals de ringstaartmaki. Die hebben een lange gestreepte staart en zitten graag in de zon.",
-   "Op Madagaskar groeien reuzachtige baobabbomen met een superdikke stam. Het land is ook beroemd om zijn vanille."
+   "Chili is een superlang en smal land aan de westkant van Zuid-Amerika: ongeveer 4.300 kilometer lang, maar gemiddeld maar zo'n 175 kilometer breed.",
+   "In het noorden ligt de Atacama, een van de droogste woestijnen ter wereld. In sommige plekken viel jarenlang geen regen.",
+   "Het eiland Paaseiland hoort bij Chili. Er staan beroemde grote stenen hoofden, de moai, die honderden jaren oud zijn."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb twee wijzers en een gezicht, maar geen mond of ogen. Wat ben ik?",
-  "oplossing": "klok",
-  "uitleg": "Een klok heeft een wijzerplaat, die je het 'gezicht' van de klok noemt, en twee wijzers.",
+  "vraag": "Wat kan je breken zonder het aan te raken?",
+  "oplossing": "stilte",
+  "uitleg": "Zodra je iets zegt, is de stilte meteen weg.",
   "opties": [
-   "klok",
-   "kompas",
-   "kaart"
+   "stilte",
+   "glas",
+   "ijs"
   ]
  },
  "mensen": [
   {
-   "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs deelt 'Wachten op Gedoe'",
-   "samenvatting": "Pommelien Thijs bracht een nieuwe single uit. Lees er meer over.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/04/nieuwe-singles-pommelien-thijs-wachten-op-gedoe/"
+   "label": "Camille",
+   "titel": "Camille: 'Vuurwerk'",
+   "samenvatting": "Kijk en luister naar de officiële clip van 'Vuurwerk'.",
+   "bron": "YouTube",
+   "video": "https://www.youtube.com/watch?v=vRqlmR2t5Iw"
   },
   {
-   "label": "Camille",
-   "titel": "Camille: 'Kleur'",
-   "samenvatting": "Kijk en luister naar de officiële clip van 'Kleur'.",
+   "label": "Pommelien Thijs",
+   "titel": "Pommelien Thijs: 'Het Beste Moet Nog Komen'",
+   "samenvatting": "Kijk en luister naar de officiële clip van 'Het Beste Moet Nog Komen'.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=_d-EDhZWQsw"
+   "video": "https://www.youtube.com/watch?v=sB6mOJdrxGY"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'Donderdag'",
-   "samenvatting": "Kijk en luister naar 'Donderdag' van Aaron Blommaert.",
+   "titel": "Aaron Blommaert: 'WIE?'",
+   "samenvatting": "Kijk en luister naar 'WIE?' van Aaron Blommaert.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=H0_o8x_JXHI"
+   "video": "https://www.youtube.com/watch?v=u39wm_F7Vh4"
   },
   {
    "label": "Maksim",
-   "titel": "Maksim: 'Ik Mis Je Elke Dag'",
-   "samenvatting": "Kijk en luister naar Maksim.",
+   "titel": "Maksim: 'Vechten Voor Je'",
+   "samenvatting": "Kijk en luister naar 'Vechten Voor Je' van Maksim.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=jjQ7WQFws1g"
+   "video": "https://www.youtube.com/watch?v=crzomDSerrk"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hallo uit Madagaskar 🇲🇬",
-   "sub": "Vandaag ontdek je Madagaskar, babyotters en een kerstkaart met een handenboom.",
+   "titel": "Goeiemorgen, Ida! Hallo uit Chili 🇨🇱",
+   "sub": "Vandaag ontdek je Chili, een kleurrijke papieren slang en een rode panda op school.",
    "iconen": [
-    "🇲🇬",
-    "🦦",
-    "🎄",
-    "🍲",
+    "🇨🇱",
+    "🐍",
+    "🐼",
+    "🍗",
     "📰",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida! Tijd voor een pauze 🍲",
-   "sub": "Bekijk de rode linzensoep van de dag en kraak het raadsel over het gat.",
+   "titel": "Hoi Ida! Tijd voor een pauze 🍗",
+   "sub": "Bekijk de ovenplaat met kip van de dag en kraak het raadsel over de stilte.",
    "iconen": [
-    "🍲",
+    "🍗",
     "🧩",
-    "🇲🇬",
-    "🐰",
-    "🎄",
+    "🇨🇱",
+    "🐹",
+    "🐍",
     "🎵"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Ida! 🌙",
-   "sub": "Kijk nog even naar de babykonijntjes en lees het nieuws over de mooiste surprise.",
+   "sub": "Kijk nog even naar de babycapibara's en lees over het koor van kerstliedjes.",
    "iconen": [
     "🌙",
-    "🐰",
+    "🐹",
     "📰",
     "🎵",
     "🎄",
@@ -173,60 +174,61 @@
     "🌟",
     "😴",
     "🌙",
-    "🦦",
-    "🇲🇬",
-    "🎄"
+    "🛏️",
+    "💤",
+    "✨"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een kerstkaart met een boom van handafdrukken",
-  "intro": "Met je eigen handen maak je een kerstboom die je kan opsturen of weggeven.",
+  "titel": "Een kleurrijke spiraalslang van papier",
+  "intro": "Van één rond stuk papier maak je een slang die kan hangen en draaien.",
   "materiaal": [
-   "Een stuk wit of gekleurd karton",
-   "Groen papier",
+   "Een stuk wit of gekleurd papier of karton",
    "Een schaar",
-   "Lijm",
-   "Stiften of een gele ster van papier"
+   "Stiften of kleurpotloden",
+   "Een stukje touw of draad",
+   "Plakband"
   ],
   "stappen": [
-   "Vouw het karton dubbel, zodat je een kaart krijgt.",
-   "Trek je hand vijf keer over op het groene papier.",
-   "Knip de vijf handen uit.",
-   "Plak ze op de kaart: twee onderaan, twee in het midden, één bovenaan, zodat het een boom lijkt.",
-   "Teken een bruine stam, een gele ster en bolletjes met je stiften.",
-   "Schrijf binnen een lieve boodschap en geef de kaart aan iemand."
+   "Teken met een bord of beker een grote cirkel op het papier en knip de cirkel uit.",
+   "Kleur de cirkel aan beide kanten met vrolijke strepen, stippen of ruitjes.",
+   "Teken in het midden van de cirkel een kop met ogen en een tong.",
+   "Knip nu vanaf de rand een spiraal naar het midden, zoals een appelschil. Hou de snijlijn ongeveer 2 centimeter breed.",
+   "Plak aan de kop een stukje touw met plakband.",
+   "Hang je slang op en kijk hoe hij draait als je erop blaast."
   ],
-  "tip": "Gebruik handen van verschillende groottes voor een boom die er extra vrolijk uitziet.",
-  "url": "https://www.kidsproof.nl/utrecht/blog/10-x-kerstknutsels-met-kinderen",
-  "bron": "Kidsproof"
+  "tip": "Hoe smaller je knipt, hoe langer en wilder je slang wordt.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/3509-papieren-slang-kleurrijk-knutselidee-voor-kinderen-vanaf-5-jaar",
+  "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Rode linzensoep met wortel en tomaat",
-  "intro": "Een warme, gezonde soep die je met een stukje brood op tafel zet.",
+  "titel": "Ovenplaat met kip, groenten en kruiden",
+  "intro": "Alles gaat samen op één bakplaat in de oven, lekker en gezond.",
   "ingredienten": [
-   "250 g rode linzen",
-   "1 ui",
-   "2 wortels",
-   "1 teentje look",
-   "1 el olijfolie",
-   "1 blik tomatenblokjes (400 g)",
-   "1 l groentebouillon",
-   "1 tl komijnpoeder (naar smaak)",
-   "1 schep yoghurt per kom",
-   "4 stukken brood"
+   "500 g kippendijfilet",
+   "2 paprika's (rood en geel)",
+   "1 courgette",
+   "1 broccoli",
+   "100 g champignons",
+   "2 rode uien",
+   "3 teentjes look",
+   "2 el olijfolie voor de groenten + 2 el voor de marinade",
+   "2 el balsamicoazijn en 1 el mosterd",
+   "Takjes tijm en rozemarijn, zout en peper",
+   "Parmezaanse kaas om te bestrooien"
   ],
   "stappen": [
-   "Pel de ui en de look en snijd ze klein, met hulp van een volwassene.",
-   "Schil de wortels en snijd ze in kleine stukjes.",
-   "Verwarm de olijfolie in een pan en bak de ui, de look en de wortel 5 minuten, met hulp van een volwassene.",
-   "Voeg de gespoelde linzen, de tomatenblokjes, de bouillon en de komijn toe.",
-   "Laat de soep 20 minuten zachtjes koken tot de linzen zacht zijn.",
-   "Mix de soep met hulp van een volwassene fijn of laat ze met stukjes.",
-   "Schep ze in kommen met een lepel yoghurt en brood erbij."
+   "Zet de oven op 200 °C, met hulp van een volwassene.",
+   "Meng 2 el olijfolie, de balsamico, de mosterd, 1 geperst look-teentje en fijngesneden kruiden.",
+   "Snijd de kip in blokjes van ongeveer 1,5 cm, met hulp van een volwassene, en roer ze door de marinade.",
+   "Snijd de groenten in gelijke stukken en schud ze met de olijfolie in een schaal.",
+   "Verdeel de groenten over een bakplaat met bakpapier en leg de kip en de andere look-teentjes erbij.",
+   "Bak alles 25 tot 30 minuten in de oven, met hulp van een volwassene.",
+   "Strooi er parmezaan over en eet smakelijk."
   ],
-  "tip": "Pas de komijn aan: wie het liever mild heeft, laat ze weg.",
-  "url": "https://www.mindyourfeed.nl/recepten/diner/rode-linzensoep-met-kikkererwten",
+  "tip": "Snijd alles even groot, dan is alles tegelijk klaar.",
+  "url": "https://www.mindyourfeed.nl/recepten/diner/ovenschotel-met-kip-en-groenten",
   "bron": "Mind Your Feed"
  },
  "eten_gebruikt": [
@@ -249,6 +251,7 @@
   "Visovenschotel met spinazie en aardappelschijfjes",
   "Groentelasagne",
   "Traybake met kip, rijst en bonen",
-  "Rode linzensoep met wortel en tomaat"
+  "Rode linzensoep met wortel en tomaat",
+  "Ovenplaat met kip, groenten en kruiden"
  ]
 }
