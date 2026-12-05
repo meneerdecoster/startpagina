@@ -1,20 +1,20 @@
 {
- "bijgewerkt": "2026-12-05T04:20:00+07:00",
+ "bijgewerkt": "2026-12-06T04:15:59+07:00",
  "vandaag": [
   {
    "bron": "Mich",
-   "wanneer": "Za 5 – Vr 11 dec",
-   "wat": "Verblijf in Phuket: vandaag nog HOMA Phuket Town, vanaf zondag 6 dec een villa in Chalong t/m 11 dec"
+   "wanneer": "Zo 6 – Vr 11 dec",
+   "wat": "Verblijf in Phuket: vanaf vandaag een villa in Chalong t/m 11 dec"
   },
   {
    "bron": "ETF",
-   "wanneer": "Vr 4 dec",
-   "wat": "Bitcoin zakte voor het eerst sinds augustus 2024 tot rond 50.000 dollar; amper 6.000 banen minder in de VS in november"
+   "wanneer": "Wo 9 dec, 20:00 (BE)",
+   "wat": "Fed-beslissing: een renteverhoging van 0,25 punt (naar 4,00–4,25%) is bijna ingeprijsd; ECB volgt op do 17 dec"
   },
   {
    "bron": "ETF",
-   "wanneer": "Wo 9 dec",
-   "wat": "Fed-beslissing volgende week: een renteverhoging van minstens 0,25 punt zit volledig ingeprijsd"
+   "wanneer": "Do 3 – Vr 4 dec",
+   "wat": "Bitcoin zakte tot rond 50.000 dollar, het laagste punt in twee jaar; goud sprong 2,3% hoger"
   }
  ],
  "markten": [
@@ -25,16 +25,16 @@
    "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/bitcoin-slides-towards-50000-ai-threat-encryption-sends-investors"
   },
   {
-   "titel": "Amerikaanse banenmarkt krimpt met 6.000 banen: Fed-renteverhoging volgende week blijft rond",
-   "samenvatting": "Raakt je obligatie-ETF en je aandelen-ETF: de payrolls zakten in november met 6.000 terwijl analisten +90.000 verwachtten. Markten prijzen volgende week toch een renteverhoging van minstens 0,25 punt in; de dollarindex zakte 0,22% tot 104,86.",
-   "bron": "Kitco (Reuters)",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
+   "titel": "Fed beslist woensdag: renteverhoging van 0,25 punt zo goed als zeker",
+   "samenvatting": "Raakt je obligatie-ETF: de Fed zit nu op 3,75–4,00% en de markt rekende begin december op ongeveer 94% kans op een verhoging; de ECB (depositorente 2,50%) beslist op 17 december. De Amerikaanse inflatie (PCE) was in oktober 3,8%, in de eurozone zakte ze in november naar 3,7%.",
+   "bron": "De Belegger",
+   "url": "https://www.debelegger.nl/post/rentebesluit-december-2026-fed-ecb-rente-beleggers"
   },
   {
-   "titel": "Wall Street: Nasdaq zakt door Nvidia, cybersecurity-aandelen schieten omhoog",
-   "samenvatting": "Raakt je wereld-aandelen-ETF: Palo Alto Networks en Cisco stegen sterk op de cryptografiezorgen, terwijl Nvidia verloor door vragen in het Congres over chipexport naar China. De S&P 500 had zonet zijn slechtste november sinds 2008.",
-   "bron": "The Motley Fool",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+   "titel": "Goud springt 2,3% hoger naar 3.744 dollar, Amerikaanse 10-jaarsrente op 5,09%",
+   "samenvatting": "Raakt je obligatie-ETF en zilver: bij de bitcoin-uitverkoop vluchtten beleggers deels naar goud, terwijl de Nasdaq 100 toch 0,9% won en de 10-jaarsrente 3 basispunten steeg.",
+   "bron": "Bloomberg via Swissinfo",
+   "url": "https://www.swissinfo.ch/eng/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk%3a-markets-wrap/92478783"
   },
   {
    "titel": "Zilver zakt van boven 45 naar ongeveer 43 dollar",
@@ -45,126 +45,126 @@
  ],
  "tech": [
   {
-   "label": "AI × Cryptografie",
-   "titel": "Anthropic-AI vindt theoretische zwakte in post-quantumstandaarden, maar encryptie is niet gebroken",
-   "samenvatting": "Modellen van Anthropic hielpen een wiskundige zwakte op te sporen in het rooster-wiskundewerk achter de NIST-standaarden ML-KEM en ML-DSA. Het effect geldt enkel bij zeer grote sleutels en vormt geen praktische dreiging; geruchten dat een AI-lab encryptie brak, bleken onjuist.",
-   "bron": "gHacks",
-   "url": "https://www.ghacks.net/2026/12/01/anthropics-ai-found-a-theoretical-weakness-in-post-quantum-encryption-but-encryption-is-not-broken/"
+   "label": "AI",
+   "titel": "AI-agents herbouwen computerwetenschap: Claude Opus 5.5 slaagt in 28 van 48 opdrachten",
+   "samenvatting": "Berkeley gaf AI-agents vijf uur om 48 gepubliceerde CS-oplossingen te verbeteren (benchmark FrontierCS 2). Claude Opus 5.5 haalde er 28, de Gemini 4-modellen 26.",
+   "bron": "Berkeley AI Research",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
   },
   {
    "label": "Energie",
-   "titel": "Solid-state laser die 10 keer per seconde vuurt kan Amerikaanse fusiecentrale aandrijven",
-   "samenvatting": "Volgens Interesting Engineering zou zo'n krachtige solid-state laser een essentiële bouwsteen kunnen zijn voor een fusiecentrale op laserbasis in de VS. Het gaat nog om een ontwerp en onderzoek, niet om stroom op het net.",
+   "titel": "Batterij voor meer dan 100 uur stroom: Noon Energy test 10 MWh",
+   "samenvatting": "Het Amerikaanse Noon Energy test een omkeerbare vastestofoxide-batterij die 99% minder gedolven kritiek metaal gebruikt dan lithium-ion. Volgende stap: koppelen aan een zonnepark voor 50 kW dag en nacht.",
    "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/energy/us-solid-state-lasers-power-fusion"
+   "url": "https://interestingengineering.com/energy/noon-energy-tests-10-mwh-battery"
+  },
+  {
+   "label": "Materialen",
+   "titel": "Oxford vindt materiaal dat een basisregel van zonne-energie breekt",
+   "samenvatting": "Bismutsulfide neemt licht sterk op terwijl de elektrische lading veel trager verloren gaat dan in gewone materialen (Nature, 2 dec). Het is fundamenteel onderzoek, nog geen zonnepaneel.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
+  },
+  {
+   "label": "Gezondheid",
+   "titel": "NHS keurt AI goed die hartaanvalrisico afleest uit vet rond de kransslagaders",
+   "samenvatting": "Het Engelse NHS keurde CaRi-Heart goed, een tool van een Oxford-spin-off die met scans toekomstig hartaanvalrisico opspoort.",
+   "bron": "BBC",
+   "url": "https://www.bbc.com/news/articles/cmpw4k8ve8z8o"
   },
   {
    "label": "Quantum",
-   "titel": "Spins op kamertemperatuur verstrengeld: quantumstabiliteit 100 keer langer",
-   "samenvatting": "Amerikaanse wetenschappers zouden spins bij kamertemperatuur hebben verstrengeld, met een honderdvoud langere quantumstabiliteit. Dat zou quantumtechnologie minder afhankelijk maken van extreme koeling.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/science/room-temperature-quantum-entanglement"
+   "titel": "Grote techbedrijven dringen aan op snelle overstap naar post-quantumencryptie",
+   "samenvatting": "Amazon, Anthropic, Apple, Google, Microsoft en OpenAI steunen een snelle migratie naar de NIST-standaarden, na een waarschuwing van de NSA over wat AI-labs nu kunnen.",
+   "bron": "AI Weekly",
+   "url": "https://aiweekly.co/alerts/no-longer-a-drill-openai-anthropic-and-microsoft-call-for-urgent-switch-to"
   },
   {
-   "label": "Biotech",
-   "titel": "Yale-onderzoekers laten je videogames spelen met je gedachten",
-   "samenvatting": "Een nieuw hersen-computerinterface van Yale laat gebruikers een videogame besturen met enkel hersenactiviteit, een stap richting betere hulpmiddelen voor mensen met een beperking.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm"
-  },
-  {
-   "label": "Ruimte",
-   "titel": "Astronomen ontdekken op 28 lichtjaar een drievoudig sterrenstelsel dat niet zou mogen bestaan",
-   "samenvatting": "Het systeem bestaat uit twee uitgebrande sterren en een rode dwerg en past niet bij de huidige ideeën over hoe zulke systemen ontstaan.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm"
-  },
-  {
-   "label": "Chips",
-   "titel": "Amazon belooft met nieuwe chips 5 keer snellere inferentie",
-   "samenvatting": "Amazon kondigt Trainium3-varianten en een Trainium4-plan aan met volgens het bedrijf 5 keer snellere inferentie en 10 keer meer rekenkracht. De cijfers komen van Amazon zelf en zijn nog niet onafhankelijk getest.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/ai-robotics/amazon-trainium3sr-trainium4-5x-faster-inference-chips"
+   "label": "Robotica",
+   "titel": "Bezorgrobots leren navigeren uit echte ervaring: een derde minder menselijk ingrijpen",
+   "samenvatting": "Serve Robotics lanceert een foundation model voor drukke ruimtes; volgens het bedrijf zelf zakken ingrepen met een derde en rijden de robots meer dan 50% sneller.",
+   "bron": "Serve Robotics",
+   "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-launches-shared-space-foundation-model-bringing"
   }
  ],
  "goednieuws": [
   {
-   "label": "Gezondheid",
-   "titel": "Pil tegen alvleesklierkanker: tumorgroei gestopt bij 90% van de patiënten",
-   "samenvatting": "Een dagelijkse pil (daraxonrasib) samen met chemo stopte de groei van tumoren bij 90% van 61 patiënten en liet ze bij 60% krimpen. Het gaat om een kleine groep, maar onderzoekers spreken van een doorbraak.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#alvleesklier"
+   "label": "Samenleving",
+   "titel": "Amerikaanse verkeersdoden op laagste niveau sinds 2015",
+   "samenvatting": "In de eerste helft van 2026 vielen 16.750 doden, 2,5% minder dan een jaar eerder.",
+   "bron": "Reuters",
+   "url": "https://www.reuters.com/world/us/us-traffic-deaths-fall-first-half-2026-lowest-rate-since-2014-2026-11-10/"
   },
   {
    "label": "Gezondheid",
-   "titel": "Eerste goedkope hiv-spuit die twee keer per jaar beschermt komt aan in Afrika",
-   "samenvatting": "De eerste zendingen generiek lenacapavir kwamen aan in Zambia, een tweede gaat naar Oeganda. De spuit werkt bijna 100% tegen hiv-besmetting.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#hiv"
+   "titel": "Kindersterfte in Kenia met twee derde gedaald sinds 2003",
+   "samenvatting": "In 2005 stierf nog 1 op 9 kinderen voor hun vijfde, nu ongeveer 1 op 27.",
+   "bron": "Stats Kenya",
+   "url": "https://statskenya.co.ke/at-stats-kenya/about/child-mortality-in-kenya-under-5-infant-and-newborn-deaths/174"
   },
   {
    "label": "Dieren",
-   "titel": "Een van de zeldzaamste vissen ter wereld: populatie Devils Hole-pupfish verdubbeld",
-   "samenvatting": "Bij de laatste telling in Death Valley waren er 137 exemplaren, tegenover 77 in 2025.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#pupfish"
+   "titel": "Lokale 'guardians' verminderen conflicten tussen mens en leeuw in Zimbabwe met 98%",
+   "samenvatting": "Het programma startte zes jaar geleden in twee gemeenschappen van het district Nyaminyami.",
+   "bron": "Mongabay",
+   "url": "https://news.mongabay.com/podcast/2026/11/in-zimbabwe-trusted-local-guardians-help-communities-coexist-with-lions/"
   },
   {
    "label": "Natuur",
-   "titel": "Verwilderde boerderijen op het Isle of Wight: vogels bijna verdrievoudigd",
-   "samenvatting": "Na vijf jaar herstel van twee voormalige intensieve boerderijen stegen de vogelaantallen bijna naar het driedubbele, vlinders met 117% en hommels met 64%.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#rewilding"
+   "titel": "Wildviaduct in Colorado: 91% minder aanrijdingen met wild",
+   "samenvatting": "Het viaduct over een zesbaansweg schrapte in tien maanden het aantal botsingen tot twee.",
+   "bron": "Good Good Good",
+   "url": "https://www.goodgoodgood.co/articles/colorado-wildlife-overpass-elk-crossing"
   },
   {
-   "label": "Samenleving",
-   "titel": "Londen haalt zijn fietsdoel van 2030 al vier jaar vroeger",
-   "samenvatting": "Londenaars maken nu meer dan 1,6 miljoen fietsritten per dag, 58% meer dan in 2019.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-48-of-2026/#fietsen"
+   "label": "Energie",
+   "titel": "Zweeds datacenter in hout draait op 100% hernieuwbare stroom",
+   "samenvatting": "Het datacenter in Falun gebruikt 75% waterkracht en 25% wind; de houtbouw drukt de ingebouwde CO2 ruim drie keer onder staal en beton.",
+   "bron": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/nov/12/datacentres-unpopular-sweden-ecodatacenter-falun"
   },
   {
-   "label": "Samenleving",
-   "titel": "Een lied van mensen met een ongeneeslijke ziekte beleeft zijn première in een hospice",
-   "samenvatting": "Na een zesweekse schrijfreeks met patiënten en familie werd een nieuw lied uitgevoerd in het Marie Curie Hospice in Penarth.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/lifestyle/arts/song-of-hope-written-by-people-touched-by-terminal-illness-gets-its-debut/"
+   "label": "Wetenschap",
+   "titel": "Vissen die 130 jaar worden: blauwe zuigkarpers drie keer ouder dan gedacht",
+   "samenvatting": "Onderzoekers in Montana vonden dat de soort rond 130 jaar leeft. Het jonge bestand ontbreekt wel grotendeels, mogelijk door dammen.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
   }
  ],
  "sport": [
   {
-   "label": "Rode Duivels",
-   "titel": "Philippe Albert over Courtois: 'privileges' die hij verdiend heeft",
-   "samenvatting": "Albert steunt de op voorhand aangekondigde regeling voor Courtois in de Nations League: een speler die alles gegeven heeft voor zijn land mag een eigen regime krijgen, ook al dacht Witsel er anders over.",
+   "label": "Royal Antwerp FC",
+   "titel": "Antwerp–OH Leuven vandaag in de Beker, met Dirk Kuyt aan de overkant",
+   "samenvatting": "Nieuwe OH Leuven-trainer Dirk Kuyt keert terug naar de Bosuil voor de achtste finale op zondag 6 december om 18:30; bij Antwerp blijft de druk op trainer Compper hoog.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-04/philippe-albert-durft-gevoelige-kwestie-bij-rode-duivels-aan-te-kaarten-die-heeft-hij-verdiend"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-05/dirk-kuyt-mag-direct-naar-vorige-vijand-antwerp-niets-beter-dan-in-het-hol-van-de-leeuw-winnen"
   },
   {
-   "label": "Royal Antwerp FC",
-   "titel": "Compper reageert op het krediet dat hij nog kreeg van het bestuur",
-   "samenvatting": "Antwerp-coach Marvin Compper laat weten hoe hij het vertrouwen van het bestuur ervaart, terwijl de druk op de Great Old blijft.",
+   "label": "Rode Duivels",
+   "titel": "Lukaku houdt zich stil: Nainggolan zegt dat er 'nog een bommetje' komt",
+   "samenvatting": "Nainggolan zegt in een podcast dat Lukaku hem liet weten dat er nog iets zal ontploffen, terwijl de vraag openblijft waarom hij zijn Duivels-carrière stopte.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-04/antwerp-trainer-compper-reageert-op-krediet-dat-hij-nog-kreeg-van-bestuur"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-05/het-begint-te-broebelen-onder-mijn-gat-nainggolan-heeft-nieuws-over-het-bommetje-van-lukaku"
   }
  ],
  "opkomend": [
   {
-   "titel": "Pommelien Thijs deelt 'Wachten op Gedoe'",
-   "samenvatting": "Nieuwe single van Pommelien Thijs, na haar concerten in de Ziggo Dome.",
+   "titel": "STEVE, winnaar van Humo's Rock Rally 2026, brengt 'CATCH ME'",
+   "samenvatting": "Het Limburgse viertal klinkt uptempo met elektronica en grunts; de single komt uit op de ep 'OhCD' van 22 januari.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/04/nieuwe-singles-pommelien-thijs-wachten-op-gedoe/"
+   "url": "https://www.dansendeberen.be/2026/11/25/nieuwe-single-steve-catch-me/"
+  },
+  {
+   "titel": "Helena Casella sluit haar album 'Tumult' af met 'Morning Madness'",
+   "samenvatting": "De Gentse pianiste met Belgische en Braziliaanse roots mengt jazz, soul en r&b in een nummer van zes minuten.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/20/nieuwe-single-helena-casella-morning-madness/"
   },
   {
    "titel": "PREKOWSKI met 'The Conclusion of the Death.'",
    "samenvatting": "Nieuwe single van PREKOWSKI, vrijdag voorgesteld op Dansende Beren.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/04/nieuwe-single-prekowski-the-conclusion-of-the-death/"
-  },
-  {
-   "titel": "Esmeralda Road laat 'Bleak' horen",
-   "samenvatting": "Nieuwe single 'Bleak' van Esmeralda Road.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/02/nieuwe-single-esmeralda-road-bleak/"
   },
   {
    "titel": "Michiel Libberecht (ex-Mooneye) debuteert solo met 'Adrienne'",
@@ -181,58 +181,58 @@
  ],
  "fire": [
   {
+   "titel": "Meerwaardebelasting in België: 10% boven €10.000 winst per jaar",
+   "samenvatting": "Sinds 1 januari 2026 geldt 10% op meerwaarden op aandelen en ETF's; de eerste €10.000 per persoon per jaar is vrijgesteld en winsten van voor 2026 blijven onbelast. Belangrijk voor wie vervroegd wil gaan opnemen.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/nl/artikel/meerwaardebelasting-belgie"
+  },
+  {
+   "titel": "ETF of pensioensparen? Rekenvoorbeeld tot je 65ste",
+   "samenvatting": "Volgens Curvo levert een ETF tegen 65 jaar veel meer op (€428.000) dan een pensioenspaarfonds (€148.000), ondanks het belastingvoordeel; pensioensparen is beperkt tot €1.350 per jaar en vast tot 60.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/nl/artikel/etf-vs-pensioensparen"
+  },
+  {
+   "titel": "Op je veertigste met pensioen: wat kost het aan belasting?",
+   "samenvatting": "Een Nederlandse blogger rekent voor dat je ongeveer €1,1 miljoen nodig hebt om van €2.000 netto per maand te leven bij 3,5% opname, en dat een financieel onafhankelijke bijna 50% meer belasting betaalt dan een werkende.",
+   "bron": "Financieel Onafhankelijk Blog",
+   "url": "https://www.financieelonafhankelijkblog.nl/op-veertig-met-pensioen/"
+  },
+  {
+   "titel": "FIRE volgens de Consumentenbond: de 4%-regel en haar zwakke plekken",
+   "samenvatting": "De Consumentenbond ziet FIRE als haalbaar doel maar waarschuwt dat inflatie en belasting niet in de 4%-regel zitten en dat crypto een zeer hoog risico blijft.",
+   "bron": "Consumentenbond",
+   "url": "https://www.consumentenbond.nl/pensioen/fire"
+  },
+  {
+   "titel": "FIRE beleggen in 2026: zo bouw je financiële vrijheid op",
+   "samenvatting": "Een overzicht van hoe je in 2026 met ETF's en een hoge spaarquote naar financiële vrijheid werkt.",
+   "bron": "The Happy Investors",
+   "url": "https://thehappyinvestors.nl/fire-beleggen-ervaringen/amp/"
+  },
+  {
+   "titel": "Wat is FIRE en wie kan het volhouden?",
+   "samenvatting": "NN legt uit wat Financial Independence Retire Early inhoudt en welke keuzes je daarvoor maakt.",
+   "bron": "Nationale-Nederlanden",
+   "url": "https://www.nn.nl/Inspiratie/Fire.htm"
+  },
+  {
+   "titel": "De FIRE-beweging: wat je moet weten voor je vroeg stopt",
+   "samenvatting": "YoungCapital zet de beweging uiteen: hoe snel je kan sparen en wat je mag verwachten van je pensioen.",
+   "bron": "YoungCapital",
+   "url": "https://www.youngcapital.nl/carriere/pensioen/fire-beweging"
+  },
+  {
    "titel": "FIRE in België 2026: hoeveel heb je nodig?",
    "samenvatting": "Een Belgische gids over hoeveel kapitaal je nodig hebt om vroeg te stoppen, met aandacht voor pensioensparen en roerende voorheffing.",
    "bron": "Freenance",
    "url": "https://freenance.io/fire/fire-in-belgium-2026-how-much-needed-pensioensparen-roerende-voorheffing-portfolio-strategy-brussels-rural/"
   },
   {
-   "titel": "FIRE: vroeg op pensioen",
-   "samenvatting": "VRT NWS bekijkt wat het FIRE-principe inhoudt en hoe mensen het in de praktijk brengen.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2022/08/30/fire-vroeg-op-pensioen/"
-  },
-  {
-   "titel": "Op je 40ste met pensioen: zo doen extreme spaarders het",
-   "samenvatting": "Over wat extreme spaarders doen om al rond hun veertigste te stoppen met werken, en wat ze daarvoor laten.",
-   "bron": "Welingelichte Kringen",
-   "url": "https://www.welingelichtekringen.nl/samenleving/op-je-40ste-met-pensioen-zo-doen-deze-extreme-spaarders-het-en-dit-moet-je-er-allemaal-voor-laten"
-  },
-  {
-   "titel": "Met pensioen op je 40ste: een praktische gids",
-   "samenvatting": "Saxo legt uit hoe je al in je twintigers begint om op je veertigste financieel onafhankelijk te zijn.",
-   "bron": "Saxo",
-   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-at-40-start-in-your-20s"
-  },
-  {
-   "titel": "De FIRE-beweging: je pad naar financiële vrijheid",
-   "samenvatting": "Een overzicht van de FIRE-varianten en hoe je spaarquote en beleggingen je weg naar financiële vrijheid bepalen.",
-   "bron": "Northern Finance",
-   "url": "https://northern.finance/nl/financiele-vrijheid/fire-beweging/"
-  },
-  {
-   "titel": "Pensioensparen in ETF's vergeleken",
-   "samenvatting": "Test-Aankoop vergelijkt pensioensparen via ETF's met klassieke pensioenspaarfondsen.",
-   "bron": "Test-Aankoop",
-   "url": "https://www.test-aankoop.be/invest/beleggen/etf/artikels/pensioen-sparen-etf-vergelijking"
-  },
-  {
-   "titel": "FIRE: financieel onafhankelijk worden",
-   "samenvatting": "Raisin legt uit hoe je financieel onafhankelijk wordt en welke stappen daarbij horen.",
-   "bron": "Raisin",
-   "url": "https://www.raisin.com/nl-nl/financieel-onafhankelijk/"
-  },
-  {
    "titel": "F.I.R.E. en het belang van je spaarpercentage",
    "samenvatting": "Je spaarquote telt minstens even zwaar door als je rendement. FIRE-aanhangers mikken op meer dan 50%, Stefan Willems zou rond 80% zitten.",
    "bron": "Spaarvarkens",
    "url": "https://spaarvarkens.be/f-i-r-e-en-het-belang-van-je-spaarpercentage"
-  },
-  {
-   "titel": "Stefan Willems in een VRT-documentaire over FIRE",
-   "samenvatting": "In de eerste aflevering vertelt hij over minimalisme, rondkomen met ongeveer 800 euro per maand en zijn wereldreis; ook werkt hij aan een boek.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/stefan-willems-op-vrt-over-fire"
   }
  ],
  "optredens": [
@@ -278,16 +278,6 @@
   },
   {
    "datum": "2027-01-14",
-   "artiest": "Floor Jansen",
-   "titel": "HYTRESS TOUR",
-   "soort": "muziek",
-   "zaal": "TRIX (Antwerpen)",
-   "uur": null,
-   "status": null,
-   "url": "https://www.songkick.com/concerts/43298305-floor-jansen-at-trix"
-  },
-  {
-   "datum": "2027-01-14",
    "artiest": "Dave Hause and The Mermaid",
    "titel": null,
    "soort": "muziek",
@@ -295,6 +285,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43181214-dave-hause-and-the-mermaid-at-kavka-oudaan"
+  },
+  {
+   "datum": "2027-01-14",
+   "artiest": "Floor Jansen",
+   "titel": "HYTRESS TOUR",
+   "soort": "muziek",
+   "zaal": "TRIX (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://www.songkick.com/concerts/43298305-floor-jansen-at-trix"
   },
   {
    "datum": "2027-01-15",
@@ -397,6 +397,16 @@
    "url": "https://www.deroma.be/nl/event/madou-12"
   },
   {
+   "datum": "2027-01-27",
+   "artiest": "madou",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43221499-madou-at-de-roma"
+  },
+  {
    "datum": "2027-01-28",
    "artiest": "The Mary Wallopers",
    "titel": null,
@@ -408,16 +418,6 @@
   },
   {
    "datum": "2027-01-29",
-   "artiest": "DeWolff",
-   "titel": null,
-   "soort": "muziek",
-   "zaal": "Chassé Theater x Mezz (Breda)",
-   "uur": null,
-   "status": null,
-   "url": "https://songkick.com/concerts/43118397-dewolff-at-chasse-theater-x-mezz"
-  },
-  {
-   "datum": "2027-01-29",
    "artiest": "Almost Monday",
    "titel": null,
    "soort": "muziek",
@@ -425,6 +425,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43413261-almost-monday-at-trix"
+  },
+  {
+   "datum": "2027-01-29",
+   "artiest": "DeWolff",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Chassé Theater x Mezz (Breda)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43118397-dewolff-at-chasse-theater-x-mezz"
   },
   {
    "datum": "2027-01-30",
@@ -448,6 +458,16 @@
   },
   {
    "datum": "2027-01-31",
+   "artiest": "Dirty Honey",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Kavka Oudaan (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43427034-dirty-honey-at-kavka-oudaan"
+  },
+  {
+   "datum": "2027-01-31",
    "artiest": "Johan Verminnen",
    "titel": "Afscheid van een zanger",
    "soort": "muziek",
@@ -467,14 +487,14 @@
    "url": "https://songkick.com/concerts/43237520-nothing-but-thieves-at-afas-dome"
   },
   {
-   "datum": "2027-01-31",
-   "artiest": "Dirty Honey",
+   "datum": "2027-02-03",
+   "artiest": "IJSLAND",
    "titel": null,
    "soort": "muziek",
-   "zaal": "Kavka Oudaan (Antwerpen)",
+   "zaal": "TRIX (Antwerpen)",
    "uur": null,
    "status": null,
-   "url": "https://songkick.com/concerts/43427034-dirty-honey-at-kavka-oudaan"
+   "url": "https://songkick.com/concerts/43372029-ijsland-at-trix"
   },
   {
    "datum": "2027-02-03",
@@ -485,16 +505,6 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43522748-yonaka-at-dynamo"
-  },
-  {
-   "datum": "2027-02-03",
-   "artiest": "IJSLAND",
-   "titel": null,
-   "soort": "muziek",
-   "zaal": "TRIX (Antwerpen)",
-   "uur": null,
-   "status": null,
-   "url": "https://songkick.com/concerts/43372029-ijsland-at-trix"
   },
   {
    "datum": "2027-02-04",
@@ -595,6 +605,16 @@
    "uur": "20:00",
    "status": null,
    "url": "https://www.deroma.be/nl/event/naft-1"
+  },
+  {
+   "datum": "2027-02-18",
+   "artiest": "Roxeanne Hazes",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "Concertgebouw de Vereeniging (Nijmegen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43128417-roxeanne-hazes-at-grote-zaal-concertgebouw-de-vereeniging"
   },
   {
    "datum": "2027-02-18",
@@ -825,6 +845,16 @@
    "uur": null,
    "status": null,
    "url": "https://www.stereoboard.com/teddy-swims-tickets/antwerp/2027-03-26"
+  },
+  {
+   "datum": "2027-03-27",
+   "artiest": "Teddy Swims",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "AFAS Dome / Sportpaleis (Merksem)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43347126-teddy-swims-at-afas-dome"
   },
   {
    "datum": "2027-04-02",
@@ -1139,45 +1169,41 @@
   }
  ],
  "gezondheid": {
-  "streak": 23,
+  "streak": 24,
   "laatste": {
-   "datum": "2026-12-04",
-   "stappen": 8343.0,
-   "slaap": 8.51,
-   "hrv": 127.0,
-   "rhr": 40.0,
-   "water": 2.16,
-   "sporttype": null,
-   "bedtijd": "22:18",
-   "opstaan": "06:52"
+   "datum": "2026-12-05",
+   "stappen": 2700.0,
+   "slaap": 6.09,
+   "hrv": 49.0,
+   "rhr": 56.0,
+   "water": 2.5,
+   "sporttype": "Roeien",
+   "bedtijd": "23:48",
+   "opstaan": "05:58"
   },
   "week": {
-   "stappen": 10062.5,
-   "slaap": 7.24,
-   "hrv": 60.5,
-   "rhr": 48.79,
-   "water": 2.35,
-   "diep": 37.86,
-   "rem": 122.21,
+   "stappen": 9521.29,
+   "slaap": 6.99,
+   "hrv": 58.71,
+   "rhr": 49.14,
+   "water": 2.37,
+   "diep": 34.57,
+   "rem": 118.64,
    "dagen": 14,
-   "sportdagen": 2,
+   "sportdagen": 3,
    "alcoholvrij": 14,
-   "koffie": 0.5,
-   "stappen10k": 8,
+   "koffie": 0.57,
+   "stappen10k": 7,
    "water3l": 2
   },
   "jaar": {
-   "dagen": 86,
-   "sport_pct": 42,
+   "dagen": 87,
+   "sport_pct": 44,
    "water": 2.58,
-   "alcohol_week": 6.3
+   "alcohol_week": 6.2
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-11-21",
-     "v": 10307.0
-    },
     {
      "d": "2026-11-22",
      "v": 10672.0
@@ -1228,18 +1254,18 @@
     },
     {
      "d": "2026-12-04",
-     "v": 8343.0
+     "v": 8373.0
     },
     {
      "d": "2026-12-05",
+     "v": 2700.0
+    },
+    {
+     "d": "2026-12-06",
      "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-11-21",
-     "v": 7.13
-    },
     {
      "d": "2026-11-22",
      "v": 6.72
@@ -1278,7 +1304,7 @@
     },
     {
      "d": "2026-12-01",
-     "v": 8.61
+     "v": 6.04
     },
     {
      "d": "2026-12-02",
@@ -1294,14 +1320,14 @@
     },
     {
      "d": "2026-12-05",
+     "v": 6.09
+    },
+    {
+     "d": "2026-12-06",
      "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-11-21",
-     "v": 62.0
-    },
     {
      "d": "2026-11-22",
      "v": 58.0
@@ -1352,21 +1378,25 @@
     },
     {
      "d": "2026-12-04",
-     "v": 127.0
+     "v": 115.0
     },
     {
      "d": "2026-12-05",
+     "v": 49.0
+    },
+    {
+     "d": "2026-12-06",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Vergeleken met de week ervoor (21–27 nov) sliep je de afgelopen 7 dagen gemiddeld iets langer (7,4 u tegenover 7,1 u) en liep je gemiddelde stappental op van ongeveer 9.400 naar 10.700 per dag.",
-   "Je water zakte van gemiddeld 2,6 l naar 2,1 l; het laagste punt was 1,2 l op 29 nov, de reisdag van Cambodja naar Phuket met twee vluchten, het hoogste 3,2 l op 24 nov (rustige zwembaddag in Kep).",
-   "Sport ontbrak de laatste 7 dagen helemaal, terwijl er de week ervoor twee sportdagen waren (hardlopen op 21 nov, zwemmen en wandelen op 23 nov); beweging zat er wel in via stappen, met een piek van 15.000 op 3 dec.",
-   "Je rusthartslag dook op 4 dec naar 40 en je HRV schoot die dag naar 127, ver boven je gewone 45–70. Je sliep ook 8,5 u en noteerde 'zaligste dag ooit' met kajakken en wandelen, maar zo'n uitschieter kan ook een meetfout zijn.",
-   "De laagste HRV (44) viel op 28 nov, de dag van het busritje naar Phnom Penh na een nacht van 6,4 u slaap; op 3 dec sliep je 6,4 u en lag je HRV op 50, lager dan je gemiddelde.",
-   "Je bleef 14 van 14 dagen alcoholvrij. Conclusie: herstel en beweging staan goed, het water en de sport zijn de aandachtspunten."
+   "Laatste 7 dagen versus de 7 daarvoor: stappen 9.863 tegenover 9.179 per dag, slaap 7,0 u tegenover 6,95 u, en je HRV steeg van gemiddeld 54 naar 63 ms.",
+   "De HRV-piek van 115 op 4 dec valt samen met je beste nacht (8,5 u slaap, rusthartslag 40) en je notitie 'zaligste dag ooit' met kajakken en wandelen.",
+   "Op 5 dec zakte alles terug: 6,1 u slaap, HRV 49, rusthartslag 56 en maar 2.700 stappen. Je noteerde zelf een vroege kajak-zonsopgang, een verhuisdag en 'uitgeput, niet zo'n rustig hoofd'.",
+   "Water zakte van gemiddeld 2,66 l naar 2,08 l; het laagste punt was 1,2 l op de reisdag van 29 nov (2 vluchten). De week ervoor haalde je op 24 nov 3,23 l.",
+   "Je bleef 14 van 14 dagen alcoholvrij en sloot de week af met twee roeidagen (4 en 5 dec).",
+   "Conclusie: herstel en slaap zijn goed op rustige strand- en zwembaddagen; drinken en rust schieten er vooral op reis- en verhuisdagen bij in, dus plan na een verhuizing een rustige dag."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
