@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-06T04:24:58+07:00",
+ "bijgewerkt": "2026-12-07T04:50:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -25,145 +25,127 @@
   "Japan",
   "Ethiopië",
   "Madagaskar",
-  "Chili"
+  "Chili",
+  "Noorwegen"
  ],
  "nieuws": [
   {
-   "titel": "Ontsnapte rode panda duikt op bij een school in Slovenië",
-   "samenvatting": "Een rode panda was ontsnapt en liep ineens bij een school rond. Wat een verrassing voor de kinderen!",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642210-ontsnapte-rode-panda-duikt-op-bij-een-school-in-slovenie"
+   "titel": "Twee gorilla's maken een levende ladder",
+   "samenvatting": "Twee gorilla's klommen op elkaar om bij eten te komen dat ze alleen niet konden pakken. Slim bedacht, vinden de onderzoekers!",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
   },
   {
-   "titel": "Grote hoeveelheid water stroomt door winkelcentrum in Rotterdam",
-   "samenvatting": "Sprinklers gaven duizenden liters water af in een groot winkelcentrum. Een deel is dicht en niemand raakte gewond.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642403"
+   "titel": "Een slot van 400 jaar oud is eindelijk gekraakt",
+   "samenvatting": "Onderzoekers maakten een scan van een slot uit een oud scheepswrak. Zo vonden ze de geheime code van vier letters.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
   },
   {
-   "titel": "Koor van politici gaat samen kerstliedjes zingen",
-   "samenvatting": "Een groep politici zingt samen in een koor kerstliedjes. Zo'n koor klinkt vast gezellig!",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642264-koor-van-politici-gaat-samen-kerstliedjes-zingen"
+   "titel": "Twee beeldjes van vogels, 40.000 jaar oud, zijn 'Vondst van het jaar'",
+   "samenvatting": "Heel lang geleden sneed iemand twee kleine vogeltjes uit mammoetivoor. Ze werden in een grot in Duitsland gevonden.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
   },
   {
-   "titel": "Minder geld voor makers van AI-muziek op YouTube",
-   "samenvatting": "YouTube geeft minder geld aan mensen die muziek laten maken door een computer.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642386-minder-geld-voor-makers-van-ai-muziek-op-youtube"
+   "titel": "Gratis boeken voor meer dan 170.000 kinderen",
+   "samenvatting": "In San Diego in Amerika betaalt de regio voor een programma van Dolly Parton dat kinderen gratis boeken opstuurt.",
+   "bron": "KPBS",
+   "url": "https://www.kpbs.org/news/arts-culture/2026/11/20/sd-county-supervisors-approve-funding-for-parton-library-program"
   }
  ],
  "dieren": [
   {
-   "titel": "Superschattige babycapibara's van minder dan 24 uur oud",
+   "titel": "Babypinguïns in de dierentuin van Londen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=kd8cq1PlcEw",
+   "url": "https://www.youtube.com/watch?v=jmqmKmMoQZU",
    "soort": "video"
   },
   {
-   "titel": "Babypanda's spelen met hun verzorger",
+   "titel": "Schattige babykonijntjes eten paardenbloemen en spelen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=l73rmrLTHQc",
+   "url": "https://www.youtube.com/watch?v=ubSTy0y18M4",
    "soort": "video"
   },
   {
-   "titel": "Kittens spelen met geitjes, eendjes en konijntjes",
+   "titel": "Babyotters en biggetjes in de dierentuin",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=NzneNqXCngk",
+   "url": "https://www.youtube.com/watch?v=mt842EmGREw",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-06",
-  "naam": "Chili",
-  "hoofdstad": "Santiago",
-  "vlag": "🇨🇱",
-  "iso2": "cl",
-  "iso": "152",
-  "lat": -30.0,
-  "lon": -71.0,
-  "inwoners": "ongeveer 19,5 miljoen",
+  "datum": "2026-12-07",
+  "naam": "Noorwegen",
+  "hoofdstad": "Oslo",
+  "vlag": "🇳🇴",
+  "iso2": "no",
+  "iso": "578",
+  "lat": 62.0,
+  "lon": 10.0,
+  "inwoners": "ongeveer 5,6 miljoen",
   "weetjes": [
-   "Chili is een superlang en smal land aan de westkant van Zuid-Amerika: ongeveer 4.300 kilometer lang, maar gemiddeld maar zo'n 175 kilometer breed.",
-   "In het noorden ligt de Atacama, een van de droogste woestijnen ter wereld. In sommige plekken viel jarenlang geen regen.",
-   "Het eiland Paaseiland hoort bij Chili. Er staan beroemde grote stenen hoofden, de moai, die honderden jaren oud zijn."
+   "Noorwegen heeft diepe, smalle zeearmen tussen steile bergen. Die heten fjorden. Het land grenst aan Zweden, Finland en Rusland.",
+   "Elk jaar stuurt Oslo een grote kerstboom naar Londen als bedankje voor hulp lang geleden. Hij staat op Trafalgar Square.",
+   "In het hoge noorden zie je 's winters soms het noorderlicht. In de zomer gaat de zon daar dagenlang niet onder."
   ]
  },
  "raadsel": {
-  "vraag": "Wat kan je breken zonder het aan te raken?",
-  "oplossing": "stilte",
-  "uitleg": "Zodra je iets zegt, is de stilte meteen weg.",
-  "opties": [
-   "stilte",
-   "glas",
-   "ijs"
-  ]
+  "vraag": "Wat is altijd voor je, maar kun je nooit zien?",
+  "oplossing": "toekomst",
+  "uitleg": "De toekomst komt altijd nog, dus je kunt haar niet zien."
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille: 'Vuurwerk'",
-   "samenvatting": "Kijk en luister naar de officiële clip van 'Vuurwerk'.",
+   "titel": "Camille: 'In De Regen'",
+   "samenvatting": "Kijk en luister naar de officiële clip van 'In De Regen'.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=vRqlmR2t5Iw"
-  },
-  {
-   "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Het Beste Moet Nog Komen'",
-   "samenvatting": "Kijk en luister naar de officiële clip van 'Het Beste Moet Nog Komen'.",
-   "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=sB6mOJdrxGY"
+   "video": "https://www.youtube.com/watch?v=MSIjJIFK2zA"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'WIE?'",
-   "samenvatting": "Kijk en luister naar 'WIE?' van Aaron Blommaert.",
+   "titel": "Aaron Blommaert: 'Hoe Zit het Met Ons?'",
+   "samenvatting": "Een nummer van Aaron Blommaert om naar te luisteren.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=u39wm_F7Vh4"
-  },
-  {
-   "label": "Maksim",
-   "titel": "Maksim: 'Vechten Voor Je'",
-   "samenvatting": "Kijk en luister naar 'Vechten Voor Je' van Maksim.",
-   "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=crzomDSerrk"
+   "video": "https://www.youtube.com/watch?v=d4EYf2Lqwt4"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hallo uit Chili 🇨🇱",
-   "sub": "Vandaag ontdek je Chili, een kleurrijke papieren slang en een rode panda op school.",
+   "titel": "Goeiemorgen, Ida! Hallo uit Noorwegen 🇳🇴",
+   "sub": "Vandaag ontdek je Noorwegen, vouw je een papieren vos en kraak je een nieuw raadsel.",
    "iconen": [
-    "🇨🇱",
-    "🐍",
-    "🐼",
-    "🍗",
+    "🇳🇴",
+    "🦊",
+    "🐧",
+    "🍝",
     "📰",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida! Tijd voor een pauze 🍗",
-   "sub": "Bekijk de ovenplaat met kip van de dag en kraak het raadsel over de stilte.",
+   "titel": "Hoi Ida! Tijd voor een pauze 🍝",
+   "sub": "Bekijk de pasta met groenten van de dag en de babypinguïns in de dierentuin.",
    "iconen": [
-    "🍗",
+    "🍝",
+    "🐧",
+    "🇳🇴",
+    "🦊",
     "🧩",
-    "🇨🇱",
-    "🐹",
-    "🐍",
     "🎵"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Ida! 🌙",
-   "sub": "Kijk nog even naar de babycapibara's en lees over het koor van kerstliedjes.",
+   "sub": "Kijk nog even naar de schattige babykonijntjes en lees over de levende ladder van de gorilla's.",
    "iconen": [
     "🌙",
-    "🐹",
-    "📰",
-    "🎵",
-    "🎄",
+    "🐰",
+    "🦍",
+    "🇳🇴",
+    "📚",
     "⭐"
    ]
   },
@@ -174,62 +156,59 @@
     "🌟",
     "😴",
     "🌙",
-    "🛏️",
-    "💤",
-    "✨"
+    "🐧",
+    "🦊",
+    "🇳🇴"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een kleurrijke spiraalslang van papier",
-  "intro": "Van één rond stuk papier maak je een slang die kan hangen en draaien.",
+  "titel": "Een vos van papier vouwen",
+  "intro": "Van één vierkant papiertje vouw je een slimme oranje vos.",
   "materiaal": [
-   "Een stuk wit of gekleurd papier of karton",
-   "Een schaar",
-   "Stiften of kleurpotloden",
-   "Een stukje touw of draad",
-   "Plakband"
+   "Een vierkant stuk oranje of bruin papier",
+   "Een zwarte stift",
+   "Een wit stukje papier (voor de snuit)",
+   "Lijm of plakband"
   ],
   "stappen": [
-   "Teken met een bord of beker een grote cirkel op het papier en knip de cirkel uit.",
-   "Kleur de cirkel aan beide kanten met vrolijke strepen, stippen of ruitjes.",
-   "Teken in het midden van de cirkel een kop met ogen en een tong.",
-   "Knip nu vanaf de rand een spiraal naar het midden, zoals een appelschil. Hou de snijlijn ongeveer 2 centimeter breed.",
-   "Plak aan de kop een stukje touw met plakband.",
-   "Hang je slang op en kijk hoe hij draait als je erop blaast."
+   "Leg het vierkante papier met de punt naar beneden, zodat het een ruit is.",
+   "Vouw de bovenste punt naar de onderste punt, zodat je een driehoek krijgt.",
+   "Vouw de twee hoeken links en rechts naar beneden: dat zijn de oren van je vos.",
+   "Draai het geheel om en vouw de onderste punt een klein stukje omhoog voor de snuit.",
+   "Teken met de stift twee oogjes en een neusje.",
+   "Plak eventueel een wit stukje papier onder de snuit als witte wangetjes."
   ],
-  "tip": "Hoe smaller je knipt, hoe langer en wilder je slang wordt.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/3509-papieren-slang-kleurrijk-knutselidee-voor-kinderen-vanaf-5-jaar",
+  "tip": "Maak er meerdere in verschillende kleuren, dan heb je een hele vossenfamilie.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/962-vouw-een-vos-van-papier",
   "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Ovenplaat met kip, groenten en kruiden",
-  "intro": "Alles gaat samen op één bakplaat in de oven, lekker en gezond.",
+  "titel": "Pasta met groentensaus en geraspte kaas",
+  "intro": "Een kleurrijke pasta met veel groenten en een flinke laag kaas.",
   "ingredienten": [
-   "500 g kippendijfilet",
-   "2 paprika's (rood en geel)",
+   "320 g penne of fusilli",
    "1 courgette",
-   "1 broccoli",
-   "100 g champignons",
-   "2 rode uien",
-   "3 teentjes look",
-   "2 el olijfolie voor de groenten + 2 el voor de marinade",
-   "2 el balsamicoazijn en 1 el mosterd",
-   "Takjes tijm en rozemarijn, zout en peper",
-   "Parmezaanse kaas om te bestrooien"
+   "1 wortel",
+   "1 rode paprika",
+   "150 g champignons",
+   "1 ui",
+   "1 blik tomatenblokjes (400 g)",
+   "1 el olijfolie",
+   "100 g geraspte kaas",
+   "1 snuifje oregano of basilicum"
   ],
   "stappen": [
-   "Zet de oven op 200 °C, met hulp van een volwassene.",
-   "Meng 2 el olijfolie, de balsamico, de mosterd, 1 geperst look-teentje en fijngesneden kruiden.",
-   "Snijd de kip in blokjes van ongeveer 1,5 cm, met hulp van een volwassene, en roer ze door de marinade.",
-   "Snijd de groenten in gelijke stukken en schud ze met de olijfolie in een schaal.",
-   "Verdeel de groenten over een bakplaat met bakpapier en leg de kip en de andere look-teentjes erbij.",
-   "Bak alles 25 tot 30 minuten in de oven, met hulp van een volwassene.",
-   "Strooi er parmezaan over en eet smakelijk."
+   "Was de groenten en snijd ze met hulp van een volwassene in kleine stukjes.",
+   "Kook de pasta met hulp van een volwassene volgens de verpakking.",
+   "Bak de ui en de groenten met hulp van een volwassene in de olijfolie in een pan.",
+   "Voeg de tomatenblokjes en de kruiden toe en laat 10 minuten zachtjes sudderen.",
+   "Meng de saus door de pasta.",
+   "Strooi de geraspte kaas erover en eet smakelijk!"
   ],
-  "tip": "Snijd alles even groot, dan is alles tegelijk klaar.",
-  "url": "https://www.mindyourfeed.nl/recepten/diner/ovenschotel-met-kip-en-groenten",
-  "bron": "Mind Your Feed"
+  "tip": "Wie wil, mixt de saus fijn met een staafmixer, met hulp van een volwassene.",
+  "url": "https://www.plus.nl/recept/7-groentenpasta-met-geraspte-kaas-r-lml77",
+  "bron": "PLUS"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -252,6 +231,7 @@
   "Groentelasagne",
   "Traybake met kip, rijst en bonen",
   "Rode linzensoep met wortel en tomaat",
-  "Ovenplaat met kip, groenten en kruiden"
+  "Ovenplaat met kip, groenten en kruiden",
+  "Pasta met groentensaus en geraspte kaas"
  ]
 }
