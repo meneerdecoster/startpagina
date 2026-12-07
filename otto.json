@@ -1,11 +1,17 @@
 {
- "bijgewerkt": "2026-12-07T04:50:00+07:00",
+ "bijgewerkt": "2026-12-08T04:50:00+07:00",
  "nieuws": [
   {
-   "titel": "Een van de grootste insecten ter wereld komt terug",
-   "samenvatting": "In Nieuw-Zeeland zijn meer dan 11.000 reuzenwetá's losgelaten. Zo worden het er weer meer.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+   "titel": "Max Verstappen wint de laatste race van het jaar",
+   "samenvatting": "Max Verstappen won de laatste Formule 1-race van dit seizoen.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2642593"
+  },
+  {
+   "titel": "Kinderen kiezen 'faah' en 'huss huss huss' als woord van het jaar",
+   "samenvatting": "Kinderen en tieners mochten stemmen. Hun favoriete woorden van 2026 zijn 'faah' en 'huss huss huss'.",
+   "bron": "VRT",
+   "url": "https://vrt.be/nl/over-ons/nieuws-over-vrt/faah-en-huss-huss-huss-verkozen-als-kinder-en-tienerwoord-van-2026"
   },
   {
    "titel": "Deze vissen zijn meer dan 130 jaar oud",
@@ -18,94 +24,88 @@
    "samenvatting": "Twee gorilla's klommen op elkaar om bij hun eten te komen. Handig bedacht!",
    "bron": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
-  },
-  {
-   "titel": "Een geheim slot van 400 jaar oud is open",
-   "samenvatting": "Met een scan vonden onderzoekers de vier letters van de code van een slot uit een oud scheepswrak.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
   }
  ],
  "wetenschap": [
   {
-   "emoji": "🦔",
-   "titel": "Een schubdier rolt zich op als een bal",
-   "tekst": "Een schubdier heeft harde schubben op zijn lijf. Als hij bang is, rolt hij zich op tot een bal."
+   "emoji": "💎",
+   "titel": "Een diamant is het hardste natuurlijke materiaal",
+   "tekst": "Een diamant is gemaakt van koolstof, net als potloodgrafiet, maar veel harder. Hij ontstaat diep onder de grond onder enorme druk."
   },
   {
-   "emoji": "🦎",
-   "titel": "Een axolotl kan een poot opnieuw laten groeien",
-   "tekst": "Een axolotl is een soort salamander. Raakt hij een poot kwijt, dan groeit er een nieuwe aan."
+   "emoji": "🌋",
+   "titel": "Een vulkaan spuwt gloeiend hete lava",
+   "tekst": "Diep onder een vulkaan is gesteente gesmolten. Als het naar boven komt, heet het lava en is het wel meer dan 700 graden warm."
   },
   {
-   "emoji": "🐀",
-   "titel": "Een mol graaft lange tunnels onder de grond",
-   "tekst": "Een mol ziet bijna niets, maar hij heeft sterke voorpoten als schoppen. Daarmee graaft hij zijn gangen."
+   "emoji": "🦁",
+   "titel": "Een leeuw slaapt wel twintig uur per dag",
+   "tekst": "Leeuwen rusten bijna de hele dag. Ze gaan vooral 's avonds en 's nachts op jacht."
   },
   {
-   "emoji": "🦛",
-   "titel": "Een nijlpaard kan niet echt zwemmen",
-   "tekst": "Een nijlpaard is zwaar. Hij loopt of springt over de bodem van het water, en kan zijn adem lang inhouden."
+   "emoji": "🐺",
+   "titel": "Een wolf huilt om zijn roedel te roepen",
+   "tekst": "Met zijn gehuil laat een wolf de anderen weten waar hij is. Je kunt het wel kilometers ver horen."
   },
   {
-   "emoji": "🐄",
-   "titel": "Een koe heeft een maag met vier delen",
-   "tekst": "Een koe kauwt haar eten twee keer. Haar maag heeft vier delen, die samen het gras verteren."
+   "emoji": "🦏",
+   "titel": "Een neushoorn heeft een hoorn van hetzelfde spul als je nagels",
+   "tekst": "De hoorn van een neushoorn is gemaakt van keratine. Dat zit ook in je haar en je nagels."
   }
  ],
  "duivels": [
   {
-   "titel": "Engelse kranten zijn zeer enthousiast over een Rode Duivel",
+   "titel": "Gaan de Rode Duivels naar de Final Four van de Nations League?",
+   "samenvatting": "Dat hangt af van het duel met Duitsland in maart. Het gastland van de Final Four is nog niet zeker.",
+   "bron": "Voetbalkrant",
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-07/rode-duivels-kennen-mogelijk-gastland-final-four-nations-league-als-ze-duitsland-kloppen"
+  },
+  {
+   "titel": "Koni De Winter haakt af en Mark van Bommel heeft een mening",
+   "samenvatting": "Een oud-international vertelt wat hij vindt van het afhaken van Koni De Winter.",
+   "bron": "Voetbalkrant",
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-07/mark-van-bommel-heeft-duidelijke-mening-over-afhaken-van-koni-de-winter"
+  },
+  {
+   "titel": "Engelse kranten prijzen een Rode Duivel",
    "samenvatting": "In Engeland krijgt een Rode Duivel veel lof in de pers.",
    "bron": "Voetbalkrant",
    "url": "https://www.voetbalkrant.com/nieuws/2026-12-06/ongezien-engelse-pers-prijst-rode-duivel-helemaal-de-hemel-in"
-  },
-  {
-   "titel": "Rudi Garcia in het nieuws",
-   "samenvatting": "De vroegere bondscoach van de Rode Duivels duikt op in een transferverhaal.",
-   "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-02/rudi-garcia-duikt-plots-op-in-verrassend-transferverhaal-makelaar-grijpt-in"
-  },
-  {
-   "titel": "Mannaert over Lukaku",
-   "samenvatting": "De sportief directeur van de voetbalbond zegt dat Lukaku zijn beslissing goed doordacht heeft.",
-   "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-06/ook-vincent-mannaert-doorbreekt-de-stilte-over-romelu-lukaku-en-reageert-op-aangekondigd-bommetje"
   }
  ],
  "raadsel": {
-  "vraag": "In de klas staan 8 tafels met elk 3 stoelen. Er gaan 5 stoelen kapot. Hoeveel stoelen kun je nog gebruiken?",
-  "oplossing": "19",
-  "uitleg": "8 keer 3 is 24. Dan 24 min 5 is 19."
+  "vraag": "Otto heeft 15 knikkers en wint er 7 bij. Dan geeft hij de helft van al zijn knikkers aan zijn zus. Hoeveel knikkers houdt hij over?",
+  "oplossing": "11",
+  "uitleg": "15 plus 7 is 22. De helft van 22 is 11."
  },
  "mop": {
-  "vraag": "Wat zegt een stoplicht tegen een auto?",
-  "antwoord": "Niet kijken, ik ben me aan het omkleden!"
+  "vraag": "Waarom was het wiskundeboek zo verdrietig?",
+  "antwoord": "Omdat het zoveel problemen had!"
  },
  "land": {
-  "datum": "2026-12-07",
-  "naam": "Noorwegen",
-  "hoofdstad": "Oslo",
-  "vlag": "🇳🇴",
-  "iso2": "no",
-  "iso": "578",
-  "lat": 62.0,
-  "lon": 10.0,
-  "inwoners": "ongeveer 5,6 miljoen",
+  "datum": "2026-12-08",
+  "naam": "Zuid-Afrika",
+  "hoofdstad": "Pretoria",
+  "vlag": "🇿🇦",
+  "iso2": "za",
+  "iso": "710",
+  "lat": -29.0,
+  "lon": 24.0,
+  "inwoners": "ongeveer 63 miljoen",
   "weetjes": [
-   "Noorwegen heeft diepe, smalle zeearmen tussen steile bergen. Die heten fjorden. Het land grenst aan Zweden, Finland en Rusland.",
-   "Elk jaar stuurt Oslo een grote kerstboom naar Londen als bedankje voor hulp lang geleden. Hij staat op Trafalgar Square.",
-   "In het hoge noorden zie je 's winters soms het noorderlicht. In de zomer gaat de zon daar dagenlang niet onder."
+   "Zuid-Afrika heeft drie hoofdsteden: Pretoria, Kaapstad en Bloemfontein.",
+   "In het Kruger Nationaal Park leven olifanten, leeuwen en neushoorns. Je kunt ze daar op safari zien.",
+   "Het landje Lesotho ligt helemaal in het midden van Zuid-Afrika, als een eiland op het land."
   ]
  },
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Otto! Hallo uit Noorwegen 🇳🇴",
-   "sub": "Vandaag lees je over de Edmontosaurus, het ruimtestation en een nieuwe mop.",
+   "titel": "Goeiemorgen, Otto! Hallo uit Zuid-Afrika 🇿🇦",
+   "sub": "Vandaag lees je over de Oviraptor, de rode planeet Mars en een nieuwe mop.",
    "iconen": [
-    "🇳🇴",
-    "🦕",
-    "🛰️",
+    "🇿🇦",
+    "🦖",
+    "🔴",
     "😂",
     "⚽",
     "🧪"
@@ -113,84 +113,84 @@
   },
   "middag": {
    "titel": "Hoi Otto! Tijd voor een pauze 😂",
-   "sub": "Kraak het rekenraadsel en lees wat een axolotl kan.",
+   "sub": "Kraak het rekenraadsel met de knikkers en lees wat een kameleon kan.",
    "iconen": [
     "😂",
     "🧮",
     "🦎",
-    "🦕",
-    "🇳🇴",
+    "🦖",
+    "🇿🇦",
     "⚽"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Otto! 🌙",
-   "sub": "Lees nog even over de Rode Duivels en de reuzenwetá's uit Nieuw-Zeeland.",
+   "sub": "Lees nog over de Rode Duivels en over Max Verstappen die de laatste race won.",
    "iconen": [
     "🌙",
     "⚽",
-    "🦗",
-    "🛰️",
+    "🏎️",
+    "🔴",
     "📚",
     "⭐"
    ]
   },
   "nacht": {
    "titel": "Slaap lekker, Otto! 🌟",
-   "sub": "Morgen is er weer een nieuw land, een nieuwe dino en een nieuwe mop.",
+   "sub": "Morgen wacht er weer een nieuw land, een nieuwe dino en een nieuwe mop.",
    "iconen": [
     "🌟",
     "😴",
+    "🦖",
     "🌙",
-    "🦕",
-    "🛰️",
-    "🇳🇴"
+    "💤",
+    "✨"
    ]
   }
  },
  "heelal": {
-  "emoji": "🛰️",
-  "titel": "Het ruimtestation draait in 90 minuten rond de aarde",
-  "tekst": "Boven onze hoofden vliegt een groot ruimtestation, het ISS. Het is zo groot als een voetbalveld. Het gaat superhard en vliegt in ongeveer anderhalf uur één keer rond de aarde. Daarom zien de astronauten wel zestien keer per dag de zon opkomen! Er wonen al sinds het jaar 2000 altijd mensen aan boord."
+  "emoji": "🔴",
+  "titel": "Mars: de rode planeet",
+  "tekst": "Mars is rood omdat de grond vol roestig stof zit. Het is er koud en er is bijna geen lucht om te ademen. Op Mars staan rijdende robots, rovers, die de grond onderzoeken. Hij heeft ook twee kleine maantjes: Phobos en Deimos. Een dag duurt er ongeveer even lang als bij ons."
  },
  "dino": {
-  "emoji": "🦕",
-  "naam": "Edmontosaurus",
-  "betekenis": "Betekent 'hagedis van Edmonton'",
-  "periode": "Laat-Krijt, ongeveer 73 tot 66 miljoen jaar geleden",
-  "dieet": "Planteneter",
-  "grootte": "ongeveer 9 tot 12 meter lang",
-  "gewicht": "ongeveer 3.000 tot 4.000 kilo",
-  "plaats": "Noord-Amerika, onder meer Canada en de Verenigde Staten",
-  "tekst": "Edmontosaurus had een brede, platte bek die op een eendensnavel leek. Daarmee at hij planten. Hij kon op twee of op vier poten lopen. Hij leefde in grote kuddes.",
-  "weetje": "Er zijn zelfs fossielen gevonden waar de afdruk van zijn huid nog op te zien is.",
+  "emoji": "🦖",
+  "naam": "Oviraptor",
+  "betekenis": "Betekent 'eierdief'",
+  "periode": "Laat-Krijt, ongeveer 75 tot 71 miljoen jaar geleden",
+  "dieet": "Alleseter",
+  "grootte": "ongeveer 1,5 à 2 meter lang",
+  "gewicht": "ongeveer 30 tot 40 kilo",
+  "plaats": "Mongolië, in Azië",
+  "tekst": "Oviraptor had een kort, hoog hoofd en een snavel zonder tanden. Hij liep op twee poten en had veren aan zijn armen en staart. Waarschijnlijk at hij kleine dieren, eieren en misschien ook planten.",
+  "weetje": "Hij kreeg de naam 'eierdief' omdat men dacht dat hij eieren stal. Later bleek dat hij waarschijnlijk op zijn eigen nest zat!",
   "bron": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Edmontosaurus"
+  "url": "https://en.wikipedia.org/wiki/Oviraptor"
  },
  "engels": [
   {
-   "emoji": "🧥",
-   "en": "wardrobe",
-   "uitspraak": "WOR-drowb",
-   "nl": "kleerkast",
-   "voorbeeld": "My jacket is in the wardrobe.",
-   "voorbeeld_nl": "Mijn jas hangt in de kleerkast."
+   "emoji": "✉️",
+   "en": "envelope",
+   "uitspraak": "EN-vuh-lohp",
+   "nl": "envelop",
+   "voorbeeld": "She puts the letter in an envelope.",
+   "voorbeeld_nl": "Ze stopt de brief in een envelop."
   },
   {
-   "emoji": "🌉",
-   "en": "bridge",
-   "uitspraak": "BRIDZJ",
-   "nl": "brug",
-   "voorbeeld": "We walk over the bridge.",
-   "voorbeeld_nl": "We lopen over de brug."
+   "emoji": "🔋",
+   "en": "battery",
+   "uitspraak": "BAT-uh-ree",
+   "nl": "batterij",
+   "voorbeeld": "The toy needs a new battery.",
+   "voorbeeld_nl": "Het speelgoed heeft een nieuwe batterij nodig."
   },
   {
-   "emoji": "👖",
-   "en": "pocket",
-   "uitspraak": "POK-it",
-   "nl": "zak (van een broek)",
-   "voorbeeld": "I have a coin in my pocket.",
-   "voorbeeld_nl": "Ik heb een muntje in mijn zak."
+   "emoji": "🏠",
+   "en": "stairs",
+   "uitspraak": "STAIRZ",
+   "nl": "trap",
+   "voorbeeld": "Walk up the stairs.",
+   "voorbeeld_nl": "Loop de trap op."
   }
  ],
  "dino_gebruikt": [
@@ -216,7 +216,8 @@
   "Utahraptor",
   "Maiasaura",
   "Psittacosaurus",
-  "Edmontosaurus"
+  "Edmontosaurus",
+  "Oviraptor"
  ],
  "engels_gebruikt": [
   "umbrella",
@@ -287,7 +288,10 @@
   "snowman",
   "wardrobe",
   "bridge",
-  "pocket"
+  "pocket",
+  "envelope",
+  "battery",
+  "stairs"
  ],
  "mop_gebruikt": [
   "Waarom is een spin zo goed met computers?",
@@ -316,7 +320,8 @@
   "Waarom neemt een kangoeroe nooit een tas mee?",
   "Waarom ging de computer naar de dokter?",
   "Wat zegt een sneeuwpop tegen een andere sneeuwpop?",
-  "Wat zegt een stoplicht tegen een auto?"
+  "Wat zegt een stoplicht tegen een auto?",
+  "Waarom was het wiskundeboek zo verdrietig?"
  ],
  "wetenschap_gebruikt": [
   "Een octopus heeft drie harten",
@@ -433,6 +438,11 @@
   "Een axolotl kan een poot opnieuw laten groeien",
   "Een mol graaft lange tunnels onder de grond",
   "Een nijlpaard kan niet echt zwemmen",
-  "Een koe heeft een maag met vier delen"
+  "Een koe heeft een maag met vier delen",
+  "Een diamant is het hardste natuurlijke materiaal",
+  "Een vulkaan spuwt gloeiend hete lava",
+  "Een leeuw slaapt wel twintig uur per dag",
+  "Een wolf huilt om zijn roedel te roepen",
+  "Een neushoorn heeft een hoorn van hetzelfde spul als je nagels"
  ]
 }

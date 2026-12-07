@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-07T04:50:00+07:00",
+ "bijgewerkt": "2026-12-08T04:50:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -26,75 +26,76 @@
   "Ethiopië",
   "Madagaskar",
   "Chili",
-  "Noorwegen"
+  "Noorwegen",
+  "Zuid-Afrika"
  ],
  "nieuws": [
   {
-   "titel": "Twee gorilla's maken een levende ladder",
-   "samenvatting": "Twee gorilla's klommen op elkaar om bij eten te komen dat ze alleen niet konden pakken. Slim bedacht, vinden de onderzoekers!",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
+   "titel": "Max Verstappen wint de laatste Formule 1-race van het seizoen",
+   "samenvatting": "Max Verstappen reed als eerste over de finish in de laatste race van dit jaar. Daarmee eindigt het raceseizoen met een overwinning.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2642593"
   },
   {
-   "titel": "Een slot van 400 jaar oud is eindelijk gekraakt",
-   "samenvatting": "Onderzoekers maakten een scan van een slot uit een oud scheepswrak. Zo vonden ze de geheime code van vier letters.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+   "titel": "Telefoons verboden bij een groot concert in Amsterdam",
+   "samenvatting": "Bij een groot concert in Amsterdam mogen de bezoekers hun telefoon niet gebruiken. Zo kijken ze liever naar de artiest dan naar hun scherm.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2642540"
   },
   {
-   "titel": "Twee beeldjes van vogels, 40.000 jaar oud, zijn 'Vondst van het jaar'",
-   "samenvatting": "Heel lang geleden sneed iemand twee kleine vogeltjes uit mammoetivoor. Ze werden in een grot in Duitsland gevonden.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
+   "titel": "Faah en huss huss huss zijn het Kinder- en Tienerwoord van 2026",
+   "samenvatting": "Kinderen en tieners kozen hun woorden van het jaar. Dit jaar zijn het 'faah' en 'huss huss huss'.",
+   "bron": "VRT",
+   "url": "https://vrt.be/nl/over-ons/nieuws-over-vrt/faah-en-huss-huss-huss-verkozen-als-kinder-en-tienerwoord-van-2026"
   },
   {
-   "titel": "Gratis boeken voor meer dan 170.000 kinderen",
-   "samenvatting": "In San Diego in Amerika betaalt de regio voor een programma van Dolly Parton dat kinderen gratis boeken opstuurt.",
-   "bron": "KPBS",
-   "url": "https://www.kpbs.org/news/arts-culture/2026/11/20/sd-county-supervisors-approve-funding-for-parton-library-program"
+   "titel": "Nieuwswekker: pakjesavond en problemen met cadeaubonnen",
+   "samenvatting": "Sinterklaas komt eraan, maar met cadeaubonnen zijn er problemen. Het Jeugdjournaal legt uit wat er aan de hand is.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2642353"
   }
  ],
  "dieren": [
   {
-   "titel": "Babypinguïns in de dierentuin van Londen",
+   "titel": "De allerschattigste babydieren van de wereld",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=jmqmKmMoQZU",
+   "url": "https://www.youtube.com/watch?v=tJdz2-d9nw0",
    "soort": "video"
   },
   {
-   "titel": "Schattige babykonijntjes eten paardenbloemen en spelen",
+   "titel": "Grappige momenten met puppy's en kittens",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=ubSTy0y18M4",
+   "url": "https://www.youtube.com/watch?v=cpJYJR2Q1cQ",
    "soort": "video"
   },
   {
-   "titel": "Babyotters en biggetjes in de dierentuin",
+   "titel": "Schattige eendenkuikens: grappige filmpjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=mt842EmGREw",
+   "url": "https://www.youtube.com/watch?v=UvBniBpGkkc",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-07",
-  "naam": "Noorwegen",
-  "hoofdstad": "Oslo",
-  "vlag": "🇳🇴",
-  "iso2": "no",
-  "iso": "578",
-  "lat": 62.0,
-  "lon": 10.0,
-  "inwoners": "ongeveer 5,6 miljoen",
+  "datum": "2026-12-08",
+  "naam": "Zuid-Afrika",
+  "hoofdstad": "Pretoria",
+  "vlag": "🇿🇦",
+  "iso2": "za",
+  "iso": "710",
+  "lat": -29.0,
+  "lon": 24.0,
+  "inwoners": "ongeveer 63 miljoen",
   "weetjes": [
-   "Noorwegen heeft diepe, smalle zeearmen tussen steile bergen. Die heten fjorden. Het land grenst aan Zweden, Finland en Rusland.",
-   "Elk jaar stuurt Oslo een grote kerstboom naar Londen als bedankje voor hulp lang geleden. Hij staat op Trafalgar Square.",
-   "In het hoge noorden zie je 's winters soms het noorderlicht. In de zomer gaat de zon daar dagenlang niet onder."
+   "Zuid-Afrika heeft drie hoofdsteden: Pretoria, Kaapstad en Bloemfontein. Elke stad heeft een eigen taak in het land.",
+   "In Zuid-Afrika spreken de mensen meer dan tien officiële talen. Dat zijn er veel meer dan bij ons!",
+   "In het Kruger Nationaal Park zie je olifanten, leeuwen, neushoorns, buffels en luipaarden. Dat zijn de 'Big Five'. Midden in Zuid-Afrika ligt ook nog een heel klein landje: Lesotho."
   ]
  },
  "raadsel": {
-  "vraag": "Wat is altijd voor je, maar kun je nooit zien?",
-  "oplossing": "toekomst",
-  "uitleg": "De toekomst komt altijd nog, dus je kunt haar niet zien."
+  "vraag": "Wat wordt natter naarmate het meer droogt?",
+  "oplossing": "handdoek",
+  "uitleg": "Een handdoek droogt jou af en wordt daardoor zelf nat."
  },
  "mensen": [
   {
@@ -114,101 +115,102 @@
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hallo uit Noorwegen 🇳🇴",
-   "sub": "Vandaag ontdek je Noorwegen, vouw je een papieren vos en kraak je een nieuw raadsel.",
+   "titel": "Goeiemorgen, Ida! Hallo uit Zuid-Afrika 🇿🇦",
+   "sub": "Vandaag ontdek je Zuid-Afrika, maak je een caleidoscoop en kraak je een raadsel.",
    "iconen": [
-    "🇳🇴",
-    "🦊",
-    "🐧",
-    "🍝",
+    "🇿🇦",
+    "🐘",
+    "🔭",
+    "🍅",
     "📰",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida! Tijd voor een pauze 🍝",
-   "sub": "Bekijk de pasta met groenten van de dag en de babypinguïns in de dierentuin.",
+   "titel": "Hoi Ida! Tijd voor een pauze 🍅",
+   "sub": "Lees over de romige tomatensoep met balletjes en kijk naar schattige babydieren.",
    "iconen": [
-    "🍝",
-    "🐧",
-    "🇳🇴",
-    "🦊",
+    "🍅",
+    "🐥",
+    "🇿🇦",
+    "🔭",
     "🧩",
     "🎵"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Ida! 🌙",
-   "sub": "Kijk nog even naar de schattige babykonijntjes en lees over de levende ladder van de gorilla's.",
+   "sub": "Kijk nog naar de puppy's en kittens en lees waarom 'faah' het woord van het jaar is.",
    "iconen": [
     "🌙",
-    "🐰",
-    "🦍",
-    "🇳🇴",
+    "🐶",
+    "🐱",
+    "🇿🇦",
     "📚",
     "⭐"
    ]
   },
   "nacht": {
    "titel": "Slaap lekker, Ida! 🌟",
-   "sub": "Morgen wachten er weer een nieuw land, nieuwe diertjes en een nieuwe knutsel.",
+   "sub": "Morgen wacht er weer een nieuw land en een nieuwe knutsel.",
    "iconen": [
     "🌟",
     "😴",
     "🌙",
-    "🐧",
-    "🦊",
-    "🇳🇴"
+    "🧸",
+    "💤",
+    "✨"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een vos van papier vouwen",
-  "intro": "Van één vierkant papiertje vouw je een slimme oranje vos.",
+  "titel": "Een caleidoscoop van een wc-rol",
+  "intro": "Kijk door je eigen caleidoscoop en zie kleurige patronen draaien.",
   "materiaal": [
-   "Een vierkant stuk oranje of bruin papier",
-   "Een zwarte stift",
-   "Een wit stukje papier (voor de snuit)",
-   "Lijm of plakband"
+   "Een lege wc-rol",
+   "Aluminiumfolie of glanzend papier",
+   "Een stukje doorzichtig plastic",
+   "Kleine kraaltjes of confetti",
+   "Plakband en een elastiekje"
   ],
   "stappen": [
-   "Leg het vierkante papier met de punt naar beneden, zodat het een ruit is.",
-   "Vouw de bovenste punt naar de onderste punt, zodat je een driehoek krijgt.",
-   "Vouw de twee hoeken links en rechts naar beneden: dat zijn de oren van je vos.",
-   "Draai het geheel om en vouw de onderste punt een klein stukje omhoog voor de snuit.",
-   "Teken met de stift twee oogjes en een neusje.",
-   "Plak eventueel een wit stukje papier onder de snuit als witte wangetjes."
+   "Bekleed de binnenkant van de wc-rol met glanzend papier of folie, met de glanskant naar binnen.",
+   "Maak aan één kant van de rol een deksel van doorzichtig plastic en zet het vast met een elastiekje.",
+   "Doe er een paar kraaltjes of snippers confetti in.",
+   "Sluit de kant met een tweede stukje plastic, zodat alles erin blijft.",
+   "Hou de rol voor je oog, richt naar het licht en draai langzaam.",
+   "Versier de buitenkant met stiften of gekleurd papier."
   ],
-  "tip": "Maak er meerdere in verschillende kleuren, dan heb je een hele vossenfamilie.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/962-vouw-een-vos-van-papier",
-  "bron": "Tutkit"
+  "tip": "Kijk naar een raam of lamp, maar nooit rechtstreeks in de zon.",
+  "url": "https://www.oudersvannu.nl/nieuws/leuke-knutseltip-maak-je-eigen-caleidoscoop-van-een-toiletrol",
+  "bron": "Ouders van Nu"
  },
  "eten": {
-  "titel": "Pasta met groentensaus en geraspte kaas",
-  "intro": "Een kleurrijke pasta met veel groenten en een flinke laag kaas.",
+  "titel": "Romige tomatensoep met balletjes",
+  "intro": "Een warme soep met zachte balletjes, ideaal op een koude dag.",
   "ingredienten": [
-   "320 g penne of fusilli",
-   "1 courgette",
-   "1 wortel",
-   "1 rode paprika",
-   "150 g champignons",
+   "800 ml tomatenpuree of 2 blikken tomatenblokjes (400 g)",
    "1 ui",
-   "1 blik tomatenblokjes (400 g)",
+   "1 wortel",
+   "1 l groentebouillon",
+   "250 g gehakt",
    "1 el olijfolie",
-   "100 g geraspte kaas",
-   "1 snuifje oregano of basilicum"
+   "50 ml room of kookroom",
+   "Een snuifje basilicum",
+   "Peper en zout",
+   "Brood om bij te eten"
   ],
   "stappen": [
-   "Was de groenten en snijd ze met hulp van een volwassene in kleine stukjes.",
-   "Kook de pasta met hulp van een volwassene volgens de verpakking.",
-   "Bak de ui en de groenten met hulp van een volwassene in de olijfolie in een pan.",
-   "Voeg de tomatenblokjes en de kruiden toe en laat 10 minuten zachtjes sudderen.",
-   "Meng de saus door de pasta.",
-   "Strooi de geraspte kaas erover en eet smakelijk!"
+   "Snipper met hulp van een volwassene de ui en snijd de wortel in stukjes.",
+   "Bak ze met hulp van een volwassene kort in de olijfolie.",
+   "Voeg de tomaten en de bouillon toe en laat 15 minuten zachtjes koken, met hulp van een volwassene.",
+   "Rol van het gehakt kleine balletjes met schone handen.",
+   "Laat de balletjes in de soep zachtjes gaar worden (ongeveer 8 minuten), met hulp van een volwassene.",
+   "Mix de soep glad met hulp van een volwassene en roer de room erdoor."
   ],
-  "tip": "Wie wil, mixt de saus fijn met een staafmixer, met hulp van een volwassene.",
-  "url": "https://www.plus.nl/recept/7-groentenpasta-met-geraspte-kaas-r-lml77",
-  "bron": "PLUS"
+  "tip": "Lekker met een snee brood om te dopen.",
+  "url": "https://www.plus.nl/recept/romige-tomatensoep-met-balletjes-r-pm0124",
+  "bron": "Plus"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -232,6 +234,7 @@
   "Traybake met kip, rijst en bonen",
   "Rode linzensoep met wortel en tomaat",
   "Ovenplaat met kip, groenten en kruiden",
-  "Pasta met groentensaus en geraspte kaas"
+  "Pasta met groentensaus en geraspte kaas",
+  "Romige tomatensoep met balletjes"
  ]
 }
