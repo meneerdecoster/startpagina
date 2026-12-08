@@ -39,9 +39,17 @@ def maand_pct(t):
         ref = [b]
     return round((now / ref[-1] - 1) * 100, 2)
 
+def piek_pct(t):
+    """Koers nu t.o.v. de hoogste slotkoers van het afgelopen jaar (0 of negatief)."""
+    c = chart(t, "1y")
+    if not c: return None
+    cl = [b for b in ((c.get("indicators", {}).get("quote") or [{}])[0].get("close") or []) if b]
+    if len(cl) < 20: return None
+    return round((cl[-1] / max(cl) - 1) * 100, 2)
+
 items = []
 for p in json.load(open("tools/positions.json")):
-    it = {"naam": p["naam"], "dag": None, "maand": None, "koers": None, "valuta": None, "datum": None}
+    it = {"naam": p["naam"], "dag": None, "maand": None, "koers": None, "valuta": None, "datum": None, "piek": None}
     d = meta(p["ticker"], "1d")
     if d and d.get("regularMarketPrice"):
         pct = d.get("regularMarketChangePercent")
@@ -53,11 +61,12 @@ for p in json.load(open("tools/positions.json")):
             it["datum"] = datetime.datetime.utcfromtimestamp(d["regularMarketTime"]).strftime("%Y-%m-%d")
     it["maand"] = maand_pct(p["ticker"])
     if it["maand"] is None and p.get("maand_ticker"): it["maand"] = maand_pct(p["maand_ticker"])
+    it["piek"] = piek_pct(p["ticker"])
     items.append(it)
 try: old = {i["naam"]: i for i in json.load(open("quotes.json")).get("items", [])}
 except Exception: old = {}
 for it in items:
     if it["dag"] is None and old.get(it["naam"], {}).get("dag") is not None:
-        it.update({k: old[it["naam"]].get(k) for k in ("dag", "maand", "koers", "valuta", "datum")})
+        it.update({k: old[it["naam"]].get(k) for k in ("dag", "maand", "koers", "valuta", "datum", "piek")})
 json.dump({"bijgewerkt": datetime.datetime.utcnow().isoformat() + "Z", "items": items}, open("quotes.json", "w"), ensure_ascii=False, indent=1)
 print(items)

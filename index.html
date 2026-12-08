@@ -115,7 +115,16 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent); outline-of
 .fin .v{font:600 15px var(--mono,monospace); white-space:nowrap; letter-spacing:-.02em}
 .fin .pos{color:#34d399} .fin .neg{color:#f87171} .fin .nul{color:var(--muted)}
 .fin .p{margin-top:10px; padding-top:8px; border-top:1px dashed var(--line); font:12px var(--mono,monospace)}
-.fin .p a{color:var(--muted); text-decoration:underline; cursor:pointer}
+.fin .pl{white-space:nowrap; display:flex; justify-content:space-between; gap:8px; line-height:1.7}
+.fin .goal{color:var(--gold); font-weight:600}
+.fin .bar{height:4px; border-radius:4px; background:var(--line); margin:3px 0 4px; overflow:hidden}
+.fin .bar i{display:block; height:100%; background:var(--gold); border-radius:4px}
+.prog{grid-column:1/-1; display:flex; justify-content:space-between; align-items:center; gap:14px; background:var(--surface-2); border:1px solid var(--line); border-radius:16px; padding:12px 16px}
+.prog .l{font:11px var(--mono,monospace); color:var(--muted)}
+.prog .big{font:600 24px var(--mono,monospace); letter-spacing:-.03em; color:var(--gold)}
+.prog .sub{font:12px var(--mono,monospace); color:var(--muted)}
+.prog .rng{text-align:right; font:13px var(--mono,monospace)} .prog .rng span{font-size:11px; color:var(--muted)}
+@media(max-width:600px){.prog{flex-direction:column; align-items:flex-start} .prog .rng{text-align:left}}
 .fin-note{grid-column:1/-1; font:11px var(--mono,monospace); color:var(--muted); margin-top:-2px}
 .news{list-style:none; margin:0; padding:0; display:grid}
 .news li{padding:14px 0; border-top:1px solid var(--line)}
@@ -477,29 +486,37 @@ async function loadWx(){
 }
 loadWx();
 function pct(v){ if (v===null||v===undefined) return '<span class="nul">—</span>'; const c=v>0.005?"pos":(v<-0.005?"neg":"nul"); return `<span class="${c}">${v>0?"+":""}${v.toFixed(2).replace(".",",")}%</span>`; }
-function getPos(n){ try{ return JSON.parse(localStorage.getItem("pos:"+n)||"null"); }catch(e){ return null; } }
-function setPos(n){
-  const cur=getPos(n)||{};
-  const a=prompt(n+": gemiddelde aankoopprijs per stuk", cur.avg||""); if (a===null) return;
-  const k=prompt(n+": aantal stuks", cur.n||""); if (k===null) return;
-  const avg=parseFloat(a.replace(",",".")), cnt=parseFloat(k.replace(",","."));
-  if (!(avg>0)||!(cnt>0)) localStorage.removeItem("pos:"+n); else localStorage.setItem("pos:"+n, JSON.stringify({avg,n:cnt}));
-  renderFin(window.__q);
+function sg(v,d=1){ return (v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(d).replace(".",","); }
+function posRow(i,P){
+  const a=P&&P.assets&&P.assets[i.naam];
+  if (!a||!i.koers||!a.avg) return "";
+  const r=(i.koers/a.avg-1)*100, c=r>0.05?"pos":(r<-0.05?"neg":"nul");
+  let h=`<div class="p"><div class="pl"><span class="nul">Totaal</span><span class="${c}">${sg(r)}%</span></div>`;
+  if (a.doel){
+    if (r>=a.doel) h+=`<div class="pl"><span class="goal">🎯 Verkoopdoel bereikt</span></div>`;
+    else { const nodig=(a.avg*(1+a.doel/100)/i.koers-1)*100, vg=Math.max(0,Math.min(1,r/a.doel));
+      h+=`<div class="pl"><span class="nul">Tot doel</span><span>${sg(nodig)}%</span></div><div class="bar"><i style="width:${(vg*100).toFixed(0)}%"></i></div>`; }
+  }
+  if (i.naam==="Wereld-ETF" && i.piek!=null){
+    const dip=i.piek<=-10;
+    h+=`<div class="pl"><span class="nul">Van top</span><span class="${dip?"goal":"nul"}">${sg(i.piek)}%</span></div>`+(dip?`<div class="pl"><span class="goal">Dip: bijkopen?</span></div>`:"");
+  }
+  if (a.gewicht!=null) h+=`<div class="pl"><span class="nul">Gewicht</span><span>${a.gewicht.toFixed(1).replace(".",",")}%</span></div>`;
+  return h+`</div>`;
 }
-function eur(v,c){ const s=(v>0?"+":v<0?"−":"")+Math.abs(v).toLocaleString("nl-BE",{maximumFractionDigits:0}); return s+" "+(c==="EUR"||!c?"€":c); }
-function posRow(i){
-  const p=getPos(i.naam);
-  if (!p||!i.koers) return `<div class="p"><a data-pos="${esc(i.naam)}">+ mijn positie</a></div>`;
-  const w=(i.koers-p.avg)*p.n, r=(i.koers/p.avg-1)*100, c=w>0?"pos":(w<0?"neg":"nul");
-  return `<div class="p"><span class="${c}">${eur(w,i.valuta)} · ${r>0?"+":""}${r.toFixed(1).replace(".",",")}%</span> <span class="nul">totaal</span> <a data-pos="${esc(i.naam)}" title="aanpassen">✎</a></div>`;
+function progRow(P){
+  const g=P&&P.prognose; if (!g||g.basis==null) return "";
+  const j=v=>v==null?"?":Math.floor(v);
+  const m=g.basis_maand?new Date(g.basis_maand+"-15").toLocaleDateString("nl-BE",{month:"long",year:"numeric"}):"";
+  const R=g.rendementen||{}, pc=v=>Math.round(v*100);
+  return `<div class="prog"><div><div class="l">Doel bereikt rond</div><div class="big">${j(g.basis)} jaar</div><div class="sub">${m}</div></div><div class="rng">tussen <b>${j(g.vroeg)}</b> en <b>${j(g.laat)}</b> jaar<br><span>bij ${pc(R.vroeg||.08)}% – ${pc(R.laat||.04)}% rendement per jaar</span></div></div>`;
 }
-function renderFin(q){
+function renderFin(q,P){
   if (!q||!q.items) return;
-  window.__q=q;
   const dt=(q.items.find(i=>i.datum)||{}).datum;
-  $("fin").innerHTML = q.items.map(i=>`<div class="t"><div class="n">${esc(i.naam)}</div><div class="r"><div><div class="l">Dag</div><div class="v">${pct(i.dag)}</div></div><div><div class="l">Maand</div><div class="v">${pct(i.maand)}</div></div></div>${posRow(i)}</div>`).join("")
-    + (dt?`<div class="fin-note">Slotkoersen van ${new Date(dt+"T12:00").toLocaleDateString("nl-BE",{weekday:"long",day:"numeric",month:"long"})} · positie enkel op dit toestel opgeslagen</div>`:"");
-  $("fin").querySelectorAll("[data-pos]").forEach(a=>a.onclick=()=>setPos(a.dataset.pos));
+  $("fin").innerHTML = q.items.map(i=>`<div class="t"><div class="n">${esc(i.naam)}</div><div class="r"><div><div class="l">Dag</div><div class="v">${pct(i.dag)}</div></div><div><div class="l">Maand</div><div class="v">${pct(i.maand)}</div></div></div>${posRow(i,P)}</div>`).join("")
+    + progRow(P)
+    + (dt?`<div class="fin-note">Slotkoersen van ${new Date(dt+"T12:00").toLocaleDateString("nl-BE",{weekday:"long",day:"numeric",month:"long"})}${P&&P.bijgewerkt?" · aankoopprijzen van "+new Date(P.bijgewerkt).toLocaleDateString("nl-BE",{day:"numeric",month:"short"}):""}</div>`:"");
 }
 function renderSport(s){
   const col={"Rode Duivels":"var(--accent)","Royal Antwerp FC":"#B91C1C","Veldrijden":"#64748B"};
@@ -601,7 +618,7 @@ fetch("data.json", {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.
   $("chips").innerHTML = (d.vandaag || []).map(c => { const ag = c.bron==="Mich"||c.bron==="Samen"; return `<span class="chip${ag?" ag":""}"><i class="cb">${esc(c.bron||"Nieuws")}</i><em>${esc(c.wanneer)}</em>${esc(c.wat)}</span>`; }).join("");
   renderHealth(d.gezondheid);
   renderNews("markten", (d.markten||[]).slice(0,4));
-  fetch("quotes.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(renderFin).catch(()=>{ $("fin").remove(); });
+  Promise.all([fetch("quotes.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()), fetch("portfolio.json?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([q,P])=>renderFin(q,P)).catch(()=>{ $("fin").remove(); });
   renderNews("tech", (d.tech||[]).slice(0,6), true);
   if ((d.goednieuws||[]).length) renderNews("goednieuws", d.goednieuws.slice(0,6), true); else $("c-good").remove();
   renderPods(d.podcasts);

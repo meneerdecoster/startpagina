@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Maakt portfolio.json voor de startpagina uit het PRIVATE data.json van het Vermogen-dashboard.
+
+Gebruik: python3 tools/portfolio.py /pad/naar/prive/data.json [portfolio.json]
+
+portfolio.json is publiek: het bevat GEEN bedragen of aantallen, enkel
+gemiddelde aankoopprijzen per stuk, percentages en een leeftijdsprognose.
+"""
+import json, sys, datetime, math
+
+GEBOORTE = datetime.date(1988, 5, 29)
+DOEL = 1_000_000            # niet tonen op de pagina
+INLEG_PER_MAAND = 10_000    # naar de wereld-ETF ...
+INLEG_LAATSTE_MAAND = (2028, 7)  # ... t.e.m. juli 2028 (20 maanden vanaf dec 2026)
+INLEG_IS_NIEUW_GELD = False # False: komt uit bestaande cash (verschuift enkel, verhoogt vermogen niet)
+CASH_RENTE = 0.02           # per jaar
+SCENARIO = {"laat": 0.04, "basis": 0.06, "vroeg": 0.08}  # rendement beleggingen per jaar
+
+DOELEN = {"bitcoin": 50, "zilver": 60}  # verkoopdoel in % boven gemiddelde aankoopprijs
+NAAM = {"SPYI.DE": "Wereld-ETF", "0GGH.L": "Obligaties", "XS2940466316.SG": "Bitcoin", "PHAG.AS": "Zilver"}
+
+
+def prognose(belegd, cash, r, vandaag):
+    y, m = vandaag.year, vandaag.month
+    for i in range(12 * 60):
+        if belegd + cash >= DOEL:
+            leeftijd = (datetime.date(y, m, 15) - GEBOORTE).days / 365.2425
+            return round(leeftijd, 2), f"{y:04d}-{m:02d}"
+        if (y, m) <= INLEG_LAATSTE_MAAND:
+            bedrag = INLEG_PER_MAAND if INLEG_IS_NIEUW_GELD else min(INLEG_PER_MAAND, cash)
+            if not INLEG_IS_NIEUW_GELD:
+                cash -= bedrag
+            belegd += bedrag
+        belegd *= (1 + r) ** (1 / 12)
+        cash *= (1 + CASH_RENTE) ** (1 / 12)
+        m += 1
+        if m == 13:
+            y, m = y + 1, 1
+    return None, None
+
+
+def main():
+    data = json.load(open(sys.argv[1]))
+    uit = sys.argv[2] if len(sys.argv) > 2 else "portfolio.json"
+    pos = [p for p in data["positions"] if (p.get("shares") or 0) > 0]
+
+    per_ticker = {}
+    for p in pos:
+        t = per_ticker.setdefault(p["ticker"], {"shares": 0.0, "cost": 0.0, "mv": 0.0, "klasse": p.get("assetClass")})
+        t["shares"] += p["shares"]
+        t["cost"] += p.get("totalCost") or p["shares"] * p["avgCost"]
+        t["mv"] += p.get("marketValue") or p["shares"] * p.get("price", 0)
+
+    belegd = sum(t["mv"] for t in per_ticker.values())
+    cash = sum(v for pot in data["accounts"].values() for v in pot.values() if isinstance(v, (int, float)))
+
+    assets = {}
+    for ticker, t in per_ticker.items():
+        naam = NAAM.get(ticker)
+        if not naam:
+            continue
+        a = {"avg": round(t["cost"] / t["shares"], 6)}
+        doel = DOELEN.get(t["klasse"])
+        if doel:
+            a["doel"] = doel
+        if naam == "Obligaties" and belegd > 0:
+            a["gewicht"] = round(t["mv"] / belegd * 100, 1)
+        assets[naam] = a
+
+    vandaag = datetime.date.today()
+    prog = {}
+    for k, r in SCENARIO.items():
+        leeftijd, maand = prognose(belegd, cash, r, vandaag)
+        prog[k] = leeftijd
+        if k == "basis":
+            prog["basis_maand"] = maand
+    prog["rendementen"] = SCENARIO
+
+    out = {"bijgewerkt": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+           "assets": assets, "prognose": prog}
+    json.dump(out, open(uit, "w"), ensure_ascii=False, indent=1)
+    print(json.dumps(out, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
