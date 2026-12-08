@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T16:13:54+07:00",
+ "bijgewerkt": "2026-12-09T04:45:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -28,138 +28,145 @@
   "Chili",
   "Noorwegen",
   "Zuid-Afrika",
-  "Mexico"
+  "Mexico",
+  "Tanzania"
  ],
  "nieuws": [
   {
-   "titel": "Volwassenen spelen tikkertje op een groot toernooi",
-   "samenvatting": "In Rotterdam doen volwassenen mee aan een groot toernooi tikkertje. Ja, echt!",
+   "titel": "Nieuwe ruimtefoto's van NASA",
+   "samenvatting": "NASA toont de eerste foto's van een nieuwe ruimtetelescoop. Op één foto zie je de Melkweg met wel 300 miljoen sterren.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642606-volwassenen-spelen-tikkertje-op-groot-toernooi-in-rotterdam"
+   "url": "https://jeugdjournaal.nl/l/2642814"
   },
   {
-   "titel": "Carry Slee beantwoordt jullie vragen",
-   "samenvatting": "De schrijfster Carry Slee antwoordt op vragen van kinderen. Ze vertelt ook iets over haar nieuwe boek.",
+   "titel": "Strengere regels voor AI op school",
+   "samenvatting": "Er komen strengere regels over hoe leerlingen AI op school mogen gebruiken.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642538-carry-slee-beantwoordt-jullie-vragen-en-verklapt-iets-over-haar-nieuwe-boek"
+   "url": "https://jeugdjournaal.nl/l/2642773"
   },
   {
-   "titel": "Cadeautje in schoentje is niet veilig en moet terug",
-   "samenvatting": "Kinderen die een schoen bij de supermarkt hebben gezet, moeten het speelgoedfruit en de groentjes terugbrengen. Dan krijgen ze iets lekkers.",
+   "titel": "Jeroen stopt bij het Sinterklaasjournaal",
+   "samenvatting": "De verslaggever Jeroen stopt bij het Sinterklaasjournaal.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642702-kinderen-die-schoen-hebben-gezet-bij-supermarkt-moeten-cadeau-weer-inleveren"
+   "url": "https://jeugdjournaal.nl/l/2642364"
   },
   {
-   "titel": "Faah en huss huss huss zijn het Kinder- en Tienerwoord van 2026",
-   "samenvatting": "Kinderen en tieners kozen hun woorden van het jaar. Dit jaar zijn het 'faah' en 'huss huss huss'.",
-   "bron": "VRT",
-   "url": "https://vrt.be/nl/over-ons/nieuws-over-vrt/faah-en-huss-huss-huss-verkozen-als-kinder-en-tienerwoord-van-2026"
+   "titel": "Wat staat er in het Ochtendjournaal van dinsdag 8 december?",
+   "samenvatting": "Het gaat over nieuwe foto's van het heelal, over hacken en over voetbalsupporters die zich misdragen.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2642829"
   }
  ],
  "dieren": [
   {
-   "titel": "Schattige babypanda's spelen",
+   "titel": "Schattige babycapibara's op stap",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=wKaWnD-dW64",
+   "url": "https://www.youtube.com/watch?v=DZcwYgUvMb8",
    "soort": "video"
   },
   {
-   "titel": "Grappige babygeitjes huppelen rond",
+   "titel": "Een baby-pinguïn ontmoet een capibara",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=YxEzN8SLqkk",
+   "url": "https://www.youtube.com/watch?v=tMT-UUjlAI4",
    "soort": "video"
   },
   {
-   "titel": "Een babyotter speelt in zijn badje",
+   "titel": "Babyotters zwemmen en spelen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=rdfyUKk_KNY",
+   "url": "https://www.youtube.com/watch?v=v4GOfcqy9wI",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-08",
-  "naam": "Mexico",
-  "hoofdstad": "Mexico-Stad",
-  "vlag": "🇲🇽",
-  "iso2": "mx",
-  "iso": "484",
-  "lat": 23.6,
-  "lon": -102.5,
-  "inwoners": "ongeveer 130 miljoen",
+  "datum": "2026-12-09",
+  "naam": "Tanzania",
+  "hoofdstad": "Dodoma",
+  "vlag": "🇹🇿",
+  "iso2": "tz",
+  "iso": "834",
+  "lat": -6.3,
+  "lon": 34.9,
+  "inwoners": "ongeveer 68 miljoen",
   "weetjes": [
-   "Mexico-Stad ligt hoog in de bergen, zo'n 2.200 meter boven de zee. Het is een van de grootste steden van de wereld.",
-   "Chocolade en maïs komen oorspronkelijk uit dit deel van de wereld. De Maya's en Azteken dronken al warme cacao.",
-   "Mexico grenst in het noorden aan de Verenigde Staten en in het zuiden aan Guatemala en Belize. In de meren bij Mexico-Stad leeft de axolotl, een schattige salamander die je nergens anders in het wild vindt."
+   "Tanzania ligt in Oost-Afrika en grenst onder andere aan Kenia, Mozambique en het Victoriameer. Dodoma is de hoofdstad, maar de grootste stad is Dar es Salaam.",
+   "Hier staat de Kilimanjaro, de hoogste berg van heel Afrika. Hij is bijna 5.900 meter hoog.",
+   "In de Serengeti trekken elk jaar miljoenen gnoes mee op zoek naar vers gras. Op het eiland Zanzibar groeien kruiden zoals kruidnagel."
   ]
  },
  "raadsel": {
-  "vraag": "Wat kun je vasthouden zonder het ooit aan te raken?",
-  "oplossing": "je adem",
-  "uitleg": "Je kunt je adem even inhouden, maar je voelt of raakt hem niet aan.",
+  "vraag": "Ik heb steden maar geen huizen, bergen maar geen bomen en water maar geen vissen. Wat ben ik?",
+  "oplossing": "kaart",
+  "uitleg": "Op een landkaart staan steden, bergen en meren, maar alleen getekend.",
   "opties": [
-   "je adem",
-   "een bal",
-   "een vogel",
-   "een touw"
+   "kaart",
+   "schilderij",
+   "spiegel"
   ]
  },
  "mensen": [
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: nieuwe single 'Onomatopee'",
-   "samenvatting": "Pommelien Thijs heeft een nieuwe single uitgebracht met de naam 'Onomatopee'.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/06/nieuwe-single-pommelien-thijs-onomatopee/"
+   "titel": "Pommelien Thijs en MEAU: 'Het midden'",
+   "samenvatting": "Kijk naar de officiële clip van dit nummer.",
+   "bron": "YouTube",
+   "video": "https://www.youtube.com/watch?v=u5JtktdlSWs"
   },
   {
    "label": "Camille",
-   "titel": "Camille: 'In De Regen'",
-   "samenvatting": "Kijk en luister naar de officiële clip van 'In De Regen'.",
+   "titel": "Camille: 'Oeh La La La'",
+   "samenvatting": "Kijk naar de officiële clip van Camille.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=MSIjJIFK2zA"
+   "video": "https://www.youtube.com/watch?v=Y1SOwWvbvc"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'Hoe Zit het Met Ons?'",
-   "samenvatting": "Een nummer van Aaron Blommaert om naar te luisteren.",
+   "titel": "Aaron Blommaert: 'Tranen Van Goud'",
+   "samenvatting": "Luister naar dit nummer van Aaron Blommaert.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=d4EYf2Lqwt4"
+   "video": "https://www.youtube.com/watch?v=47PM1to2KO8"
+  },
+  {
+   "label": "Maksim",
+   "titel": "Maksim: 'Als Ik Voor Jou Kon Kiezen'",
+   "samenvatting": "Luister naar dit nummer van Maksim.",
+   "bron": "YouTube",
+   "video": "https://www.youtube.com/watch?v=hAr1FFVIA2w"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hola vanuit Mexico 🇲🇽",
-   "sub": "Vandaag ontdek je Mexico, maak je een papieren konijntje en raad je wat je kunt vasthouden zonder het aan te raken.",
+   "titel": "Goeiemorgen, Ida! Jambo uit Tanzania 🇹🇿",
+   "sub": "Vandaag ontdek je Tanzania, vouw je een pinguïn en raad je wat steden heeft zonder huizen.",
    "iconen": [
-    "🇲🇽",
-    "🐰",
-    "🐼",
-    "🍝",
+    "🇹🇿",
+    "🐧",
+    "🦒",
+    "🐟",
     "📰",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida! Tijd voor een pauze 🍝",
-   "sub": "Lees het recept van spaghetti met linzen en kijk naar schattige babypanda's.",
+   "titel": "Hoi Ida! Tijd voor een pauze 🐟",
+   "sub": "Lees het recept van oosterse zalm en kijk naar babyotters.",
    "iconen": [
-    "🍝",
-    "🐼",
-    "🇲🇽",
-    "🐰",
+    "🐟",
+    "🦦",
+    "🇹🇿",
+    "🐧",
     "🧩",
     "🎵"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Ida! 🌙",
-   "sub": "Kijk nog naar de babygeitjes en lees waarom volwassenen tikkertje spelen in Rotterdam.",
+   "sub": "Kijk nog naar de babycapibara's en lees over de nieuwe ruimtefoto's.",
    "iconen": [
     "🌙",
-    "🐐",
-    "🏃",
-    "🇲🇽",
+    "🐹",
+    "🔭",
+    "🇹🇿",
     "📚",
     "⭐"
    ]
@@ -178,53 +185,53 @@
   }
  },
  "knutsel": {
-  "titel": "Een papieren konijntje van een wc-rol",
-  "intro": "Maak een lief konijntje met lange oren dat zelf kan blijven staan.",
+  "titel": "Een papieren pinguïn vouwen",
+  "intro": "Vouw een schattige pinguïn van één blaadje papier.",
   "materiaal": [
-   "Een lege wc-rol",
-   "Wit of grijs papier",
-   "Lijm of plakband",
-   "Stiften",
-   "Een schaar (met hulp van een volwassene)"
+   "Een vierkant blaadje papier",
+   "Een zwarte stift",
+   "Oranje potlood of stift",
+   "Wit papier voor de buik (optioneel)",
+   "Lijm (optioneel)"
   ],
   "stappen": [
-   "Knip een strook papier die precies om de wc-rol past en plak die eromheen.",
-   "Knip uit een ander stukje papier twee lange oren met een ronde punt.",
-   "Kleur de binnenkant van de oren roze en plak ze aan de binnenkant bovenaan de rol.",
-   "Teken twee ogen, een roze neusje en wat snorharen op de rol.",
-   "Rol een propje papier of watten tot een bolletje en plak het als staartje achteraan.",
-   "Zet je konijntje op tafel en maak er nog een paar voor een heel konijnenfamilietje."
+   "Neem een vierkant blaadje papier en leg het voor je neer.",
+   "Open de pagina met de foto's en vouw stap voor stap mee: de vouwen vormen samen het lijf, de kop en de vleugels.",
+   "Druk elke vouw goed aan met je vinger.",
+   "Teken twee oogjes met de zwarte stift.",
+   "Kleur de snavel en de pootjes oranje.",
+   "Plak eventueel een wit buikje op."
   ],
-  "tip": "Gebruik bruin papier voor een hazenvariant of maak er een met een strikje.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/4143-lustige-papier-konijnen-knutselen-eenvoudige-diy-handleiding-voor-kinderen",
+  "tip": "Gebruik donkerblauw of zwart papier, dan lijkt je pinguïn nog echter.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/973-pinguin-vouwen-eenvoudige-origami-voor-kinderen-vanaf-3-jaar",
   "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Spaghetti bolognese met linzen",
-  "intro": "Een vrolijke pastaschotel met veel groenten en linzen in plaats van gehakt.",
+  "titel": "Oosterse zalm met roerbakgroenten en rijst",
+  "intro": "Zachte zalm met knapperige groenten: lekker, gezond en snel klaar.",
   "ingredienten": [
-   "300 g spaghetti",
-   "1 blik bruine linzen (ongeveer 250 g)",
-   "1 ui",
-   "2 wortels",
-   "1 teentje look",
-   "1 blik tomatenblokjes (400 g)",
-   "1 el olijfolie",
-   "1 tl oregano",
-   "Peper en zout",
-   "Geraspte kaas om over te strooien"
+   "3 zalmfilets",
+   "300 g zilvervliesrijst",
+   "2 cm verse gember",
+   "800 g roerbakgroenten",
+   "50 ml sojasaus",
+   "75 ml gembersiroop",
+   "4 takjes koriander (optioneel)",
+   "1 rode peper (laat die weg voor kleine eters)",
+   "Een scheutje olie"
   ],
   "stappen": [
-   "Snipper met hulp van een volwassene de ui en de look en rasp de wortels.",
-   "Bak ze met hulp van een volwassene in de olijfolie tot ze zacht worden.",
-   "Giet de linzen af en spoel ze, en voeg ze toe samen met de tomaten en de oregano.",
-   "Laat de saus 15 minuten zachtjes koken, met hulp van een volwassene.",
-   "Kook intussen de spaghetti volgens het pak, met hulp van een volwassene.",
-   "Schep de saus op de spaghetti en strooi er kaas over."
+   "Kook de rijst volgens de verpakking, met hulp van een volwassene.",
+   "Rasp de gember en snijd de zalm in blokjes van 2 cm.",
+   "Bak de gember kort in olie en voeg de groenten toe. Bak ze 4 minuten, met hulp van een volwassene.",
+   "Blus af met de gembersiroop.",
+   "Bak de zalmblokjes in een tweede pan ongeveer 3 minuten rondom, met hulp van een volwassene.",
+   "Voeg de sojasaus toe en bak nog een halve minuut.",
+   "Serveer de rijst met de groenten en de zalm."
   ],
-  "tip": "Mix de saus even fijn als je geen stukjes wortel wil zien.",
-  "url": "https://www.weightwatchers.com/be/nl/recept/vegetarische-spaghetti-bolognese/5a21272a2014cd645014026c",
-  "bron": "WeightWatchers"
+  "tip": "Laat de peper weg als je het niet te pittig wilt.",
+  "url": "https://www.plus.nl/recept/oosterse-zalm-met-knapperige-roerbakgroenten-r-kma00432",
+  "bron": "Plus"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -250,6 +257,7 @@
   "Ovenplaat met kip, groenten en kruiden",
   "Pasta met groentensaus en geraspte kaas",
   "Romige tomatensoep met balletjes",
-  "Spaghetti bolognese met linzen"
+  "Spaghetti bolognese met linzen",
+  "Oosterse zalm met roerbakgroenten en rijst"
  ]
 }
