@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T04:50:00+07:00",
+ "bijgewerkt": "2026-12-08T16:13:54+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -27,77 +27,91 @@
   "Madagaskar",
   "Chili",
   "Noorwegen",
-  "Zuid-Afrika"
+  "Zuid-Afrika",
+  "Mexico"
  ],
  "nieuws": [
   {
-   "titel": "Max Verstappen wint de laatste Formule 1-race van het seizoen",
-   "samenvatting": "Max Verstappen reed als eerste over de finish in de laatste race van dit jaar. Daarmee eindigt het raceseizoen met een overwinning.",
+   "titel": "Volwassenen spelen tikkertje op een groot toernooi",
+   "samenvatting": "In Rotterdam doen volwassenen mee aan een groot toernooi tikkertje. Ja, echt!",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642593"
+   "url": "https://jeugdjournaal.nl/artikel/2642606-volwassenen-spelen-tikkertje-op-groot-toernooi-in-rotterdam"
   },
   {
-   "titel": "Telefoons verboden bij een groot concert in Amsterdam",
-   "samenvatting": "Bij een groot concert in Amsterdam mogen de bezoekers hun telefoon niet gebruiken. Zo kijken ze liever naar de artiest dan naar hun scherm.",
+   "titel": "Carry Slee beantwoordt jullie vragen",
+   "samenvatting": "De schrijfster Carry Slee antwoordt op vragen van kinderen. Ze vertelt ook iets over haar nieuwe boek.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642540"
+   "url": "https://jeugdjournaal.nl/artikel/2642538-carry-slee-beantwoordt-jullie-vragen-en-verklapt-iets-over-haar-nieuwe-boek"
+  },
+  {
+   "titel": "Cadeautje in schoentje is niet veilig en moet terug",
+   "samenvatting": "Kinderen die een schoen bij de supermarkt hebben gezet, moeten het speelgoedfruit en de groentjes terugbrengen. Dan krijgen ze iets lekkers.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/artikel/2642702-kinderen-die-schoen-hebben-gezet-bij-supermarkt-moeten-cadeau-weer-inleveren"
   },
   {
    "titel": "Faah en huss huss huss zijn het Kinder- en Tienerwoord van 2026",
    "samenvatting": "Kinderen en tieners kozen hun woorden van het jaar. Dit jaar zijn het 'faah' en 'huss huss huss'.",
    "bron": "VRT",
    "url": "https://vrt.be/nl/over-ons/nieuws-over-vrt/faah-en-huss-huss-huss-verkozen-als-kinder-en-tienerwoord-van-2026"
-  },
-  {
-   "titel": "Nieuwswekker: pakjesavond en problemen met cadeaubonnen",
-   "samenvatting": "Sinterklaas komt eraan, maar met cadeaubonnen zijn er problemen. Het Jeugdjournaal legt uit wat er aan de hand is.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642353"
   }
  ],
  "dieren": [
   {
-   "titel": "De allerschattigste babydieren van de wereld",
+   "titel": "Schattige babypanda's spelen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=tJdz2-d9nw0",
+   "url": "https://www.youtube.com/watch?v=wKaWnD-dW64",
    "soort": "video"
   },
   {
-   "titel": "Grappige momenten met puppy's en kittens",
+   "titel": "Grappige babygeitjes huppelen rond",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=cpJYJR2Q1cQ",
+   "url": "https://www.youtube.com/watch?v=YxEzN8SLqkk",
    "soort": "video"
   },
   {
-   "titel": "Schattige eendenkuikens: grappige filmpjes",
+   "titel": "Een babyotter speelt in zijn badje",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=UvBniBpGkkc",
+   "url": "https://www.youtube.com/watch?v=rdfyUKk_KNY",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
   "datum": "2026-12-08",
-  "naam": "Zuid-Afrika",
-  "hoofdstad": "Pretoria",
-  "vlag": "🇿🇦",
-  "iso2": "za",
-  "iso": "710",
-  "lat": -29.0,
-  "lon": 24.0,
-  "inwoners": "ongeveer 63 miljoen",
+  "naam": "Mexico",
+  "hoofdstad": "Mexico-Stad",
+  "vlag": "🇲🇽",
+  "iso2": "mx",
+  "iso": "484",
+  "lat": 23.6,
+  "lon": -102.5,
+  "inwoners": "ongeveer 130 miljoen",
   "weetjes": [
-   "Zuid-Afrika heeft drie hoofdsteden: Pretoria, Kaapstad en Bloemfontein. Elke stad heeft een eigen taak in het land.",
-   "In Zuid-Afrika spreken de mensen meer dan tien officiële talen. Dat zijn er veel meer dan bij ons!",
-   "In het Kruger Nationaal Park zie je olifanten, leeuwen, neushoorns, buffels en luipaarden. Dat zijn de 'Big Five'. Midden in Zuid-Afrika ligt ook nog een heel klein landje: Lesotho."
+   "Mexico-Stad ligt hoog in de bergen, zo'n 2.200 meter boven de zee. Het is een van de grootste steden van de wereld.",
+   "Chocolade en maïs komen oorspronkelijk uit dit deel van de wereld. De Maya's en Azteken dronken al warme cacao.",
+   "Mexico grenst in het noorden aan de Verenigde Staten en in het zuiden aan Guatemala en Belize. In de meren bij Mexico-Stad leeft de axolotl, een schattige salamander die je nergens anders in het wild vindt."
   ]
  },
  "raadsel": {
-  "vraag": "Wat wordt natter naarmate het meer droogt?",
-  "oplossing": "handdoek",
-  "uitleg": "Een handdoek droogt jou af en wordt daardoor zelf nat."
+  "vraag": "Wat kun je vasthouden zonder het ooit aan te raken?",
+  "oplossing": "je adem",
+  "uitleg": "Je kunt je adem even inhouden, maar je voelt of raakt hem niet aan.",
+  "opties": [
+   "je adem",
+   "een bal",
+   "een vogel",
+   "een touw"
+  ]
  },
  "mensen": [
+  {
+   "label": "Pommelien Thijs",
+   "titel": "Pommelien Thijs: nieuwe single 'Onomatopee'",
+   "samenvatting": "Pommelien Thijs heeft een nieuwe single uitgebracht met de naam 'Onomatopee'.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/11/06/nieuwe-single-pommelien-thijs-onomatopee/"
+  },
   {
    "label": "Camille",
    "titel": "Camille: 'In De Regen'",
@@ -115,37 +129,37 @@
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hallo uit Zuid-Afrika 🇿🇦",
-   "sub": "Vandaag ontdek je Zuid-Afrika, maak je een caleidoscoop en kraak je een raadsel.",
+   "titel": "Goeiemorgen, Ida! Hola vanuit Mexico 🇲🇽",
+   "sub": "Vandaag ontdek je Mexico, maak je een papieren konijntje en raad je wat je kunt vasthouden zonder het aan te raken.",
    "iconen": [
-    "🇿🇦",
-    "🐘",
-    "🔭",
-    "🍅",
+    "🇲🇽",
+    "🐰",
+    "🐼",
+    "🍝",
     "📰",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida! Tijd voor een pauze 🍅",
-   "sub": "Lees over de romige tomatensoep met balletjes en kijk naar schattige babydieren.",
+   "titel": "Hoi Ida! Tijd voor een pauze 🍝",
+   "sub": "Lees het recept van spaghetti met linzen en kijk naar schattige babypanda's.",
    "iconen": [
-    "🍅",
-    "🐥",
-    "🇿🇦",
-    "🔭",
+    "🍝",
+    "🐼",
+    "🇲🇽",
+    "🐰",
     "🧩",
     "🎵"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Ida! 🌙",
-   "sub": "Kijk nog naar de puppy's en kittens en lees waarom 'faah' het woord van het jaar is.",
+   "sub": "Kijk nog naar de babygeitjes en lees waarom volwassenen tikkertje spelen in Rotterdam.",
    "iconen": [
     "🌙",
-    "🐶",
-    "🐱",
-    "🇿🇦",
+    "🐐",
+    "🏃",
+    "🇲🇽",
     "📚",
     "⭐"
    ]
@@ -157,60 +171,60 @@
     "🌟",
     "😴",
     "🌙",
+    "🛏️",
     "🧸",
-    "💤",
-    "✨"
+    "💤"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een caleidoscoop van een wc-rol",
-  "intro": "Kijk door je eigen caleidoscoop en zie kleurige patronen draaien.",
+  "titel": "Een papieren konijntje van een wc-rol",
+  "intro": "Maak een lief konijntje met lange oren dat zelf kan blijven staan.",
   "materiaal": [
    "Een lege wc-rol",
-   "Aluminiumfolie of glanzend papier",
-   "Een stukje doorzichtig plastic",
-   "Kleine kraaltjes of confetti",
-   "Plakband en een elastiekje"
+   "Wit of grijs papier",
+   "Lijm of plakband",
+   "Stiften",
+   "Een schaar (met hulp van een volwassene)"
   ],
   "stappen": [
-   "Bekleed de binnenkant van de wc-rol met glanzend papier of folie, met de glanskant naar binnen.",
-   "Maak aan één kant van de rol een deksel van doorzichtig plastic en zet het vast met een elastiekje.",
-   "Doe er een paar kraaltjes of snippers confetti in.",
-   "Sluit de kant met een tweede stukje plastic, zodat alles erin blijft.",
-   "Hou de rol voor je oog, richt naar het licht en draai langzaam.",
-   "Versier de buitenkant met stiften of gekleurd papier."
+   "Knip een strook papier die precies om de wc-rol past en plak die eromheen.",
+   "Knip uit een ander stukje papier twee lange oren met een ronde punt.",
+   "Kleur de binnenkant van de oren roze en plak ze aan de binnenkant bovenaan de rol.",
+   "Teken twee ogen, een roze neusje en wat snorharen op de rol.",
+   "Rol een propje papier of watten tot een bolletje en plak het als staartje achteraan.",
+   "Zet je konijntje op tafel en maak er nog een paar voor een heel konijnenfamilietje."
   ],
-  "tip": "Kijk naar een raam of lamp, maar nooit rechtstreeks in de zon.",
-  "url": "https://www.oudersvannu.nl/nieuws/leuke-knutseltip-maak-je-eigen-caleidoscoop-van-een-toiletrol",
-  "bron": "Ouders van Nu"
+  "tip": "Gebruik bruin papier voor een hazenvariant of maak er een met een strikje.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/4143-lustige-papier-konijnen-knutselen-eenvoudige-diy-handleiding-voor-kinderen",
+  "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Romige tomatensoep met balletjes",
-  "intro": "Een warme soep met zachte balletjes, ideaal op een koude dag.",
+  "titel": "Spaghetti bolognese met linzen",
+  "intro": "Een vrolijke pastaschotel met veel groenten en linzen in plaats van gehakt.",
   "ingredienten": [
-   "800 ml tomatenpuree of 2 blikken tomatenblokjes (400 g)",
+   "300 g spaghetti",
+   "1 blik bruine linzen (ongeveer 250 g)",
    "1 ui",
-   "1 wortel",
-   "1 l groentebouillon",
-   "250 g gehakt",
+   "2 wortels",
+   "1 teentje look",
+   "1 blik tomatenblokjes (400 g)",
    "1 el olijfolie",
-   "50 ml room of kookroom",
-   "Een snuifje basilicum",
+   "1 tl oregano",
    "Peper en zout",
-   "Brood om bij te eten"
+   "Geraspte kaas om over te strooien"
   ],
   "stappen": [
-   "Snipper met hulp van een volwassene de ui en snijd de wortel in stukjes.",
-   "Bak ze met hulp van een volwassene kort in de olijfolie.",
-   "Voeg de tomaten en de bouillon toe en laat 15 minuten zachtjes koken, met hulp van een volwassene.",
-   "Rol van het gehakt kleine balletjes met schone handen.",
-   "Laat de balletjes in de soep zachtjes gaar worden (ongeveer 8 minuten), met hulp van een volwassene.",
-   "Mix de soep glad met hulp van een volwassene en roer de room erdoor."
+   "Snipper met hulp van een volwassene de ui en de look en rasp de wortels.",
+   "Bak ze met hulp van een volwassene in de olijfolie tot ze zacht worden.",
+   "Giet de linzen af en spoel ze, en voeg ze toe samen met de tomaten en de oregano.",
+   "Laat de saus 15 minuten zachtjes koken, met hulp van een volwassene.",
+   "Kook intussen de spaghetti volgens het pak, met hulp van een volwassene.",
+   "Schep de saus op de spaghetti en strooi er kaas over."
   ],
-  "tip": "Lekker met een snee brood om te dopen.",
-  "url": "https://www.plus.nl/recept/romige-tomatensoep-met-balletjes-r-pm0124",
-  "bron": "Plus"
+  "tip": "Mix de saus even fijn als je geen stukjes wortel wil zien.",
+  "url": "https://www.weightwatchers.com/be/nl/recept/vegetarische-spaghetti-bolognese/5a21272a2014cd645014026c",
+  "bron": "WeightWatchers"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -235,6 +249,7 @@
   "Rode linzensoep met wortel en tomaat",
   "Ovenplaat met kip, groenten en kruiden",
   "Pasta met groentensaus en geraspte kaas",
-  "Romige tomatensoep met balletjes"
+  "Romige tomatensoep met balletjes",
+  "Spaghetti bolognese met linzen"
  ]
 }

@@ -1,11 +1,17 @@
 {
- "bijgewerkt": "2026-12-08T04:50:00+07:00",
+ "bijgewerkt": "2026-12-08T16:13:54+07:00",
  "nieuws": [
   {
-   "titel": "Max Verstappen wint de laatste race van het jaar",
-   "samenvatting": "Max Verstappen won de laatste Formule 1-race van dit seizoen.",
+   "titel": "Het schoentje met speelgoedfruit moet terug",
+   "samenvatting": "Kinderen die een schoen bij de supermarkt zetten, kregen een speelgoedcadeautje dat niet veilig is. Ze moeten het terugbrengen en krijgen dan iets lekkers.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642593"
+   "url": "https://jeugdjournaal.nl/artikel/2642702-kinderen-die-schoen-hebben-gezet-bij-supermarkt-moeten-cadeau-weer-inleveren"
+  },
+  {
+   "titel": "Luca (10) heeft een bijzondere muurschildering in zijn kamer",
+   "samenvatting": "Luca heeft een orgel op de muur van zijn kamer laten schilderen. Het Jeugdjournaal vraagt welke tekening jij op je muur zou willen.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2642678"
   },
   {
    "titel": "Kinderen kiezen 'faah' en 'huss huss huss' als woord van het jaar",
@@ -18,94 +24,88 @@
    "samenvatting": "In een rivier in Amerika zwemmen vissen die al leefden in de 1800s. Dat is superoud voor een vis!",
    "bron": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
-  },
-  {
-   "titel": "Gorilla's maken een ladder van zichzelf",
-   "samenvatting": "Twee gorilla's klommen op elkaar om bij hun eten te komen. Handig bedacht!",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm"
   }
  ],
  "wetenschap": [
   {
-   "emoji": "💎",
-   "titel": "Een diamant is het hardste natuurlijke materiaal",
-   "tekst": "Een diamant is gemaakt van koolstof, net als potloodgrafiet, maar veel harder. Hij ontstaat diep onder de grond onder enorme druk."
+   "emoji": "🪼",
+   "titel": "Een kwal bestaat bijna helemaal uit water",
+   "tekst": "Een kwal heeft geen botten en bijna alleen maar water in zijn lijf. Daarom is hij zo zacht en glibberig."
   },
   {
-   "emoji": "🌋",
-   "titel": "Een vulkaan spuwt gloeiend hete lava",
-   "tekst": "Diep onder een vulkaan is gesteente gesmolten. Als het naar boven komt, heet het lava en is het wel meer dan 700 graden warm."
+   "emoji": "🍅",
+   "titel": "Een tomaat is eigenlijk een vrucht",
+   "tekst": "Een tomaat groeit uit een bloem en heeft zaadjes binnenin, net als fruit. We eten hem toch als groente."
   },
   {
-   "emoji": "🦁",
-   "titel": "Een leeuw slaapt wel twintig uur per dag",
-   "tekst": "Leeuwen rusten bijna de hele dag. Ze gaan vooral 's avonds en 's nachts op jacht."
+   "emoji": "🌲",
+   "titel": "Een dennenappel gaat dicht als het nat is",
+   "tekst": "Bij droog weer staan de schubben open, bij nat weer klappen ze dicht. Zo blijven de zaadjes veilig."
   },
   {
-   "emoji": "🐺",
-   "titel": "Een wolf huilt om zijn roedel te roepen",
-   "tekst": "Met zijn gehuil laat een wolf de anderen weten waar hij is. Je kunt het wel kilometers ver horen."
+   "emoji": "🦐",
+   "titel": "Het hartje van een garnaal zit in zijn hoofd",
+   "tekst": "Bij een garnaal zit het hart vlak achter de kop. Dat is heel anders dan bij jou."
   },
   {
-   "emoji": "🦏",
-   "titel": "Een neushoorn heeft een hoorn van hetzelfde spul als je nagels",
-   "tekst": "De hoorn van een neushoorn is gemaakt van keratine. Dat zit ook in je haar en je nagels."
+   "emoji": "🛰️",
+   "titel": "Het ruimtestation vliegt in anderhalf uur rond de aarde",
+   "tekst": "Het ISS vliegt supersnel. Daardoor zien de astronauten elke dag zo'n zestien keer de zon opkomen."
   }
  ],
  "duivels": [
+  {
+   "titel": "De Rode Duivels kennen mogelijke tegenstanders voor het EK 2028",
+   "samenvatting": "Mogelijke tegenstanders zijn Turkije, Zwitserland, Oostenrijk, Oekraïne, Polen en Schotland. De twee wedstrijden tegen Duitsland worden heel belangrijk.",
+   "bron": "Voetbalkrant",
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-06/rode-duivels-kennen-mogelijke-tegenstanders-op-weg-naar-ek-2028-tweeluik-met-duitsland-wordt-belangrijk"
+  },
+  {
+   "titel": "Engelse kranten zijn dolenthousiast over een Rode Duivel",
+   "samenvatting": "De Engelse pers geeft veel complimenten aan een van onze spelers.",
+   "bron": "Voetbalkrant",
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-06/ongezien-engelse-pers-prijst-rode-duivel-helemaal-de-hemel-in"
+  },
   {
    "titel": "Gaan de Rode Duivels naar de Final Four van de Nations League?",
    "samenvatting": "Dat hangt af van het duel met Duitsland in maart. Het gastland van de Final Four is nog niet zeker.",
    "bron": "Voetbalkrant",
    "url": "https://www.voetbalkrant.com/nieuws/2026-12-07/rode-duivels-kennen-mogelijk-gastland-final-four-nations-league-als-ze-duitsland-kloppen"
-  },
-  {
-   "titel": "Koni De Winter haakt af en Mark van Bommel heeft een mening",
-   "samenvatting": "Een oud-international vertelt wat hij vindt van het afhaken van Koni De Winter.",
-   "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-07/mark-van-bommel-heeft-duidelijke-mening-over-afhaken-van-koni-de-winter"
-  },
-  {
-   "titel": "Engelse kranten prijzen een Rode Duivel",
-   "samenvatting": "In Engeland krijgt een Rode Duivel veel lof in de pers.",
-   "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-06/ongezien-engelse-pers-prijst-rode-duivel-helemaal-de-hemel-in"
   }
  ],
  "raadsel": {
-  "vraag": "Otto heeft 15 knikkers en wint er 7 bij. Dan geeft hij de helft van al zijn knikkers aan zijn zus. Hoeveel knikkers houdt hij over?",
-  "oplossing": "11",
-  "uitleg": "15 plus 7 is 22. De helft van 22 is 11."
+  "vraag": "Ik ben een getal. Vermenigvuldig mij met 3 en trek er 4 van af: dan krijg je 14. Welk getal ben ik?",
+  "oplossing": "6",
+  "uitleg": "14 plus 4 is 18, en 18 gedeeld door 3 is 6. Controle: 3 keer 6 is 18, min 4 is 14."
  },
  "mop": {
-  "vraag": "Waarom was het wiskundeboek zo verdrietig?",
-  "antwoord": "Omdat het zoveel problemen had!"
+  "vraag": "Waarom is de maan nooit hongerig?",
+  "antwoord": "Omdat hij elke maand vol zit!"
  },
  "land": {
   "datum": "2026-12-08",
-  "naam": "Zuid-Afrika",
-  "hoofdstad": "Pretoria",
-  "vlag": "🇿🇦",
-  "iso2": "za",
-  "iso": "710",
-  "lat": -29.0,
-  "lon": 24.0,
-  "inwoners": "ongeveer 63 miljoen",
+  "naam": "Mexico",
+  "hoofdstad": "Mexico-Stad",
+  "vlag": "🇲🇽",
+  "iso2": "mx",
+  "iso": "484",
+  "lat": 23.6,
+  "lon": -102.5,
+  "inwoners": "ongeveer 130 miljoen",
   "weetjes": [
-   "Zuid-Afrika heeft drie hoofdsteden: Pretoria, Kaapstad en Bloemfontein.",
-   "In het Kruger Nationaal Park leven olifanten, leeuwen en neushoorns. Je kunt ze daar op safari zien.",
-   "Het landje Lesotho ligt helemaal in het midden van Zuid-Afrika, als een eiland op het land."
+   "Mexico-Stad ligt hoog in de bergen, veel hoger dan de top van onze heuvels.",
+   "Chocolade komt oorspronkelijk uit Mexico. Lekker!",
+   "In de meren bij Mexico-Stad leeft de axolotl, een schattig dier dat je nergens anders in het wild vindt."
   ]
  },
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Otto! Hallo uit Zuid-Afrika 🇿🇦",
-   "sub": "Vandaag lees je over de Oviraptor, de rode planeet Mars en een nieuwe mop.",
+   "titel": "Goeiemorgen, Otto! Hola vanuit Mexico 🇲🇽",
+   "sub": "Vandaag lees je over de Dilophosaurus, de Hubble-telescoop en een nieuwe mop.",
    "iconen": [
-    "🇿🇦",
+    "🇲🇽",
     "🦖",
-    "🔴",
+    "🔭",
     "😂",
     "⚽",
     "🧪"
@@ -113,24 +113,24 @@
   },
   "middag": {
    "titel": "Hoi Otto! Tijd voor een pauze 😂",
-   "sub": "Kraak het rekenraadsel met de knikkers en lees wat een kameleon kan.",
+   "sub": "Kraak het rekenraadsel en lees wat een kwal en een garnaal bijzonder maakt.",
    "iconen": [
     "😂",
     "🧮",
-    "🦎",
+    "🪼",
     "🦖",
-    "🇿🇦",
+    "🇲🇽",
     "⚽"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Otto! 🌙",
-   "sub": "Lees nog over de Rode Duivels en over Max Verstappen die de laatste race won.",
+   "sub": "Lees nog over de Rode Duivels en het EK van 2028.",
    "iconen": [
     "🌙",
     "⚽",
-    "🏎️",
     "🔴",
+    "🔭",
     "📚",
     "⭐"
    ]
@@ -143,54 +143,54 @@
     "😴",
     "🦖",
     "🌙",
-    "💤",
-    "✨"
+    "🧸",
+    "💤"
    ]
   }
  },
  "heelal": {
-  "emoji": "🔴",
-  "titel": "Mars: de rode planeet",
-  "tekst": "Mars is rood omdat de grond vol roestig stof zit. Het is er koud en er is bijna geen lucht om te ademen. Op Mars staan rijdende robots, rovers, die de grond onderzoeken. Hij heeft ook twee kleine maantjes: Phobos en Deimos. Een dag duurt er ongeveer even lang als bij ons."
+  "emoji": "🔭",
+  "titel": "De Hubble-telescoop: een groot oog in de ruimte",
+  "tekst": "Hubble is een telescoop die in de ruimte rond de aarde vliegt, sinds 1990. Hij zit boven de lucht en ziet daardoor heel scherp. Met zijn grote spiegel maakt hij foto's van verre sterren en sterrenstelsels. Zo hebben mensen prachtige kleurige plaatjes van het heelal gezien."
  },
  "dino": {
   "emoji": "🦖",
-  "naam": "Oviraptor",
-  "betekenis": "Betekent 'eierdief'",
-  "periode": "Laat-Krijt, ongeveer 75 tot 71 miljoen jaar geleden",
-  "dieet": "Alleseter",
-  "grootte": "ongeveer 1,5 à 2 meter lang",
-  "gewicht": "ongeveer 30 tot 40 kilo",
-  "plaats": "Mongolië, in Azië",
-  "tekst": "Oviraptor had een kort, hoog hoofd en een snavel zonder tanden. Hij liep op twee poten en had veren aan zijn armen en staart. Waarschijnlijk at hij kleine dieren, eieren en misschien ook planten.",
-  "weetje": "Hij kreeg de naam 'eierdief' omdat men dacht dat hij eieren stal. Later bleek dat hij waarschijnlijk op zijn eigen nest zat!",
+  "naam": "Dilophosaurus",
+  "betekenis": "Betekent 'hagedis met twee kammen'",
+  "periode": "Vroeg-Jura, ongeveer 190 miljoen jaar geleden",
+  "dieet": "Vleeseter",
+  "grootte": "ongeveer 7 meter lang",
+  "gewicht": "ongeveer 400 kilo",
+  "plaats": "Noord-Amerika, in de Verenigde Staten",
+  "tekst": "Dilophosaurus had twee dunne kammen boven op zijn kop. Hij liep op twee sterke poten en had scherpe tanden. Waarschijnlijk at hij vis en kleinere dieren.",
+  "weetje": "In films spuugt hij gif, maar daar is geen bewijs voor. Dat hebben de filmmakers verzonnen!",
   "bron": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Oviraptor"
+  "url": "https://en.wikipedia.org/wiki/Dilophosaurus"
  },
  "engels": [
   {
-   "emoji": "✉️",
-   "en": "envelope",
-   "uitspraak": "EN-vuh-lohp",
-   "nl": "envelop",
-   "voorbeeld": "She puts the letter in an envelope.",
-   "voorbeeld_nl": "Ze stopt de brief in een envelop."
+   "emoji": "🏡",
+   "en": "fence",
+   "uitspraak": "FENSS",
+   "nl": "hek",
+   "voorbeeld": "The dog jumped over the fence.",
+   "voorbeeld_nl": "De hond sprong over het hek."
   },
   {
-   "emoji": "🔋",
-   "en": "battery",
-   "uitspraak": "BAT-uh-ree",
-   "nl": "batterij",
-   "voorbeeld": "The toy needs a new battery.",
-   "voorbeeld_nl": "Het speelgoed heeft een nieuwe batterij nodig."
+   "emoji": "👕",
+   "en": "sleeve",
+   "uitspraak": "SLEEV",
+   "nl": "mouw",
+   "voorbeeld": "My sleeve is wet.",
+   "voorbeeld_nl": "Mijn mouw is nat."
   },
   {
-   "emoji": "🏠",
-   "en": "stairs",
-   "uitspraak": "STAIRZ",
-   "nl": "trap",
-   "voorbeeld": "Walk up the stairs.",
-   "voorbeeld_nl": "Loop de trap op."
+   "emoji": "🤸",
+   "en": "to stretch",
+   "uitspraak": "tuh STRETCH",
+   "nl": "zich uitrekken",
+   "voorbeeld": "I stretch my arms every morning.",
+   "voorbeeld_nl": "Elke ochtend rek ik mijn armen uit."
   }
  ],
  "dino_gebruikt": [
@@ -217,7 +217,8 @@
   "Maiasaura",
   "Psittacosaurus",
   "Edmontosaurus",
-  "Oviraptor"
+  "Oviraptor",
+  "Dilophosaurus"
  ],
  "engels_gebruikt": [
   "umbrella",
@@ -291,7 +292,10 @@
   "pocket",
   "envelope",
   "battery",
-  "stairs"
+  "stairs",
+  "fence",
+  "sleeve",
+  "to stretch"
  ],
  "mop_gebruikt": [
   "Waarom is een spin zo goed met computers?",
@@ -321,7 +325,8 @@
   "Waarom ging de computer naar de dokter?",
   "Wat zegt een sneeuwpop tegen een andere sneeuwpop?",
   "Wat zegt een stoplicht tegen een auto?",
-  "Waarom was het wiskundeboek zo verdrietig?"
+  "Waarom was het wiskundeboek zo verdrietig?",
+  "Waarom is de maan nooit hongerig?"
  ],
  "wetenschap_gebruikt": [
   "Een octopus heeft drie harten",
@@ -443,6 +448,11 @@
   "Een vulkaan spuwt gloeiend hete lava",
   "Een leeuw slaapt wel twintig uur per dag",
   "Een wolf huilt om zijn roedel te roepen",
-  "Een neushoorn heeft een hoorn van hetzelfde spul als je nagels"
+  "Een neushoorn heeft een hoorn van hetzelfde spul als je nagels",
+  "Een kwal bestaat bijna helemaal uit water",
+  "Een tomaat is eigenlijk een vrucht",
+  "Een dennenappel gaat dicht als het nat is",
+  "Het hartje van een garnaal zit in zijn hoofd",
+  "Het ruimtestation vliegt in anderhalf uur rond de aarde"
  ]
 }
