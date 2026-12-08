@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-08T04:30:00+07:00",
+ "bijgewerkt": "2026-12-08T16:09:30+07:00",
  "vandaag": [
   {
    "bron": "Mich",
@@ -9,17 +9,17 @@
   {
    "bron": "ETF",
    "wanneer": "Wo 9 dec, 20:00 (BE)",
-   "wat": "Fed-beslissing: een renteverhoging van een kwartpunt (naar 4,00–4,25%) wordt sterk verwacht; donderdag volgen de Amerikaanse inflatiecijfers"
+   "wat": "Fed-beslissing: een renteverhoging van een kwartpunt (naar 4,00–4,25%) is volgens de markt bijna zeker; de persconferentie volgt om 20:30 (BE)"
+  },
+  {
+   "bron": "ETF",
+   "wanneer": "Do 17 dec",
+   "wat": "Ook de ECB beslist over de rente; een verhoging van 0,25 punt is een reëel scenario nu de inflatie in de eurozone op 3,7% staat"
   },
   {
    "bron": "ETF",
    "wanneer": "Ma 7 dec",
-   "wat": "Bitcoin herstelde naar ongeveer 46.700 dollar na een weekendtief rond 40.800, het laagste sinds januari 2024"
-  },
-  {
-   "bron": "ETF",
-   "wanneer": "Vr 4 dec",
-   "wat": "Nasdaq zakte 2,4% door een uitverkoop in AI-aandelen en een zwak Amerikaans banenrapport"
+   "wat": "Bitcoin herstelde naar ongeveer 46.700 dollar na een weekendtief rond 40.800, het laagste sinds begin 2024"
   }
  ],
  "markten": [
@@ -30,10 +30,10 @@
    "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
   },
   {
-   "titel": "Fed beslist woensdag: renteverhoging van 0,25 punt sterk verwacht na zwak banenrapport",
-   "samenvatting": "Raakt je wereld-aandelen-ETF en obligatie-ETF: de Nasdaq verloor vrijdag 2,4% door de AI-uitverkoop en 6.000 verloren banen. De markt rekent op een verhoging naar 4,00–4,25%; wat Powell over 2027 zegt, kan aandelen en rendementen sturen.",
-   "bron": "MarketPulse",
-   "url": "https://www.marketpulse.com/markets/us-payrolls-fall-by-6000-in-november-weakening-the-case-for-rapid-fed-hikes/"
+   "titel": "Fed beslist woensdag: renteverhoging van 0,25 punt bijna zeker, ECB volgt op 17 december",
+   "samenvatting": "Raakt je wereld-aandelen-ETF en obligatie-ETF: de Fed zit nu op 3,75–4,00% en handelaren gaven op 2 december zo'n 94% kans op een verhoging. Wat Powell over 2027 zegt, kan aandelen en rendementen sterker bewegen dan de beslissing zelf.",
+   "bron": "De Belegger",
+   "url": "https://www.debelegger.nl/post/rentebesluit-december-2026-fed-ecb-rente-beleggers"
   },
   {
    "titel": "Zilver zakt 4% naar 44,45 dollar, goud verliest 1,9%",
@@ -42,13 +42,41 @@
    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-4-2026/"
   },
   {
-   "titel": "Bitcoin zakt voor het eerst in bijna drie jaar onder 46.000 dollar",
-   "samenvatting": "Raakt je bitcoin: de verkoopgolf van vrijdag viel samen met de AI-aandelenuitverkoop en angst om quantumbestendige cryptografie.",
-   "bron": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+   "titel": "Amerikaanse banen krimpen met 6.000 in november, tegen een verwachte winst van 86.000",
+   "samenvatting": "Raakt je wereld-aandelen-ETF en obligatie-ETF: het zwakke banenrapport (werkloosheid 4,0%) zet de Fed onder druk net nu een verhoging wordt verwacht, en dat woog mee op de Nasdaq-daling van vrijdag.",
+   "bron": "MarketPulse",
+   "url": "https://www.marketpulse.com/markets/us-payrolls-fall-by-6000-in-november-weakening-the-case-for-rapid-fed-hikes/"
   }
  ],
  "tech": [
+  {
+   "label": "Quantum",
+   "titel": "Een diamant uitrekken maakt quantumsensoren gevoeliger",
+   "samenvatting": "Onderzoekers zagen dat het licht van piepkleine defecten in diamant voorspelbaar verandert als je het kristal uitrekt of samendrukt. Dat opent een route naar heel gevoelige quantumsensoren.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
+  },
+  {
+   "label": "Fusie",
+   "titel": "Nieuwe theorie moet superheet plasma stabiel genoeg houden voor kernfusie",
+   "samenvatting": "Onderzoekers van de EPFL ontwikkelden een theorie over hoe je plasma stabiel genoeg houdt om efficiënt fusie-energie te maken. Het is theorie, nog geen werkende centrale.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm"
+  },
+  {
+   "label": "Biotech",
+   "titel": "Experimenteel kankermedicijn krimpt tumoren met een 'ondoenbare' mutatie",
+   "samenvatting": "Een nieuw medicijn deed tumoren bij alvleesklier- en longkanker slinken door een mutatie aan te pakken die lang als nauwelijks behandelbaar gold. Het gaat om vroeg onderzoek, dus nog geen standaardbehandeling.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201005905.htm"
+  },
+  {
+   "label": "Ruimte",
+   "titel": "Uranus en Neptunus lijken tweelingen, maar zijn waarschijnlijk elders ontstaan",
+   "samenvatting": "De chemie van beide ijsreuzen wijst op verschillende oorsprongen, ook al lijken ze van buiten sprekend op elkaar. Dat kan veranderen hoe we de vorming van ons zonnestelsel zien.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm"
+  },
   {
    "label": "Robotica",
    "titel": "Open-source robotbrein Spirit v1.8 leert met tien keer minder data meer",
@@ -57,92 +85,64 @@
    "url": "https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8"
   },
   {
-   "label": "Energie",
-   "titel": "Chinese kolencentrale slaat warmte op in gesmolten zout en wordt een buffer voor wind en zon",
-   "samenvatting": "De centrale Datang Wangtan bewaart 480 MWh warmte in 7.300 ton gesmolten zout en kan daardoor ruim zes uur geen stroom aan het net leveren. Zo komt er ruimte voor ongeveer 263 miljoen kWh extra hernieuwbare stroom per jaar.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/energy/china-coal-plant-molten-salt-storage"
-  },
-  {
-   "label": "Biotech",
-   "titel": "mRNA-vaccin krimpt kindertumoren bij muizen met 70%",
-   "samenvatting": "Ierse onderzoekers (RCSI) richten een experimenteel vaccin op het eiwit GPC2 van neuroblastoomcellen. Het is enkel bij muizen getest en nog niet bij mensen.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005928.htm"
-  },
-  {
    "label": "Geneeskunde",
-   "titel": "Nieuwe techniek leest het RNA van huidmicroben: wie is actief en wat doen ze?",
-   "samenvatting": "Singaporese onderzoekers publiceerden in Nature Biotechnology een methode om te zien welke huidbacteriën echt actief zijn. Dat kan op termijn gerichtere behandelingen voor acne, eczeem en psoriasis opleveren.",
+   "titel": "Natuurlijk antibioticum zet een gevaarlijke schimmel uit zonder hem te doden",
+   "samenvatting": "Gladiolin, een stof van bacteriën, schakelt de agressieve schimmel Candida albicans uit door hem zijn glucosevoorraad te laten opgebruiken. Een andere aanpak dan klassieke schimmeldoders.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm"
-  },
-  {
-   "label": "Ruimte",
-   "titel": "Nieuw model voorspelt zonnewind tot vier dagen vooruit",
-   "samenvatting": "Een AI-model schat hoe snel zonnewind en snelle uitbarstingen de aarde bereiken. Dat helpt satellieten en elektriciteitsnetten tijdig te beschermen.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/energy/new-ai-model-forecasts-solar-gusts"
-  },
-  {
-   "label": "Fusie",
-   "titel": "Solid-state-lasers met 50 keer meer energie per puls voor fusiecentrales",
-   "samenvatting": "Een Amerikaans bedrijf ontwerpt lasers die fusiecentrales veel efficiënter zouden kunnen aansturen; een prototype wordt tegen 2029 verwacht.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/energy/us-solid-state-lasers-power-fusion"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261201200732.htm"
   }
  ],
  "goednieuws": [
   {
-   "label": "Samenleving",
-   "titel": "Verkeersdoden in de VS op laagste niveau sinds 2014",
-   "samenvatting": "In de eerste helft van 2026 daalde het sterftecijfer in het Amerikaanse verkeer naar het laagste tarief sinds 2014, het vijfde jaar op rij met een daling.",
-   "bron": "Reuters",
-   "url": "https://www.reuters.com/world/us/us-traffic-deaths-fall-first-half-2026-lowest-rate-since-2014-2026-11-10/"
-  },
-  {
-   "label": "Dieren",
-   "titel": "Lokale 'guardians' brengen conflicten tussen mens en leeuw in Zimbabwe met 98% omlaag",
-   "samenvatting": "In twee gebieden daalde het aantal incidenten met leeuwen sinds de start van het project zes jaar geleden met 98%.",
-   "bron": "Mongabay",
-   "url": "https://news.mongabay.com/podcast/2026/11/in-zimbabwe-trusted-local-guardians-help-communities-coexist-with-lions/"
-  },
-  {
-   "label": "Klimaat",
-   "titel": "Eerste houten datacenter ter wereld in Zweden",
-   "samenvatting": "Het datacenter in Falun draait op hernieuwbare stroom en bespaart volgens het artikel ongeveer drie keer zoveel ingebedde koolstof als een gebouw van staal en beton.",
-   "bron": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/nov/12/datacentres-unpopular-sweden-ecodatacenter-falun"
+   "label": "Gezondheid",
+   "titel": "Goedkope hiv-preventie-injectie bereikt Zambia en Uganda",
+   "samenvatting": "De eerste zendingen van een generieke versie van lenacapavir zijn aangekomen. Het middel kost 40 dollar per persoon per jaar en komt uiteindelijk in 120 landen beschikbaar.",
+   "bron": "AP",
+   "url": "https://apnews.com/article/zambia-lenacapavir-hiv-aids-cfa6696effe55a60117d798ece41499e"
   },
   {
    "label": "Energie",
-   "titel": "Grootste drijvende windpark ter wereld (3,6 GW) krijgt groen licht",
-   "samenvatting": "Het project kan stroom leveren voor ongeveer 6 miljoen huishoudens.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/energy/world-largest-floating-wind-farm-approval"
+   "titel": "Record aan zonnepanelen op Britse daken",
+   "samenvatting": "In 2026 kwamen er al meer dan 270.000 daksystemen bij, tegenover 203.000 op hetzelfde moment vorig jaar.",
+   "bron": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/11/27/new-record-for-uk-rooftop-solar-more-growth-predicted/"
   },
   {
-   "label": "Gezondheid",
-   "titel": "Knieartrose: review van 139 studies toont welke niet-medicamenteuze behandelingen werken",
-   "samenvatting": "Kniebraces, hydrotherapie en oefentherapie bleken het meest belovend voor pijn bij knieartrose.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+   "label": "Dieren",
+   "titel": "Grootste wildlifebrug ter wereld opent in Californië",
+   "samenvatting": "De Wallis Annenberg Wildlife Crossing overspant de tien rijstroken van de US-101 en laat poema's en coyotes veilig oversteken, na vier jaar bouwen.",
+   "bron": "AP",
+   "url": "https://apnews.com/article/wallis-annenberg-wildlife-crossing-los-angeles-california-7a71e9abf222685731503d702c48067d"
+  },
+  {
+   "label": "Klimaat",
+   "titel": "Elektrische auto's verkopen in de EU voor het eerst een heel jaar beter dan benzine",
+   "samenvatting": "Van oktober 2025 tot oktober 2026 hadden ze 23% van de nieuwe registraties, tegenover 22% voor benzineauto's.",
+   "bron": "The Guardian",
+   "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time"
   },
   {
    "label": "Natuur",
-   "titel": "Meer dan 11.000 reuzenwēta's uitgezet: een van de grootste insecten ter wereld komt terug",
-   "samenvatting": "Natuurbeschermers in Nieuw-Zeeland bouwen de populaties opnieuw op.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
+   "titel": "Vrijwilligers planten 50.000 cipressen langs de Guadalupe-rivier in Texas",
+   "samenvatting": "Na de dodelijke overstromingen herstellen ze de oever de komende twee jaar met bomen die het ecosysteem terug op gang moeten brengen.",
+   "bron": "Texas Tribune",
+   "url": "https://www.texastribune.org/2026/11/24/texas-floods-trees-guadalupe-river-recovery-kerr-county/"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Nieuwe trein New York–Pittsburgh verdubbelt het aantal reizigers",
+   "samenvatting": "In de eerste week reisden er 12.897 mensen mee op de route van 444 mijl, tegenover 6.497 een jaar eerder.",
+   "bron": "WTAJ",
+   "url": "https://www.wtaj.com/news/regional-news/new-amtrak-train-between-pittsburgh-new-york-nearly-doubles-ridership-in-first-week/"
   }
  ],
  "sport": [
   {
    "label": "Royal Antwerp FC",
-   "titel": "Antwerp ontslaat Marvin Compper na de bekerdebacle",
-   "samenvatting": "Na de 1-2 thuisnederlaag tegen OH Leuven in de beker zet Antwerp zijn trainer aan de deur; een ex-Anderlecht-man zou overnemen.",
+   "titel": "Jelle Coen moet Antwerp na het ontslag van Compper uit de crisis halen",
+   "samenvatting": "Na het ontslag van Marvin Compper stelt Voetbalkrant de nieuwe man aan het roer voor, en de club mikt meteen op spelers van topclubs om de omslag te forceren.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-06/breaking-antwerp-ontslaat-marvin-compper-na-bekerdebacle-ex-anderlecht-man-neemt-over"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-07/wie-is-jelle-coen-de-man-die-antwerp-uit-de-crisis-moet-halen"
   },
   {
    "label": "Rode Duivels",
@@ -154,10 +154,22 @@
  ],
  "opkomend": [
   {
+   "titel": "Ão brengt donkere elektronische single 'Lagartinha'",
+   "samenvatting": "De Belgische band achter 'Ao Mar' en 'Malandra' kondigt de ep 'Obra' aan voor 16 april; de nieuwe single klinkt donker en elektronisch.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/08/nieuwe-single-ao-lagartinha/"
+  },
+  {
    "titel": "Nieuwe single van Bongloard: 'The Gatekeeper'",
    "samenvatting": "Bongloard bracht op 6 december een nieuwe single uit, die Dansende Beren meteen bespreekt.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/06/nieuwe-single-bongloard-the-gatekeeper/"
+  },
+  {
+   "titel": "De Belgische Grote Beren van Morgen 2026: een terugblik",
+   "samenvatting": "Dansende Beren blikt terug op de Belgische namen die dit jaar het meest opvielen als beloftes voor morgen.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/07/de-belgische-grote-beren-van-morgen-2026-een-terugblik/"
   },
   {
    "titel": "Debuutsingle van Michiel Libberecht: 'Adrienne'",
@@ -166,66 +178,54 @@
    "url": "https://www.dansendeberen.be/2026/12/03/debuutsingle-michiel-libberecht-adrienne/"
   },
   {
+   "titel": "Sjock kondigt na 50 jaar de eerste namen voor de 51ste editie aan",
+   "samenvatting": "Het Gierlese festival weet van geen ophouden en lanceert de eerste affichenamen voor 2027.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/03/sjock-weet-van-geen-ophouden-na-50-jaar-en-kondigt-de-eerste-namen-aan-voor-de-51ste-editie/"
+  },
+  {
    "titel": "Kookaburra met 'Alfred'",
    "samenvatting": "Nieuwe single van Kookaburra, op 3 december besproken door Dansende Beren.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/03/nieuwe-single-kookaburra-alfred/"
-  },
-  {
-   "titel": "Dour 2027 maakt de eerste namen bekend, met Limp Bizkit, KI/KI en Paul Kalkbrenner",
-   "samenvatting": "Het Waalse festival lanceerde zijn eerste line-upnamen voor volgend jaar.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/04/limp-bizkit-ki-ki-paul-kalkbrenner-en-meer-bij-eerste-namen-dour-2027/"
-  },
-  {
-   "titel": "Nieuwe single Yann Gaudeuille",
-   "samenvatting": "Yann Gaudeuille komt met een nieuwe single.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/11/12/nieuwe-single-yann-gaudeuille-ill-be-right-back-2/"
-  },
-  {
-   "titel": "PREKOWSKI met 'The Conclusion of the Death.'",
-   "samenvatting": "Nieuwe single van PREKOWSKI, aangekondigd op 4 december.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/04/nieuwe-single-prekowski-the-conclusion-of-the-death/"
   }
  ],
  "fire": [
   {
-   "titel": "How I reached financial freedom at 33",
-   "samenvatting": "Een persoonlijk verhaal in de Brussels Times over hoe iemand in België op jonge leeftijd financieel vrij raakte.",
-   "bron": "Brussels Times",
-   "url": "https://brusselstimes.com/1155303/how-i-reached-financial-freedom-at-33"
-  },
-  {
-   "titel": "'Met extreem sparen en beleggen ga ik in mijn veertiger jaren met pensioen'",
-   "samenvatting": "Stylist spreekt vrouwen die via FIRE vroeg willen stoppen met werken en vertelt hoe ze sparen en beleggen.",
-   "bron": "Stylist",
-   "url": "https://stylist.co.uk/money/financial-independence-retire-early-women-fire/564010"
-  },
-  {
-   "titel": "Op je veertigste met pensioen: hoe pak je het aan?",
-   "samenvatting": "Een Nederlandse blogger legt uit welke stappen en cijfers nodig zijn om al rond je veertigste financieel onafhankelijk te zijn.",
-   "bron": "Financieel Onafhankelijk Blog",
-   "url": "https://www.financieelonafhankelijkblog.nl/op-veertig-met-pensioen/"
-  },
-  {
-   "titel": "Hoe het streven naar vroegpensioen je werkgeluk kan vergroten",
-   "samenvatting": "American Express bekijkt hoe een FIRE-doel je kijk op werk kan veranderen.",
-   "bron": "American Express",
-   "url": "https://forum-5.americanexpress.com/nl-nl/zakelijk/trends-and-insights/articles/hoe-het-streven-naar-een-vroegpensioen-je-werkgeluk-kan-vergroten"
-  },
-  {
-   "titel": "How to reach financial freedom in Belgium",
-   "samenvatting": "Curvo rekent voor hoeveel kapitaal en welke spaarquote nodig zijn, met de Belgische fiscaliteit erbij.",
+   "titel": "Hoeveel heb je nodig? Het getal van 25 keer je jaaruitgaven, ook voor Belgen",
+   "samenvatting": "Curvo rekent voor dat je vrijheidsgetal je jaaruitgaven maal 25 is, maar raadt voor België een voorzichtiger opnamepercentage van 2,5–3% aan. Ook de fiscaliteit komt aan bod: 30% op dividenden, 10% op meerwaarden en een beurstaks van 0,12–1,32% op ETF-transacties.",
    "bron": "Curvo",
-   "url": "https://curvo.eu/article/financial-freedom-belgium"
+   "url": "https://curvo.eu/nl/artikel/financiele-vrijheid-belgie"
+  },
+  {
+   "titel": "Vroeg met pensioen: zo plan je het stap voor stap",
+   "samenvatting": "Saxo legt uit hoe je je nodige vermogen berekent via een opnamepercentage van 3 tot 4%, hoe je vaste lasten laag houdt en een buffer aanlegt terwijl de rest voor groei belegd wordt.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-early-a-complete-guide-to-planning-ahead"
+  },
+  {
+   "titel": "FIRE-gids: ETF's, meerdere inkomstenbronnen en de risico's",
+   "samenvatting": "Automatisch maandelijks beleggen in goedkope ETF's en meerdere inkomstenbronnen vormen de kern; langdurige marktdalingen zijn het grootste risico, met een noodfonds van drie tot zes maanden uitgaven als buffer.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/learn/guides/trading-strategies/financial-independence-retire-early-fire-a-guide"
+  },
+  {
+   "titel": "Wat is de FIRE-beweging in 2026?",
+   "samenvatting": "Een uitleg van de 4%-regel: met 1 miljoen euro kun je ongeveer 40.000 euro per jaar opnemen, en je doel bereken je als je jaaruitgaven maal 25.",
+   "bron": "Recharge",
+   "url": "https://www.recharge.com/blog/nl-be/be/wat-is-de-fire-beweging-financiele-vrijheid-in-2026"
+  },
+  {
+   "titel": "Financieel onafhankelijk worden: sparen, beleggen én je inkomen verhogen",
+   "samenvatting": "Naast zuinig leven en beleggen draait het volgens dit artikel om extra inkomsten via bijbaan, freelancen of een eigen zaak; 35% van de FIRE-aanhangers zou een bedrijf bezitten.",
+   "bron": "Shopify",
+   "url": "https://www.shopify.com/nl/blog/financieel-onafhankelijk"
   },
   {
    "titel": "FIRE: financieel onafhankelijk en eerder met pensioen",
-   "samenvatting": "De Consumentenbond zet de voor- en nadelen van de FIRE-beweging op een rij.",
-   "bron": "Consumentenbond",
-   "url": "https://www.consumentenbond.nl/pensioen/fire"
+   "samenvatting": "Saxo beschrijft FIRE als mikken op minstens de helft van je inkomen sparen of beleggen, bijvoorbeeld door een hypotheek af te lossen of te beleggen.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/glossary/financial-independence-retire-early"
   },
   {
    "titel": "Zij gingen heel vroeg met pensioen: 'Het kan echt, ook met weinig geld'",
@@ -246,238 +246,6 @@
    "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
   }
  ],
- "gezondheid": {
-  "streak": 26,
-  "laatste": {
-   "datum": "2026-12-07",
-   "stappen": 4574.0,
-   "slaap": 7.45,
-   "hrv": 50.0,
-   "rhr": 47.0,
-   "water": 2.83,
-   "sporttype": null,
-   "bedtijd": "00:13",
-   "opstaan": "07:40"
-  },
-  "week": {
-   "stappen": 8696.36,
-   "slaap": 7.04,
-   "hrv": 56.93,
-   "rhr": 48.07,
-   "water": 2.45,
-   "diep": 36.14,
-   "rem": 115.5,
-   "dagen": 14,
-   "sportdagen": 2,
-   "alcoholvrij": 14,
-   "koffie": 0.71,
-   "stappen10k": 5,
-   "water3l": 2
-  },
-  "jaar": {
-   "dagen": 89,
-   "sport_pct": 43,
-   "water": 2.59,
-   "alcohol_week": 6.1
-  },
-  "reeksen": {
-   "stappen": [
-    {
-     "d": "2026-11-24",
-     "v": 12135.0
-    },
-    {
-     "d": "2026-11-25",
-     "v": 7947.0
-    },
-    {
-     "d": "2026-11-26",
-     "v": 7865.0
-    },
-    {
-     "d": "2026-11-27",
-     "v": 5301.0
-    },
-    {
-     "d": "2026-11-28",
-     "v": 8599.0
-    },
-    {
-     "d": "2026-11-29",
-     "v": 11247.0
-    },
-    {
-     "d": "2026-11-30",
-     "v": 7672.0
-    },
-    {
-     "d": "2026-12-01",
-     "v": 12051.0
-    },
-    {
-     "d": "2026-12-02",
-     "v": 12000.0
-    },
-    {
-     "d": "2026-12-03",
-     "v": 15000.0
-    },
-    {
-     "d": "2026-12-04",
-     "v": 8373.0
-    },
-    {
-     "d": "2026-12-05",
-     "v": 2868.0
-    },
-    {
-     "d": "2026-12-06",
-     "v": 6117.0
-    },
-    {
-     "d": "2026-12-07",
-     "v": 4574.0
-    },
-    {
-     "d": "2026-12-08",
-     "v": null
-    }
-   ],
-   "slaap": [
-    {
-     "d": "2026-11-24",
-     "v": 7.47
-    },
-    {
-     "d": "2026-11-25",
-     "v": 7.18
-    },
-    {
-     "d": "2026-11-26",
-     "v": 6.76
-    },
-    {
-     "d": "2026-11-27",
-     "v": 6.9
-    },
-    {
-     "d": "2026-11-28",
-     "v": 6.4
-    },
-    {
-     "d": "2026-11-29",
-     "v": 6.62
-    },
-    {
-     "d": "2026-11-30",
-     "v": 8.28
-    },
-    {
-     "d": "2026-12-01",
-     "v": 6.04
-    },
-    {
-     "d": "2026-12-02",
-     "v": 6.3
-    },
-    {
-     "d": "2026-12-03",
-     "v": 6.42
-    },
-    {
-     "d": "2026-12-04",
-     "v": 8.51
-    },
-    {
-     "d": "2026-12-05",
-     "v": 6.09
-    },
-    {
-     "d": "2026-12-06",
-     "v": 8.08
-    },
-    {
-     "d": "2026-12-07",
-     "v": 7.45
-    },
-    {
-     "d": "2026-12-08",
-     "v": null
-    }
-   ],
-   "hrv": [
-    {
-     "d": "2026-11-24",
-     "v": 48.0
-    },
-    {
-     "d": "2026-11-25",
-     "v": 56.0
-    },
-    {
-     "d": "2026-11-26",
-     "v": 57.0
-    },
-    {
-     "d": "2026-11-27",
-     "v": 48.0
-    },
-    {
-     "d": "2026-11-28",
-     "v": 44.0
-    },
-    {
-     "d": "2026-11-29",
-     "v": 61.0
-    },
-    {
-     "d": "2026-11-30",
-     "v": 55.0
-    },
-    {
-     "d": "2026-12-01",
-     "v": 57.0
-    },
-    {
-     "d": "2026-12-02",
-     "v": 55.0
-    },
-    {
-     "d": "2026-12-03",
-     "v": 50.0
-    },
-    {
-     "d": "2026-12-04",
-     "v": 115.0
-    },
-    {
-     "d": "2026-12-05",
-     "v": 53.0
-    },
-    {
-     "d": "2026-12-06",
-     "v": 48.0
-    },
-    {
-     "d": "2026-12-07",
-     "v": 50.0
-    },
-    {
-     "d": "2026-12-08",
-     "v": null
-    }
-   ]
-  },
-  "inzichten": [
-   "Laatste 7 dagen (1–7 dec) tegenover de 7 daarvoor: slaap ongeveer gelijk (7,0 u tegenover 7,1 u), rusthartslag lager (47 tegenover 49 slagen), HRV hoger (61 tegenover 53, maar de uitschieter van 4 dec trekt dat flink omhoog) en stappen vrijwel gelijk (8.710 tegenover 8.680 per dag).",
-   "Water zakte licht van 2,48 l naar 2,43 l per dag; het laagste punt was 1,2 l op 29 nov, de reisdag met twee vluchten, en ook 1 en 2 dec bleven onder 2,2 l (1,83 l op 2 dec); de beste waterdag was 24 nov met 3,23 l.",
-   "Uitschieter: op 4 dec had je een HRV van 115 en de laagste rusthartslag (40) na 8,5 u slaap; die dag noteerde je 'zaligste dag ooit' met kajakken, wandelen en zwemmen, dus ontspanning en beweging liepen samen met een uitstekend herstel.",
-   "Op 5 dec haalde je maar 2.868 stappen en 6,1 u slaap: je stond om 6u op voor de zonsopgang op de kajak, verhuisde en noteerde dat je uitgeput was. Daarna sliep je 8,1 u (6 dec) en 7,5 u (7 dec), en de stappen bleven laag met 6.117 en 4.574 op rustige verhuis- en zwembaddagen.",
-   "Sport: de laatste sportdagen zijn 4 en 5 dec (roeien/kajakken), daarvoor 23 nov (zwemmen en wandelen); de reeks van 14 alcoholvrije dagen loopt gewoon door.",
-   "Conclusie: het herstel blijft goed (lage rusthartslag, goede slaapnachten na drukke dagen); aandachtspunten zijn de wisselende slaap op vroege dagen, het water dat op reis- en verhuisdagen onder 2,2 l zakt, en beweging die na 5 dec duidelijk lager ligt."
-  ],
-  "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
- },
  "podcasts": [
   {
    "show": "De Lange Termijn",
@@ -1410,5 +1178,237 @@
    "status": null,
    "url": "https://www.festivalinfo.nl/news/59665/alt-J-toegevoegd-aan-programma-Cactusfestival-2027/"
   }
- ]
+ ],
+ "gezondheid": {
+  "streak": 26,
+  "laatste": {
+   "datum": "2026-12-07",
+   "stappen": 4574.0,
+   "slaap": 7.45,
+   "hrv": 50.0,
+   "rhr": 47.0,
+   "water": 2.83,
+   "sporttype": null,
+   "bedtijd": "00:13",
+   "opstaan": "07:40"
+  },
+  "week": {
+   "stappen": 8696.36,
+   "slaap": 7.04,
+   "hrv": 56.93,
+   "rhr": 48.07,
+   "water": 2.45,
+   "diep": 36.14,
+   "rem": 115.5,
+   "dagen": 14,
+   "sportdagen": 2,
+   "alcoholvrij": 14,
+   "koffie": 0.71,
+   "stappen10k": 5,
+   "water3l": 2
+  },
+  "jaar": {
+   "dagen": 89,
+   "sport_pct": 43,
+   "water": 2.59,
+   "alcohol_week": 6.1
+  },
+  "reeksen": {
+   "stappen": [
+    {
+     "d": "2026-11-24",
+     "v": 12135.0
+    },
+    {
+     "d": "2026-11-25",
+     "v": 7947.0
+    },
+    {
+     "d": "2026-11-26",
+     "v": 7865.0
+    },
+    {
+     "d": "2026-11-27",
+     "v": 5301.0
+    },
+    {
+     "d": "2026-11-28",
+     "v": 8599.0
+    },
+    {
+     "d": "2026-11-29",
+     "v": 11247.0
+    },
+    {
+     "d": "2026-11-30",
+     "v": 7672.0
+    },
+    {
+     "d": "2026-12-01",
+     "v": 12051.0
+    },
+    {
+     "d": "2026-12-02",
+     "v": 12000.0
+    },
+    {
+     "d": "2026-12-03",
+     "v": 15000.0
+    },
+    {
+     "d": "2026-12-04",
+     "v": 8373.0
+    },
+    {
+     "d": "2026-12-05",
+     "v": 2868.0
+    },
+    {
+     "d": "2026-12-06",
+     "v": 6117.0
+    },
+    {
+     "d": "2026-12-07",
+     "v": 4574.0
+    },
+    {
+     "d": "2026-12-08",
+     "v": null
+    }
+   ],
+   "slaap": [
+    {
+     "d": "2026-11-24",
+     "v": 7.47
+    },
+    {
+     "d": "2026-11-25",
+     "v": 7.18
+    },
+    {
+     "d": "2026-11-26",
+     "v": 6.76
+    },
+    {
+     "d": "2026-11-27",
+     "v": 6.9
+    },
+    {
+     "d": "2026-11-28",
+     "v": 6.4
+    },
+    {
+     "d": "2026-11-29",
+     "v": 6.62
+    },
+    {
+     "d": "2026-11-30",
+     "v": 8.28
+    },
+    {
+     "d": "2026-12-01",
+     "v": 6.04
+    },
+    {
+     "d": "2026-12-02",
+     "v": 6.3
+    },
+    {
+     "d": "2026-12-03",
+     "v": 6.42
+    },
+    {
+     "d": "2026-12-04",
+     "v": 8.51
+    },
+    {
+     "d": "2026-12-05",
+     "v": 6.09
+    },
+    {
+     "d": "2026-12-06",
+     "v": 8.08
+    },
+    {
+     "d": "2026-12-07",
+     "v": 7.45
+    },
+    {
+     "d": "2026-12-08",
+     "v": null
+    }
+   ],
+   "hrv": [
+    {
+     "d": "2026-11-24",
+     "v": 48.0
+    },
+    {
+     "d": "2026-11-25",
+     "v": 56.0
+    },
+    {
+     "d": "2026-11-26",
+     "v": 57.0
+    },
+    {
+     "d": "2026-11-27",
+     "v": 48.0
+    },
+    {
+     "d": "2026-11-28",
+     "v": 44.0
+    },
+    {
+     "d": "2026-11-29",
+     "v": 61.0
+    },
+    {
+     "d": "2026-11-30",
+     "v": 55.0
+    },
+    {
+     "d": "2026-12-01",
+     "v": 57.0
+    },
+    {
+     "d": "2026-12-02",
+     "v": 55.0
+    },
+    {
+     "d": "2026-12-03",
+     "v": 50.0
+    },
+    {
+     "d": "2026-12-04",
+     "v": 115.0
+    },
+    {
+     "d": "2026-12-05",
+     "v": 53.0
+    },
+    {
+     "d": "2026-12-06",
+     "v": 48.0
+    },
+    {
+     "d": "2026-12-07",
+     "v": 50.0
+    },
+    {
+     "d": "2026-12-08",
+     "v": null
+    }
+   ]
+  },
+  "inzichten": [
+   "Laatste 7 dagen (1–7 dec) tegenover de 7 daarvoor: slaap ongeveer gelijk (7,0 u tegenover 7,1 u), rusthartslag lager (47 tegenover 49 slagen), HRV hoger (61 tegenover 53, al trekt de uitschieter van 4 dec dat omhoog) en stappen vrijwel gelijk (8.710 tegenover 8.680 per dag).",
+   "Water: over 14 dagen gemiddeld 2,45 l; het laagste punt was 1,2 l op 29 nov, de reisdag met twee vluchten, en ook 1 en 2 dec bleven onder 2,2 l; de beste waterdag was 24 nov met 3,23 l, en 6 en 7 dec haalden 2,83 l.",
+   "Uitschieter: op 4 dec had je een HRV van 115 en de laagste rusthartslag (40) na 8,5 u slaap; die dag noteerde je 'zaligste dag ooit' met kajakken, wandelen en zwemmen.",
+   "Op 5 dec haalde je maar 2.868 stappen en 6,1 u slaap: je stond om 6u op voor de zonsopgang op de kajak, verhuisde en noteerde dat je uitgeput was. Daarna sliep je 8,1 u (6 dec) en 7,5 u (7 dec), met 6.117 en 4.574 stappen op rustige verhuis- en zwembaddagen.",
+   "Sport: de laatste sportdagen zijn 4 en 5 dec (roeien/kajakken); de reeks van 14 alcoholvrije dagen loopt door.",
+   "Conclusie: het herstel blijft goed, maar de beweging ligt sinds 5 dec duidelijk lager en het water zakt op reis- en verhuisdagen onder 2,2 l."
+  ],
+  "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
+ }
 }
