@@ -8,12 +8,12 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 SHOWS = [
-  {"show": "De Lange Termijn", "term": "De Lange Termijn", "match": "lange termijn",
+  {"show": "De Lange Termijn", "term": "De Lange Termijn", "match": "lange termijn", "dag": 4,
    "show_url": "https://open.spotify.com/show/2s8EwhUs3YoaU5mnjtkBWz", "spotify_id": "2s8EwhUs3YoaU5mnjtkBWz"},
-  {"show": "Mind to Invest", "term": "Mind to Invest", "terms": ["Mind to Invest", "Mind to Invest Archer", "Archer Academy", "Mind to Invest podcast"], "match": "mind to invest",
+  {"show": "Mind to Invest", "term": "Mind to Invest", "terms": ["Mind to Invest", "Mind to Invest Archer", "Archer Academy", "Mind to Invest podcast"], "match": "mind to invest", "dag": 1,
    "yt": "UCyYqCWGMWLWyoaGNIrO_Dag", "yt_re": r"EP\s?\d+",
    "show_url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts"},
-  {"show": "De Beursvoyeurs", "term": "De Beursvoyeurs", "terms": ["De Beursvoyeurs", "Beursvoyeurs De Tijd"], "match": "beursvoyeurs",
+  {"show": "De Beursvoyeurs", "term": "De Beursvoyeurs", "terms": ["De Beursvoyeurs", "Beursvoyeurs De Tijd"], "match": "beursvoyeurs", "dag": 3,
    "show_url": "https://open.spotify.com/search/De%20Beursvoyeurs/podcasts"},
 ]
 UA = {"User-Agent": "Mozilla/5.0 (startpagina podcasts)"}
@@ -29,7 +29,9 @@ def find_feed(s):
             except Exception as ex: print("itunes fout", ex); continue
             print("zoek", term, country, [r.get("collectionName") for r in res][:8])
             best = [r for r in res if s["match"] in ((r.get("collectionName") or "") + " " + (r.get("artistName") or "")).lower() and r.get("feedUrl")]
-            if best: return best[0]["feedUrl"]
+            if best:
+                s["_aid"] = best[0].get("collectionId")
+                return best[0]["feedUrl"]
     raise RuntimeError("geen feed voor " + s["show"])
 
 def yt_episodes(cid, rx, n=3):
@@ -123,7 +125,7 @@ def main():
             if s.get("spotify_id"): eps = merge_spotify(eps, spotify_latest(s["spotify_id"]))
             for e in eps:
                 if not e["url"]: e["url"] = s["show_url"]
-            pods.append({"show": s["show"], "show_url": s["show_url"], "afleveringen": eps})
+            pods.append({"show": s["show"], "show_url": s["show_url"], "apple_id": s.get("_aid") or (old.get(s["show"]) or {}).get("apple_id"), "dag": s["dag"], "afleveringen": eps})
             print("OK", s["show"], eps[0]["datum"], eps[0]["titel"])
         except Exception as ex:
             print("FOUT", s["show"], ex, file=sys.stderr)

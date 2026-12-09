@@ -475,6 +475,33 @@ function renderPods(pods){
   const r=$("podRestore"); if(r) r.onclick = () => { try{ localStorage.removeItem("podHidden_michael"); }catch(e){} renderPods(PODS_LAST); };
 }
 
+/* Live controle in de browser via Apple Podcasts (JSONP): toont een nieuwe aflevering meteen,
+   ook als de GitHub-taak (podcasts.json) nog niet gedraaid heeft. */
+function jsonp(url,ms=8000){ return new Promise((ok,ko)=>{ const cb="_pj"+Math.random().toString(36).slice(2), sc=document.createElement("script");
+  const t=setTimeout(()=>{ cleanup(); ko(new Error("timeout")); },ms);
+  function cleanup(){ clearTimeout(t); delete window[cb]; sc.remove(); }
+  window[cb]=d=>{ cleanup(); ok(d); }; sc.onerror=()=>{ cleanup(); ko(new Error("jsonp")); };
+  sc.src=url+(url.includes("?")?"&":"?")+"callback="+cb; document.head.appendChild(sc); }); }
+const podNorm=t=>(t||"").toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,40);
+async function podLive(pods){
+  const TERM={"De Lange Termijn":"lange termijn","Mind to Invest":"mind to invest","De Beursvoyeurs":"beursvoyeurs"};
+  let changed=false;
+  await Promise.all(pods.map(async p=>{ try{
+    let id=p.apple_id;
+    if(!id){ const r=await jsonp("https://itunes.apple.com/search?media=podcast&entity=podcast&country=be&limit=10&term="+encodeURIComponent(p.show));
+      const m=(r.results||[]).find(x=>((x.collectionName||"")+" "+(x.artistName||"")).toLowerCase().includes(TERM[p.show]||p.show.toLowerCase())); id=m&&m.collectionId; }
+    if(!id) return;
+    const r=await jsonp("https://itunes.apple.com/lookup?country=be&entity=podcastEpisode&limit=4&id="+id);
+    const eps=(r.results||[]).filter(x=>x.wrapperType==="podcastEpisode"&&x.trackName&&!/^\s*(clip|trailer)\b/i.test(x.trackName)).map(x=>{
+      const d=new Date(x.releaseDate); const iso=`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+      return {titel:x.trackName, datum:iso, url:"https://open.spotify.com/search/"+encodeURIComponent(x.trackName)+"/episodes", kort:(x.description||"").replace(/\s+/g," ").slice(0,260)}; });
+    const cur=(p.afleveringen||[])[0];
+    const nw=eps.filter(e=>(!cur||e.datum>cur.datum)&&!(p.afleveringen||[]).some(a=>podNorm(a.titel)===podNorm(e.titel))).sort((a,b)=>b.datum.localeCompare(a.datum));
+    if(nw.length){ p.afleveringen=[nw[0]].concat(p.afleveringen||[]); changed=true; }
+  }catch(e){} }));
+  if(changed) renderPods(pods);
+}
+
 async function podThumbs(){
   if (THUMBS===null){ try{ THUMBS=await (await tfetch("thumbs.json?"+Date.now(),8000)).json(); }catch(e){ THUMBS={}; } }
   document.querySelectorAll(".play[data-pu]").forEach(el => {
@@ -665,7 +692,7 @@ fetch("data.json", {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.
   renderPods(d.podcasts);
   fetch("podcasts.json?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{ if(!j||!j.podcasts||!j.podcasts.length) return;
     const m={}; (d.podcasts||[]).forEach(p=>m[p.show]=p); const merged=j.podcasts.filter(p=>p.afleveringen&&p.afleveringen.length);
-    if(merged.length) renderPods(merged); }).catch(()=>{});
+    if(merged.length){ renderPods(merged); podLive(merged); } else podLive(PODS_LAST); }).catch(()=>podLive(PODS_LAST));
   if ((d.opkomend||[]).length) renderNews("opkomend", d.opkomend.slice(0,6), true); else $("opkomend").closest("section").remove();
   if ((d.fire||[]).length) renderNews("fire", d.fire.slice(0,9), true); else $("fire").closest("section").remove();
   renderSport(d.sport || {});
