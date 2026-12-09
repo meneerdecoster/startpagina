@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09T14:44:01+00:00",
+ "bijgewerkt": "2026-12-09T14:48:44+00:00",
  "assets": {
   "Bitcoin": {
    "avg": 6.014188,
@@ -31,8 +31,8 @@
    },
    "realistisch": {
     "rendement": 0.06,
-    "leeftijd": 50.72,
-    "maand": "2039-02",
+    "leeftijd": 50.63,
+    "maand": "2039-01",
     "doel_nominaal": 1430000.0,
     "maand_nominaal": "2034-08",
     "leeftijd_nominaal": 46.21
