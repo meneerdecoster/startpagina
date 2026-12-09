@@ -566,19 +566,21 @@ function progRow(P){
         <div class="pl"><span class="nul">Op rekening</span><span>${eu(x.doel_nominaal)}</span></div>
         <div class="pl"><span class="nul">€1M nominaal</span><span>${mnd(x.maand_nominaal)}${x.leeftijd_nominaal!=null?`, ${Math.floor(x.leeftijd_nominaal)} jaar`:""}</span></div>
       </div></div>`;};
-  const bij=P.bijgewerkt?new Date(P.bijgewerkt).toLocaleDateString("nl-BE",{day:"numeric",month:"short"}).replace(".",""):"";
+  const bij=tijdstip(P.bijgewerkt);
   return `<div class="prog">
     <div class="phead"><div class="ptitle">€1M doel</div><div class="sub">in koopkracht van vandaag · ${pc(inf)}% inflatie per jaar</div></div>
     <div class="pcols">${col("voorzichtig","Héél voorzichtig")}${col("realistisch","Realistisch")}</div>
     <div class="pnom">Vertrekt van het huidige vermogen aan de koers${bij?` van ${bij}`:""} (winst en verlies inbegrepen) + de geplande maandelijkse inleg. "€1M nominaal" = 1 miljoen op de rekening, zonder inflatie.</div>
   </div>`;
 }
+function tijdstip(iso){ if(!iso) return ""; const d=new Date(iso); if(isNaN(d)) return "";
+  return d.toLocaleDateString("nl-BE",{day:"numeric",month:"short"}).replace(".","")+" om "+String(d.getHours()).padStart(2,"0")+"u"+String(d.getMinutes()).padStart(2,"0"); }
 function renderFin(q,P){
   if (!q||!q.items) return;
   const dt=(q.items.find(i=>i.datum)||{}).datum;
   $("fin").innerHTML = q.items.map(i=>`<div class="t"><div class="n">${esc(i.naam)}</div><div class="r"><div><div class="l">Dag</div><div class="v">${pct(i.dag)}</div></div><div><div class="l">Maand</div><div class="v">${pct(i.maand)}</div></div></div>${posRow(i,P)}</div>`).join("")
     + progRow(P)
-    + (dt?`<div class="fin-note">Slotkoersen van ${new Date(dt+"T12:00").toLocaleDateString("nl-BE",{weekday:"long",day:"numeric",month:"long"})}${P&&P.bijgewerkt?" · aankoopprijzen van "+new Date(P.bijgewerkt).toLocaleDateString("nl-BE",{day:"numeric",month:"short"}):""}</div>`:"");
+    + (q.bijgewerkt||dt?`<div class="fin-note">Koersen opgehaald ${q.bijgewerkt?tijdstip(q.bijgewerkt):"van "+new Date(dt+"T12:00").toLocaleDateString("nl-BE",{day:"numeric",month:"short"})}${dt?` · laatste beurskoers van ${new Date(dt+"T12:00").toLocaleDateString("nl-BE",{weekday:"long",day:"numeric",month:"long"})}`:""}</div>`:"");
 }
 function renderSport(s){
   const col={"Rode Duivels":"var(--accent)","Royal Antwerp FC":"#B91C1C","Veldrijden":"#64748B"};
