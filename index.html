@@ -514,8 +514,9 @@ function progRow(P){
   const mnd=v=>v?new Date(v+"-15").toLocaleDateString("nl-BE",{month:"long",year:"numeric"}):"";
   const pc=v=>(v*100).toLocaleString("nl-BE",{maximumFractionDigits:1});
   const col=(k,lbl)=>{const x=S[k]; if(!x||x.leeftijd==null) return "";
-    return `<div class="pcol pcol-${k}"><div class="l">${lbl} · ${pc(x.rendement)}%/jaar</div><div class="big">${Math.floor(x.leeftijd)} jaar</div><div class="sub">${mnd(x.maand)}${x.doel_nominaal?` · ±${eu(x.doel_nominaal)} op de rekening`:""}</div></div>`;};
-  return `<div class="prog"><div class="phead"><span class="l">Doel bereikt rond</span><span class="sub">${eu(g.doel||1e6)} in koopkracht van vandaag · ${pc(g.inflatie||.025)}% inflatie/jaar</span></div>
+    const inf=g.inflatie||.03;
+    return `<div class="pcol pcol-${k}"><div class="l">${lbl}</div><div class="sub">${pc(x.rendement)}% rendement − ${pc(inf)}% inflatie = ${pc(x.rendement-inf)}% echte groei/jaar</div><div class="big" style="margin-top:4px">${Math.floor(x.leeftijd)} jaar</div><div class="sub">${mnd(x.maand)}${x.doel_nominaal?` · ±${eu(x.doel_nominaal)} op de rekening`:""}</div></div>`;};
+  return `<div class="prog"><div class="phead"><span class="l">Doel bereikt rond</span><span class="sub">${eu(g.doel||1e6)} in koopkracht van vandaag · gerekend met ${pc(g.inflatie||.03)}% inflatie per jaar</span></div>
     <div class="pcols">${col("voorzichtig","Héél voorzichtig")}${col("realistisch","Realistisch")}</div></div>`;
 }
 function renderFin(q,P){

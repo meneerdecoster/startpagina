@@ -11,7 +11,7 @@ import json, sys, datetime, math
 
 GEBOORTE = datetime.date(1988, 5, 29)
 DOEL = 1_000_000            # in koopkracht van vandaag (inflatie meegerekend)
-INFLATIE = 0.025            # per jaar: het doel groeit nominaal mee met de inflatie
+INFLATIE = 0.03             # per jaar (voorzichtig, BE-inflatie eind 2026 ±5%): het doel groeit nominaal mee
 INLEG_PER_MAAND = 10_000    # naar de wereld-ETF ...
 INLEG_LAATSTE_MAAND = (2028, 7)  # ... t.e.m. juli 2028 (20 maanden vanaf dec 2026)
 INLEG_IS_NIEUW_GELD = False # False: komt uit bestaande cash (verschuift enkel, verhoogt vermogen niet)
@@ -20,7 +20,7 @@ CASH_RENTE = 0.02           # per jaar
 # Komt uit data.json -> "plan" (privé repo), dat bijgewerkt wordt samen met de planning:
 #   {"plan": {"inlegMijn": 770.94, "inlegGezin": 1500, "start": "2027-02"}}
 # Ontbreekt dat veld, dan rekent het script zonder nieuwe inleg.
-SCENARIO = {"voorzichtig": 0.03, "realistisch": 0.06}  # rendement beleggingen per jaar (nominaal)
+SCENARIO = {"voorzichtig": 0.04, "realistisch": 0.06}  # rendement beleggingen per jaar (nominaal)
 
 DOELEN = {"bitcoin": 50, "zilver": 60}  # verkoopdoel in % boven gemiddelde aankoopprijs
 NAAM = {"SPYI.DE": "Wereld-ETF", "0GGH.L": "Obligaties", "XS2940466316.SG": "Bitcoin", "PHAG.AS": "Zilver"}
