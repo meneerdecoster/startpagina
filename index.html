@@ -573,7 +573,7 @@ function progRow(P){
     <div class="pnom">Vertrekt van het huidige vermogen aan de koers${bij?` van ${bij}`:""} (winst en verlies inbegrepen) + de geplande maandelijkse inleg. "€1M nominaal" = 1 miljoen op de rekening, zonder inflatie.</div>
   </div>`;
 }
-function tijdstip(iso){ if(!iso) return ""; const d=new Date(iso); if(isNaN(d)) return "";
+function tijdstip(iso){ if(!iso) return ""; const d=new Date(String(iso).replace(/(\.\d{3})\d+/,"$1")); if(isNaN(d)) return "";
   return d.toLocaleDateString("nl-BE",{day:"numeric",month:"short"}).replace(".","")+" om "+String(d.getHours()).padStart(2,"0")+"u"+String(d.getMinutes()).padStart(2,"0"); }
 function renderFin(q,P){
   if (!q||!q.items) return;
