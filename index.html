@@ -119,20 +119,21 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent); outline-of
 .fin .goal{color:var(--gold); font-weight:600}
 .fin .bar{height:4px; border-radius:4px; background:var(--line); margin:3px 0 4px; overflow:hidden}
 .fin .bar i{display:block; height:100%; background:var(--gold); border-radius:4px}
-.prog{grid-column:1/-1; display:flex; flex-direction:column; gap:12px; background:var(--surface-2); border:1px solid var(--line); border-radius:16px; padding:14px 16px 16px; min-width:0}
-.prog .ptitle{font-family:var(--display); font-weight:600; font-size:21px; letter-spacing:-.015em; line-height:1.2}
-.prog .phead .sub{margin-top:2px}
+.prog{grid-column:1/-1; display:flex; flex-direction:column; gap:12px; background:var(--surface-2); border:1px solid var(--line); border-radius:16px; padding:14px; min-width:0}
+.prog .ptitle{font-family:var(--display); font-weight:600; font-size:21px; letter-spacing:-.015em; line-height:1.15}
+.prog .phead .sub{margin-top:3px}
 .prog .pcols{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
-.prog .pcol{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:10px 12px; min-width:0; overflow-wrap:anywhere}
-.prog .pcol .big{margin-top:6px}
+.prog .pcol{background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:12px 14px; min-width:0}
+.prog .phd{display:flex; justify-content:space-between; align-items:center; gap:6px}
+.prog .phd .n{font-weight:600; font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.prog .chip{font:600 10.5px var(--mono,monospace); padding:2px 7px; border-radius:99px; background:var(--surface-2); color:var(--muted); white-space:nowrap}
+.prog .big{font:600 26px var(--mono,monospace); letter-spacing:-.03em; color:var(--gold); margin:8px 0 0; line-height:1.1}
 .prog .pcol-voorzichtig .big{color:var(--ink)}
-.prog .pnom{font:12px var(--mono,monospace); color:var(--muted); line-height:1.5}
-.prog .pnom b{color:var(--ink); font-weight:600}
-.prog .l{font:11px var(--mono,monospace); color:var(--muted)}
-.prog .big{font:600 24px var(--mono,monospace); letter-spacing:-.03em; color:var(--gold)}
 .prog .sub{font:12px var(--mono,monospace); color:var(--muted)}
+.prog .pnom{font:11px/1.5 var(--mono,monospace); color:var(--muted)}
+.prog .l{font:11px var(--mono,monospace); color:var(--muted)}
 .prog .rng{text-align:right; font:13px var(--mono,monospace)} .prog .rng span{font-size:11px; color:var(--muted)}
-@media(max-width:600px){.prog{padding:12px} .prog .pcols{gap:8px} .prog .pcol{padding:9px 10px} .prog .pcol .big{font-size:22px} .prog .sub,.prog .pnom{font-size:11px}}
+@media(max-width:600px){.prog{padding:12px} .prog .pcols{grid-template-columns:1fr; gap:8px} .prog .pcol{padding:10px 12px} .prog .big{font-size:24px; margin:4px 0 0} .prog .pcol .p{font-size:11.5px}}
 .fin-note{grid-column:1/-1; font:11px var(--mono,monospace); color:var(--muted); margin-top:-2px}
 .news{list-style:none; margin:0; padding:0; display:grid}
 .news li{padding:14px 0; border-top:1px solid var(--line)}
@@ -514,16 +515,25 @@ function posRow(i,P){
 }
 function progRow(P){
   const g=P&&P.prognose, S=g&&g.scenario; if (!S) return "";
-  const eu=v=>"€"+(v/1e6).toLocaleString("nl-BE",{maximumFractionDigits:2})+" mln";
-  const mnd=v=>v?new Date(v+"-15").toLocaleDateString("nl-BE",{month:"long",year:"numeric"}):"?";
+  const eu=v=>"±€"+(v/1e6).toLocaleString("nl-BE",{minimumFractionDigits:2,maximumFractionDigits:2})+" mln";
+  const mnd=v=>v?new Date(v+"-15").toLocaleDateString("nl-BE",{month:"short",year:"numeric"}).replace(".",""):"–";
   const pc=v=>(Math.round(v*1000)/10).toLocaleString("nl-BE");
   const inf=g.inflatie||.03;
   const col=(k,lbl)=>{const x=S[k]; if(!x||x.leeftijd==null) return "";
-    return `<div class="pcol pcol-${k}"><div class="l">${lbl}</div><div class="sub">${pc(x.rendement)}% rendement − ${pc(inf)}% inflatie = ${pc(x.rendement-inf)}% echte groei</div><div class="big">${Math.floor(x.leeftijd)} jaar</div><div class="sub">${mnd(x.maand)}<br>±${eu(x.doel_nominaal)} op de rekening</div></div>`;};
-  const nom=["voorzichtig","realistisch"].filter(k=>S[k]&&S[k].maand_nominaal).map(k=>`<b>${mnd(S[k].maand_nominaal)}</b> (${k==="voorzichtig"?"héél voorzichtig":"realistisch"})`).join(" · ");
-  return `<div class="prog"><div class="phead"><div class="ptitle">€1M doel</div><div class="sub">in koopkracht van vandaag, ${pc(inf)}% inflatie per jaar</div></div>
+    return `<div class="pcol pcol-${k}">
+      <div class="phd"><span class="n">${lbl}</span><span class="chip" title="${pc(x.rendement)}% rendement − ${pc(inf)}% inflatie">${pc(x.rendement)}% − ${pc(inf)}%</span></div>
+      <div class="big">${Math.floor(x.leeftijd)} jaar</div>
+      <div class="p">
+        <div class="pl"><span class="nul">Wanneer</span><span>${mnd(x.maand)}</span></div>
+        <div class="pl"><span class="nul">Op rekening</span><span>${eu(x.doel_nominaal)}</span></div>
+        <div class="pl"><span class="nul">€1M nominaal</span><span>${mnd(x.maand_nominaal)}</span></div>
+      </div></div>`;};
+  const bij=P.bijgewerkt?new Date(P.bijgewerkt).toLocaleDateString("nl-BE",{day:"numeric",month:"short"}).replace(".",""):"";
+  return `<div class="prog">
+    <div class="phead"><div class="ptitle">€1M doel</div><div class="sub">in koopkracht van vandaag · ${pc(inf)}% inflatie per jaar</div></div>
     <div class="pcols">${col("voorzichtig","Héél voorzichtig")}${col("realistisch","Realistisch")}</div>
-    ${nom?`<div class="pnom">€1 miljoen op de rekening (zonder inflatie) bereiken we in ${nom}</div>`:""}</div>`;
+    <div class="pnom">Vertrekt van het huidige vermogen aan de koers${bij?` van ${bij}`:""} (winst en verlies inbegrepen) + de geplande maandelijkse inleg. "€1M nominaal" = 1 miljoen op de rekening, zonder inflatie.</div>
+  </div>`;
 }
 function renderFin(q,P){
   if (!q||!q.items) return;
