@@ -526,7 +526,7 @@ function progRow(P){
       <div class="p">
         <div class="pl"><span class="nul">Wanneer</span><span>${mnd(x.maand)}</span></div>
         <div class="pl"><span class="nul">Op rekening</span><span>${eu(x.doel_nominaal)}</span></div>
-        <div class="pl"><span class="nul">€1M nominaal</span><span>${mnd(x.maand_nominaal)}</span></div>
+        <div class="pl"><span class="nul">€1M nominaal</span><span>${mnd(x.maand_nominaal)}${x.leeftijd_nominaal!=null?`, ${Math.floor(x.leeftijd_nominaal)} jaar`:""}</span></div>
       </div></div>`;};
   const bij=P.bijgewerkt?new Date(P.bijgewerkt).toLocaleDateString("nl-BE",{day:"numeric",month:"short"}).replace(".",""):"";
   return `<div class="prog">
