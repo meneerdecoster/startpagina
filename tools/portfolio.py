@@ -14,13 +14,20 @@ INLEG_PER_MAAND = 10_000    # naar de wereld-ETF ...
 INLEG_LAATSTE_MAAND = (2028, 7)  # ... t.e.m. juli 2028 (20 maanden vanaf dec 2026)
 INLEG_IS_NIEUW_GELD = False # False: komt uit bestaande cash (verschuift enkel, verhoogt vermogen niet)
 CASH_RENTE = 0.02           # per jaar
+# Nieuwe maandelijkse inleg (nieuw geld, bovenop het beleggen van bestaande cash).
+# Komt uit data.json -> "plan" (privé repo), dat bijgewerkt wordt samen met de planning:
+#   {"plan": {"inlegMijn": 770.94, "inlegGezin": 1500, "start": "2027-02"}}
+# Ontbreekt dat veld, dan rekent het script zonder nieuwe inleg.
 SCENARIO = {"laat": 0.04, "basis": 0.06, "vroeg": 0.08}  # rendement beleggingen per jaar
 
 DOELEN = {"bitcoin": 50, "zilver": 60}  # verkoopdoel in % boven gemiddelde aankoopprijs
 NAAM = {"SPYI.DE": "Wereld-ETF", "0GGH.L": "Obligaties", "XS2940466316.SG": "Bitcoin", "PHAG.AS": "Zilver"}
 
 
-def prognose(belegd, cash, r, vandaag):
+def prognose(belegd, cash, r, vandaag, plan=None):
+    plan = plan or {}
+    nieuw = float(plan.get("inlegMijn") or 0) + float(plan.get("inlegGezin") or 0)
+    sy, sm = (int(x) for x in str(plan.get("start", "2027-02")).split("-")[:2])
     y, m = vandaag.year, vandaag.month
     for i in range(12 * 60):
         if belegd + cash >= DOEL:
@@ -31,6 +38,8 @@ def prognose(belegd, cash, r, vandaag):
             if not INLEG_IS_NIEUW_GELD:
                 cash -= bedrag
             belegd += bedrag
+        if nieuw and (y, m) >= (sy, sm):
+            belegd += nieuw                     # maandelijkse stortingen (Michaël + gezin)
         belegd *= (1 + r) ** (1 / 12)
         cash *= (1 + CASH_RENTE) ** (1 / 12)
         m += 1
@@ -70,7 +79,7 @@ def main():
     vandaag = datetime.date.today()
     prog = {}
     for k, r in SCENARIO.items():
-        leeftijd, maand = prognose(belegd, cash, r, vandaag)
+        leeftijd, maand = prognose(belegd, cash, r, vandaag, data.get("plan"))
         prog[k] = leeftijd
         if k == "basis":
             prog["basis_maand"] = maand
