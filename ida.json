@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09T04:45:00+07:00",
+ "bijgewerkt": "2026-12-10T04:30:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -29,209 +29,195 @@
   "Noorwegen",
   "Zuid-Afrika",
   "Mexico",
-  "Tanzania"
+  "Tanzania",
+  "Australië"
  ],
  "nieuws": [
+  {
+   "titel": "Deze acht woorden maken kans om Kinderwoord van het Jaar te worden",
+   "samenvatting": "Acht woorden strijden om het Kinderwoord van het Jaar. Ken jij ze al?",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2642665"
+  },
+  {
+   "titel": "Wereld Natuur Fonds: het gaat iets beter met sommige bedreigde dieren",
+   "samenvatting": "Voor een paar bedreigde diersoorten is er goed nieuws. Het gaat iets beter met ze.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2634102"
+  },
+  {
+   "titel": "Welke planten en dieren leven op schoolpleinen?",
+   "samenvatting": "Onderzoekers zochten uit welke planten en dieren je op schoolpleinen vindt.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2615457"
+  },
   {
    "titel": "Nieuwe ruimtefoto's van NASA",
    "samenvatting": "NASA toont de eerste foto's van een nieuwe ruimtetelescoop. Op één foto zie je de Melkweg met wel 300 miljoen sterren.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2642814"
-  },
-  {
-   "titel": "Strengere regels voor AI op school",
-   "samenvatting": "Er komen strengere regels over hoe leerlingen AI op school mogen gebruiken.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642773"
-  },
-  {
-   "titel": "Jeroen stopt bij het Sinterklaasjournaal",
-   "samenvatting": "De verslaggever Jeroen stopt bij het Sinterklaasjournaal.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642364"
-  },
-  {
-   "titel": "Wat staat er in het Ochtendjournaal van dinsdag 8 december?",
-   "samenvatting": "Het gaat over nieuwe foto's van het heelal, over hacken en over voetbalsupporters die zich misdragen.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642829"
   }
  ],
  "dieren": [
   {
-   "titel": "Schattige babycapibara's op stap",
+   "titel": "Babyotters leren zwemmen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=DZcwYgUvMb8",
+   "url": "https://www.youtube.com/watch?v=_O17UR_POnY",
    "soort": "video"
   },
   {
-   "titel": "Een baby-pinguïn ontmoet een capibara",
+   "titel": "Kleine eendjes in de regen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=tMT-UUjlAI4",
+   "url": "https://www.youtube.com/watch?v=0m3RZNTSruc",
    "soort": "video"
   },
   {
-   "titel": "Babyotters zwemmen en spelen",
+   "titel": "Babycapibara's spelen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=v4GOfcqy9wI",
+   "url": "https://www.youtube.com/watch?v=_Mi_ftea2pw",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-09",
-  "naam": "Tanzania",
-  "hoofdstad": "Dodoma",
-  "vlag": "🇹🇿",
-  "iso2": "tz",
-  "iso": "834",
-  "lat": -6.3,
-  "lon": 34.9,
-  "inwoners": "ongeveer 68 miljoen",
+  "datum": "2026-12-10",
+  "naam": "Australië",
+  "hoofdstad": "Canberra",
+  "vlag": "🇦🇺",
+  "iso2": "au",
+  "iso": "036",
+  "lat": -25.7,
+  "lon": 134.5,
+  "inwoners": "ongeveer 27 miljoen",
   "weetjes": [
-   "Tanzania ligt in Oost-Afrika en grenst onder andere aan Kenia, Mozambique en het Victoriameer. Dodoma is de hoofdstad, maar de grootste stad is Dar es Salaam.",
-   "Hier staat de Kilimanjaro, de hoogste berg van heel Afrika. Hij is bijna 5.900 meter hoog.",
-   "In de Serengeti trekken elk jaar miljoenen gnoes mee op zoek naar vers gras. Op het eiland Zanzibar groeien kruiden zoals kruidnagel."
+   "Australië is een land én een heel continent, en het is aan alle kanten omringd door oceaan.",
+   "De hoofdstad is Canberra, niet Sydney zoals veel mensen denken.",
+   "In Australië leven kangoeroes en koala's in het wild, en nergens anders ter wereld."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb steden maar geen huizen, bergen maar geen bomen en water maar geen vissen. Wat ben ik?",
-  "oplossing": "kaart",
-  "uitleg": "Op een landkaart staan steden, bergen en meren, maar alleen getekend.",
-  "opties": [
-   "kaart",
-   "schilderij",
-   "spiegel"
-  ]
+  "vraag": "Hoe meer je er van neemt, hoe meer je er achterlaat. Wat is het?",
+  "oplossing": "voetstappen",
+  "uitleg": "Hoe meer stappen je zet, hoe meer voetafdrukken je achter je laat."
  },
  "mensen": [
   {
-   "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs en MEAU: 'Het midden'",
+   "label": "Camille",
+   "titel": "Camille: 'Ademnood'",
    "samenvatting": "Kijk naar de officiële clip van dit nummer.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=u5JtktdlSWs"
+   "video": "https://www.youtube.com/watch?v=AQBCUWnOkLU"
   },
   {
-   "label": "Camille",
-   "titel": "Camille: 'Oeh La La La'",
-   "samenvatting": "Kijk naar de officiële clip van Camille.",
+   "label": "Pommelien Thijs",
+   "titel": "Pommelien Thijs: 'Erop of eronder'",
+   "samenvatting": "Kijk naar de officiële clip van dit nummer.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=Y1SOwWvbvc"
+   "video": "https://www.youtube.com/watch?v=htvk20gtIQk"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'Tranen Van Goud'",
-   "samenvatting": "Luister naar dit nummer van Aaron Blommaert.",
+   "titel": "Aaron Blommaert: 'Persconferentie'",
+   "samenvatting": "Kijk naar deze clip van Aaron Blommaert.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=47PM1to2KO8"
-  },
-  {
-   "label": "Maksim",
-   "titel": "Maksim: 'Als Ik Voor Jou Kon Kiezen'",
-   "samenvatting": "Luister naar dit nummer van Maksim.",
-   "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=hAr1FFVIA2w"
+   "video": "https://www.youtube.com/watch?v=M8kt8xw_JAk"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Jambo uit Tanzania 🇹🇿",
-   "sub": "Vandaag ontdek je Tanzania, vouw je een pinguïn en raad je wat steden heeft zonder huizen.",
+   "titel": "Goeiemorgen, Ida! G'day vanuit Australië 🇦🇺",
+   "sub": "Vandaag ontdek je Australië, maak je een papieren eendje en raad je wat je achterlaat als je stapt.",
    "iconen": [
-    "🇹🇿",
-    "🐧",
-    "🦒",
-    "🐟",
-    "📰",
+    "🇦🇺",
+    "🦘",
+    "🐨",
+    "🦆",
+    "🦦",
     "🧩"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida! Tijd voor een pauze 🐟",
-   "sub": "Lees het recept van oosterse zalm en kijk naar babyotters.",
+   "titel": "Hoi Ida, kangoeroegroetjes! 🦘",
+   "sub": "Neem een pauze met babyotters, eendjes en je knutsel van de dag.",
    "iconen": [
-    "🐟",
+    "🦘",
     "🦦",
-    "🇹🇿",
-    "🐧",
-    "🧩",
-    "🎵"
+    "🦆",
+    "✂️",
+    "🍝",
+    "📰"
    ]
   },
   "avond": {
-   "titel": "Goeienavond, Ida! 🌙",
-   "sub": "Kijk nog naar de babycapibara's en lees over de nieuwe ruimtefoto's.",
+   "titel": "Goeienavond, Ida 🌙",
+   "sub": "Eet een bord broccolipasta en kijk nog even naar de nieuwe clips.",
    "iconen": [
     "🌙",
-    "🐹",
-    "🔭",
-    "🇹🇿",
-    "📚",
-    "⭐"
+    "🍝",
+    "🎵",
+    "🐨",
+    "⭐",
+    "📖"
    ]
   },
   "nacht": {
-   "titel": "Slaap lekker, Ida! 🌟",
-   "sub": "Morgen wacht er weer een nieuw land en een nieuwe knutsel.",
+   "titel": "Slaap zacht, Ida 😴",
+   "sub": "Morgen wacht er weer een nieuw land en een nieuw raadsel.",
    "iconen": [
-    "🌟",
     "😴",
     "🌙",
+    "⭐",
     "🛏️",
-    "🧸",
+    "🐨",
     "💤"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een papieren pinguïn vouwen",
-  "intro": "Vouw een schattige pinguïn van één blaadje papier.",
+  "titel": "Een papieren eendje maken",
+  "intro": "Maak een vrolijk eendje van gekleurd papier.",
   "materiaal": [
-   "Een vierkant blaadje papier",
-   "Een zwarte stift",
-   "Oranje potlood of stift",
-   "Wit papier voor de buik (optioneel)",
-   "Lijm (optioneel)"
+   "Geel en oranje papier",
+   "Een kinderschaar",
+   "Lijm",
+   "Een zwarte stift"
   ],
   "stappen": [
-   "Neem een vierkant blaadje papier en leg het voor je neer.",
-   "Open de pagina met de foto's en vouw stap voor stap mee: de vouwen vormen samen het lijf, de kop en de vleugels.",
-   "Druk elke vouw goed aan met je vinger.",
-   "Teken twee oogjes met de zwarte stift.",
-   "Kleur de snavel en de pootjes oranje.",
-   "Plak eventueel een wit buikje op."
+   "Knip een grote gele cirkel voor het lijf.",
+   "Knip een kleinere gele cirkel voor het hoofd.",
+   "Knip een oranje driehoekje voor de snavel en twee oranje vormpjes voor de pootjes.",
+   "Plak het hoofd bovenop het lijf.",
+   "Plak de snavel en de pootjes erbij.",
+   "Teken twee oogjes met de stift."
   ],
-  "tip": "Gebruik donkerblauw of zwart papier, dan lijkt je pinguïn nog echter.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/973-pinguin-vouwen-eenvoudige-origami-voor-kinderen-vanaf-3-jaar",
+  "tip": "Knip ook een blauw plasje en laat je eendje erin zwemmen!",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/967-eend-om-te-vouwen-eenvoudige-origami-voor-kinderen-vanaf-3-jaar",
   "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Oosterse zalm met roerbakgroenten en rijst",
-  "intro": "Zachte zalm met knapperige groenten: lekker, gezond en snel klaar.",
+  "titel": "Pasta met broccolipesto",
+  "intro": "Groene pasta die zacht en romig smaakt en vol groenten zit.",
   "ingredienten": [
-   "3 zalmfilets",
-   "300 g zilvervliesrijst",
-   "2 cm verse gember",
-   "800 g roerbakgroenten",
-   "50 ml sojasaus",
-   "75 ml gembersiroop",
-   "4 takjes koriander (optioneel)",
-   "1 rode peper (laat die weg voor kleine eters)",
-   "Een scheutje olie"
+   "300 g volkorenpasta",
+   "1 grote broccoli (ongeveer 500 g)",
+   "60 g geraspte kaas",
+   "40 g pijnboompitten of amandelen",
+   "1 teentje knoflook",
+   "4 el olijfolie",
+   "1 citroen (sap)",
+   "zout en peper naar smaak"
   ],
   "stappen": [
-   "Kook de rijst volgens de verpakking, met hulp van een volwassene.",
-   "Rasp de gember en snijd de zalm in blokjes van 2 cm.",
-   "Bak de gember kort in olie en voeg de groenten toe. Bak ze 4 minuten, met hulp van een volwassene.",
-   "Blus af met de gembersiroop.",
-   "Bak de zalmblokjes in een tweede pan ongeveer 3 minuten rondom, met hulp van een volwassene.",
-   "Voeg de sojasaus toe en bak nog een halve minuut.",
-   "Serveer de rijst met de groenten en de zalm."
+   "Vraag een volwassene om water te koken en de pasta te koken volgens de verpakking.",
+   "Snij de broccoli in kleine roosjes met hulp van een volwassene.",
+   "Kook de broccoli de laatste 4 minuten mee met de pasta.",
+   "Mix de helft van de broccoli met de noten, kaas, knoflook, olie en citroensap tot een zachte saus.",
+   "Giet de pasta en de rest van de broccoli af.",
+   "Meng alles door elkaar en strooi er extra kaas over."
   ],
-  "tip": "Laat de peper weg als je het niet te pittig wilt.",
-  "url": "https://www.plus.nl/recept/oosterse-zalm-met-knapperige-roerbakgroenten-r-kma00432",
-  "bron": "Plus"
+  "tip": "Heb je restjes? Die smaken koud ook lekker in je lunchbox.",
+  "url": "https://realfood.tesco.com/recipes/broccoli-pesto-pasta-with-spicy-crumbs.html",
+  "bron": "Tesco Real Food"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -258,6 +244,7 @@
   "Pasta met groentensaus en geraspte kaas",
   "Romige tomatensoep met balletjes",
   "Spaghetti bolognese met linzen",
-  "Oosterse zalm met roerbakgroenten en rijst"
+  "Oosterse zalm met roerbakgroenten en rijst",
+  "Pasta met broccolipesto"
  ]
 }
