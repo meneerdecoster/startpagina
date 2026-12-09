@@ -3,21 +3,27 @@
  "vandaag": [
   {
    "bron": "Mich",
+   "datum": "2026-12-09",
+   "tot": "2026-12-10",
    "wanneer": "Di 9 – Do 10 dec",
    "wat": "Verblijf in Chalong (Phuket) t/m 10 dec; vanaf 10 dec Rawai Palm Beach Resort t/m 17 dec"
   },
   {
    "bron": "ETF",
+   "datum": "2026-12-09",
+   "tijd": "20:00",
    "wanneer": "Wo 9 dec, 20:00 (BE)",
    "wat": "Fed-beslissing: een renteverhoging van een kwartpunt (naar 4,00–4,25%) is volgens de markt zowat 95% zeker; persconferentie met Warsh om 20:30 (BE)"
   },
   {
    "bron": "ETF",
+   "datum": "2026-12-08",
    "wanneer": "Di 8 dec",
    "wat": "Bitcoin staat weer rond 47.500 dollar, vlak voor de Fed-beslissing"
   },
   {
    "bron": "ETF",
+   "datum": "2026-12-08",
    "wanneer": "Di 8 dec",
    "wat": "Nvidia veerde op na een daling van 5,7% op maandag; de Wall Street-indexen openden hoger na twee verliesdagen"
   }
@@ -1482,12 +1488,9 @@
    ]
   },
   "inzichten": [
-   "Slaap: de laatste 7 dagen gemiddeld 6,89 u tegenover 6,88 u de week ervoor, dus gelijk. Maar de verdeling verschilt: 1–5 dec sliep je telkens rond 6–6,4 u, daarna 8,08, 7,45 en 7,49 u na de verhuis naar Chalong.",
-   "Stappen zakten van gemiddeld 8.669 naar 7.459 per dag. Piek op 3 dec met 15.000 stappen (strand, zwembad en verhuis naar Zuid-Phuket), daarna een dip: 2.868 op 5 dec, 4.623 op 7 dec en 3.233 op 8 dec ('lege dag').",
-   "HRV steeg gemiddeld van 54 naar 59, maar dat komt door één uitschieter: 115 op 4 dec (je 'zaligste dag ooit' met kajakken). Zonder die dag ligt het rond 49; gisteren zakte het naar 41, het laagste van de periode, terwijl je rusthartslag met 47 normaal bleef.",
-   "Water: gemiddeld 2,50 l de laatste week tegenover 2,33 l ervoor. Het laagste punt was 1,2 l op de reisdag naar Phuket (29 nov, twee vluchten); sindsdien zit je rond 2,5–2,8 l.",
-   "Sport: twee kajakdagen (4 en 5 dec, 'Roeien'). Je noteerde op 5 dec dat je moe was na het vroege opstaan voor zonsopgang en de verhuis, en de week erna ging het rustiger. Alcoholvrij: alle 14 dagen.",
-   "Conclusie: je herstelt goed en slaapt beter sinds de rustigere dagen in Chalong, maar de beweging is laag; een wandeling of zwempartij helpt wellicht tegen de lage HRV van gisteren."
+   "Slaap beter sinds Chalong: ±7,5 u per nacht.",
+   "Beweging laag: 7.459 stappen/dag, gisteren 3.233.",
+   "HRV gisteren 41, laagste van de periode: plan een wandeling of zwempartij."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
