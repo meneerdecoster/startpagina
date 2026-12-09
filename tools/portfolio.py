@@ -3,13 +3,15 @@
 
 Gebruik: python3 tools/portfolio.py /pad/naar/prive/data.json [portfolio.json]
 
-portfolio.json is publiek: het bevat GEEN bedragen of aantallen, enkel
-gemiddelde aankoopprijzen per stuk, percentages en een leeftijdsprognose.
+portfolio.json is publiek: het bevat geen bedragen of aantallen van posities of rekeningen, enkel
+gemiddelde aankoopprijzen per stuk, percentages, een leeftijdsprognose en (op vraag van Michaël, dec 2026)
+het doelbedrag: €1 miljoen in koopkracht van vandaag en het overeenkomstige nominale bedrag.
 """
 import json, sys, datetime, math
 
 GEBOORTE = datetime.date(1988, 5, 29)
-DOEL = 1_000_000            # niet tonen op de pagina
+DOEL = 1_000_000            # in koopkracht van vandaag (inflatie meegerekend)
+INFLATIE = 0.025            # per jaar: het doel groeit nominaal mee met de inflatie
 INLEG_PER_MAAND = 10_000    # naar de wereld-ETF ...
 INLEG_LAATSTE_MAAND = (2028, 7)  # ... t.e.m. juli 2028 (20 maanden vanaf dec 2026)
 INLEG_IS_NIEUW_GELD = False # False: komt uit bestaande cash (verschuift enkel, verhoogt vermogen niet)
@@ -30,9 +32,10 @@ def prognose(belegd, cash, r, vandaag, plan=None):
     sy, sm = (int(x) for x in str(plan.get("start", "2027-02")).split("-")[:2])
     y, m = vandaag.year, vandaag.month
     for i in range(12 * 60):
-        if belegd + cash >= DOEL:
+        doel_nu = DOEL * (1 + INFLATIE) ** (i / 12)   # nominaal bedrag dat dan €1 miljoen van vandaag waard is
+        if belegd + cash >= doel_nu:
             leeftijd = (datetime.date(y, m, 15) - GEBOORTE).days / 365.2425
-            return round(leeftijd, 2), f"{y:04d}-{m:02d}"
+            return round(leeftijd, 2), f"{y:04d}-{m:02d}", round(doel_nu, -4)
         if (y, m) <= INLEG_LAATSTE_MAAND:
             bedrag = INLEG_PER_MAAND if INLEG_IS_NIEUW_GELD else min(INLEG_PER_MAAND, cash)
             if not INLEG_IS_NIEUW_GELD:
@@ -45,7 +48,7 @@ def prognose(belegd, cash, r, vandaag, plan=None):
         m += 1
         if m == 13:
             y, m = y + 1, 1
-    return None, None
+    return None, None, None
 
 
 def main():
@@ -79,10 +82,13 @@ def main():
     vandaag = datetime.date.today()
     prog = {}
     for k, r in SCENARIO.items():
-        leeftijd, maand = prognose(belegd, cash, r, vandaag, data.get("plan"))
+        leeftijd, maand, nominaal = prognose(belegd, cash, r, vandaag, data.get("plan"))
         prog[k] = leeftijd
         if k == "basis":
             prog["basis_maand"] = maand
+            prog["doel"] = DOEL
+            prog["doel_nominaal"] = nominaal
+            prog["inflatie"] = INFLATIE
     prog["rendementen"] = SCENARIO
 
     out = {"bijgewerkt": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),

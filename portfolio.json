@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09T06:08:01+00:00",
+ "bijgewerkt": "2026-12-09T06:08:32+00:00",
  "assets": {
   "Bitcoin": {
    "avg": 6.014188,
@@ -18,10 +18,13 @@
   }
  },
  "prognose": {
-  "laat": 47.96,
-  "basis": 46.21,
-  "basis_maand": "2034-08",
-  "vroeg": 45.05,
+  "laat": 54.3,
+  "basis": 49.55,
+  "basis_maand": "2037-12",
+  "doel": 1000000,
+  "doel_nominaal": 1310000.0,
+  "inflatie": 0.025,
+  "vroeg": 47.21,
   "rendementen": {
    "laat": 0.04,
    "basis": 0.06,

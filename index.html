@@ -509,7 +509,9 @@ function progRow(P){
   const j=v=>v==null?"?":Math.floor(v);
   const m=g.basis_maand?new Date(g.basis_maand+"-15").toLocaleDateString("nl-BE",{month:"long",year:"numeric"}):"";
   const R=g.rendementen||{}, pc=v=>Math.round(v*100);
-  return `<div class="prog"><div><div class="l">Doel bereikt rond</div><div class="big">${j(g.basis)} jaar</div><div class="sub">${m}</div></div><div class="rng">tussen <b>${j(g.vroeg)}</b> en <b>${j(g.laat)}</b> jaar<br><span>bij ${pc(R.vroeg||.08)}% – ${pc(R.laat||.04)}% rendement per jaar</span></div></div>`;
+  const eu=v=>v>=1e6?"€"+(v/1e6).toLocaleString("nl-BE",{maximumFractionDigits:2})+" miljoen":"€"+Math.round(v/1e3)+"k";
+  const doel=g.doel?`<div class="sub">${eu(g.doel)} in koopkracht van vandaag${g.doel_nominaal?` · ±${eu(g.doel_nominaal)} op de rekening`:""}${g.inflatie?` (${(g.inflatie*100).toLocaleString("nl-BE")}% inflatie/jaar)`:""}</div>`:"";
+  return `<div class="prog"><div><div class="l">Doel bereikt rond</div><div class="big">${j(g.basis)} jaar</div><div class="sub">${m}</div>${doel}</div><div class="rng">tussen <b>${j(g.vroeg)}</b> en <b>${j(g.laat)}</b> jaar<br><span>bij ${pc(R.vroeg||.08)}% – ${pc(R.laat||.04)}% rendement per jaar</span></div></div>`;
 }
 function renderFin(q,P){
   if (!q||!q.items) return;
