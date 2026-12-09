@@ -20,7 +20,7 @@ CASH_RENTE = 0.02           # per jaar
 # Komt uit data.json -> "plan" (privé repo), dat bijgewerkt wordt samen met de planning:
 #   {"plan": {"inlegMijn": 770.94, "inlegGezin": 1500, "start": "2027-02"}}
 # Ontbreekt dat veld, dan rekent het script zonder nieuwe inleg.
-SCENARIO = {"laat": 0.04, "basis": 0.06, "vroeg": 0.08}  # rendement beleggingen per jaar
+SCENARIO = {"voorzichtig": 0.03, "realistisch": 0.06}  # rendement beleggingen per jaar (nominaal)
 
 DOELEN = {"bitcoin": 50, "zilver": 60}  # verkoopdoel in % boven gemiddelde aankoopprijs
 NAAM = {"SPYI.DE": "Wereld-ETF", "0GGH.L": "Obligaties", "XS2940466316.SG": "Bitcoin", "PHAG.AS": "Zilver"}
@@ -80,15 +80,10 @@ def main():
         assets[naam] = a
 
     vandaag = datetime.date.today()
-    prog = {}
+    prog = {"doel": DOEL, "inflatie": INFLATIE, "scenario": {}}
     for k, r in SCENARIO.items():
         leeftijd, maand, nominaal = prognose(belegd, cash, r, vandaag, data.get("plan"))
-        prog[k] = leeftijd
-        if k == "basis":
-            prog["basis_maand"] = maand
-            prog["doel"] = DOEL
-            prog["doel_nominaal"] = nominaal
-            prog["inflatie"] = INFLATIE
+        prog["scenario"][k] = {"rendement": r, "leeftijd": leeftijd, "maand": maand, "doel_nominaal": nominaal}
     prog["rendementen"] = SCENARIO
 
     out = {"bijgewerkt": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
