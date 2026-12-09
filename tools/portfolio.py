@@ -26,13 +26,14 @@ DOELEN = {"bitcoin": 50, "zilver": 60}  # verkoopdoel in % boven gemiddelde aank
 NAAM = {"SPYI.DE": "Wereld-ETF", "0GGH.L": "Obligaties", "XS2940466316.SG": "Bitcoin", "PHAG.AS": "Zilver"}
 
 
-def prognose(belegd, cash, r, vandaag, plan=None):
+def prognose(belegd, cash, r, vandaag, plan=None, inflatie=None):
+    inflatie = INFLATIE if inflatie is None else inflatie
     plan = plan or {}
     nieuw = float(plan.get("inlegMijn") or 0) + float(plan.get("inlegGezin") or 0)
     sy, sm = (int(x) for x in str(plan.get("start", "2027-02")).split("-")[:2])
     y, m = vandaag.year, vandaag.month
     for i in range(12 * 60):
-        doel_nu = DOEL * (1 + INFLATIE) ** (i / 12)   # nominaal bedrag dat dan €1 miljoen van vandaag waard is
+        doel_nu = DOEL * (1 + inflatie) ** (i / 12)   # nominaal bedrag dat dan €1 miljoen van vandaag waard is
         if belegd + cash >= doel_nu:
             leeftijd = (datetime.date(y, m, 15) - GEBOORTE).days / 365.2425
             return round(leeftijd, 2), f"{y:04d}-{m:02d}", round(doel_nu, -4)
@@ -83,7 +84,9 @@ def main():
     prog = {"doel": DOEL, "inflatie": INFLATIE, "scenario": {}}
     for k, r in SCENARIO.items():
         leeftijd, maand, nominaal = prognose(belegd, cash, r, vandaag, data.get("plan"))
-        prog["scenario"][k] = {"rendement": r, "leeftijd": leeftijd, "maand": maand, "doel_nominaal": nominaal}
+        l0, maand0, _ = prognose(belegd, cash, r, vandaag, data.get("plan"), inflatie=0.0)
+        prog["scenario"][k] = {"rendement": r, "leeftijd": leeftijd, "maand": maand, "doel_nominaal": nominaal,
+                               "maand_nominaal": maand0, "leeftijd_nominaal": l0}
     prog["rendementen"] = SCENARIO
 
     out = {"bijgewerkt": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
