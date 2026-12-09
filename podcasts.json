@@ -1,9 +1,11 @@
 {
- "bijgewerkt": "2026-12-09T03:33:50+01:00",
+ "bijgewerkt": "2026-12-09T07:37:13+01:00",
  "podcasts": [
   {
    "show": "De Lange Termijn",
    "show_url": "https://open.spotify.com/show/2s8EwhUs3YoaU5mnjtkBWz",
+   "apple_id": 1661777225,
+   "dag": 4,
    "afleveringen": [
     {
      "titel": "#212 - Lessen van Buffett, en waarom cybersecurity wint",
@@ -28,6 +30,8 @@
   {
    "show": "Mind to Invest",
    "show_url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
+   "apple_id": null,
+   "dag": 1,
    "afleveringen": [
     {
      "titel": "Alles staat rood: Bitcoin verkopen of bijkopen? Hier investeren wij nu in | Mind to Invest EP89",
@@ -52,6 +56,8 @@
   {
    "show": "De Beursvoyeurs",
    "show_url": "https://open.spotify.com/search/De%20Beursvoyeurs/podcasts",
+   "apple_id": 1613696017,
+   "dag": 3,
    "afleveringen": [
     {
      "titel": "Hongkong-trader Brecht Van de Vyvere: ‘Voor mij staan alle AI-lichten nog op groen’",
