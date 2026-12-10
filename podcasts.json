@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09T22:43:05+01:00",
+ "bijgewerkt": "2026-12-10T11:07:43+01:00",
  "podcasts": [
   {
    "show": "De Lange Termijn",
@@ -7,6 +7,12 @@
    "apple_id": 1661777225,
    "dag": 4,
    "afleveringen": [
+    {
+     "titel": "#213 - Uitstappen in een crash? Zo mis je de beste dagen",
+     "datum": "2026-12-10",
+     "url": "https://podcasters.spotify.com/pod/show/jasper-oelers6/episodes/213---Uitstappen-in-een-crash--Zo-mis-je-de-beste-dagen-e3tr0ht",
+     "kort": "Wie op vrijdag 20 november in paniek verkocht, miste maandag de beste beursdag van het jaar. En dat is geen toeval: de tien beste dagen van de Nasdaq 100 lagen allemaal vlak bij een harde klap. Twan en Jasper bespreken wat je doet als alles rood staat. Wat is…"
+    },
     {
      "titel": "#212 - Lessen van Buffett, en waarom cybersecurity wint",
      "datum": "2026-12-03",
@@ -18,12 +24,6 @@
      "datum": "2026-11-26",
      "url": "https://podcasters.spotify.com/pod/show/jasper-oelers6/episodes/211---De-zeldzaamste-beursweek-in-30-jaar-wat-nu-e3sutf0",
      "kort": "Vorige week was een van de zeldzaamste beursweken van de afgelopen 30 jaar. Twan zet de cijfers op een rij: hoe extreem was dit nu echt, en wat moet je ermee als belegger? Daarna dook Jasper in onze eigen community. Hoe herken je een belegger op de top, ook…"
-    },
-    {
-     "titel": "#210 - NVIDIA zonder Jensen voor 10x de winst? Een koopje.",
-     "datum": "2026-11-19",
-     "url": "https://podcasters.spotify.com/pod/show/jasper-oelers6/episodes/210---NVIDIA-zonder-Jensen-voor-10x-de-winst--Een-koopje-e3skon1",
-     "kort": "Nvidia zonder Jensen Huang, maar mét Jasper, want hij is nu eindelijk Team Nvidia. Het aandeel is in 14 jaar niet zo goedkoop geweest, en dat was het moment om een positie te openen. Twan en Jasper bespreken of de chippers na de daling een kans zijn, en…"
     }
    ]
   },
