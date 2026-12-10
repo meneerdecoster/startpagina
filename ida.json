@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10T04:30:00+07:00",
+ "bijgewerkt": "2026-12-11T05:10:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -30,132 +30,126 @@
   "Zuid-Afrika",
   "Mexico",
   "Tanzania",
-  "Australië"
+  "Australië",
+  "Canada"
  ],
  "nieuws": [
   {
-   "titel": "Deze acht woorden maken kans om Kinderwoord van het Jaar te worden",
-   "samenvatting": "Acht woorden strijden om het Kinderwoord van het Jaar. Ken jij ze al?",
+   "titel": "Tijger uit India alweer ontsnapt, olifanten helpen met zoeken",
+   "samenvatting": "Een tijger is opnieuw weggelopen. Olifanten helpen mee om hem te zoeken.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642665"
+   "url": "https://jeugdjournaal.nl/artikel/2643074-tijger-uit-india-alweer-ontsnapt-olifanten-helpen-met-zoeken"
   },
   {
-   "titel": "Wereld Natuur Fonds: het gaat iets beter met sommige bedreigde dieren",
-   "samenvatting": "Voor een paar bedreigde diersoorten is er goed nieuws. Het gaat iets beter met ze.",
+   "titel": "Voetballer Messi heeft een eigen Barbie-pop gekregen",
+   "samenvatting": "De beroemde voetballer Messi heeft een eigen Barbie. Zo'n pop van een echte voetballer is best bijzonder.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2634102"
+   "url": "https://jeugdjournaal.nl/artikel/2643045-voetballer-messi-heeft-een-eigen-barbie-pop-gekregen"
   },
   {
-   "titel": "Welke planten en dieren leven op schoolpleinen?",
-   "samenvatting": "Onderzoekers zochten uit welke planten en dieren je op schoolpleinen vindt.",
+   "titel": "Kinderen in Nederland geven hun leven een 8,3",
+   "samenvatting": "Kinderen gaven hun leven een rapportcijfer, en dat is gemiddeld een 8,3. Dat is een mooi cijfer!",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2615457"
+   "url": "https://jeugdjournaal.nl/artikel/2643018-kinderen-in-nederland-geven-hun-leven-een-8-3"
   },
   {
-   "titel": "Nieuwe ruimtefoto's van NASA",
-   "samenvatting": "NASA toont de eerste foto's van een nieuwe ruimtetelescoop. Op één foto zie je de Melkweg met wel 300 miljoen sterren.",
+   "titel": "Op welk kinderwoord stem jij?",
+   "samenvatting": "Je kan stemmen op je favoriete kinderwoord van het jaar. Welk woord vind jij het leukst?",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642814"
+   "url": "https://jeugdjournaal.nl/artikel/2643135-op-welk-kinderwoord-stem-jij-huss-huss-huss-of-erg-of-mnu"
   }
  ],
  "dieren": [
   {
-   "titel": "Babyotters leren zwemmen",
+   "titel": "Schattige lammetjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=_O17UR_POnY",
+   "url": "https://www.youtube.com/watch?v=RRSG3pvBtJM",
    "soort": "video"
   },
   {
-   "titel": "Kleine eendjes in de regen",
+   "titel": "Superkleine biggetjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=0m3RZNTSruc",
+   "url": "https://www.youtube.com/watch?v=BfK2cTx67qE",
    "soort": "video"
   },
   {
-   "titel": "Babycapibara's spelen",
+   "titel": "Boerderijbaby's: kuikens, veulens en biggetjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=_Mi_ftea2pw",
+   "url": "https://www.youtube.com/watch?v=mHN2eNigz3o",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-10",
-  "naam": "Australië",
-  "hoofdstad": "Canberra",
-  "vlag": "🇦🇺",
-  "iso2": "au",
-  "iso": "036",
-  "lat": -25.7,
-  "lon": 134.5,
-  "inwoners": "ongeveer 27 miljoen",
+  "datum": "2026-12-11",
+  "naam": "Canada",
+  "hoofdstad": "Ottawa",
+  "vlag": "🇨🇦",
+  "iso2": "ca",
+  "iso": "124",
+  "lat": 56.1,
+  "lon": -106.3,
+  "inwoners": "ongeveer 41 miljoen",
   "weetjes": [
-   "Australië is een land én een heel continent, en het is aan alle kanten omringd door oceaan.",
-   "De hoofdstad is Canberra, niet Sydney zoals veel mensen denken.",
-   "In Australië leven kangoeroes en koala's in het wild, en nergens anders ter wereld."
+   "Canada is het op één na grootste land ter wereld, alleen Rusland is groter.",
+   "De hoofdstad is Ottawa en op de vlag staat een rood esdoornblad.",
+   "In de bossen leven elanden, bruine beren en bevers, en de mensen spreken er vooral Engels en Frans."
   ]
  },
  "raadsel": {
-  "vraag": "Hoe meer je er van neemt, hoe meer je er achterlaat. Wat is het?",
-  "oplossing": "voetstappen",
-  "uitleg": "Hoe meer stappen je zet, hoe meer voetafdrukken je achter je laat."
+  "vraag": "Wat wordt natter terwijl het je droog maakt?",
+  "oplossing": "handdoek",
+  "uitleg": "Een handdoek neemt het water van je lijf op en wordt daardoor zelf nat."
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille: 'Ademnood'",
+   "titel": "Camille: 'Beter Zo'",
    "samenvatting": "Kijk naar de officiële clip van dit nummer.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=AQBCUWnOkLU"
+   "video": "https://www.youtube.com/watch?v=-4E0pb9uHks"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Erop of eronder'",
+   "titel": "Pommelien Thijs: 'Onomatopee'",
    "samenvatting": "Kijk naar de officiële clip van dit nummer.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=htvk20gtIQk"
-  },
-  {
-   "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'Persconferentie'",
-   "samenvatting": "Kijk naar deze clip van Aaron Blommaert.",
-   "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=M8kt8xw_JAk"
+   "video": "https://www.youtube.com/watch?v=SRZUHLTdKUY"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! G'day vanuit Australië 🇦🇺",
-   "sub": "Vandaag ontdek je Australië, maak je een papieren eendje en raad je wat je achterlaat als je stapt.",
+   "titel": "Goeiemorgen, Ida! Hello vanuit Canada 🇨🇦",
+   "sub": "Vandaag ontdek je Canada, maak je een papieren lantaarn en kook je een soep met prei.",
    "iconen": [
-    "🇦🇺",
-    "🦘",
-    "🐨",
-    "🦆",
-    "🦦",
-    "🧩"
+    "🇨🇦",
+    "🍁",
+    "🦫",
+    "🏮",
+    "🥣",
+    "🐑"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, kangoeroegroetjes! 🦘",
-   "sub": "Neem een pauze met babyotters, eendjes en je knutsel van de dag.",
+   "titel": "Hoi Ida, esdoornbladgroetjes! 🍁",
+   "sub": "Neem een pauze met lammetjes en biggetjes en kijk wat je met je lantaarn kan doen.",
    "iconen": [
-    "🦘",
-    "🦦",
-    "🦆",
-    "✂️",
-    "🍝",
+    "🍁",
+    "🐑",
+    "🐖",
+    "🏮",
+    "🥣",
     "📰"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Ida 🌙",
-   "sub": "Eet een bord broccolipasta en kijk nog even naar de nieuwe clips.",
+   "sub": "Eet een kommetje preisoep en luister nog even naar de nieuwe clips.",
    "iconen": [
     "🌙",
-    "🍝",
+    "🥣",
     "🎵",
-    "🐨",
+    "🏮",
     "⭐",
     "📖"
    ]
@@ -168,56 +162,59 @@
     "🌙",
     "⭐",
     "🛏️",
-    "🐨",
+    "🐑",
     "💤"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een papieren eendje maken",
-  "intro": "Maak een vrolijk eendje van gekleurd papier.",
+  "titel": "Een papieren raamlantaarn maken",
+  "intro": "Maak een lantaarn van papier die mooi lijkt als er een lichtje in staat.",
   "materiaal": [
-   "Geel en oranje papier",
+   "Een stevig gekleurd vel papier",
    "Een kinderschaar",
-   "Lijm",
-   "Een zwarte stift"
+   "Lijm of plakband",
+   "Een potlood en een liniaal",
+   "Een stukje papier of koord voor het handvat"
   ],
   "stappen": [
-   "Knip een grote gele cirkel voor het lijf.",
-   "Knip een kleinere gele cirkel voor het hoofd.",
-   "Knip een oranje driehoekje voor de snavel en twee oranje vormpjes voor de pootjes.",
-   "Plak het hoofd bovenop het lijf.",
-   "Plak de snavel en de pootjes erbij.",
-   "Teken twee oogjes met de stift."
+   "Vouw het vel papier dubbel, de lange kant op de lange kant.",
+   "Teken met potlood en liniaal een lijn op ongeveer 2 cm van de open rand.",
+   "Zet loodrechte lijntjes op de dichte kant: die worden de sneden, om de 2 cm.",
+   "Knip van de vouw tot aan de lijn, maar niet erdoor!",
+   "Open het papier en plak de korte zijkanten over elkaar tot een ronde lantaarn.",
+   "Plak een smalle strook papier bovenaan als handvat.",
+   "Zet een ledlichtje in je lantaarn (geen echte kaars!)."
   ],
-  "tip": "Knip ook een blauw plasje en laat je eendje erin zwemmen!",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/967-eend-om-te-vouwen-eenvoudige-origami-voor-kinderen-vanaf-3-jaar",
-  "bron": "Tutkit"
+  "tip": "Gebruik een ledkaarsje en geen echte vlam, zo blijft het veilig.",
+  "video": "https://www.youtube.com/watch?v=HiJPyHm6o9o",
+  "bron": "YouTube"
  },
  "eten": {
-  "titel": "Pasta met broccolipesto",
-  "intro": "Groene pasta die zacht en romig smaakt en vol groenten zit.",
+  "titel": "Preisoep met aardappel",
+  "intro": "Een zachte, romige soep die lekker warm houdt in de winter.",
   "ingredienten": [
-   "300 g volkorenpasta",
-   "1 grote broccoli (ongeveer 500 g)",
-   "60 g geraspte kaas",
-   "40 g pijnboompitten of amandelen",
-   "1 teentje knoflook",
-   "4 el olijfolie",
-   "1 citroen (sap)",
-   "zout en peper naar smaak"
+   "3 preien (ongeveer 600 g)",
+   "2 middelgrote aardappelen (ongeveer 400 g)",
+   "1 ui",
+   "1 el olijfolie",
+   "1 liter groentebouillon",
+   "100 ml kookroom of plantaardige room",
+   "zout en peper",
+   "een bosje bieslook"
   ],
   "stappen": [
-   "Vraag een volwassene om water te koken en de pasta te koken volgens de verpakking.",
-   "Snij de broccoli in kleine roosjes met hulp van een volwassene.",
-   "Kook de broccoli de laatste 4 minuten mee met de pasta.",
-   "Mix de helft van de broccoli met de noten, kaas, knoflook, olie en citroensap tot een zachte saus.",
-   "Giet de pasta en de rest van de broccoli af.",
-   "Meng alles door elkaar en strooi er extra kaas over."
+   "Was de preien goed en snijd ze in ringen, met hulp van een volwassene.",
+   "Schil de aardappelen en snijd ze in blokjes; snijd ook de ui.",
+   "Laat de ui en prei in olijfolie zachtjes bakken in een grote pot, met hulp van een volwassene.",
+   "Voeg de aardappel en de bouillon toe en laat 20 minuten zachtjes koken.",
+   "Pureer de soep met een staafmixer, met hulp van een volwassene.",
+   "Roer de room erdoor en proef of er nog zout of peper bij moet.",
+   "Strooi er geknipte bieslook over en eet smakelijk!"
   ],
-  "tip": "Heb je restjes? Die smaken koud ook lekker in je lunchbox.",
-  "url": "https://realfood.tesco.com/recipes/broccoli-pesto-pasta-with-spicy-crumbs.html",
-  "bron": "Tesco Real Food"
+  "tip": "Het originele recept gebruikt een soepmaker; in een gewone pot lukt het ook.",
+  "url": "https://www.libelle-lekker.be/bekijk-recept/85838/preisoep-uit-de-soepmaker",
+  "bron": "Libelle Lekker"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -245,6 +242,7 @@
   "Romige tomatensoep met balletjes",
   "Spaghetti bolognese met linzen",
   "Oosterse zalm met roerbakgroenten en rijst",
-  "Pasta met broccolipesto"
+  "Pasta met broccolipesto",
+  "Preisoep met aardappel"
  ]
 }
