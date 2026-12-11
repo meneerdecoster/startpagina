@@ -1,41 +1,41 @@
 {
- "bijgewerkt": "2026-12-11T04:47:24.878199Z",
+ "bijgewerkt": "2026-12-11T08:26:50.160304Z",
  "items": [
   {
    "naam": "Wereld-ETF",
-   "dag": -1.2,
-   "maand": -0.03,
-   "koers": 11.38,
+   "dag": -1.88,
+   "maand": -5.1,
+   "koers": 11.166,
    "valuta": "EUR",
-   "datum": "2026-12-10",
-   "piek": -3.49
+   "datum": "2026-12-11",
+   "piek": -6.44
   },
   {
    "naam": "Obligaties",
-   "dag": 0.15,
-   "maand": 0.71,
-   "koers": 4.9104,
+   "dag": 0.17,
+   "maand": 0.9,
+   "koers": 4.9185,
    "valuta": "EUR",
-   "datum": "2026-12-10",
-   "piek": -1.82
+   "datum": "2026-12-11",
+   "piek": -1.66
   },
   {
    "naam": "Bitcoin",
-   "dag": -3.81,
-   "maand": -34.9,
-   "koers": 4.386,
+   "dag": -2.49,
+   "maand": -35.73,
+   "koers": 4.277,
    "valuta": "EUR",
-   "datum": "2026-12-10",
+   "datum": "2026-12-11",
    "piek": null
   },
   {
    "naam": "Zilver",
-   "dag": -2.04,
-   "maand": -10.59,
-   "koers": 37.465,
+   "dag": -2.58,
+   "maand": -14.59,
+   "koers": 36.5,
    "valuta": "EUR",
-   "datum": "2026-12-10",
-   "piek": -55.99
+   "datum": "2026-12-11",
+   "piek": -58.0
   }
  ]
 }
