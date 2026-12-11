@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11T05:10:00+07:00",
+ "bijgewerkt": "2026-12-12T04:40:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -31,125 +31,140 @@
   "Mexico",
   "Tanzania",
   "Australië",
-  "Canada"
+  "Canada",
+  "Colombia"
  ],
  "nieuws": [
   {
-   "titel": "Tijger uit India alweer ontsnapt, olifanten helpen met zoeken",
-   "samenvatting": "Een tijger is opnieuw weggelopen. Olifanten helpen mee om hem te zoeken.",
+   "titel": "Eekhoorns in Canada stelen duizenden kerstlampjes",
+   "samenvatting": "Op een lichtfestival lijken eekhoorns lampjes van de snoeren te trekken. Het festival heeft al meer dan 600 euro uitgegeven aan nieuwe lampjes.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2643074-tijger-uit-india-alweer-ontsnapt-olifanten-helpen-met-zoeken"
+   "url": "https://jeugdjournaal.nl/artikel/2643345-huh-eekhoorns-in-canada-stelen-duizenden-kerstlampjes"
   },
   {
-   "titel": "Voetballer Messi heeft een eigen Barbie-pop gekregen",
-   "samenvatting": "De beroemde voetballer Messi heeft een eigen Barbie. Zo'n pop van een echte voetballer is best bijzonder.",
+   "titel": "Politici willen strengere regels voor AI-speelgoed",
+   "samenvatting": "Sommige knuffels en poppen kunnen met kinderen praten. Politici vinden dat gevaarlijk, omdat ze soms slechte tips gaven, en willen daarom strengere regels of zelfs een verbod.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2643045-voetballer-messi-heeft-een-eigen-barbie-pop-gekregen"
+   "url": "https://jeugdjournaal.nl/artikel/2642987-politici-willen-verbod-op-gevaarlijk-ai-speelgoed"
   },
   {
-   "titel": "Kinderen in Nederland geven hun leven een 8,3",
-   "samenvatting": "Kinderen gaven hun leven een rapportcijfer, en dat is gemiddeld een 8,3. Dat is een mooi cijfer!",
+   "titel": "Oeps! Voetballer verliest een stukje tand tijdens het scoren",
+   "samenvatting": "Amine Adli van Bournemouth brak een stukje van zijn tand bij een botsing. In de rust zocht zelfs de mascotte mee naar het stukje.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2643018-kinderen-in-nederland-geven-hun-leven-een-8-3"
+   "url": "https://jeugdjournaal.nl/artikel/2643289-oeps-voetballer-uit-engeland-verliest-stuk-van-tand-tijdens-scoren"
   },
   {
-   "titel": "Op welk kinderwoord stem jij?",
-   "samenvatting": "Je kan stemmen op je favoriete kinderwoord van het jaar. Welk woord vind jij het leukst?",
+   "titel": "Israël heeft een nieuwe leider: Gadi Eisenkot",
+   "samenvatting": "Israël heeft een nieuwe premier gekregen. Hij heet Gadi Eisenkot.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2643135-op-welk-kinderwoord-stem-jij-huss-huss-huss-of-erg-of-mnu"
+   "url": "https://jeugdjournaal.nl/artikel/2643336-israel-heeft-een-nieuwe-leider-gabi-eisenkot"
   }
  ],
  "dieren": [
   {
-   "titel": "Schattige lammetjes",
+   "titel": "Schattige eendenkuikens doen grappige dingen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=RRSG3pvBtJM",
+   "url": "https://www.youtube.com/watch?v=qNA_W5MiRQk",
    "soort": "video"
   },
   {
-   "titel": "Superkleine biggetjes",
+   "titel": "Tweeling rode pandajongen in de dierentuin",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=BfK2cTx67qE",
+   "url": "https://www.youtube.com/watch?v=wALaAKoBdZo",
    "soort": "video"
   },
   {
-   "titel": "Boerderijbaby's: kuikens, veulens en biggetjes",
+   "titel": "Babykonijntjes huppelen rond",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=mHN2eNigz3o",
+   "url": "https://www.youtube.com/watch?v=wXXlIuD8Fo8",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-11",
-  "naam": "Canada",
-  "hoofdstad": "Ottawa",
-  "vlag": "🇨🇦",
-  "iso2": "ca",
-  "iso": "124",
-  "lat": 56.1,
-  "lon": -106.3,
-  "inwoners": "ongeveer 41 miljoen",
+  "datum": "2026-12-12",
+  "naam": "Colombia",
+  "hoofdstad": "Bogotá",
+  "vlag": "🇨🇴",
+  "iso2": "co",
+  "iso": "170",
+  "lat": 4.6,
+  "lon": -74.3,
+  "inwoners": "ongeveer 52 miljoen",
   "weetjes": [
-   "Canada is het op één na grootste land ter wereld, alleen Rusland is groter.",
-   "De hoofdstad is Ottawa en op de vlag staat een rood esdoornblad.",
-   "In de bossen leven elanden, bruine beren en bevers, en de mensen spreken er vooral Engels en Frans."
+   "Colombia ligt in Zuid-Amerika en heeft kust aan twee zeeën: de Caraïbische Zee en de Stille Oceaan.",
+   "De hoofdstad Bogotá ligt hoog in de bergen, op ongeveer 2.600 meter.",
+   "In Colombia leven heel veel soorten vogels, meer dan in bijna elk ander land, en er groeit veel koffie."
   ]
  },
  "raadsel": {
-  "vraag": "Wat wordt natter terwijl het je droog maakt?",
-  "oplossing": "handdoek",
-  "uitleg": "Een handdoek neemt het water van je lijf op en wordt daardoor zelf nat."
+  "vraag": "Ik heb een rug, maar geen benen. Ik heb bladzijden, maar geen vleugels. Wat ben ik?",
+  "oplossing": "boek",
+  "uitleg": "Een boek heeft een rug en bladzijden, maar het kan niet lopen of vliegen."
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille: 'Beter Zo'",
-   "samenvatting": "Kijk naar de officiële clip van dit nummer.",
+   "titel": "Camille: 'Popcorn'",
+   "samenvatting": "Luister naar dit nummer van Camille.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=-4E0pb9uHks"
+   "video": "https://www.youtube.com/watch?v=SB2sCYn7eFI"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Onomatopee'",
+   "titel": "Pommelien Thijs: 'Medeplichtig'",
    "samenvatting": "Kijk naar de officiële clip van dit nummer.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=SRZUHLTdKUY"
+   "video": "https://www.youtube.com/watch?v=Evh7CeTIAlM"
+  },
+  {
+   "label": "Aaron Blommaert",
+   "titel": "Aaron Blommaert: 'Hoe Zit Het Met Ons?' (achter de schermen)",
+   "samenvatting": "Kijk hoe deze clip gemaakt werd.",
+   "bron": "YouTube",
+   "video": "https://www.youtube.com/watch?v=rxKEVyWg5Tg"
+  },
+  {
+   "label": "Maksim",
+   "titel": "Maksim: 'Vechten Voor Je'",
+   "samenvatting": "Luister naar dit nummer van Maksim.",
+   "bron": "YouTube",
+   "video": "https://www.youtube.com/watch?v=crzomDSerrk"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hello vanuit Canada 🇨🇦",
-   "sub": "Vandaag ontdek je Canada, maak je een papieren lantaarn en kook je een soep met prei.",
+   "titel": "Goeiemorgen, Ida! Hola Colombia 🇨🇴",
+   "sub": "Vandaag ontdek je Colombia, vouw je een papieren ster en kook je een ovenschotel met gehaktballetjes.",
    "iconen": [
-    "🇨🇦",
-    "🍁",
-    "🦫",
-    "🏮",
-    "🥣",
-    "🐑"
+    "🇨🇴",
+    "⭐",
+    "🦆",
+    "🐼",
+    "🥘",
+    "📰"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, esdoornbladgroetjes! 🍁",
-   "sub": "Neem een pauze met lammetjes en biggetjes en kijk wat je met je lantaarn kan doen.",
+   "titel": "Hoi Ida, koffiegroetjes uit Colombia! ☕",
+   "sub": "Kijk naar de eendenkuikens en pandajongen en los het raadsel over het boek op.",
    "iconen": [
-    "🍁",
-    "🐑",
-    "🐖",
-    "🏮",
-    "🥣",
-    "📰"
+    "☕",
+    "🦆",
+    "🐼",
+    "🐰",
+    "⭐",
+    "📚"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Ida 🌙",
-   "sub": "Eet een kommetje preisoep en luister nog even naar de nieuwe clips.",
+   "sub": "Hoe zit het met die eekhoorns die kerstlampjes stelen? Lees het nog even voor je gaat slapen.",
    "iconen": [
     "🌙",
-    "🥣",
+    "🐿️",
+    "💡",
     "🎵",
-    "🏮",
     "⭐",
     "📖"
    ]
@@ -162,59 +177,59 @@
     "🌙",
     "⭐",
     "🛏️",
-    "🐑",
-    "💤"
+    "💤",
+    "🧸"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een papieren raamlantaarn maken",
-  "intro": "Maak een lantaarn van papier die mooi lijkt als er een lichtje in staat.",
+  "titel": "Een 3D-ster van papier vouwen",
+  "intro": "Vouw een glanzende ster die je aan het raam of in de boom kan hangen.",
   "materiaal": [
-   "Een stevig gekleurd vel papier",
-   "Een kinderschaar",
+   "Vierkante vellen gekleurd papier",
+   "Een schaar",
    "Lijm of plakband",
-   "Een potlood en een liniaal",
-   "Een stukje papier of koord voor het handvat"
+   "Een potlood",
+   "Een draadje om op te hangen"
   ],
   "stappen": [
-   "Vouw het vel papier dubbel, de lange kant op de lange kant.",
-   "Teken met potlood en liniaal een lijn op ongeveer 2 cm van de open rand.",
-   "Zet loodrechte lijntjes op de dichte kant: die worden de sneden, om de 2 cm.",
-   "Knip van de vouw tot aan de lijn, maar niet erdoor!",
-   "Open het papier en plak de korte zijkanten over elkaar tot een ronde lantaarn.",
-   "Plak een smalle strook papier bovenaan als handvat.",
-   "Zet een ledlichtje in je lantaarn (geen echte kaars!)."
+   "Kijk eerst de video één keer helemaal om te zien wat je gaat maken.",
+   "Maak vierkante stukjes papier van dezelfde grootte, met hulp van een volwassene bij het knippen.",
+   "Vouw mee met de video en pauzeer telkens als je een stap wil herhalen.",
+   "Druk elke vouw goed aan met je nagel.",
+   "Zet de stukjes samen tot een ster en plak ze vast.",
+   "Knoop een draadje aan een punt en hang je ster op."
   ],
-  "tip": "Gebruik een ledkaarsje en geen echte vlam, zo blijft het veilig.",
-  "video": "https://www.youtube.com/watch?v=HiJPyHm6o9o",
+  "tip": "Gebruik papier dat aan beide kanten een kleur heeft: dan wordt je ster extra mooi.",
+  "video": "https://www.youtube.com/watch?v=Nuik28iqIdU",
   "bron": "YouTube"
  },
  "eten": {
-  "titel": "Preisoep met aardappel",
-  "intro": "Een zachte, romige soep die lekker warm houdt in de winter.",
+  "titel": "Ovenschotel met gehaktballetjes en groenten",
+  "intro": "Alles gaat samen in de oven, dus weinig afwas en veel kleur op je bord.",
   "ingredienten": [
-   "3 preien (ongeveer 600 g)",
-   "2 middelgrote aardappelen (ongeveer 400 g)",
-   "1 ui",
-   "1 el olijfolie",
-   "1 liter groentebouillon",
-   "100 ml kookroom of plantaardige room",
-   "zout en peper",
-   "een bosje bieslook"
+   "2 courgettes",
+   "2 rode en 2 gele paprika's",
+   "800 g krielaardappelen",
+   "2 rode uien",
+   "2 tenen knoflook",
+   "600 g gemengd gehakt",
+   "60 g zwarte olijven",
+   "4 tl Italiaanse kruiden",
+   "6 el olijfolie en 2 el balsamico",
+   "peper en zout"
   ],
   "stappen": [
-   "Was de preien goed en snijd ze in ringen, met hulp van een volwassene.",
-   "Schil de aardappelen en snijd ze in blokjes; snijd ook de ui.",
-   "Laat de ui en prei in olijfolie zachtjes bakken in een grote pot, met hulp van een volwassene.",
-   "Voeg de aardappel en de bouillon toe en laat 20 minuten zachtjes koken.",
-   "Pureer de soep met een staafmixer, met hulp van een volwassene.",
-   "Roer de room erdoor en proef of er nog zout of peper bij moet.",
-   "Strooi er geknipte bieslook over en eet smakelijk!"
+   "Zet de oven op 200 °C, met hulp van een volwassene.",
+   "Snijd de courgettes in plakjes, de paprika's in ringen en halveer de krieltjes, met hulp van een volwassene.",
+   "Meng het gehakt met een fijngesneden ui, de geperste look, peper en zout.",
+   "Rol met vochtige handen kleine balletjes.",
+   "Leg alles in een ovenschaal en besprenkel met olijfolie en balsamico.",
+   "Strooi de kruiden erover en zet de schaal 20 tot 30 minuten in de oven, tot alles gaar is, met hulp van een volwassene."
   ],
-  "tip": "Het originele recept gebruikt een soepmaker; in een gewone pot lukt het ook.",
-  "url": "https://www.libelle-lekker.be/bekijk-recept/85838/preisoep-uit-de-soepmaker",
-  "bron": "Libelle Lekker"
+  "tip": "Steek een vorkje in een aardappeltje om te zien of het zacht is.",
+  "url": "https://15gram.be/recepten/zuiderse-geroosterde-groenten-met-gehaktballetjes",
+  "bron": "15gram"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -243,6 +258,7 @@
   "Spaghetti bolognese met linzen",
   "Oosterse zalm met roerbakgroenten en rijst",
   "Pasta met broccolipesto",
-  "Preisoep met aardappel"
+  "Preisoep met aardappel",
+  "Ovenschotel met gehaktballetjes en groenten"
  ]
 }

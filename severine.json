@@ -1,16 +1,16 @@
 {
- "bijgewerkt": "2026-12-11T05:10:00+07:00",
+ "bijgewerkt": "2026-12-12T04:40:00+07:00",
  "gezondheid": {
-  "streak": 29,
+  "streak": 30,
   "laatste": {
-   "datum": "2026-12-10",
-   "water": 2.16,
+   "datum": "2026-12-11",
+   "water": 2.66,
    "sporttype": null,
    "notitie": null
   },
   "week": {
    "dagen": 14,
-   "water": 2.46,
+   "water": 2.44,
    "koffie": 0.79,
    "sport": 0,
    "sauna": 0,
@@ -22,19 +22,15 @@
    "water25": 8
   },
   "jaar": {
-   "dagen": 59,
-   "sport_pct": 24,
-   "water": 2.28,
+   "dagen": 60,
+   "sport_pct": 23,
+   "water": 2.29,
    "alcohol_week": 2.6,
    "sauna": 24,
    "oneup": 9
   },
   "reeksen": {
    "water": [
-    {
-     "d": "2026-11-27",
-     "v": 3.07
-    },
     {
      "d": "2026-11-28",
      "v": 2.5
@@ -86,13 +82,13 @@
     {
      "d": "2026-12-10",
      "v": 2.16
+    },
+    {
+     "d": "2026-12-11",
+     "v": 2.66
     }
    ],
    "koffie": [
-    {
-     "d": "2026-11-27",
-     "v": 1.0
-    },
     {
      "d": "2026-11-28",
      "v": 1.0
@@ -143,15 +139,15 @@
     },
     {
      "d": "2026-12-10",
+     "v": 1.0
+    },
+    {
+     "d": "2026-12-11",
      "v": 1.0
     }
    ],
    "alcohol": [
     {
-     "d": "2026-11-27",
-     "v": 0.0
-    },
-    {
      "d": "2026-11-28",
      "v": 0.0
     },
@@ -202,30 +198,34 @@
     {
      "d": "2026-12-10",
      "v": 0.0
+    },
+    {
+     "d": "2026-12-11",
+     "v": 0.0
     }
    ]
   },
   "inzichten": [
-   "Je dronk de laatste 14 dagen gemiddeld 2,46 l water per dag, net onder je doel van 2,5 l.",
-   "De laatste 7 dagen ging het veel beter: 2,68 l tegenover 2,25 l de week ervoor, en op 5 van die 7 dagen haalde je 2,5 l of meer.",
-   "Je beste waterdag was 27/11 met 3,07 l, de laagste 29/11 met 1,0 l; de voorbije 3 dagen zakte je wel van 2,83 naar 2,16 l.",
-   "Koffie werd een vaste gewoonte: elke dag 1 kopje de laatste week, tegenover 4 dagen van 7 de week ervoor.",
-   "Alle 14 dagen waren alcoholvrij, goed voor een reeks van 29 dagen met invulling in het logboek.",
-   "Beweging ontbreekt: de laatste sportdag was 16/11 (wandelen), dus een wandeling zou deze week goed passen."
+   "Water: gemiddeld 2,44 l per dag over 14 dagen, net onder je doel van 2,5 l.",
+   "De laatste 7 dagen haalde je gemiddeld 2,65 l tegenover 2,22 l de week ervoor, en het doel lukte op 5 van 7 dagen (3 van 7 daarvoor).",
+   "Uitschieters: hoogste waterdag 4/12 (2,91 l), laagste 29/11 (1,0 l).",
+   "Koffie was er op 7 van de laatste 7 dagen (4 van 7 de week ervoor) en 14 van 14 dagen waren alcoholvrij.",
+   "Beweging ontbreekt: geen sportdag in 14 dagen, de laatste was 16/11 (wandelen).",
+   "Conclusie: water zit op koers; een korte wandeling of sportsessie zou het plaatje compleet maken."
   ]
  },
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen, Sévérine",
-   "sub": "Vandaag lees je over koffie als belevenis, een winterwandeling bij Terhulpen en de eilanden van Griekenland in de winter."
+   "sub": "Vandaag lees je over een veenwandeling in de Hoge Venen, bloemkool met halloumi en Griekse eilanden zonder drukte."
   },
   "middag": {
    "titel": "Fijne middag, Sévérine",
-   "sub": "Neem een pauze met een Ottolenghi-couscous of de sfeer van Winter in Antwerpen."
+   "sub": "Neem een pauze met Winter in Antwerpen of de koffiescène van Parijs."
   },
   "avond": {
    "titel": "Goeienavond, Sévérine",
-   "sub": "Lees nog over alcoholvrije wijn en je boek van het moment: Strangers van Belle Burden."
+   "sub": "Lees nog over alcoholvrije wijn en je boek van het moment: London Falling van Patrick Radden Keefe."
   },
   "nacht": {
    "titel": "Slaap zacht, Sévérine",
@@ -253,135 +253,106 @@
   "The Night We Met",
   "Onyx Storm",
   "The Midnight Train",
-  "Strangers"
+  "Strangers",
+  "London Falling"
  ],
  "boek": {
-  "titel": "Strangers: A Memoir of Marriage",
-  "auteur": "Belle Burden",
-  "samenvatting": "Na twintig jaar huwelijk kondigt Belle Burdens man aan dat hij haar verlaat, vlak na het begin van de pandemie in 2020. Ze kijkt terug op haar huwelijk, haar familiegeschiedenis en de verwachtingen die aan vrouwen worden gesteld. Ze groeit van een zorgzame echtgenote naar iemand die haar eigen stem gebruikt. Een eerlijk, persoonlijk verhaal.",
-  "waarom": "Dit memoir won in 2026 de Goodreads Choice Award in zijn categorie.",
-  "sterren": 4.07,
-  "aantal": "345.821 beoordelingen",
+  "titel": "London Falling",
+  "auteur": "Patrick Radden Keefe",
+  "samenvatting": "Een mysterieuze dood in een glanzende stad staat centraal, samen met de zoektocht van een familie naar de waarheid. Keefe, bekend van zijn onderzoeksjournalistiek, volgt de sporen en schetst een wereld van geld en macht. Het leest als een thriller, maar het is non-fictie.",
+  "waarom": "Winnaar van de Goodreads Choice Award 2026 in de categorie non-fictie.",
+  "sterren": 4.24,
+  "aantal": "116.628 beoordelingen",
   "bron": "Goodreads",
-  "url": "https://www.goodreads.com/en/book/show/231108670-strangers"
+  "url": "https://goodreads.com/book/show/238226991"
  },
  "ontdek": [
   {
-   "label": "Koffietrend",
-   "titel": "Omakase wordt de nieuwe grens in specialty coffee",
-   "samenvatting": "Steeds meer koffiebars werken met een vast, door de barista samengesteld proefmenu van koffies, net als een omakase in een sushirestaurant. Perfect Daily Grind ziet er de volgende stap in gastvrijheid in.",
-   "bron": "Perfect Daily Grind",
-   "url": "https://perfectdailygrind.com/2026/12/coffee-omakase-new-hospitality/"
-  },
-  {
    "label": "Wandelroute",
-   "titel": "Wandelroute door Brugge: de stad te voet ontdekken",
-   "samenvatting": "Een wandelroute door het centrum van Brugge, met kaart en afstand op de pagina. In december is de stad rustiger en sfeervol verlicht, ideaal voor een korte dagtocht.",
-   "bron": "Decathlon Outdoor",
-   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-bruges"
+   "titel": "Veenwandeling in de Hoge Venen: 14 km over houten vlonderpaden",
+   "samenvatting": "Een wandelroute van ongeveer 14 km door het veenlandschap van de Hoge Venen, grotendeels over vlonderpaden. In de winter is de stilte en de wijdte indrukwekkend; denk aan warme kleren en stevige schoenen.",
+   "bron": "Reisroutes.be",
+   "url": "https://www.reisroutes.be/wandelroutes/ardennen/wandelroute-hoge-venen/"
   },
   {
    "label": "Recept",
-   "titel": "Ottolenghi's ultieme wintercouscous",
-   "samenvatting": "Een plantaardige schotel vol seizoensgroenten en kruiden, in de typische stijl van Yotam Ottolenghi: kleurrijk, hartig en vol smaak.",
-   "bron": "The Happy Foodie",
-   "url": "https://thehappyfoodie.co.uk/recipes/the-ultimate-winter-couscous"
-  },
-  {
-   "label": "Interieur",
-   "titel": "De 10 grootste interieurtrends van 2027",
-   "samenvatting": "Homes & Gardens vat samen wat interieurspecialisten verwachten: bewuster, authentieker en persoonlijker wonen.",
-   "bron": "Homes & Gardens",
-   "url": "https://www.homesandgardens.com/uk/decor/interior-design-trends-2027"
-  },
-  {
-   "label": "Griekenland",
-   "titel": "Griekse eilanden die je het hele jaar kan bezoeken",
-   "samenvatting": "Niet elk eiland valt in de winter stil: dit overzicht toont welke Griekse eilanden ook buiten het seizoen open en levendig zijn, handig voor een rustige reis.",
-   "bron": "Elxis",
-   "url": "https://elxis.com/nl/greek-islands-you-can-visit-year-round"
-  },
-  {
-   "label": "Mode",
-   "titel": "Trendrapport herfst/winter 2027/28: 'beheerste durf'",
-   "samenvatting": "FashionUnited schetst een seizoen waarin durf en controle samengaan, op basis van de trendbureaus en de eerste collecties.",
-   "bron": "FashionUnited",
-   "url": "https://fashionunited.com/news/fashion/fall-winter-2027-28-trend-report-controlled-audacity-in-an-age-of-agency/2026110375529"
-  },
-  {
-   "label": "Wijntrend",
-   "titel": "Alcoholvrije wijn: verkoop in de VS stijgt 18,4% in vier weken",
-   "samenvatting": "Rond de feestdagen kiezen veel meer mensen voor wijn zonder alcohol. Het bericht toont hoe sterk die categorie groeit.",
-   "bron": "Vinetur",
-   "url": "https://www.vinetur.com/de/20261205112660/us-retail-sales-of-nonalcoholic-wine-rose-184-in-four-weeks.html"
+   "titel": "Bloemkool met halloumi, in de stijl van Pascale Naessens",
+   "samenvatting": "Een eenvoudig gerecht waarin bloemkool de hoofdrol speelt, aangevuld met halloumi. Gezond, seizoensgebonden en snel op tafel.",
+   "bron": "Recepten.be",
+   "url": "https://recepten.be/recept/bloemkool-met-halloumi-pascale-naessens/"
   },
   {
    "label": "Antwerpen",
-   "titel": "Winter in Antwerpen loopt van 4 december tot 3 januari",
-   "samenvatting": "De kerstmarkt en winteractiviteiten in het centrum van de stad lopen tot begin januari: een leuk idee voor een avondje wandelen.",
-   "bron": "Trip by Trip",
-   "url": "https://tripbytrip.org/2026/11/13/winter-in-antwerp-from-4-december-2026-to-3-january-2027/"
+   "titel": "Winter in Antwerpen is gestart",
+   "samenvatting": "Tot begin januari staan er meer dan 70 kerstkraampjes, 3 winterbars en een ijspiste in de stad. Een goede reden om een avond door het centrum te wandelen.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/04/winter-in-antwerpen-2026-van-start/"
   },
   {
-   "label": "Portugal",
-   "titel": "De vijf mooiste regio's van Portugal om te ontdekken in 2026",
-   "samenvatting": "Een overzicht van regio's die de moeite waard zijn, van de kust tot het binnenland, handig om een eerste Portugese route uit te stippelen.",
-   "bron": "Kiwi.com",
-   "url": "https://www.kiwi.com/stories/the-five-best-regions-of-portugal-to-discover-in-2026/"
+   "label": "Griekenland",
+   "titel": "Eilandhoppen in Griekenland zonder Mykonos en Santorini",
+   "samenvatting": "Een gids naar minder drukke eilanden voor wie Griekenland anders wil ontdekken. Handig als inspiratie voor een rustige reis buiten de bekendste plekken.",
+   "bron": "Reis-expert",
+   "url": "https://www.reis-expert.nl/blog/griekenland/eilandhoppen-zonder-mykonos-santorini/"
+  },
+  {
+   "label": "Mode",
+   "titel": "Essentiel Antwerp brengt feestelijke wintercollectie",
+   "samenvatting": "Het Antwerpse merk presenteert feestkleding in zwart met fuchsia als accentkleur, van gebreide truien tot jurken. De collectie ligt sinds 22 oktober in de winkels en online.",
+   "bron": "FashionUnited",
+   "url": "https://fashionunited.com/press/fashion/essentiel-antwerp-focuses-on-festive-looks-with-winter-2026-collection/2026102175314"
+  },
+  {
+   "label": "Koffietrend",
+   "titel": "Parijs groeit uit tot specialty-koffiehub",
+   "samenvatting": "World Coffee Portal schrijft hoe specialty koffie in Parijs op tien jaar tijd van schaars naar internationaal opvallend is gegroeid. Aanleiding is de opening van de Letse brander Kalve Coffee bij de Eiffeltoren (artikel van januari 2026).",
+   "bron": "World Coffee Portal",
+   "url": "https://www.worldcoffeeportal.com/news/paris-is-finally-becoming-an-international-specialty-coffee-hub/"
+  },
+  {
+   "label": "Interieur",
+   "titel": "Decoratietrends 2026: de stijlen die je overal ziet",
+   "samenvatting": "Een overzicht van stijlen, kleuren en materialen die het woonbeeld van 2026 bepalen. Handig om te kiezen wat bij jouw huis past.",
+   "bron": "Leuk voor in huis",
+   "url": "https://leukvoorinhuis.nl/huis-inrichten/decoratie-ideeen/decoratie-trends-2026/"
+  },
+  {
+   "label": "Wijntrend",
+   "titel": "Alcoholvrije wijn 2026: merken, technieken en smaaktest",
+   "samenvatting": "Een overzicht van de beste alcoholvrije wijnen, hoe ze gemaakt worden en hoe ze smaken. Interessant voor wie bewust drinkt en toch een glas wil bij het eten.",
+   "bron": "Een wereld aan wijn",
+   "url": "https://eenwereldaanwijn.nl/blog/alcoholvrije-wijn-2026/"
   },
   {
    "label": "Gezond leven",
-   "titel": "Een gezond darmmicrobioom is als een goed functionerend dorp",
-   "samenvatting": "VRT NWS legt uit waarom diversiteit in je darmen telt en hoe voeding met veel verschillende planten daarbij helpt.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/11/24/een-gezond-darmmicrobioom-denk-aan-een-goed-functionerend-dorp/"
-  },
-  {
-   "label": "Citytrip",
-   "titel": "Vier ideale citytrips over de Belgische grens",
-   "samenvatting": "B-Europe zet vier steden op een rij die je makkelijk per trein bereikt, ideaal voor een weekend zonder auto.",
-   "bron": "B-Europe",
-   "url": "https://www.b-europe.com/NL/Blog/Citytrip-over-de-belgische-grens"
+   "titel": "Elk uur 5 minuten wandelen: wat doet dat met je humeur?",
+   "samenvatting": "Een grote studie onder 11.000 mensen onderzocht wat korte wandelpauzes doen bij zittend werk. De conclusie raakt je gezondheid en je stemming.",
+   "bron": "Gezond Nu",
+   "url": "https://gezondnu.nl/bewegen/beweegpauze-wandelen-zittend-werk-gezondheid-studie"
   },
   {
    "label": "Wonen",
-   "titel": "Connox Trendkompass: de wooninspiratie voor 2027",
-   "samenvatting": "Het designplatform Connox bundelt de woontrends van 2027 in een kompas, met kleuren, materialen en sfeer.",
-   "bron": "Connox",
-   "url": "https://www.connox.com/pages/connox-trendkompass"
+   "titel": "Klein wonen: maak elke vierkante meter waardevol",
+   "samenvatting": "Slimme ideeën om een kleine woning ruimer en rustiger te laten aanvoelen. Handig voor opbergruimte en indeling.",
+   "bron": "OnsBinnen",
+   "url": "https://onsbinnen.be/klein-wonen-tips/"
+  },
+  {
+   "label": "Citytrip",
+   "titel": "Stedentrip met de trein in Europa: 10x weekendje weg",
+   "samenvatting": "Tien steden die je zonder vliegtuig bereikt, handig als inspiratie voor een weekend weg vanuit België. Controleer de actuele treinroutes en tijden voor je boekt.",
+   "bron": "Ik wil meer reizen",
+   "url": "https://ikwilmeerreizen.nl/stedentrip/weekendje-weg-trein-europa/"
+  },
+  {
+   "label": "Antwerpen",
+   "titel": "Weekendtips 12-13 december: Art Antwerp, NUTS en meer",
+   "samenvatting": "VRT NWS zet vijf tips voor dit weekend op een rij, onder meer rond Art Antwerp en NUTS.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/07/weekendtips-12-13-december-vesalius-lucky-luke-art-antwerp-nuts"
   }
  ],
  "ontdek_gebruikt": [
-  {
-   "datum": "2026-11-30",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Griekenland",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.livingetc.com/whats-news/unique-homeware-231973",
-    "https://www.nsinternational.com/nl/oud-en-nieuw/oud-en-nieuw-in-brussel",
-    "https://www.falstaff.com/nordics/news/coffee-but-different-these-trends-took-over-our-cups-in-2026-so-far/amp",
-    "https://thehappyfoodie.co.uk/recipes/the-ultimate-winter-couscous/",
-    "https://elxis.com/nl/timeless-corners-of-greece-to-visit-year-round",
-    "https://www.vrt.be/vrtnws/nl/2026/11/25/weekendtips-28-29-november-kanal-winterpret-kmska-ganda/",
-    "https://www.whowhatwear.com/fashion/shopping/fashion-people-winter-basics-2026",
-    "https://www.vinetur.com/en/20260507100353/non-alcoholic-wine-gains-ground-as-drinkers-cut-back.html",
-    "https://www.test-aankoop.be/woning-energie/huis-water-verwarmen/nieuws/woning-winterklaar-maken",
-    "https://www.consumentenbond.nl/gezondgids/gezondgids-uitgelicht/daglicht",
-    "https://www.belgiantrain.be/nl/travel-ideas/inspiration/discover-belgium/walks/long-trails",
-    "https://eindhovenairport.nl/en/city-trips"
-   ]
-  },
   {
    "datum": "2026-11-30",
    "onderwerpen": [
@@ -771,29 +742,59 @@
     "https://www.b-europe.com/NL/Blog/Citytrip-over-de-belgische-grens",
     "https://www.connox.com/pages/connox-trendkompass"
    ]
+  },
+  {
+   "datum": "2026-12-11",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Griekenland",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.reisroutes.be/wandelroutes/ardennen/wandelroute-hoge-venen/",
+    "https://recepten.be/recept/bloemkool-met-halloumi-pascale-naessens/",
+    "https://www.vrt.be/vrtnws/nl/2026/12/04/winter-in-antwerpen-2026-van-start/",
+    "https://www.reis-expert.nl/blog/griekenland/eilandhoppen-zonder-mykonos-santorini/",
+    "https://fashionunited.com/press/fashion/essentiel-antwerp-focuses-on-festive-looks-with-winter-2026-collection/2026102175314",
+    "https://www.worldcoffeeportal.com/news/paris-is-finally-becoming-an-international-specialty-coffee-hub/",
+    "https://leukvoorinhuis.nl/huis-inrichten/decoratie-ideeen/decoratie-trends-2026/",
+    "https://eenwereldaanwijn.nl/blog/alcoholvrije-wijn-2026/",
+    "https://gezondnu.nl/bewegen/beweegpauze-wandelen-zittend-werk-gezondheid-studie",
+    "https://onsbinnen.be/klein-wonen-tips/",
+    "https://ikwilmeerreizen.nl/stedentrip/weekendje-weg-trein-europa/",
+    "https://www.vrt.be/vrtnws/nl/2026/12/07/weekendtips-12-13-december-vesalius-lucky-luke-art-antwerp-nuts"
+   ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Je energie is groot, maar vandaag helpt het om eerst te ordenen. Kies één ding en werk het rustig af.",
-   "stier": "Kleine spanningen in een gesprek lossen op als je stap voor stap blijft. Gun jezelf daarna iets warms en vertrouwds.",
-   "tweelingen": "Je hebt zin om alles te regelen, maar eenvoud werkt vandaag beter. Laat ruimte voor de ander.",
-   "kreeft": "Er komt beweging in iets wat je bezighoudt. Houd niet krampachtig vast aan één aanpak.",
-   "leeuw": "Hou je verwachtingen realistisch en laat piekergedachten voorbijtrekken. Een wandeling doet je goed.",
-   "maagd": "Je ziet helderder wat echt belangrijk is, in je werk of in je relaties. Vertrouw op je eigen inschatting.",
-   "weegschaal": "Het wordt duidelijker wat jij nodig hebt. Zeg het zacht maar helder en laat controle even los.",
-   "schorpioen": "Een plan dat je liet liggen mag je weer oppakken, in kleine stapjes. Geef jezelf tijd.",
-   "boogschutter": "Een nuchtere, eerlijke dag. Probeer niet meer te doen dan haalbaar is en geniet van wat lukt.",
-   "steenbok": "Thuis en familie krijgen jouw aandacht, en dat voelt goed. Een oud onderwerp mag je rustig bespreken.",
-   "waterman": "Breng wat structuur in je gesprekken en je planning. Je hoeft niet alles van anderen te dragen.",
-   "vissen": "Rust en overzicht doen je goed. Neem de tijd om na te denken en je plannen te ordenen."
+   "ram": "Een nieuwe cursus of een reisidee voor 2027 kan je nieuwsgierigheid prikkelen. Luister vandaag liever dan dat je gelijk wil krijgen.",
+   "stier": "Rond gedeeld geld en afspraken vraagt iets extra aandacht. Het weekend nodigt uit tot zachte gesprekken en verzoening.",
+   "tweelingen": "Duidelijke afspraken werken beter dan halve beloftes. Op het werk komt er tegen het einde van de week meer structuur.",
+   "kreeft": "Kleine verbeteringen in je planning van eten, werk en mailbox leveren veel rust op. Neem een scherpe opmerking niet persoonlijk.",
+   "leeuw": "Je grote plannen mogen wat trager gaan, zodat je kan kiezen wat echt van jou is. In de liefde is er warmte, zolang het gesprek blijft boeien.",
+   "maagd": "Een kleine verandering thuis kan veel doen. Wees mild voor het tempo van anderen en laat de familielogistiek even los.",
+   "weegschaal": "Eén belangrijk gesprek verdient je volle aandacht. Een nieuw project past bij de nieuwe maan; laat je niet verleiden door impulsaankopen.",
+   "schorpioen": "Je straalt vandaag, maar oude twijfels kunnen even opspelen. Kijk naar het geheel van iemands gedrag en gebruik de nieuwe maan voor een spaardoel.",
+   "boogschutter": "De nieuwe maan in je teken is een mooi startsein. Kies één idee en geef het vóór januari een eerste vorm.",
+   "steenbok": "Je hebt weinig zin in kerstdrukte, en dat mag. Een rustige avond kan nu meer opleveren dan een volle agenda.",
+   "waterman": "Een nieuwe groep of samenwerking kan snel belangrijk worden. Plannen kunnen wijzigen, maar dat valt mee als je flexibel blijft.",
+   "vissen": "Een professionele ambitie komt in beweging. Gebruik de nieuwe maan om je doelen voor 2027 helder te formuleren."
   },
-  "bron": "Eigen teksten, geïnspireerd op de sterrenstand van 10 december (o.a. astrologycafe.com)."
+  "bron": "Eigen teksten, geïnspireerd op de weekhoroscoop van Elle België (7–13 december 2026)."
  },
  "quote": {
-  "tekst": "Al overwint iemand duizend keer duizend mensen in de strijd, wie zichzelf overwint is de grootste overwinnaar.",
-  "auteur": "Dhammapada",
-  "bron": "Dhammapada, vers 103 (eigen vertaling)"
+  "tekst": "Geluk is niet iets kant-en-klaars. Het komt voort uit je eigen daden.",
+  "auteur": "Dalai Lama",
+  "bron": "Veel aan hem toegeschreven (eigen vertaling)"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -823,28 +824,24 @@
   "Beter dan duizend holle woorden is",
   "Haat wordt nooit door haat overwonnen,",
   "Wat wij zijn, is het gevolg van",
-  "Al overwint iemand duizend keer duizend"
+  "Al overwint iemand duizend keer duizend",
+  "Geluk is niet iets kant-en-klaars. Het"
  ],
  "vandaag": [
   {
-   "bron": "Samen",
-   "wanneer": "Vr 11 dec, 09:00 (BE)",
-   "wat": "Mobile Vikings: nieuw internetabo starten en self service."
+   "bron": "Wereld",
+   "wanneer": "Vr 11 dec",
+   "wat": "Trump kondigt na een gesprek met Poetin een staakt-het-vuren aan voor de jaarwisseling, meldt VRT NWS."
   },
   {
    "bron": "Wereld",
-   "wanneer": "Do 10 dec",
-   "wat": "Op Wall Street verloor de Dow ongeveer 3% na de renteverhoging van de Fed en een Amerikaanse inflatie die op 3,7% bleef."
+   "wanneer": "Vr 11 dec",
+   "wat": "Israël heeft een nieuwe regering onder premier Gadi Eisenkot."
   },
   {
    "bron": "België",
-   "wanneer": "Do 10 dec",
-   "wat": "De zaak-Verlinden houdt de politiek bezig: VRT NWS vraagt zich af of het om normale onderzoeken gaat of om een strijd tussen justitie en politiek."
-  },
-  {
-   "bron": "België",
-   "wanneer": "Do 10 dec",
-   "wat": "Cloudflare haalt zijn populaire DNS-dienst 1.1.1.1 vanaf 2 januari uit België na een klacht van DAZN over illegale voetbalstreams."
+   "wanneer": "Vr 11 dec",
+   "wat": "Het onderwijspact is rond: kleinere kleuterklassen en leerkrachten die 2 uur langer op school zijn."
   }
  ]
 }
