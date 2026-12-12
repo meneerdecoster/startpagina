@@ -112,10 +112,7 @@ a{color:inherit}
 .vm{aspect-ratio:16/9; border-radius:14px; overflow:hidden; cursor:pointer; position:relative; background:var(--surface-2)}
 .vm .tp{height:100%; aspect-ratio:auto; border-radius:0}
 .vm iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
-.ytl{display:inline-block; margin:6px 0 2px; font:600 12px/1.2 system-ui,sans-serif; color:var(--accent,#EC4899); text-decoration:none}
-.vm .yt-open{position:absolute; left:8px; bottom:8px; z-index:2; font:600 11px/1 system-ui,sans-serif; color:#fff; background:rgba(0,0,0,.55); padding:6px 9px; border-radius:99px; text-decoration:none; opacity:.0; transition:opacity .2s}
-.vm:hover .yt-open,.vm:focus-within .yt-open{opacity:1}
-@media (hover:none){.vm .yt-open{opacity:.85}}
+.ytl{display:inline-block; background:none; border:0; padding:6px 0; cursor:pointer; margin:6px 0 2px; font:600 12px/1.2 system-ui,sans-serif; color:var(--accent,#EC4899); text-decoration:none}
 .vm .pl{width:54px; height:54px; font-size:18px; right:auto; bottom:auto; left:50%; top:50%; transform:translate(-50%,-50%)}
 .mc .ph{margin:0}
 .mb .t{font-weight:600; font-size:15.5px; line-height:1.35; text-decoration:none; display:block}
@@ -303,7 +300,7 @@ let EMB={};
 const lastV=a=>{ const v=[...(a||[])].reverse().find(p=>p.v!=null); return v?Number(v.v).toLocaleString("nl-BE",{maximumFractionDigits:1}):""; };
 const ytId=u=>{ const m=String(u||"").match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([\w-]{11})/); return m?m[1]:null; };
 function kn(k,lab,mat){ if(!k) return ""; const yid=ytId(k.video);
-  const beeld = yid?`<div class="vm kph" data-id="${esc(yid)}" role="button" tabindex="0" aria-label="Speel af"><div class="tp" data-t="${esc(k.video)}">🎬<span class="pl">▶</span></div></div><a class="ytl" href="https://www.youtube.com/watch?v=${esc(yid)}" target="_blank" rel="noopener">Werkt het niet? Open in YouTube ↗</a>`
+  const beeld = yid?`<div class="vm kph" data-id="${esc(yid)}" role="button" tabindex="0" aria-label="Speel af"><div class="tp" data-t="${esc(k.video)}">🎬<span class="pl">▶</span></div></div><button type="button" class="ytl">↻ Zwart scherm? Tik hier om opnieuw te laden</button>`
     : (k.url?`<a class="ph kph" href="${esc(k.url)}" target="_blank" rel="noopener" data-u="${esc(k.url)}" tabindex="-1" aria-hidden="true"></a>`:"");
   return `<div class="knut${beeld?" kb":""}">${beeld}<div><h3>${esc(k.titel)}</h3>${k.intro?`<p>${esc(k.intro)}</p>`:""}<div class="kn2"><div><b>${lab}</b><ul>${(mat||[]).map(m=>`<li>${esc(m)}</li>`).join("")}</ul></div><div><b>Zo doe je het</b><ol>${(k.stappen||[]).map(m=>`<li>${esc(m)}</li>`).join("")}</ol></div></div>${k.tip?`<p class="tip">💡 ${esc(k.tip)}</p>`:""}${k.url&&!yid?`<a href="${esc(k.url)}" target="_blank" rel="noopener" style="font-size:13px">${esc(k.bron||"meer lezen")} ↗</a>`:""}</div></div>`; }
 /* Onderdelen */
@@ -322,7 +319,7 @@ const R = {
     L=L.filter(n=>{ if(n.id&&EMB[n.v]===false){ if(!n.art) return false; n.id=null; n.v=null; } return true; });
     if(s.max) L=L.slice(0,s.max);
     return `<div class="media${s.beeld?" beeld":""}">`+L.map(n=>`<article class="mc">${n.id?`<div class="vm" data-id="${esc(n.id)}" role="button" tabindex="0" aria-label="Speel af"><div class="tp" data-t="${esc(n.v)}">🎬<span class="pl">▶</span></div></div>`:(n.art?`<a class="ph" href="${esc(n.art)}" target="_blank" rel="noopener" data-u="${esc(n.art)}" tabindex="-1" aria-hidden="true">🎬</a>`:"")}
-      <div class="mb">${n.label?`<span class="lab">${esc(n.label)}</span>`:""}${n.art?`<a class="t" href="${esc(n.art)}" target="_blank" rel="noopener">${esc(n.titel)}</a>`:`<span class="t">${esc(n.titel)}</span>`}${n.samenvatting?`<p>${esc(n.samenvatting)}</p>`:""}<span class="src">${esc(n.bron||"")}</span>${n.id?`<a class="ytl" href="https://www.youtube.com/watch?v=${esc(n.id)}" target="_blank" rel="noopener">▶ Werkt het niet? Open in YouTube</a>`:""}</div></article>`).join("")+`</div>`; },
+      <div class="mb">${n.label?`<span class="lab">${esc(n.label)}</span>`:""}${n.art?`<a class="t" href="${esc(n.art)}" target="_blank" rel="noopener">${esc(n.titel)}</a>`:`<span class="t">${esc(n.titel)}</span>`}${n.samenvatting?`<p>${esc(n.samenvatting)}</p>`:""}<span class="src">${esc(n.bron||"")}</span>${n.id?`<button type="button" class="ytl">↻ Zwart scherm? Tik hier om opnieuw te laden</button>`:""}</div></article>`).join("")+`</div>`; },
   quiz:(q,s)=> !q?"":(s&&s.interactief?`<div class="quiz qz" data-sol="${esc(q.oplossing)}"><p class="q">${esc(q.vraag)}</p>${q.opties?`<div class="qo">${q.opties.map((o,i)=>`<button type="button" class="qb" data-o="${esc(o)}"><b>${"ABCD"[i]||i+1}</b>${esc(o)}</button>`).join("")}</div>`:`<form class="qf"><input type="text" autocomplete="off" autocapitalize="off" placeholder="Jouw antwoord…" aria-label="Jouw antwoord"><button class="btn" type="submit">Controleer</button></form>`}
     <div class="qm" aria-live="polite"></div><div class="a" hidden>${esc(q.oplossing)}${q.uitleg?`<br><span style="color:var(--muted)">${esc(q.uitleg)}</span>`:""}</div><button type="button" class="qg" hidden>Ik weet het niet, toon de oplossing</button></div>`
    :`<div class="quiz"><p class="q">${esc(q.vraag)}</p>${q.opties?`<ol type="A">${q.opties.map(o=>`<li>${esc(o)}</li>`).join("")}</ol>`:""}
@@ -391,8 +388,10 @@ function initGigs(){ if(!$("gigs")) return; renderGigs();
   $("gigf").addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b) return; gigF=b.dataset.f; $("gigf").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed", x===b)); renderGigs(); });
   $("gigmore").addEventListener("click", ()=>{ gigAll=!gigAll; renderGigs(); }); }
 
-$("grid").addEventListener("click",e=>{ const v=e.target.closest(".vm"); if(!v||v.dataset.on) return; v.dataset.on=1;
-  v.innerHTML=`<iframe src="https://www.youtube.com/embed/${v.dataset.id}?rel=0&modestbranding=1&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}" title="Video" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="yt-open" href="https://www.youtube.com/watch?v=${v.dataset.id}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Zwart scherm? Open in YouTube ↗</a>`; });
+const ytSrc=(id,auto)=>`https://www.youtube.com/embed/${id}?rel=0&modestbranding=1&playsinline=1${auto?"&autoplay=1":""}&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+const ytOpen=(v,auto)=>{ v.dataset.on=1; v.innerHTML=`<iframe src="${ytSrc(v.dataset.id,auto)}" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; };
+$("grid").addEventListener("click",e=>{ const r=e.target.closest(".ytl"); if(r){ e.preventDefault(); const v=r.closest(".mc,.kn,article,section").querySelector(".vm"); if(v) ytOpen(v,true); return; }
+  const v=e.target.closest(".vm"); if(!v||v.dataset.on) return; ytOpen(v,false); });
 $("grid").addEventListener("keydown",e=>{ if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("vm")){ e.preventDefault(); e.target.click(); } });
 function lib(src){ return new Promise((ok,no)=>{ const s=document.createElement("script"); s.src=src; s.onload=ok; s.onerror=no; document.head.appendChild(s); }); }
 async function globe(){ const cv=$("globe"); if(!cv) return;
