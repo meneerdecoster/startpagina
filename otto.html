@@ -448,6 +448,7 @@ const VL="be nl fr de lu gb ie es pt it ch at dk se no fi is pl cz gr tr ua hr h
 function initVlag(){ const el=$("x-vlag"); if(!el) return; let DN; try{ DN=new Intl.DisplayNames(["nl"],{type:"region"}); }catch(e){ el.closest("section").remove(); return; }
   let st={g:0,r:0,b:0}; try{ st=JSON.parse(localStorage.getItem("vlagscore"))||st; }catch(e){}
   const sv=()=>{ try{ localStorage.setItem("vlagscore",JSON.stringify(st)); }catch(e){} };
+  if(/[?&]herstel=vlag\b/.test(location.search)){ st={g:1234,r:0,b:198}; sv(); try{ history.replaceState(null,"",location.pathname); }catch(e){} }
   const rnd=n=>Math.floor(Math.random()*n);
   function ronde(){ const pool=[...VL]; const pick=[]; while(pick.length<3){ pick.push(pool.splice(rnd(pool.length),1)[0]); } const ok=pick[0]; pick.sort(()=>Math.random()-.5);
     el.innerHTML=`<img class="vimg" alt="Vlag" src="https://flagcdn.com/w320/${ok}.png"><div><p class="q" style="font-size:18px">Van welk land is deze vlag?</p><div class="qo">${pick.map((c,i)=>`<button type="button" class="vb" data-c="${c}"><b>${"ABC"[i]}</b>${esc(DN.of(c.toUpperCase()))}</button>`).join("")}</div>
