@@ -1,0 +1,23 @@
+{
+  "bijgewerkt": "2026-12-12",
+  "bericht": "",
+  "maatschappij": "Air China",
+  "legs": [
+    {
+      "nr": "CA742",
+      "van": "Hanoi",
+      "naar": "Peking",
+      "vertrek": "2026-12-19T13:30:00+07:00",
+      "aankomst": "2026-12-19T18:00:00+08:00"
+    },
+    {
+      "nr": "CA963",
+      "van": "Peking",
+      "naar": "Zaventem",
+      "vertrek": "2026-12-20T02:30:00+08:00",
+      "aankomst": "2026-12-20T06:40:00+01:00"
+    }
+  ],
+  "minutenTotUitgang": 60,
+  "rijtijdMinuten": 30
+}
