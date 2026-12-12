@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12T04:40:00+07:00",
+ "bijgewerkt": "2026-12-13T04:21:04+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -32,9 +32,22 @@
   "Tanzania",
   "Australië",
   "Canada",
-  "Colombia"
+  "Colombia",
+  "Ierland"
  ],
  "nieuws": [
+  {
+   "titel": "Er komen twee nieuwe kerncentrales in Nederland",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2643385",
+   "samenvatting": "De regering wil in Terneuzen twee nieuwe kerncentrales laten bouwen. Dat duurt ongeveer 14 jaar en is duur, en het afval kan gevaarlijk zijn."
+  },
+  {
+   "titel": "Enzo Knol ligt in het ziekenhuis na een val tijdens het snowboarden",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2643366",
+   "samenvatting": "De bekende YouTuber viel tijdens het snowboarden en moest naar het ziekenhuis."
+  },
   {
    "titel": "Eekhoorns in Canada stelen duizenden kerstlampjes",
    "samenvatting": "Op een lichtfestival lijken eekhoorns lampjes van de snoeren te trekken. Het festival heeft al meer dan 600 euro uitgegeven aan nieuwe lampjes.",
@@ -46,124 +59,105 @@
    "samenvatting": "Sommige knuffels en poppen kunnen met kinderen praten. Politici vinden dat gevaarlijk, omdat ze soms slechte tips gaven, en willen daarom strengere regels of zelfs een verbod.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/artikel/2642987-politici-willen-verbod-op-gevaarlijk-ai-speelgoed"
-  },
-  {
-   "titel": "Oeps! Voetballer verliest een stukje tand tijdens het scoren",
-   "samenvatting": "Amine Adli van Bournemouth brak een stukje van zijn tand bij een botsing. In de rust zocht zelfs de mascotte mee naar het stukje.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2643289-oeps-voetballer-uit-engeland-verliest-stuk-van-tand-tijdens-scoren"
-  },
-  {
-   "titel": "Israël heeft een nieuwe leider: Gadi Eisenkot",
-   "samenvatting": "Israël heeft een nieuwe premier gekregen. Hij heet Gadi Eisenkot.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2643336-israel-heeft-een-nieuwe-leider-gabi-eisenkot"
   }
  ],
  "dieren": [
   {
-   "titel": "Schattige eendenkuikens doen grappige dingen",
+   "titel": "Babyotters spelen op een glijbaan",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=qNA_W5MiRQk",
+   "url": "https://www.youtube.com/watch?v=UDXmhgbTJiY",
    "soort": "video"
   },
   {
-   "titel": "Tweeling rode pandajongen in de dierentuin",
+   "titel": "Babygeitjes spelen vrolijk",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=wALaAKoBdZo",
+   "url": "https://www.youtube.com/watch?v=HVW2Imzfkko",
    "soort": "video"
   },
   {
-   "titel": "Babykonijntjes huppelen rond",
+   "titel": "Pluizig babypinguïntje in de dierentuin",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=wXXlIuD8Fo8",
+   "url": "https://www.youtube.com/watch?v=SAbGwIC5aTE",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-12",
-  "naam": "Colombia",
-  "hoofdstad": "Bogotá",
-  "vlag": "🇨🇴",
-  "iso2": "co",
-  "iso": "170",
-  "lat": 4.6,
-  "lon": -74.3,
-  "inwoners": "ongeveer 52 miljoen",
+  "datum": "2026-12-13",
+  "naam": "Ierland",
+  "hoofdstad": "Dublin",
+  "vlag": "🇮🇪",
+  "iso2": "ie",
+  "iso": "372",
+  "lat": 53.2,
+  "lon": -8.1,
+  "inwoners": "ongeveer 5,3 miljoen",
   "weetjes": [
-   "Colombia ligt in Zuid-Amerika en heeft kust aan twee zeeën: de Caraïbische Zee en de Stille Oceaan.",
-   "De hoofdstad Bogotá ligt hoog in de bergen, op ongeveer 2.600 meter.",
-   "In Colombia leven heel veel soorten vogels, meer dan in bijna elk ander land, en er groeit veel koffie."
+   "Ierland is een groot eiland in het westen van Europa, ten westen van Groot-Brittannië. Het noorden van het eiland hoort bij een ander land.",
+   "Ierland heet ook het Smaragdgroene Eiland, omdat het er vaak regent en alles dus heerlijk groen is.",
+   "De klaver met drie blaadjes is het bekendste symbool van het land. En het is het enige land ter wereld met een muziekinstrument als nationaal symbool: de harp."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb een rug, maar geen benen. Ik heb bladzijden, maar geen vleugels. Wat ben ik?",
-  "oplossing": "boek",
-  "uitleg": "Een boek heeft een rug en bladzijden, maar het kan niet lopen of vliegen."
+  "vraag": "Ik heb een oog, maar ik kan niet zien. Wat ben ik?",
+  "oplossing": "naald",
+  "uitleg": "Een naald heeft een oogje waar je het draad doorsteekt, maar ze kan niet zien."
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille: 'Popcorn'",
-   "samenvatting": "Luister naar dit nummer van Camille.",
+   "titel": "Camille: 'Oeh La La La'",
+   "samenvatting": "Kijk naar de officiële clip van dit nummer.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=SB2sCYn7eFI"
+   "video": "https://www.youtube.com/watch?v=Y1SOQwWvbvc"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Medeplichtig'",
-   "samenvatting": "Kijk naar de officiële clip van dit nummer.",
+   "titel": "Pommelien Thijs: 'Blauwdruk'",
+   "samenvatting": "Kijk of luister naar dit nummer.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=Evh7CeTIAlM"
+   "video": "https://www.youtube.com/watch?v=HX1xvWxBBTI"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'Hoe Zit Het Met Ons?' (achter de schermen)",
-   "samenvatting": "Kijk hoe deze clip gemaakt werd.",
+   "titel": "Aaron Blommaert: 'Tranen Van Goud'",
+   "samenvatting": "Luister naar dit nummer van Aaron.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=rxKEVyWg5Tg"
-  },
-  {
-   "label": "Maksim",
-   "titel": "Maksim: 'Vechten Voor Je'",
-   "samenvatting": "Luister naar dit nummer van Maksim.",
-   "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=crzomDSerrk"
+   "video": "https://www.youtube.com/watch?v=zuPxch_DQ14"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hola Colombia 🇨🇴",
-   "sub": "Vandaag ontdek je Colombia, vouw je een papieren ster en kook je een ovenschotel met gehaktballetjes.",
+   "titel": "Goeiemorgen, Ida! Hello Ierland 🇮🇪",
+   "sub": "Vandaag ontdek je Ierland, maak je vogeltjes van een wc-rol en eet je een traybake met kikkererwten.",
    "iconen": [
-    "🇨🇴",
-    "⭐",
-    "🦆",
-    "🐼",
-    "🥘",
-    "📰"
+    "🇮🇪",
+    "🦦",
+    "🐐",
+    "🐧",
+    "🍀",
+    "🐦"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, koffiegroetjes uit Colombia! ☕",
-   "sub": "Kijk naar de eendenkuikens en pandajongen en los het raadsel over het boek op.",
+   "titel": "Hoi Ida, groetjes van het groene eiland! 🍀",
+   "sub": "Kijk naar de babyotters en het raadsel met het oog dat niet kan zien.",
    "iconen": [
-    "☕",
-    "🦆",
-    "🐼",
-    "🐰",
-    "⭐",
-    "📚"
+    "🍀",
+    "🦦",
+    "🐐",
+    "🐧",
+    "🧵",
+    "🎵"
    ]
   },
   "avond": {
    "titel": "Goeienavond, Ida 🌙",
-   "sub": "Hoe zit het met die eekhoorns die kerstlampjes stelen? Lees het nog even voor je gaat slapen.",
+   "sub": "Lees nog over de nieuwe kerncentrales en kijk naar het pluizige babypinguïntje.",
    "iconen": [
     "🌙",
-    "🐿️",
-    "💡",
+    "🐧",
+    "⚡",
     "🎵",
     "⭐",
     "📖"
@@ -176,60 +170,60 @@
     "😴",
     "🌙",
     "⭐",
+    "🍀",
     "🛏️",
-    "💤",
-    "🧸"
+    "💤"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een 3D-ster van papier vouwen",
-  "intro": "Vouw een glanzende ster die je aan het raam of in de boom kan hangen.",
+  "titel": "Vogeltjes van een wc-rol",
+  "intro": "Maak een kleurrijk vogeltje van een lege kartonnen rol.",
   "materiaal": [
-   "Vierkante vellen gekleurd papier",
+   "Een lege wc-rol",
+   "Gekleurd papier",
    "Een schaar",
-   "Lijm of plakband",
-   "Een potlood",
-   "Een draadje om op te hangen"
+   "Lijm",
+   "Stiften of wiebeloogjes"
   ],
   "stappen": [
    "Kijk eerst de video één keer helemaal om te zien wat je gaat maken.",
-   "Maak vierkante stukjes papier van dezelfde grootte, met hulp van een volwassene bij het knippen.",
-   "Vouw mee met de video en pauzeer telkens als je een stap wil herhalen.",
-   "Druk elke vouw goed aan met je nagel.",
-   "Zet de stukjes samen tot een ster en plak ze vast.",
-   "Knoop een draadje aan een punt en hang je ster op."
+   "Plak gekleurd papier rond de wc-rol, zodat het je vogeltje wordt.",
+   "Knip met hulp van een volwassene vleugels, een staartje en een snaveltje uit papier.",
+   "Plak de vleugels aan de zijkanten en het staartje achteraan.",
+   "Plak of teken de ogen en de snavel op de bovenkant.",
+   "Maak er nog een in een andere kleur: dan heb je een vogelfamilie!"
   ],
-  "tip": "Gebruik papier dat aan beide kanten een kleur heeft: dan wordt je ster extra mooi.",
-  "video": "https://www.youtube.com/watch?v=Nuik28iqIdU",
+  "tip": "Geef elk vogeltje een eigen kleur en een eigen naam.",
+  "video": "https://www.youtube.com/watch?v=bu0q-3cMGNo",
   "bron": "YouTube"
  },
  "eten": {
-  "titel": "Ovenschotel met gehaktballetjes en groenten",
-  "intro": "Alles gaat samen in de oven, dus weinig afwas en veel kleur op je bord.",
+  "titel": "Traybake met kikkererwten en groenten",
+  "intro": "Alles gaat op één bakplaat in de oven: knapperige kikkererwten, zoete aardappel en veel kleur.",
   "ingredienten": [
-   "2 courgettes",
-   "2 rode en 2 gele paprika's",
-   "800 g krielaardappelen",
-   "2 rode uien",
-   "2 tenen knoflook",
-   "600 g gemengd gehakt",
-   "60 g zwarte olijven",
-   "4 tl Italiaanse kruiden",
-   "6 el olijfolie en 2 el balsamico",
-   "peper en zout"
+   "2 blikken kikkererwten (2 x 240 g)",
+   "2 zoete aardappelen",
+   "2 rode paprika's",
+   "1 rode ui",
+   "3 el olijfolie",
+   "2 tl paprikapoeder",
+   "peper en zout",
+   "150 g feta",
+   "250 g Griekse yoghurt",
+   "1 handvol peterselie"
   ],
   "stappen": [
    "Zet de oven op 200 °C, met hulp van een volwassene.",
-   "Snijd de courgettes in plakjes, de paprika's in ringen en halveer de krieltjes, met hulp van een volwassene.",
-   "Meng het gehakt met een fijngesneden ui, de geperste look, peper en zout.",
-   "Rol met vochtige handen kleine balletjes.",
-   "Leg alles in een ovenschaal en besprenkel met olijfolie en balsamico.",
-   "Strooi de kruiden erover en zet de schaal 20 tot 30 minuten in de oven, tot alles gaar is, met hulp van een volwassene."
+   "Giet de kikkererwten af en spoel ze onder koud water.",
+   "Snijd de zoete aardappel, de paprika's en de ui in stukken, met hulp van een volwassene.",
+   "Meng alles op een bakplaat met olie, paprikapoeder, peper en zout.",
+   "Bak 30 tot 35 minuten in de oven en schep halverwege om, met hulp van een volwassene.",
+   "Brokkel de feta erover en geef er yoghurt en peterselie bij."
   ],
-  "tip": "Steek een vorkje in een aardappeltje om te zien of het zacht is.",
-  "url": "https://15gram.be/recepten/zuiderse-geroosterde-groenten-met-gehaktballetjes",
-  "bron": "15gram"
+  "tip": "Lekker met een stukje brood of een bakje couscous erbij.",
+  "url": "https://www.plus.nl/recept/traybake-met-kikkererwten-r-ge0021",
+  "bron": "PLUS"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -259,6 +253,7 @@
   "Oosterse zalm met roerbakgroenten en rijst",
   "Pasta met broccolipesto",
   "Preisoep met aardappel",
-  "Ovenschotel met gehaktballetjes en groenten"
+  "Ovenschotel met gehaktballetjes en groenten",
+  "Traybake met kikkererwten en groenten"
  ]
 }
