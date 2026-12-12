@@ -109,6 +109,9 @@ __SKIES__
 .vm{aspect-ratio:16/9; border-radius:14px; overflow:hidden; cursor:pointer; position:relative; background:var(--surface-2)}
 .vm .tp{height:100%; aspect-ratio:auto; border-radius:0}
 .vm iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+.vm .yt-open{position:absolute; left:8px; bottom:8px; z-index:2; font:600 11px/1 system-ui,sans-serif; color:#fff; background:rgba(0,0,0,.55); padding:6px 9px; border-radius:99px; text-decoration:none; opacity:.0; transition:opacity .2s}
+.vm:hover .yt-open,.vm:focus-within .yt-open{opacity:1}
+@media (hover:none){.vm .yt-open{opacity:.85}}
 .vm .pl{width:54px; height:54px; font-size:18px; right:auto; bottom:auto; left:50%; top:50%; transform:translate(-50%,-50%)}
 .mc .ph{margin:0}
 .mb .t{font-weight:600; font-size:15.5px; line-height:1.35; text-decoration:none; display:block}
@@ -385,7 +388,7 @@ function initGigs(){ if(!$("gigs")) return; renderGigs();
   $("gigmore").addEventListener("click", ()=>{ gigAll=!gigAll; renderGigs(); }); }
 
 $("grid").addEventListener("click",e=>{ const v=e.target.closest(".vm"); if(!v||v.dataset.on) return; v.dataset.on=1;
-  v.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.id}?autoplay=1&rel=0&modestbranding=1&playsinline=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; });
+  v.innerHTML=`<iframe src="https://www.youtube.com/embed/${v.dataset.id}?rel=0&modestbranding=1&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}" title="Video" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="yt-open" href="https://www.youtube.com/watch?v=${v.dataset.id}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Zwart scherm? Open in YouTube ↗</a>`; });
 $("grid").addEventListener("keydown",e=>{ if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("vm")){ e.preventDefault(); e.target.click(); } });
 function lib(src){ return new Promise((ok,no)=>{ const s=document.createElement("script"); s.src=src; s.onload=ok; s.onerror=no; document.head.appendChild(s); }); }
 async function globe(){ const cv=$("globe"); if(!cv) return;
