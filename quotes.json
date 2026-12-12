@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12T03:02:05.168040Z",
+ "bijgewerkt": "2026-12-12T04:21:27.611327Z",
  "items": [
   {
    "naam": "Wereld-ETF",
@@ -22,7 +22,7 @@
   {
    "naam": "Bitcoin",
    "dag": -2.19,
-   "maand": -31.88,
+   "maand": -31.8,
    "koers": 4.3,
    "valuta": "EUR",
    "datum": "2026-12-11",
@@ -30,9 +30,9 @@
   },
   {
    "naam": "Zilver",
-   "dag": -2.75,
+   "dag": -2.79,
    "maand": -10.42,
-   "koers": 36.435,
+   "koers": 36.42,
    "valuta": "EUR",
    "datum": "2026-12-11",
    "piek": -56.89
