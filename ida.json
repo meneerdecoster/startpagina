@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-13T04:21:04+07:00",
+ "bijgewerkt": "2026-12-14T05:10:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -33,197 +33,193 @@
   "Australië",
   "Canada",
   "Colombia",
-  "Ierland"
+  "Ierland",
+  "Senegal"
  ],
  "nieuws": [
   {
-   "titel": "Er komen twee nieuwe kerncentrales in Nederland",
+   "titel": "Plots staat er een reuzenstier in Rotterdam",
+   "samenvatting": "Er dook ineens een groot standbeeld van een stier op in Rotterdam en niemand wist hoe. De kunstenaar zegt dat het mensen laat samenwerken, maar misschien mag het er niet staan.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2643385",
-   "samenvatting": "De regering wil in Terneuzen twee nieuwe kerncentrales laten bouwen. Dat duurt ongeveer 14 jaar en is duur, en het afval kan gevaarlijk zijn."
+   "url": "https://jeugdjournaal.nl/artikel/2643537-groot-standbeeld-van-een-stier-duikt-ineens-op-in-rotterdam"
   },
   {
-   "titel": "Enzo Knol ligt in het ziekenhuis na een val tijdens het snowboarden",
+   "titel": "940 nieuwe planten en dieren ontdekt in Oost-Afrika",
+   "samenvatting": "Onderzoekers vonden in tien jaar tijd bijna duizend nieuwe soorten, zoals insecten, spinnen en een bijzondere pad op 2400 meter hoogte.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2643366",
-   "samenvatting": "De bekende YouTuber viel tijdens het snowboarden en moest naar het ziekenhuis."
+   "url": "https://jeugdjournaal.nl/l/2642084"
   },
   {
-   "titel": "Eekhoorns in Canada stelen duizenden kerstlampjes",
-   "samenvatting": "Op een lichtfestival lijken eekhoorns lampjes van de snoeren te trekken. Het festival heeft al meer dan 600 euro uitgegeven aan nieuwe lampjes.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2643345-huh-eekhoorns-in-canada-stelen-duizenden-kerstlampjes"
+   "titel": "Kinderen lossen ruzies op in een caravan",
+   "samenvatting": "Jongeren in Hombeek hebben een caravan waar ze met elkaar praten om problemen op te lossen.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/04/video-jongeren-in-hombeek-lossen-problemen-op-in-caravan/"
   },
   {
-   "titel": "Politici willen strengere regels voor AI-speelgoed",
-   "samenvatting": "Sommige knuffels en poppen kunnen met kinderen praten. Politici vinden dat gevaarlijk, omdat ze soms slechte tips gaven, en willen daarom strengere regels of zelfs een verbod.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2642987-politici-willen-verbod-op-gevaarlijk-ai-speelgoed"
+   "titel": "De week van Karrewiet: nieuws van 7 tot 11 december",
+   "samenvatting": "Kijk terug naar het nieuws van de hele week, speciaal voor kinderen.",
+   "bron": "Karrewiet (VRT)",
+   "url": "https://www.vrt.be/vrtmax/a-z/de-week-van-karrewiet/2026/de-week-van-karrewiet-d20261212/"
   }
  ],
  "dieren": [
   {
-   "titel": "Babyotters spelen op een glijbaan",
+   "titel": "Schattige babyotters",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=UDXmhgbTJiY",
+   "url": "https://www.youtube.com/watch?v=WyTe9TVksJo",
    "soort": "video"
   },
   {
-   "titel": "Babygeitjes spelen vrolijk",
+   "titel": "Konijntjes, eendjes en kuikentjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=HVW2Imzfkko",
+   "url": "https://www.youtube.com/watch?v=F00BCdenvpc",
    "soort": "video"
   },
   {
-   "titel": "Pluizig babypinguïntje in de dierentuin",
+   "titel": "Konijntjes, eendjes en lammetjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=SAbGwIC5aTE",
+   "url": "https://www.youtube.com/watch?v=5QL1ofNHbp8",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-13",
-  "naam": "Ierland",
-  "hoofdstad": "Dublin",
-  "vlag": "🇮🇪",
-  "iso2": "ie",
-  "iso": "372",
-  "lat": 53.2,
-  "lon": -8.1,
-  "inwoners": "ongeveer 5,3 miljoen",
+  "datum": "2026-12-14",
+  "naam": "Senegal",
+  "hoofdstad": "Dakar",
+  "vlag": "🇸🇳",
+  "iso2": "sn",
+  "iso": "686",
+  "lat": 14.5,
+  "lon": -14.45,
+  "inwoners": "ongeveer 18 miljoen",
   "weetjes": [
-   "Ierland is een groot eiland in het westen van Europa, ten westen van Groot-Brittannië. Het noorden van het eiland hoort bij een ander land.",
-   "Ierland heet ook het Smaragdgroene Eiland, omdat het er vaak regent en alles dus heerlijk groen is.",
-   "De klaver met drie blaadjes is het bekendste symbool van het land. En het is het enige land ter wereld met een muziekinstrument als nationaal symbool: de harp."
+   "Het Lac Rose is een meer dat door kleine algen en veel zout roze kleurt.",
+   "Dakar ligt helemaal aan de westkust, op het meest westelijke puntje van het Afrikaanse vasteland.",
+   "Senegal grenst aan Mauritanië, Mali, Guinee en Guinee-Bissau, en het kleine Gambia ligt als een smalle strook midden in het land."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb een oog, maar ik kan niet zien. Wat ben ik?",
-  "oplossing": "naald",
-  "uitleg": "Een naald heeft een oogje waar je het draad doorsteekt, maar ze kan niet zien."
+  "vraag": "Ik heb een gezicht en twee handen, maar geen armen of benen. Wat ben ik?",
+  "oplossing": "klok",
+  "uitleg": "Een klok heeft een wijzerplaat (gezicht) en twee wijzers (handen)."
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille: 'Oeh La La La'",
-   "samenvatting": "Kijk naar de officiële clip van dit nummer.",
+   "titel": "Camille: 'Geen Tranen Meer Over'",
+   "samenvatting": "Bekijk de officiële videoclip van dit nummer van Camille.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=Y1SOQwWvbvc"
+   "url": "https://www.youtube.com/watch?v=o6bQaCUQ6ss",
+   "video": "https://www.youtube.com/watch?v=o6bQaCUQ6ss"
   },
   {
-   "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Blauwdruk'",
-   "samenvatting": "Kijk of luister naar dit nummer.",
+   "label": "Maksim",
+   "titel": "Maksim & Babet: 'Hoe Dan Ook'",
+   "samenvatting": "Een clip van de Vlaamse zanger Maksim, samen met Babet.",
    "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=HX1xvWxBBTI"
-  },
-  {
-   "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'Tranen Van Goud'",
-   "samenvatting": "Luister naar dit nummer van Aaron.",
-   "bron": "YouTube",
-   "video": "https://www.youtube.com/watch?v=zuPxch_DQ14"
+   "url": "https://www.youtube.com/watch?v=1Hq4TaP2sgY",
+   "video": "https://www.youtube.com/watch?v=1Hq4TaP2sgY"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen, Ida! Hello Ierland 🇮🇪",
-   "sub": "Vandaag ontdek je Ierland, maak je vogeltjes van een wc-rol en eet je een traybake met kikkererwten.",
+   "titel": "Goeiemorgen Ida! ☀️",
+   "sub": "Vandaag reis je naar een nieuw land: Senegal.",
    "iconen": [
-    "🇮🇪",
-    "🦦",
-    "🐐",
-    "🐧",
-    "🍀",
-    "🐦"
+    "☀️",
+    "🥐",
+    "🌍",
+    "📚",
+    "🐾",
+    "🎨"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, groetjes van het groene eiland! 🍀",
-   "sub": "Kijk naar de babyotters en het raadsel met het oog dat niet kan zien.",
+   "titel": "Hoi Ida, goeie middag! 🌤️",
+   "sub": "Tijd voor het raadsel van vandaag, kan jij het oplossen?",
    "iconen": [
-    "🍀",
-    "🦦",
-    "🐐",
-    "🐧",
-    "🧵",
-    "🎵"
+    "🌤️",
+    "🧩",
+    "🍎",
+    "🐢",
+    "🎈",
+    "🧠"
    ]
   },
   "avond": {
-   "titel": "Goeienavond, Ida 🌙",
-   "sub": "Lees nog over de nieuwe kerncentrales en kijk naar het pluizige babypinguïntje.",
+   "titel": "Goeiedag Ida, gezellige avond! 🌙",
+   "sub": "Bekijk het eten van de dag en de knutsel van vandaag.",
    "iconen": [
     "🌙",
-    "🐧",
-    "⚡",
-    "🎵",
+    "🍝",
     "⭐",
-    "📖"
+    "📖",
+    "🧸",
+    "🕯️"
    ]
   },
   "nacht": {
-   "titel": "Slaap zacht, Ida 😴",
+   "titel": "Slaap lekker, Ida! 😴",
    "sub": "Morgen wacht er weer een nieuw land en een nieuw raadsel.",
    "iconen": [
     "😴",
     "🌙",
     "⭐",
-    "🍀",
     "🛏️",
+    "🧸",
     "💤"
    ]
   }
  },
  "knutsel": {
-  "titel": "Vogeltjes van een wc-rol",
-  "intro": "Maak een kleurrijk vogeltje van een lege kartonnen rol.",
+  "titel": "Een papieren ster voor aan het raam",
+  "intro": "Maak een ster die je aan je raam of kerstboom kan hangen.",
   "materiaal": [
-   "Een lege wc-rol",
-   "Gekleurd papier",
-   "Een schaar",
-   "Lijm",
-   "Stiften of wiebeloogjes"
+   "Stevig papier of karton",
+   "Potlood",
+   "Kinderschaar",
+   "Touw of wol",
+   "Stiften of kleurpotloden"
   ],
   "stappen": [
-   "Kijk eerst de video één keer helemaal om te zien wat je gaat maken.",
-   "Plak gekleurd papier rond de wc-rol, zodat het je vogeltje wordt.",
-   "Knip met hulp van een volwassene vleugels, een staartje en een snaveltje uit papier.",
-   "Plak de vleugels aan de zijkanten en het staartje achteraan.",
-   "Plak of teken de ogen en de snavel op de bovenkant.",
-   "Maak er nog een in een andere kleur: dan heb je een vogelfamilie!"
+   "Teken met potlood een grote ster op het karton.",
+   "Knip de ster uit met een kinderschaar.",
+   "Gebruik hem als model en knip een tweede ster uit.",
+   "Versier beide sterren met stiften of kleurpotloden.",
+   "Maak met een naald of potlood (met hulp van een volwassene) een gaatje bovenaan.",
+   "Knoop een stuk touw door het gaatje en hang je ster op."
   ],
-  "tip": "Geef elk vogeltje een eigen kleur en een eigen naam.",
-  "video": "https://www.youtube.com/watch?v=bu0q-3cMGNo",
-  "bron": "YouTube"
+  "tip": "Gebruik zilver- of goudpapier voor een glanzende ster.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/893-knutselidee-kerstboomversiering",
+  "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Traybake met kikkererwten en groenten",
-  "intro": "Alles gaat op één bakplaat in de oven: knapperige kikkererwten, zoete aardappel en veel kleur.",
+  "titel": "Romige penne met kip, courgette en spinazie",
+  "intro": "Een zachte pastasaus met veel groentjes die je helemaal opeet.",
   "ingredienten": [
-   "2 blikken kikkererwten (2 x 240 g)",
-   "2 zoete aardappelen",
-   "2 rode paprika's",
-   "1 rode ui",
-   "3 el olijfolie",
-   "2 tl paprikapoeder",
-   "peper en zout",
-   "150 g feta",
-   "250 g Griekse yoghurt",
-   "1 handvol peterselie"
+   "320 g penne",
+   "300 g kipfilet in blokjes",
+   "1 courgette",
+   "150 g verse spinazie",
+   "1 ui",
+   "1 teentje look",
+   "150 ml kookroom",
+   "40 g geraspte kaas",
+   "1 el olijfolie",
+   "peper en zout"
   ],
   "stappen": [
-   "Zet de oven op 200 °C, met hulp van een volwassene.",
-   "Giet de kikkererwten af en spoel ze onder koud water.",
-   "Snijd de zoete aardappel, de paprika's en de ui in stukken, met hulp van een volwassene.",
-   "Meng alles op een bakplaat met olie, paprikapoeder, peper en zout.",
-   "Bak 30 tot 35 minuten in de oven en schep halverwege om, met hulp van een volwassene.",
-   "Brokkel de feta erover en geef er yoghurt en peterselie bij."
+   "Kook de penne volgens de verpakking, met hulp van een volwassene.",
+   "Snijd de courgette en de ui in kleine stukjes (met hulp van een volwassene).",
+   "Bak de kip met de olijfolie goudbruin, met hulp van een volwassene.",
+   "Voeg ui, look en courgette toe en bak nog enkele minuten.",
+   "Roer de spinazie en de kookroom erdoor tot de spinazie slinkt.",
+   "Meng de pasta door de saus en strooi de kaas erover."
   ],
-  "tip": "Lekker met een stukje brood of een bakje couscous erbij.",
-  "url": "https://www.plus.nl/recept/traybake-met-kikkererwten-r-ge0021",
-  "bron": "PLUS"
+  "tip": "Je kan de kip vervangen door kikkererwten.",
+  "url": "https://15gram.be/recepten/romige-penne-met-kip-courgette-en-spinazie",
+  "bron": "15gram"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -254,6 +250,7 @@
   "Pasta met broccolipesto",
   "Preisoep met aardappel",
   "Ovenschotel met gehaktballetjes en groenten",
-  "Traybake met kikkererwten en groenten"
+  "Traybake met kikkererwten en groenten",
+  "Romige penne met kip, courgette en spinazie"
  ]
 }
