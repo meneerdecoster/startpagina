@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14T05:10:00+07:00",
+ "bijgewerkt": "2026-12-15T04:55:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -34,192 +34,192 @@
   "Canada",
   "Colombia",
   "Ierland",
-  "Senegal"
+  "Senegal",
+  "IJsland"
  ],
  "nieuws": [
   {
-   "titel": "Plots staat er een reuzenstier in Rotterdam",
-   "samenvatting": "Er dook ineens een groot standbeeld van een stier op in Rotterdam en niemand wist hoe. De kunstenaar zegt dat het mensen laat samenwerken, maar misschien mag het er niet staan.",
+   "titel": "Jade (10) danst voor de koningin",
+   "samenvatting": "Jade is slechthorend en danste met gebarentaal op een kerstgala. Het publiek was erg blij, en zelfs koningin Máxima werd emotioneel.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2643537-groot-standbeeld-van-een-stier-duikt-ineens-op-in-rotterdam"
+   "url": "https://jeugdjournaal.nl/l/2643599"
   },
   {
-   "titel": "940 nieuwe planten en dieren ontdekt in Oost-Afrika",
-   "samenvatting": "Onderzoekers vonden in tien jaar tijd bijna duizend nieuwe soorten, zoals insecten, spinnen en een bijzondere pad op 2400 meter hoogte.",
+   "titel": "Wat wordt het Kinderwoord van het Jaar?",
+   "samenvatting": "Karrewiet kiest het woord dat Vlaamse kinderen dit jaar het vaakst gebruikten. De vijf kanshebbers zijn aura, bro, clock it, faah en tuff.",
+   "bron": "VRT / Ketnet",
+   "url": "https://www.vrt.be/nl/ketnet-voor-ouders/nieuws-van-ketnet-en-ketnet-junior/dit-zijn-de-kanshebbers-voor-het-kinderwoord-van-het-jaar"
+  },
+  {
+   "titel": "De dikste eikenboom van Nederland is omgevallen",
+   "samenvatting": "De eik in Laren was ongeveer 450 jaar oud. Waarschijnlijk konden de wortels de zware boom niet meer dragen.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2642084"
+   "url": "https://jeugdjournaal.nl/l/2643763"
   },
   {
-   "titel": "Kinderen lossen ruzies op in een caravan",
-   "samenvatting": "Jongeren in Hombeek hebben een caravan waar ze met elkaar praten om problemen op te lossen.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/kijk/2026/12/04/video-jongeren-in-hombeek-lossen-problemen-op-in-caravan/"
-  },
-  {
-   "titel": "De week van Karrewiet: nieuws van 7 tot 11 december",
-   "samenvatting": "Kijk terug naar het nieuws van de hele week, speciaal voor kinderen.",
-   "bron": "Karrewiet (VRT)",
+   "titel": "De week van Karrewiet: het nieuws van 7 tot 11 december",
+   "samenvatting": "Kijk in één keer terug naar het kindernieuws van de afgelopen week.",
+   "bron": "VRT / Karrewiet",
    "url": "https://www.vrt.be/vrtmax/a-z/de-week-van-karrewiet/2026/de-week-van-karrewiet-d20261212/"
   }
  ],
  "dieren": [
   {
-   "titel": "Schattige babyotters",
+   "titel": "Babycapibara's in Loro Parque",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=WyTe9TVksJo",
+   "url": "https://www.youtube.com/watch?v=KEjDiUSDg7I",
    "soort": "video"
   },
   {
-   "titel": "Konijntjes, eendjes en kuikentjes",
+   "titel": "Twee pluizige pinguïnkuikens bij hun eerste check-up",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=F00BCdenvpc",
+   "url": "https://www.youtube.com/watch?v=ZT69hcnrI-Q",
    "soort": "video"
   },
   {
-   "titel": "Konijntjes, eendjes en lammetjes",
+   "titel": "Schattige kittens spelen samen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=5QL1ofNHbp8",
+   "url": "https://www.youtube.com/watch?v=g7t6N112080",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-14",
-  "naam": "Senegal",
-  "hoofdstad": "Dakar",
-  "vlag": "🇸🇳",
-  "iso2": "sn",
-  "iso": "686",
-  "lat": 14.5,
-  "lon": -14.45,
-  "inwoners": "ongeveer 18 miljoen",
+  "datum": "2026-12-15",
+  "naam": "IJsland",
+  "hoofdstad": "Reykjavik",
+  "vlag": "🇮🇸",
+  "iso2": "is",
+  "iso": "352",
+  "lat": 64.96,
+  "lon": -19.02,
+  "inwoners": "ongeveer 400.000",
   "weetjes": [
-   "Het Lac Rose is een meer dat door kleine algen en veel zout roze kleurt.",
-   "Dakar ligt helemaal aan de westkust, op het meest westelijke puntje van het Afrikaanse vasteland.",
-   "Senegal grenst aan Mauritanië, Mali, Guinee en Guinee-Bissau, en het kleine Gambia ligt als een smalle strook midden in het land."
+   "In IJsland zitten veel vulkanen en warme bronnen, en veel huizen worden verwarmd met warm water uit de grond.",
+   "Er leven in IJsland geen muggen.",
+   "IJsland is een eiland in de Atlantische Oceaan, ten noordwesten van Europa. Er is geen buurland."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb een gezicht en twee handen, maar geen armen of benen. Wat ben ik?",
-  "oplossing": "klok",
-  "uitleg": "Een klok heeft een wijzerplaat (gezicht) en twee wijzers (handen)."
+  "vraag": "Wat wordt natter terwijl het iets anders droog maakt?",
+  "oplossing": "handdoek",
+  "uitleg": "Een handdoek neemt het water van je lijf op, dus de handdoek zelf wordt nat."
  },
  "mensen": [
   {
-   "label": "Camille",
-   "titel": "Camille: 'Geen Tranen Meer Over'",
-   "samenvatting": "Bekijk de officiële videoclip van dit nummer van Camille.",
+   "label": "Pommelien Thijs",
+   "titel": "Pommelien Thijs: 'Het Beste Moet Nog Komen'",
+   "samenvatting": "Bekijk de officiële videoclip van dit nummer.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=o6bQaCUQ6ss",
-   "video": "https://www.youtube.com/watch?v=o6bQaCUQ6ss"
+   "url": "https://www.youtube.com/watch?v=sB6mOJdrxGY",
+   "video": "https://www.youtube.com/watch?v=sB6mOJdrxGY"
   },
   {
-   "label": "Maksim",
-   "titel": "Maksim & Babet: 'Hoe Dan Ook'",
-   "samenvatting": "Een clip van de Vlaamse zanger Maksim, samen met Babet.",
+   "label": "Aaron Blommaert",
+   "titel": "Aaron Blommaert: 'EGOTRIP'",
+   "samenvatting": "Bekijk de videoclip van dit nummer.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=1Hq4TaP2sgY",
-   "video": "https://www.youtube.com/watch?v=1Hq4TaP2sgY"
+   "url": "https://www.youtube.com/watch?v=PFjj4H5Etvg",
+   "video": "https://www.youtube.com/watch?v=PFjj4H5Etvg"
   }
  ],
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Ida! ☀️",
-   "sub": "Vandaag reis je naar een nieuw land: Senegal.",
+   "sub": "Vandaag reis je naar IJsland, het eiland van vulkanen.",
    "iconen": [
     "☀️",
-    "🥐",
-    "🌍",
+    "🌋",
+    "🧊",
     "📚",
     "🐾",
     "🎨"
    ]
   },
   "middag": {
-   "titel": "Hoi Ida, goeie middag! 🌤️",
-   "sub": "Tijd voor het raadsel van vandaag, kan jij het oplossen?",
+   "titel": "Goeiemiddag Ida! 🌈",
+   "sub": "Kijk naar schattige babydieren en lees over IJsland.",
    "iconen": [
-    "🌤️",
-    "🧩",
-    "🍎",
-    "🐢",
-    "🎈",
-    "🧠"
+    "🌈",
+    "🍅",
+    "🐧",
+    "🎨",
+    "🌍",
+    "⭐"
    ]
   },
   "avond": {
-   "titel": "Goeiedag Ida, gezellige avond! 🌙",
-   "sub": "Bekijk het eten van de dag en de knutsel van vandaag.",
+   "titel": "Fijne avond, Ida! 🌙",
+   "sub": "Los het raadsel op en knutsel een kerstman van wattenschijfjes.",
    "iconen": [
     "🌙",
-    "🍝",
+    "🎅",
+    "🧩",
+    "🎶",
     "⭐",
-    "📖",
-    "🧸",
-    "🕯️"
+    "🍵"
    ]
   },
   "nacht": {
    "titel": "Slaap lekker, Ida! 😴",
-   "sub": "Morgen wacht er weer een nieuw land en een nieuw raadsel.",
+   "sub": "Morgen wacht er weer een nieuw land.",
    "iconen": [
     "😴",
     "🌙",
     "⭐",
-    "🛏️",
+    "🛌",
     "🧸",
     "💤"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een papieren ster voor aan het raam",
-  "intro": "Maak een ster die je aan je raam of kerstboom kan hangen.",
+  "titel": "Een kerstman van wattenschijfjes",
+  "intro": "Van een wattenschijfje maak je een zachte, ronde baard voor je eigen kerstman.",
   "materiaal": [
-   "Stevig papier of karton",
-   "Potlood",
-   "Kinderschaar",
-   "Touw of wol",
-   "Stiften of kleurpotloden"
+   "Rood en roze karton",
+   "Wattenschijfjes",
+   "Lijm",
+   "Schaar",
+   "Een zwarte stift"
   ],
   "stappen": [
-   "Teken met potlood een grote ster op het karton.",
-   "Knip de ster uit met een kinderschaar.",
-   "Gebruik hem als model en knip een tweede ster uit.",
-   "Versier beide sterren met stiften of kleurpotloden.",
-   "Maak met een naald of potlood (met hulp van een volwassene) een gaatje bovenaan.",
-   "Knoop een stuk touw door het gaatje en hang je ster op."
+   "Knip uit rood karton een grote muts-driehoek en uit roze karton een rond gezichtje.",
+   "Plak het gezichtje onder de muts.",
+   "Plak een wattenschijfje onder het gezichtje als baard.",
+   "Plak een klein stukje watten onderaan de muts en op de punt.",
+   "Teken met de stift twee oogjes. Klaar!"
   ],
-  "tip": "Gebruik zilver- of goudpapier voor een glanzende ster.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/893-knutselidee-kerstboomversiering",
-  "bron": "Tutkit"
+  "tip": "Hang je kerstman voor het raam of aan de kerstboom.",
+  "url": "https://www.kidsproof.nl/utrecht/blog/10-x-kerstknutsels-met-kinderen",
+  "bron": "Kidsproof"
  },
  "eten": {
-  "titel": "Romige penne met kip, courgette en spinazie",
-  "intro": "Een zachte pastasaus met veel groentjes die je helemaal opeet.",
+  "titel": "Veggie balletjes in tomatensaus",
+  "intro": "Zachte balletjes van rijst en groenten in een lekkere tomatensaus.",
   "ingredienten": [
-   "320 g penne",
-   "300 g kipfilet in blokjes",
-   "1 courgette",
-   "150 g verse spinazie",
-   "1 ui",
-   "1 teentje look",
-   "150 ml kookroom",
-   "40 g geraspte kaas",
-   "1 el olijfolie",
-   "peper en zout"
+   "250 g bruine rijst, gekookt en afgekoeld",
+   "120 g wortel",
+   "120 g courgette",
+   "1 sjalot",
+   "2 tenen look",
+   "80 g geraspte Parmezaanse kaas",
+   "2 eieren",
+   "2 blikken tomatenblokjes (of 1 blik en 400 ml passata)",
+   "10 blaadjes basilicum",
+   "Italiaanse kruiden, peper, zout, olijfolie"
   ],
   "stappen": [
-   "Kook de penne volgens de verpakking, met hulp van een volwassene.",
-   "Snijd de courgette en de ui in kleine stukjes (met hulp van een volwassene).",
-   "Bak de kip met de olijfolie goudbruin, met hulp van een volwassene.",
-   "Voeg ui, look en courgette toe en bak nog enkele minuten.",
-   "Roer de spinazie en de kookroom erdoor tot de spinazie slinkt.",
-   "Meng de pasta door de saus en strooi de kaas erover."
+   "Rasp de wortel en courgette en knijp het vocht eruit.",
+   "Bak de groenten met de gesnipperde sjalot en look 5 minuten, met hulp van een volwassene.",
+   "Meng met de rijst, de kaas en de eieren tot een stevig beslag. Laat het een uur in de koelkast rusten.",
+   "Warm de tomaten met basilicum en kruiden 20 minuten in een pan, met hulp van een volwassene.",
+   "Vorm balletjes en bak ze 25 minuten in een oven van 180 °C, met hulp van een volwassene.",
+   "Leg de balletjes in de saus. Lekker met puree, pasta of brood."
   ],
-  "tip": "Je kan de kip vervangen door kikkererwten.",
-  "url": "https://15gram.be/recepten/romige-penne-met-kip-courgette-en-spinazie",
-  "bron": "15gram"
+  "tip": "Het recept gebruikt rode wijn in de saus: laat die weg of vervang hem door een scheutje bouillon.",
+  "url": "https://njam.tv/recepten/veggie-balletjes-in-tomatensaus",
+  "bron": "Njam!"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -251,6 +251,7 @@
   "Preisoep met aardappel",
   "Ovenschotel met gehaktballetjes en groenten",
   "Traybake met kikkererwten en groenten",
-  "Romige penne met kip, courgette en spinazie"
+  "Romige penne met kip, courgette en spinazie",
+  "Veggie balletjes in tomatensaus"
  ]
 }
