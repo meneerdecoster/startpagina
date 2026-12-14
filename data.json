@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-14T04:20:00+07:00",
+ "bijgewerkt": "2026-12-15T04:20:00+07:00",
  "vandaag": [
   {
    "bron": "Mich",
@@ -7,19 +7,6 @@
    "tot": "2026-12-17",
    "wanneer": "Do 10 – Do 17 dec",
    "wat": "Verblijf in Rawai Palm Beach Resort (Phuket) t/m 17 dec"
-  },
-  {
-   "bron": "Mich",
-   "datum": "2026-12-14",
-   "tijd": "02:00",
-   "wanneer": "Ma 14 dec, 02:00 (BE)",
-   "wat": "Vluchtpagina mama: AeroDataBox Basic-plan en ADB_KEY instellen"
-  },
-  {
-   "bron": "ETF",
-   "datum": "2026-12-14",
-   "wanneer": "Ma 14 dec",
-   "wat": "G20-top in Miami en Oracle-cijfers: test voor AI-aandelen in je wereld-ETF"
   },
   {
    "bron": "Mich",
@@ -42,152 +29,152 @@
    "url": "https://www.home.saxo/en-gb/content/articles/equities/uk-week-ahead-14-18-dec-11122026"
   },
   {
+   "titel": "Bitcoin zakt verder naar ongeveer 46.900 dollar",
+   "samenvatting": "Maandagochtend (5.45 u ET) stond bitcoin op 46.886 dollar, 1,6% lager dan een dag eerder. Fortune schrijft ook over de quantumdreiging voor de beveiliging van bitcoin. Raakt je bitcoinpositie rechtstreeks.",
+   "bron": "Fortune",
+   "url": "https://fortune.com/article/price-of-bitcoin-12-14-2026/"
+  },
+  {
    "titel": "Wall Street sluit de week lager af, maar chipaandelen veren op",
    "samenvatting": "Op vrijdag 11 dec daalde de Dow 0,3% naar 48.994, steeg de S&P 500 0,3% naar 7.066 en won de Nasdaq 1,1%, dankzij chipaandelen (+4,2%) en lagere olieprijzen. Alle drie eindigden de week toch in het rood na de uitverkoop van donderdag. Raakt je wereld-aandelen-ETF.",
    "bron": "Yahoo Finance",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
   },
   {
-   "titel": "Bitcoin zakt naar ongeveer 46.700 dollar, -3,2% op één dag",
-   "samenvatting": "Op 11 dec om 8 uur ET stond bitcoin op 46.685 dollar, 1.550 dollar lager dan de ochtend ervoor. Raakt je bitcoinpositie rechtstreeks.",
-   "bron": "Fortune",
-   "url": "https://fortune.com/article/price-of-bitcoin-12-11-2026/"
-  },
-  {
-   "titel": "Zilver zakt naar 45,57 dollar, goud onder 3.800 na de Fed-verhoging",
-   "samenvatting": "Op 10 dec verloor zilver bijna 2,8% en goud 1,6% (rond 3.772 dollar), omdat hogere rentes edelmetalen minder aantrekkelijk maken. Raakt je zilverpositie.",
-   "bron": "Kitco",
-   "url": "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+   "titel": "Zilver sluit de week op 43,84 dollar, goud op 3.732",
+   "samenvatting": "Op vrijdag 11 dec steeg zilver 1,6% en goud 1,3%, een herstel na de zware verliezen na de Fed-verhoging van een dag eerder. Raakt je zilverpositie.",
+   "bron": "MetalCharts",
+   "url": "https://metalcharts.org/market-report/2026-12-11"
   }
  ],
  "tech": [
   {
-   "label": "AI",
-   "titel": "OpenAI en Mazda laten AI een lichter botsonderdeel ontwerpen",
-   "samenvatting": "Met Astra in Codex vonden ze een lichter ontwerp dat in simulatie bijna dubbel zoveel botsenergie opvangt. Een voorpaneel verbeterde lokaal de luchtstroom maar verslechterde de totale aerodynamica; de resultaten zijn experimenteel.",
-   "bron": "OpenAI",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+   "label": "Milieutech",
+   "titel": "Membraan met palladium breekt 'eeuwige chemicaliën' af in plaats van ze te filteren",
+   "samenvatting": "Onderzoekers van Arizona State University lieten PFAS 58 dagen aan een stuk door door een gecoat membraan lopen. Meer dan 90% van zes geteste PFAS-stoffen verdween, en ongeveer 83% van het fluor werd afgebroken.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
   },
   {
-   "label": "Startups",
-   "titel": "Exa haalt 500 miljoen dollar op voor zoektechnologie voor AI-agents",
-   "samenvatting": "Het bedrijf bouwt een zoekmachine die AI-agents gebruiken om informatie op te halen, bijvoorbeeld vluchtupdates of financiële documenten. De waardering steeg in zeven maanden tot 7 miljard dollar, driemaal zoveel.",
-   "bron": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
-  },
-  {
-   "label": "Geneeskunde × AI",
-   "titel": "Open-source AI helpt artsen zeldzame ziekten sneller herkennen",
-   "samenvatting": "In een gerandomiseerde studie haalden artsen met het redeneermodel RaDaR een 21,4 procentpunt hogere diagnostische nauwkeurigheid dan met gewoon zoeken op internet. Het is bedoeld als hulp, niet als vervanging van de arts.",
-   "bron": "Nature Medicine",
-   "url": "https://www.nature.com/articles/s41591-026-04765-0"
-  },
-  {
-   "label": "AI-onderzoek",
-   "titel": "AI-model leert bij van oefenen: bijna menselijke leercurve in een bordspel",
-   "samenvatting": "Volgens onderzoek van Epoch AI haalde Gemini 4 Carbon na acht oefenrondes gemiddeld 7,2 doelen méér in het bordspel Earthborne Rangers, ongeveer 80% van de winst van een gemiddelde mens. Een groot deel lijkt opgebouwde spelkennis, geen nieuwe strategie.",
-   "bron": "The Decoder",
-   "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/"
+   "label": "Chips",
+   "titel": "Eén chip met minuscule ringen maakt rood, groen en blauw licht uit onzichtbaar laserlicht",
+   "samenvatting": "Bij het Joint Quantum Institute zetten chips met een raster van micro-ringen infraroodlicht zonder verwarming of bijsturen om in drie kleuren. Alle zes geteste chips van dezelfde wafer werkten, wat betrouwbare fotonica dichterbij brengt.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
   },
   {
    "label": "Ruimte",
-   "titel": "Magnetische stormen op een sterrenreus verspreiden de bouwstenen van planeten",
-   "samenvatting": "Met de ALMA-telescoop zagen onderzoekers dat uitbarstingen op de rode reus Mira (±330 lichtjaar ver) gas wegblazen. Magnetische velden spelen dus een grotere rol in sterrenwinden dan gedacht, en misschien ook bij het ontstaan van de aarde.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm"
+   "titel": "NASA en Northrop Grumman bouwen extra raketmotor om Orion in een baan rond de Maan te brengen",
+   "samenvatting": "Een kick stage op basis van de CASTOR 30B moet Orion naar een lage maanbaan duwen voor de ontmoeting met een lander, met een bemande maanlanding gericht op 2028. De productie in Utah wordt hiervoor herstart.",
+   "bron": "NASA",
+   "url": "https://nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis"
   },
   {
-   "label": "AI-tools",
-   "titel": "Claude krijgt een Explore-pagina om gedeelde tools van collega's te vinden",
-   "samenvatting": "Medewerkers kunnen interactieve tools en artifacts die collega's deelden opzoeken en aanpassen. Het staat in beta voor Team- en Enterprise-abonnementen en moet door de Enterprise-beheerder aangezet worden.",
+   "label": "Robotica",
+   "titel": "Humanoïde robot Calvin verplaatst twee uur lang 2.000 kg lading zonder fout",
+   "samenvatting": "Het Franse Wandercraft liet de robot autonoom totes van 25 kg verplaatsen, met naar eigen zeggen plaatsingsnauwkeurigheid onder een centimeter. Het is een demonstratie van het bedrijf zelf, nog niet onafhankelijk getest.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/wandercraft-calvin-humanoid-robot-video"
+  },
+  {
+   "label": "Chemie × AI",
+   "titel": "MIT-model ICEBERG 2.0 raadt onbekende moleculen op basis van hun brokstukken",
+   "samenvatting": "Het model voorspelt hoe moleculen uiteenvallen en vergelijkt dat met metingen. In de top tien voorspellingen zat het juiste molecuul tot in 92% van de gevallen.",
+   "bron": "MIT News",
+   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+  },
+  {
+   "label": "AI",
+   "titel": "Google lanceert 'Gemini Minis': kleine gespecialiseerde assistenten voor op het werk",
+   "samenvatting": "Persoonlijke Minis nemen terugkerende taken over binnen de rechten die je geeft, teamversies werken met meerdere collega's samen en starten eerst als preview.",
    "bron": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
   }
  ],
  "goednieuws": [
   {
-   "label": "Gezondheid",
-   "titel": "Generiek hiv-preventiemiddel lenacapavir bereikt Zambia en Oeganda",
-   "samenvatting": "De spuit die vrijwel 100% bescherming biedt, kost als generiek middel zo'n 40 dollar per persoon per jaar en moet uiteindelijk in 120 landen beschikbaar worden.",
-   "bron": "AP",
-   "url": "https://apnews.com/article/zambia-lenacapavir-hiv-aids-cfa6696effe55a60117d798ece41499e"
-  },
-  {
-   "label": "Klimaat",
-   "titel": "Elektrische auto's verkopen in de EU voor het eerst beter dan benzine",
-   "samenvatting": "Over het jaar tot oktober 2026 waren volledig elektrische wagens goed voor 23% van de nieuwe registraties tegenover 22% voor benzine, en dat scheelde volgens de krant 3,1 miljard dollar aan olie-import (maart-augustus).",
-   "bron": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time"
+   "label": "Natuur",
+   "titel": "Seiwalvissen verdrievoudigd dankzij bescherming",
+   "samenvatting": "De populatie groeide van zo'n 15.000 volwassen dieren in de jaren zeventig naar ongeveer 45.000 na beschermingsmaatregelen.",
+   "bron": "Reuters",
+   "url": "https://www.reuters.com/business/environment/sei-whale-population-triples-after-protections-scientists-say-2026-12-03/"
   },
   {
    "label": "Energie",
-   "titel": "Frans woonblok houdt het zonder verwarming of airco binnen 20-28 graden",
-   "samenvatting": "Het '22-26'-gebouw is ontworpen om in de winter 20 tot 22 °C en tijdens hittegolven 26 à 28 °C te blijven, zonder verwarming of airconditioning.",
-   "bron": "Euronews",
-   "url": "https://www.euronews.com/2026/11/18/no-heating-or-ac-needed-in-frances-first-housing-building-of-its-kind"
-  },
-  {
-   "label": "Dieren",
-   "titel": "Grootste dierenbrug boven 10 rijstroken in Californië",
-   "samenvatting": "De Wallis Annenberg-overgang over de 101 bij Los Angeles is klaar na vier jaar bouwen. Een gelijkaardige brug in Colorado verlaagde het aantal aanrijdingen met 91% in de eerste tien maanden.",
-   "bron": "AP",
-   "url": "https://apnews.com/article/wallis-annenberg-wildlife-crossing-los-angeles-california-7a71e9abf222685731503d702c48067d"
+   "titel": "Duitse zonnepanelen leveren in 2026 meer dan 100 TWh",
+   "samenvatting": "Dat is bijna drie keer zoveel als tien jaar geleden.",
+   "bron": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/11/28/germanys-solar-generation-tops-100-twh-in-2026/"
   },
   {
    "label": "Samenleving",
-   "titel": "Mexico erkent dieren wettelijk als wezens met gevoel",
-   "samenvatting": "De wet van 18 november stelt dat dieren voelende wezens zijn en legt welzijnsnormen vast op basis van vijf welzijnsdomeinen.",
-   "bron": "Good Good Good",
-   "url": "https://www.goodgoodgood.co/articles/mexico-animal-welfare-law-sentient"
+   "titel": "Record: 8 miljoen Afrikanen minder zonder stroom in één jaar",
+   "samenvatting": "In 2025 kregen wereldwijd zo'n 30 miljoen mensen toegang tot elektriciteit. In Afrika ten zuiden van de Sahara daalde het aantal mensen zonder stroom met een record van 8 miljoen.",
+   "bron": "IEA",
+   "url": "https://www.iea.org/commentaries/a-record-number-of-people-in-africa-gained-electricity-access-in-2025"
   },
   {
-   "label": "België",
-   "titel": "Vermoeidheid achter het stuur voor het eerst objectief meetbaar met speeksel",
-   "samenvatting": "Volgens VRT NWS komt 16 uur niet slapen overeen met 0,5 promille alcohol, en kan een speekseltest vermoeidheid in het verkeer meten.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/09/vermoeidheid-achter-het-stuur-voor-het-eerst-objectief-gemeten-v/"
+   "label": "Klimaat",
+   "titel": "De VS passeert 300 gigawatt aan zonne-energie",
+   "samenvatting": "Texas installeerde in de eerste negen maanden van dit jaar 6,6 GW en staat bovenaan. Volgens Electrek kan de capaciteit binnen vijf jaar verdubbelen.",
+   "bron": "Electrek",
+   "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
+  },
+  {
+   "label": "Dieren",
+   "titel": "Zonnepark in Saoedi-Arabië wordt thuis voor bedreigde zandgazellen",
+   "samenvatting": "38 zandgazellen werden uitgezet in een zonnepark van 505 hectare. De kudde moet tegen 2031 groeien tot ongeveer 600 dieren.",
+   "bron": "Arab News",
+   "url": "https://www.arabnews.com/saudi-arabia/saudi-solar-park-becomes-breeding-ground-for-threatened-gazelles-3004712"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Zwitsers stemmen voor verbod op lawaaierig vuurwerk",
+   "samenvatting": "Bijna 60% van de kiezers was voor. Dat is goed nieuws voor mens en dier rond oudjaar.",
+   "bron": "Reuters",
+   "url": "https://www.reuters.com/world/swiss-vote-ban-noisy-fireworks-2026-11-29/"
   }
  ],
  "sport": [
   {
    "label": "Rode Duivels",
-   "titel": "Koning Boudewijnstadion twee jaar dicht: Duivels spelen er geen WK-kwalificatie in 2028-2029",
-   "samenvatting": "Het stadion krijgt vanaf begin 2028 een renovatie van 40,24 miljoen euro en sluit twee jaar. Daardoor moeten de Rode Duivels voor hun kwalificatiematchen voor het WK 2030 uitwijken en verhuist ook de Croky Cup-finale.",
+   "titel": "Nicolas Raskin wint met Rangers de Schotse League Cup",
+   "samenvatting": "Rangers won de finale met 1-3 van Hibernian. Voor Raskin is het zijn eerste collectieve prijs, voor de club de eerste trofee sinds 2023.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-12/ingrijpende-beslissing-over-koning-boudewijnstadion-is-gevallen-grote-gevolgen-voor-rode-duivels"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-14/rode-duivel-wint-eindelijk-eerste-trofee-eerste-van-een-lange-reeks"
   },
   {
-   "label": "Royal Antwerp FC",
-   "titel": "Antwerp pakt in extremis een punt bij La Louvière",
-   "samenvatting": "Antwerp stond met 2-0 achter en kwam via een strafschop van Michael Frey in de slotfase nog op 2-2 (speeldag 14).",
+   "label": "Rode Duivels",
+   "titel": "Luis Enrique over Mika Godts: 'Wat hem ontbreekt? Niets'",
+   "samenvatting": "Na de derbywinst van PSG tegen Paris FC prees de trainer de 21-jarige Godts de hemel in.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-12/antwerp-pakt-in-extremis-nog-punt-bij-la-louviere-maar-ontsnapt-aan-blamage"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-14/rode-duivel-voorbestemd-voor-de-absolute-top-wat-hem-ontbreekt-niets"
   }
  ],
  "opkomend": [
   {
-   "titel": "Michael Kim-Sheng: 'Visions Beyond'",
-   "samenvatting": "Nieuwe single van Michael Kim-Sheng, op 13 december besproken door Dansende Beren.",
+   "titel": "Steven Rodriguez: 'No Good'",
+   "samenvatting": "Nieuwe single van de Amerikaanse zanger, bekend als Poseidon uit de EPIC-soundtrack. Een bluesrocknummer met stevige gitaar en zwoele percussie.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/13/nieuwe-single-michael-kim-sheng-visions-beyond/"
+   "url": "https://www.dansendeberen.be/2026/12/14/nieuwe-single-steven-rodriguez-no-good/"
   },
   {
-   "titel": "Aaron Rowe: 'What A Life'",
-   "samenvatting": "Verse single van Aaron Rowe, op 11 december op Dansende Beren.",
+   "titel": "I Believe in My Mess: 'Wipe Out The 60's'",
+   "samenvatting": "Het Amsterdamse duo Frank van Praag en Geert de Groot maakt een collage vol sixtiessfeer, met gebutste ritmes en stemfragmenten, tussen indie, elektronica en krautrock.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/11/nieuwe-single-aaron-rowe-what-a-life/"
+   "url": "https://www.dansendeberen.be/2026/12/11/nieuwe-single-i-believe-in-my-mess-wipe-out-the-60s/"
+  },
+  {
+   "titel": "Isabèl Usher in Trix: sterke stem, tam publiek",
+   "samenvatting": "De jonge Nederlandstalige zangeres uit Assen speelde in Trix Club in Antwerpen. De recensent prees haar stem en gitaarwerk, maar miste een echte climax.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/13/isabel-usher-trix-club-waar-rook-is-is-niet-per-se-vuur/"
   },
   {
    "titel": "MASSE: 'Can't Cry', derde single van het debuutalbum Head Guiding",
    "samenvatting": "Soloproject van PREKOWSKI-gitarist Wout Van Tieghem. Het nummer start ingetogen en wordt halverwege flink rockiger; het album verschijnt op 17 mei 2027.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/11/nieuwe-single-masse-cant-cry/"
-  },
-  {
-   "titel": "kelkelkel debuteert met 'Wet Polaroid'",
-   "samenvatting": "Debuutsingle van kelkelkel, op 10 december gepost op Dansende Beren.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/10/debuutsingle-kelkelkel-wet-polaroid/"
   },
   {
    "titel": "Michiel Libberecht debuteert met 'Adrienne'",
@@ -204,28 +191,46 @@
  ],
  "fire": [
   {
-   "titel": "FIRE in België: waarom de meeste Belgen aanvaarden tot 67 te werken",
-   "samenvatting": "Curvo zet uiteen wat financiële onafhankelijkheid en vroeg stoppen concreet vraagt in Belgische context en welke spaarquote erbij hoort.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
+   "titel": "'Ik geloof dat FIRE haalbaar is voor Jan Modaal'",
+   "samenvatting": "Spaarvarkens volgt Stefan Willems: FIRE begint met minder uitgeven, maar daarna zijn extra inkomsten nodig, zoals extra werkuren of schrijven met een gunstig auteursrechtenregime. Concrete bedragen noemt het artikel niet.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
+  },
+  {
+   "titel": "Wat is FIRE, en wat is het niet?",
+   "samenvatting": "FIRE draait om vermogen opbouwen tot het rendement je uitgaven dekt, niet om snel rijk worden. De auteur rekent realistisch met zo'n 7% per jaar op een gespreide ETF-portefeuille en waarschuwt voor beloftes van 10% of meer.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/wat-is-fire-en-wat-is-het-niet"
+  },
+  {
+   "titel": "Dividend fiscaal slim incasseren",
+   "samenvatting": "Op de eerste 800 euro aan dividenden kan je via codes 1437 en 2437 in je belastingbrief tot 240 euro roerende voorheffing terugvragen. Een verdubbeling van 15% naar 30% zou over 40 jaar meer dan 150.000 euro rendement kosten.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/fiscaal-voordelig-je-dividend-incasseren"
+  },
+  {
+   "titel": "4 nadelen van vervroegd pensioen",
+   "samenvatting": "Minder pensioenopbouw, een inkomensgat tot de pensioenleeftijd, beleggingsrisico rond de stopdatum en verlies van structuur. Het voorbeeld rekent op zo'n 180.000 euro voor vijf overbruggingsjaren bij 3.000 euro netto per maand (Nederlandse cijfers).",
+   "bron": "The Happy Investors",
+   "url": "https://thehappyinvestors.nl/nadelen-vervroegd-pensioen/"
+  },
+  {
+   "titel": "FIRE volgens Test-Aankoop: vrijheid, geen rijkdom",
+   "samenvatting": "Je bouwt genoeg vermogen op om niet meer van een vaste job af te hangen, eventueel met deeltijds werk. Vroeg beginnen en passief inkomen zoals dividend, huur of coupons helpen daarbij.",
+   "bron": "Test-Aankoop",
+   "url": "https://www.test-aankoop.be/invest/lexicon/f/fire"
+  },
+  {
+   "titel": "F.I.R.E. en het belang van je spaarpercentage",
+   "samenvatting": "Hoe sneller je een groot deel van je inkomen opzij zet, hoe korter de weg naar financiële onafhankelijkheid.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/f-i-r-e-en-het-belang-van-je-spaarpercentage"
   },
   {
    "titel": "Financiële vrijheid in België: hoe begin je eraan?",
    "samenvatting": "Een gids over de stappen richting financiële vrijheid: sparen, beleggen en je uitgaven in kaart brengen.",
    "bron": "Curvo",
    "url": "https://curvo.eu/nl/artikel/financiele-vrijheid-belgie"
-  },
-  {
-   "titel": "Dreigt een dubbele meerwaardebelasting voor de fondsenbelegger?",
-   "samenvatting": "Spaarvarkens bekijkt wat de nieuwe meerwaardebelasting kan betekenen voor wie met fondsen of ETF's naar financiële onafhankelijkheid werkt.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/dreigt-een-dubbele-meerwaardebelasting-voor-de-brave-fondsenbelegger"
-  },
-  {
-   "titel": "ETF kopen? Hou dan rekening met de fiscus",
-   "samenvatting": "Welke belastingen en taksen spelen mee als je ETF's koopt, een basis voor elke FIRE-berekening in België.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/etf-kopen-hou-dan-rekening-met-de-fiscus"
   },
   {
    "titel": "Tim Nijsmans deelt zijn drie ETF's",
@@ -238,24 +243,6 @@
    "samenvatting": "Een Vlaamse particuliere belegger blikt terug op zijn aanpak en resultaten.",
    "bron": "Spaarvarkens",
    "url": "https://spaarvarkens.be/pascal-paepen-2025-was-mijn-allerbeste-beleggingsjaar-ooit"
-  },
-  {
-   "titel": "Stefan Willems over FIRE op de VRT",
-   "samenvatting": "Spaarvarkens bespreekt het optreden van Stefan Willems over FIRE bij de VRT.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/stefan-willems-op-vrt-over-fire"
-  },
-  {
-   "titel": "Financieel onafhankelijk: hoeveel moet je sparen?",
-   "samenvatting": "Spaarvarkens rekent voor welke spaarquote je nodig hebt om financieel onafhankelijk te worden.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/financieel-onafhankelijk-hoeveel-sparen"
-  },
-  {
-   "titel": "Rentenieren in het buitenland en dividendaristocraten",
-   "samenvatting": "Interview met Patrick Verlee over vroeg rentenieren in het buitenland en beleggen in dividendaristocraten.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/interview-patrick-verlee-over-rentenieren-in-het-buitenland-en-dividendaristocraten"
   }
  ],
  "optredens": [
@@ -1282,7 +1269,7 @@
   }
  ],
  "gezondheid": {
-  "streak": 32,
+  "streak": 0,
   "laatste": {
    "datum": "2026-12-13",
    "stappen": 9821.0,
@@ -1295,17 +1282,17 @@
    "opstaan": "06:35"
   },
   "week": {
-   "stappen": 9542.5,
-   "slaap": 7.03,
-   "hrv": 57.5,
-   "rhr": 47.57,
-   "water": 2.46,
-   "diep": 37.79,
-   "rem": 108.43,
-   "dagen": 14,
+   "stappen": 9686.38,
+   "slaap": 6.93,
+   "hrv": 57.69,
+   "rhr": 47.54,
+   "water": 2.5,
+   "diep": 37.31,
+   "rem": 107.08,
+   "dagen": 13,
    "sportdagen": 2,
-   "alcoholvrij": 14,
-   "koffie": 0.86,
+   "alcoholvrij": 13,
+   "koffie": 0.92,
    "stappen10k": 6,
    "water3l": 1
   },
@@ -1317,10 +1304,6 @@
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-11-30",
-     "v": 7672.0
-    },
     {
      "d": "2026-12-01",
      "v": 12051.0
@@ -1376,13 +1359,13 @@
     {
      "d": "2026-12-14",
      "v": null
+    },
+    {
+     "d": "2026-12-15",
+     "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-11-30",
-     "v": 8.28
-    },
     {
      "d": "2026-12-01",
      "v": 6.04
@@ -1438,13 +1421,13 @@
     {
      "d": "2026-12-14",
      "v": null
+    },
+    {
+     "d": "2026-12-15",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-11-30",
-     "v": 55.0
-    },
     {
      "d": "2026-12-01",
      "v": 57.0
@@ -1500,13 +1483,17 @@
     {
      "d": "2026-12-14",
      "v": null
+    },
+    {
+     "d": "2026-12-15",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Slaap steeg naar 7,3 u per nacht (week ervoor 6,8 u).",
-   "HRV zakte van 62 naar 53; de week ervoor telde de uitschieter van 115 op 4 dec mee.",
-   "Stappen daalden naar 8.100 per dag bij rustige zwembaddagen; water steeg naar 2,6 l."
+   "Slaap steeg naar gemiddeld 7,3 uur, tegenover 6,5 uur de week ervoor.",
+   "HRV zakte naar 53; de uitschieter van 115 op 4 dec vertekende het vorige gemiddelde.",
+   "Minder stappen (±8.100 per dag) in de rustige zwembaddagen: slaap wint, beweging blijft het aandachtspunt."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
