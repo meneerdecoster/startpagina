@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15T04:55:00+07:00",
+ "bijgewerkt": "2026-12-16T04:40:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -35,127 +35,149 @@
   "Colombia",
   "Ierland",
   "Senegal",
-  "IJsland"
+  "IJsland",
+  "Nigeria"
  ],
  "nieuws": [
   {
-   "titel": "Jade (10) danst voor de koningin",
-   "samenvatting": "Jade is slechthorend en danste met gebarentaal op een kerstgala. Het publiek was erg blij, en zelfs koningin Máxima werd emotioneel.",
+   "titel": "Zo zien onze nieuwe geldbriefjes eruit",
+   "samenvatting": "Het Jeugdjournaal laat zien hoe de nieuwe geldbriefjes eruitzien. Benieuwd? Kijk maar eens mee!",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2643599"
+   "url": "https://jeugdjournaal.nl/artikel/2643849-zo-zien-onze-nieuwe-geldbriefjes-eruit"
   },
   {
-   "titel": "Wat wordt het Kinderwoord van het Jaar?",
-   "samenvatting": "Karrewiet kiest het woord dat Vlaamse kinderen dit jaar het vaakst gebruikten. De vijf kanshebbers zijn aura, bro, clock it, faah en tuff.",
-   "bron": "VRT / Ketnet",
-   "url": "https://www.vrt.be/nl/ketnet-voor-ouders/nieuws-van-ketnet-en-ketnet-junior/dit-zijn-de-kanshebbers-voor-het-kinderwoord-van-het-jaar"
+   "titel": "Kamerleden zingen samen in een koor",
+   "samenvatting": "Politici die samen zingen in plaats van vergaderen. Het Jeugdjournaal vertelt over het koor.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2644039"
+  },
+  {
+   "titel": "Premier van Gibraltar neemt afscheid met een dans",
+   "samenvatting": "De premier van Gibraltar zei dag met een dans uit een bekende film.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/artikel/2643777-premier-van-gibraltar-neemt-afscheid-met-dans-uit-bekende-film"
   },
   {
    "titel": "De dikste eikenboom van Nederland is omgevallen",
    "samenvatting": "De eik in Laren was ongeveer 450 jaar oud. Waarschijnlijk konden de wortels de zware boom niet meer dragen.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2643763"
-  },
-  {
-   "titel": "De week van Karrewiet: het nieuws van 7 tot 11 december",
-   "samenvatting": "Kijk in één keer terug naar het kindernieuws van de afgelopen week.",
-   "bron": "VRT / Karrewiet",
-   "url": "https://www.vrt.be/vrtmax/a-z/de-week-van-karrewiet/2026/de-week-van-karrewiet-d20261212/"
   }
  ],
  "dieren": [
   {
-   "titel": "Babycapibara's in Loro Parque",
+   "titel": "Vijf babycapibara's geboren in een dierenpark",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=KEjDiUSDg7I",
+   "url": "https://www.youtube.com/watch?v=Tm5Y2vMKePs",
    "soort": "video"
   },
   {
-   "titel": "Twee pluizige pinguïnkuikens bij hun eerste check-up",
+   "titel": "Rode panda-jongen spelen en klimmen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=ZT69hcnrI-Q",
+   "url": "https://www.youtube.com/watch?v=TB43jZVgw4E",
    "soort": "video"
   },
   {
-   "titel": "Schattige kittens spelen samen",
+   "titel": "Schattige babyotter speelt met een steentje",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=g7t6N112080",
+   "url": "https://www.youtube.com/watch?v=rcjgxyphjhk",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-15",
-  "naam": "IJsland",
-  "hoofdstad": "Reykjavik",
-  "vlag": "🇮🇸",
-  "iso2": "is",
-  "iso": "352",
-  "lat": 64.96,
-  "lon": -19.02,
-  "inwoners": "ongeveer 400.000",
+  "datum": "2026-12-16",
+  "naam": "Nigeria",
+  "hoofdstad": "Abuja",
+  "vlag": "🇳🇬",
+  "iso2": "ng",
+  "iso": "566",
+  "lat": 9.08,
+  "lon": 8.68,
+  "inwoners": "ongeveer 220 miljoen",
   "weetjes": [
-   "In IJsland zitten veel vulkanen en warme bronnen, en veel huizen worden verwarmd met warm water uit de grond.",
-   "Er leven in IJsland geen muggen.",
-   "IJsland is een eiland in de Atlantische Oceaan, ten noordwesten van Europa. Er is geen buurland."
+   "Nigeria heeft meer inwoners dan elk ander land in Afrika.",
+   "De hoofdstad is Abuja, niet de bekende grote stad Lagos. In het land worden honderden talen gesproken.",
+   "Nigeria ligt in West-Afrika, aan de Atlantische Oceaan. Buurlanden zijn onder andere Benin, Niger, Tsjaad en Kameroen."
   ]
  },
  "raadsel": {
-  "vraag": "Wat wordt natter terwijl het iets anders droog maakt?",
-  "oplossing": "handdoek",
-  "uitleg": "Een handdoek neemt het water van je lijf op, dus de handdoek zelf wordt nat."
+  "vraag": "Wat kan je breken zonder het aan te raken?",
+  "oplossing": "een belofte",
+  "uitleg": "Een belofte breek je door je er niet aan te houden. Je hoeft er niets voor aan te raken.",
+  "opties": [
+   "een ei",
+   "een belofte",
+   "een glas"
+  ]
  },
  "mensen": [
   {
-   "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Het Beste Moet Nog Komen'",
+   "label": "Camille",
+   "titel": "Camille: 'Insomnia'",
    "samenvatting": "Bekijk de officiële videoclip van dit nummer.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=sB6mOJdrxGY",
-   "video": "https://www.youtube.com/watch?v=sB6mOJdrxGY"
+   "url": "https://www.youtube.com/watch?v=hLp60RQZH5g",
+   "video": "https://www.youtube.com/watch?v=hLp60RQZH5g"
+  },
+  {
+   "label": "Pommelien Thijs",
+   "titel": "Pommelien Thijs: 'Wachten op Gedoe'",
+   "samenvatting": "Bekijk de officiële videoclip van dit nummer.",
+   "bron": "YouTube",
+   "url": "https://www.youtube.com/watch?v=VvTcUUxjsDM",
+   "video": "https://www.youtube.com/watch?v=VvTcUUxjsDM"
   },
   {
    "label": "Aaron Blommaert",
-   "titel": "Aaron Blommaert: 'EGOTRIP'",
-   "samenvatting": "Bekijk de videoclip van dit nummer.",
+   "titel": "Aaron Blommaert: 'WIE?'",
+   "samenvatting": "Bekijk de lyric video van dit nummer.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=PFjj4H5Etvg",
-   "video": "https://www.youtube.com/watch?v=PFjj4H5Etvg"
+   "url": "https://www.youtube.com/watch?v=UOpCqr2R2HU",
+   "video": "https://www.youtube.com/watch?v=UOpCqr2R2HU"
+  },
+  {
+   "label": "Maksim",
+   "titel": "Maksim: 'Als Ik Voor Jou Kon Kiezen'",
+   "samenvatting": "Bekijk de video van dit nummer.",
+   "bron": "YouTube",
+   "url": "https://www.youtube.com/watch?v=nfAw86BJZgw",
+   "video": "https://www.youtube.com/watch?v=nfAw86BJZgw"
   }
  ],
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Ida! ☀️",
-   "sub": "Vandaag reis je naar IJsland, het eiland van vulkanen.",
+   "sub": "Vandaag reis je naar Nigeria en maak je een pluizige ijsbeer.",
    "iconen": [
     "☀️",
-    "🌋",
-    "🧊",
-    "📚",
-    "🐾",
-    "🎨"
+    "🐻‍❄️",
+    "🌍",
+    "🐼",
+    "🎨",
+    "📚"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🌈",
-   "sub": "Kijk naar schattige babydieren en lees over IJsland.",
+   "titel": "Goeiemiddag Ida! 🌍",
+   "sub": "Kijk naar babyotters en rode pandajongen en ontdek Nigeria.",
    "iconen": [
-    "🌈",
-    "🍅",
-    "🐧",
-    "🎨",
     "🌍",
+    "🦦",
+    "🐼",
+    "🍝",
+    "🎨",
     "⭐"
    ]
   },
   "avond": {
    "titel": "Fijne avond, Ida! 🌙",
-   "sub": "Los het raadsel op en knutsel een kerstman van wattenschijfjes.",
+   "sub": "Kan jij het raadsel over de belofte oplossen?",
    "iconen": [
     "🌙",
-    "🎅",
     "🧩",
     "🎶",
+    "🍝",
     "⭐",
     "🍵"
    ]
@@ -174,52 +196,53 @@
   }
  },
  "knutsel": {
-  "titel": "Een kerstman van wattenschijfjes",
-  "intro": "Van een wattenschijfje maak je een zachte, ronde baard voor je eigen kerstman.",
+  "titel": "IJsbeer van een papieren bord",
+  "intro": "Met wat watjes maak je een zachte, pluizige ijsbeer.",
   "materiaal": [
-   "Rood en roze karton",
-   "Wattenschijfjes",
+   "Een papieren bord",
+   "Watten of wattenbolletjes",
    "Lijm",
-   "Schaar",
-   "Een zwarte stift"
+   "Twee wiebeloogjes (of zwarte papiertjes)",
+   "Een zwarte pompon (of zwart papiertje)"
   ],
   "stappen": [
-   "Knip uit rood karton een grote muts-driehoek en uit roze karton een rond gezichtje.",
-   "Plak het gezichtje onder de muts.",
-   "Plak een wattenschijfje onder het gezichtje als baard.",
-   "Plak een klein stukje watten onderaan de muts en op de punt.",
-   "Teken met de stift twee oogjes. Klaar!"
+   "Scheur de watten in stukjes en rol er kleine bolletjes van.",
+   "Plak de eerste bol op het papieren bord.",
+   "Plak zo bolletjes rondom, tot het bord een pluizige vacht heeft.",
+   "Maak in het midden een grotere bol voor de snuit.",
+   "Plak twee bollen aan de zijkanten als oren.",
+   "Plak de oogjes erop en de zwarte pompon als neus."
   ],
-  "tip": "Hang je kerstman voor het raam of aan de kerstboom.",
-  "url": "https://www.kidsproof.nl/utrecht/blog/10-x-kerstknutsels-met-kinderen",
-  "bron": "Kidsproof"
+  "tip": "Hang je ijsbeer aan de muur of gebruik hem als kaartje.",
+  "url": "https://www.easypeasyandfun.com/paper-plate-polar-bear-craft/",
+  "bron": "Easy Peasy and Fun"
  },
  "eten": {
-  "titel": "Veggie balletjes in tomatensaus",
-  "intro": "Zachte balletjes van rijst en groenten in een lekkere tomatensaus.",
+  "titel": "Pasta met kip, spinazie en tomaat",
+  "intro": "Een snelle pasta met zachte kip, verse spinazie en een lekkere tomatensaus.",
   "ingredienten": [
-   "250 g bruine rijst, gekookt en afgekoeld",
-   "120 g wortel",
-   "120 g courgette",
-   "1 sjalot",
+   "300 g volkorenpasta",
+   "300 g kipfilet",
+   "200 g verse spinazie",
+   "400 g tomatenblokjes (blik)",
+   "1 ui",
    "2 tenen look",
-   "80 g geraspte Parmezaanse kaas",
-   "2 eieren",
-   "2 blikken tomatenblokjes (of 1 blik en 400 ml passata)",
-   "10 blaadjes basilicum",
-   "Italiaanse kruiden, peper, zout, olijfolie"
+   "2 el olijfolie",
+   "50 g geraspte kaas",
+   "Peper en zout",
+   "Een paar blaadjes basilicum"
   ],
   "stappen": [
-   "Rasp de wortel en courgette en knijp het vocht eruit.",
-   "Bak de groenten met de gesnipperde sjalot en look 5 minuten, met hulp van een volwassene.",
-   "Meng met de rijst, de kaas en de eieren tot een stevig beslag. Laat het een uur in de koelkast rusten.",
-   "Warm de tomaten met basilicum en kruiden 20 minuten in een pan, met hulp van een volwassene.",
-   "Vorm balletjes en bak ze 25 minuten in een oven van 180 °C, met hulp van een volwassene.",
-   "Leg de balletjes in de saus. Lekker met puree, pasta of brood."
+   "Kook de pasta volgens de verpakking, met hulp van een volwassene.",
+   "Snijd de kip in kleine stukjes en de ui fijn.",
+   "Bak de ui en de kip in olijfolie tot de kip gaar is, met hulp van een volwassene.",
+   "Voeg de look, de tomatenblokjes en wat peper en zout toe en laat 10 minuten pruttelen.",
+   "Roer de spinazie erdoor tot ze slinkt en meng de pasta erdoor.",
+   "Strooi de kaas en wat basilicum erover."
   ],
-  "tip": "Het recept gebruikt rode wijn in de saus: laat die weg of vervang hem door een scheutje bouillon.",
-  "url": "https://njam.tv/recepten/veggie-balletjes-in-tomatensaus",
-  "bron": "Njam!"
+  "tip": "Je kan de kip vervangen door kikkererwten voor een vegetarische versie.",
+  "url": "https://www.libelle-lekker.be/bekijk-recept/90195/pasta-met-kip-spinazie-en-tomaat",
+  "bron": "Libelle Lekker"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -252,6 +275,7 @@
   "Ovenschotel met gehaktballetjes en groenten",
   "Traybake met kikkererwten en groenten",
   "Romige penne met kip, courgette en spinazie",
-  "Veggie balletjes in tomatensaus"
+  "Veggie balletjes in tomatensaus",
+  "Pasta met kip, spinazie en tomaat"
  ]
 }
