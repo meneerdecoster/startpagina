@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15T04:20:00+07:00",
+ "bijgewerkt": "2026-12-16T04:20:00+07:00",
  "vandaag": [
   {
    "bron": "Mich",
@@ -9,36 +9,58 @@
    "wat": "Verblijf in Rawai Palm Beach Resort (Phuket) t/m 17 dec"
   },
   {
+   "bron": "Samen",
+   "datum": "2026-12-17",
+   "tijd": "09:00",
+   "wanneer": "Do 17 dec, 09:00 (BE)",
+   "wat": "Oma vragen of de sleutel van de auto zeker in het vakantiehuisje ligt"
+  },
+  {
    "bron": "Mich",
-   "datum": "2026-12-15",
-   "wanneer": "Di 15 dec",
-   "wat": "Vietnam e-arrival (PAI) invullen voor 4 personen"
+   "datum": "2026-12-17",
+   "tijd": "10:00",
+   "wanneer": "Do 17 dec, 10:00 (BE)",
+   "wat": "Check terugbetaling Europ Assistance"
+  },
+  {
+   "bron": "Samen",
+   "datum": "2026-12-17",
+   "tijd": "10:00",
+   "wanneer": "Do 17 dec, 10:00 (BE)",
+   "wat": "Arianne filmpje sturen van miauw vloerverwarming"
   },
   {
    "bron": "ETF",
    "datum": "2026-12-17",
    "wanneer": "Do 17 dec",
    "wat": "ECB, Bank of England en Bank of Japan beslissen over de rente: raakt je obligatie-ETF"
+  },
+  {
+   "bron": "Mich",
+   "datum": "2026-12-17",
+   "tot": "2026-12-20",
+   "wanneer": "Do 17 – Zo 20 dec",
+   "wat": "Verblijf in Hanoi Family Homestay (Hanoi) t/m 20 dec"
   }
  ],
  "markten": [
   {
-   "titel": "Week van de centrale banken: ECB, BoE en BoJ beslissen donderdag over de rente",
-   "samenvatting": "Na de Fed-verhoging verwachten analisten donderdag 17 dec een ECB-verhoging van 0,25 punt naar 2,75% en ook een stap van de Bank of England en de Bank of Japan. De week opent met de G20 in Miami en de cijfers van Oracle, een test voor de AI-aandelen. Raakt je obligatie-ETF en je wereld-aandelen-ETF.",
-   "bron": "Saxo",
-   "url": "https://www.home.saxo/en-gb/content/articles/equities/uk-week-ahead-14-18-dec-11122026"
+   "titel": "Nvidia schort leveringen aan Chinese klanten op, Dow zakt ruim 500 punten",
+   "samenvatting": "Volgens twee bronnen legt Nvidia de levering van vier producten aan China stil; het aandeel zakte tot ongeveer 120 dollar. De Dow verloor tijdelijk ruim 500 punten, de S&P 500 hield zich beter. Raakt je wereld-aandelen-ETF, want Nvidia weegt zwaar door in AI-aandelen.",
+   "bron": "De Belegger",
+   "url": "https://www.debelegger.nl/post/dow-jones-verliest-even-500-punten-en-nvidia-zakt-naar-de-laagste-koers-in-een-jaar"
   },
   {
-   "titel": "Bitcoin zakt verder naar ongeveer 46.900 dollar",
-   "samenvatting": "Maandagochtend (5.45 u ET) stond bitcoin op 46.886 dollar, 1,6% lager dan een dag eerder. Fortune schrijft ook over de quantumdreiging voor de beveiliging van bitcoin. Raakt je bitcoinpositie rechtstreeks.",
-   "bron": "Fortune",
-   "url": "https://fortune.com/article/price-of-bitcoin-12-14-2026/"
+   "titel": "Amerikaanse producentenprijzen dalen in november, kerninflatie blijft hoog",
+   "samenvatting": "De producentenprijzen zakten 0,1% door goedkopere benzine, maar zonder voeding en energie steeg het cijfer 0,4%. Op jaarbasis is het 5,7% (vorige maand 6,3%). Donderdag beslist de ECB over de rente: dat bepaalt de koers van je obligatie-ETF.",
+   "bron": "De Belegger",
+   "url": "https://www.debelegger.nl/post/amerikaanse-producentenprijzen-november-benzine-kerninflatie-fed"
   },
   {
-   "titel": "Wall Street sluit de week lager af, maar chipaandelen veren op",
-   "samenvatting": "Op vrijdag 11 dec daalde de Dow 0,3% naar 48.994, steeg de S&P 500 0,3% naar 7.066 en won de Nasdaq 1,1%, dankzij chipaandelen (+4,2%) en lagere olieprijzen. Alle drie eindigden de week toch in het rood na de uitverkoop van donderdag. Raakt je wereld-aandelen-ETF.",
-   "bron": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+   "titel": "Bitcoin herstelt naar ongeveer 48.000 dollar, ETF's trekken weer geld aan",
+   "samenvatting": "Na de Fed-verhoging naar 4,00–4,25% zakte bitcoin eerst, maar de koers klom in een week bijna 10%. De Amerikaanse bitcoin-ETF's haalden netto zo'n 571 miljoen dollar op. De angstindex staat nog extreem laag (7 op 100). Raakt je bitcoin.",
+   "bron": "Cryptoticker",
+   "url": "https://cryptoticker.io/nl/cryptomarkt-week-50-2026-bitcoin-fed/"
   },
   {
    "titel": "Zilver sluit de week op 43,84 dollar, goud op 3.732",
@@ -49,90 +71,90 @@
  ],
  "tech": [
   {
-   "label": "Milieutech",
-   "titel": "Membraan met palladium breekt 'eeuwige chemicaliën' af in plaats van ze te filteren",
-   "samenvatting": "Onderzoekers van Arizona State University lieten PFAS 58 dagen aan een stuk door door een gecoat membraan lopen. Meer dan 90% van zes geteste PFAS-stoffen verdween, en ongeveer 83% van het fluor werd afgebroken.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm"
-  },
-  {
-   "label": "Chips",
-   "titel": "Eén chip met minuscule ringen maakt rood, groen en blauw licht uit onzichtbaar laserlicht",
-   "samenvatting": "Bij het Joint Quantum Institute zetten chips met een raster van micro-ringen infraroodlicht zonder verwarming of bijsturen om in drie kleuren. Alle zes geteste chips van dezelfde wafer werkten, wat betrouwbare fotonica dichterbij brengt.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
-  },
-  {
-   "label": "Ruimte",
-   "titel": "NASA en Northrop Grumman bouwen extra raketmotor om Orion in een baan rond de Maan te brengen",
-   "samenvatting": "Een kick stage op basis van de CASTOR 30B moet Orion naar een lage maanbaan duwen voor de ontmoeting met een lander, met een bemande maanlanding gericht op 2028. De productie in Utah wordt hiervoor herstart.",
-   "bron": "NASA",
-   "url": "https://nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis"
+   "label": "AI",
+   "titel": "Google toont Nano Banana 3: beelden met lagen en bewerkbare SVG",
+   "samenvatting": "Het nieuwe beeldmodel van Google werkt met lagen en transparante achtergronden en kan bewerkbare SVG-bestanden uitspuwen, zodat je het resultaat zelf kan verder aanpassen.",
+   "bron": "Google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
   },
   {
    "label": "Robotica",
-   "titel": "Humanoïde robot Calvin verplaatst twee uur lang 2.000 kg lading zonder fout",
-   "samenvatting": "Het Franse Wandercraft liet de robot autonoom totes van 25 kg verplaatsen, met naar eigen zeggen plaatsingsnauwkeurigheid onder een centimeter. Het is een demonstratie van het bedrijf zelf, nog niet onafhankelijk getest.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/ai-robotics/wandercraft-calvin-humanoid-robot-video"
+   "titel": "Black Forest Labs neemt robotica-bedrijf mimic over",
+   "samenvatting": "Het AI-beeldbedrijf stapt in robotica door het Zwitserse mimic robotics over te nemen, met meer dan 60 nieuwe medewerkers. Het bedrijf noemt dit zelf zijn grootste verhaal van de maand.",
+   "bron": "Black Forest Labs",
+   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
   },
   {
-   "label": "Chemie × AI",
-   "titel": "MIT-model ICEBERG 2.0 raadt onbekende moleculen op basis van hun brokstukken",
-   "samenvatting": "Het model voorspelt hoe moleculen uiteenvallen en vergelijkt dat met metingen. In de top tien voorspellingen zat het juiste molecuul tot in 92% van de gevallen.",
-   "bron": "MIT News",
-   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+   "label": "Kosmologie",
+   "titel": "Een van de grootste aannames over donkere materie is mogelijk fout",
+   "samenvatting": "Een nieuwe studie zet vraagtekens bij een aanname die in veel modellen van donkere materie zit. Het is onderzoek, geen bewijs: andere teams moeten het nog bevestigen.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm"
+  },
+  {
+   "label": "Biotech",
+   "titel": "Onderzoekers vinden manier om verouderend bot te herstellen",
+   "samenvatting": "Wetenschappers beschrijven een aanpak om botverlies te vertragen en bot weer op te bouwen. Het gaat om vroeg onderzoek, nog niet om een behandeling voor patiënten.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
+  },
+  {
+   "label": "Geneeskunde",
+   "titel": "Bekend diabetesmiddel remt hartschadelijke ontsteking al na twee weken",
+   "samenvatting": "Een studie meldt dat een gewoon diabetesmedicijn binnen twee weken ontstekingen vermindert die het hart beschadigen. Voer het nog niet zelf in: het blijft onderzoek.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm"
   },
   {
    "label": "AI",
-   "titel": "Google lanceert 'Gemini Minis': kleine gespecialiseerde assistenten voor op het werk",
-   "samenvatting": "Persoonlijke Minis nemen terugkerende taken over binnen de rechten die je geeft, teamversies werken met meerdere collega's samen en starten eerst als preview.",
-   "bron": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
+   "titel": "Kyutai MIRAGE: open videomodellen die zelf beslissen wanneer ze iets zeggen",
+   "samenvatting": "Het Franse lab Kyutai brengt open streaming-modellen uit die tijdens een videostroom zelf kiezen wanneer ze reageren, wat realtime assistenten natuurlijker kan maken.",
+   "bron": "Kyutai",
+   "url": "https://kyutai.org/mirage"
   }
  ],
  "goednieuws": [
   {
-   "label": "Natuur",
-   "titel": "Seiwalvissen verdrievoudigd dankzij bescherming",
-   "samenvatting": "De populatie groeide van zo'n 15.000 volwassen dieren in de jaren zeventig naar ongeveer 45.000 na beschermingsmaatregelen.",
-   "bron": "Reuters",
-   "url": "https://www.reuters.com/business/environment/sei-whale-population-triples-after-protections-scientists-say-2026-12-03/"
+   "label": "Dieren",
+   "titel": "Eerste bevestigde mantarog-kraamkamer op de Malediven",
+   "samenvatting": "Duikers en onderzoekers bevestigden een kraamkamer van mantaroggen op de Malediven, de zesde bekende wereldwijd. Handig om die plek straks gericht te beschermen.",
+   "bron": "Divernet",
+   "url": "https://divernet.com/world-dives/indian-ocean/maldives-first-confirmed-manta-ray-nursery-revealed/"
   },
   {
    "label": "Energie",
-   "titel": "Duitse zonnepanelen leveren in 2026 meer dan 100 TWh",
-   "samenvatting": "Dat is bijna drie keer zoveel als tien jaar geleden.",
-   "bron": "pv magazine",
-   "url": "https://www.pv-magazine.com/2026/11/28/germanys-solar-generation-tops-100-twh-in-2026/"
+   "titel": "Grootste batterijschip ter wereld opgeleverd in Noorwegen",
+   "samenvatting": "De BRF Froan vaart op een batterij van 23,5 MWh, aangevuld met rotorzeilen en zonnepanelen. Zo gaat de bulkvaart een stuk schoner.",
+   "bron": "The Driven",
+   "url": "https://thedriven.io/2026/12/01/worlds-largest-battery-powered-bulk-carrier-officially-handed-over-complete-with-sails-and-solar-booster/"
   },
   {
-   "label": "Samenleving",
-   "titel": "Record: 8 miljoen Afrikanen minder zonder stroom in één jaar",
-   "samenvatting": "In 2025 kregen wereldwijd zo'n 30 miljoen mensen toegang tot elektriciteit. In Afrika ten zuiden van de Sahara daalde het aantal mensen zonder stroom met een record van 8 miljoen.",
-   "bron": "IEA",
-   "url": "https://www.iea.org/commentaries/a-record-number-of-people-in-africa-gained-electricity-access-in-2025"
+   "label": "Gezondheid",
+   "titel": "Engeland test bloedtest voor kankers waarvan de oorsprong onduidelijk is",
+   "samenvatting": "Naar verwachting wordt dit het eerste nationale programma van dit type: een gentest moet helpen vinden waar 'mysterieuze' kankers vandaan komen, zodat de behandeling gerichter kan.",
+   "bron": "The Guardian",
+   "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers"
   },
   {
    "label": "Klimaat",
-   "titel": "De VS passeert 300 gigawatt aan zonne-energie",
-   "samenvatting": "Texas installeerde in de eerste negen maanden van dit jaar 6,6 GW en staat bovenaan. Volgens Electrek kan de capaciteit binnen vijf jaar verdubbelen.",
-   "bron": "Electrek",
-   "url": "https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/"
+   "titel": "Warmtepompkubussen vervangen verwarming van een flatgebouw in één dag",
+   "samenvatting": "Een Duits woningbedrijf zet plug-and-play warmtepompen in om bestaande verwarming snel te vervangen, zonder dat bewoners lang overlast hebben.",
+   "bron": "pv magazine",
+   "url": "https://www.pv-magazine.com/2026/12/01/heat-pump-cubes-offer-plug-and-play-solution-for-residential-heating-retrofits/"
   },
   {
-   "label": "Dieren",
-   "titel": "Zonnepark in Saoedi-Arabië wordt thuis voor bedreigde zandgazellen",
-   "samenvatting": "38 zandgazellen werden uitgezet in een zonnepark van 505 hectare. De kudde moet tegen 2031 groeien tot ongeveer 600 dieren.",
-   "bron": "Arab News",
-   "url": "https://www.arabnews.com/saudi-arabia/saudi-solar-park-becomes-breeding-ground-for-threatened-gazelles-3004712"
+   "label": "Natuur",
+   "titel": "Wooleen Station in de Australische outback wordt natuurreservaat",
+   "samenvatting": "Dankzij een schenking uit het Verenigd Koninkrijk wordt Wooleen Station, ongeveer 489 vierkante mijl, beschermd als reservaat voor wilde dieren.",
+   "bron": "The Guardian",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation"
   },
   {
-   "label": "Samenleving",
-   "titel": "Zwitsers stemmen voor verbod op lawaaierig vuurwerk",
-   "samenvatting": "Bijna 60% van de kiezers was voor. Dat is goed nieuws voor mens en dier rond oudjaar.",
-   "bron": "Reuters",
-   "url": "https://www.reuters.com/world/swiss-vote-ban-noisy-fireworks-2026-11-29/"
+   "label": "Gezondheid",
+   "titel": "Rwanda haalt de hiv-doelen van UNAIDS dankzij gemeenschapstests",
+   "samenvatting": "Testen in de buurt en medicijnen voor zes maanden tegelijk hielpen Rwanda de 95-95-95-doelen te overtreffen.",
+   "bron": "Kenya Today",
+   "url": "https://kenya-today.com/report-rwanda-exceeds-unaids-959595-targets-through-community-testing-and-sixmonth-art-refills-38202/"
   }
  ],
  "sport": [
@@ -144,14 +166,20 @@
    "url": "https://www.voetbalkrant.com/nieuws/2026-12-14/rode-duivel-wint-eindelijk-eerste-trofee-eerste-van-een-lange-reeks"
   },
   {
-   "label": "Rode Duivels",
-   "titel": "Luis Enrique over Mika Godts: 'Wat hem ontbreekt? Niets'",
-   "samenvatting": "Na de derbywinst van PSG tegen Paris FC prees de trainer de 21-jarige Godts de hemel in.",
+   "label": "Royal Antwerp FC",
+   "titel": "Nainggolan trekt aan de alarmbel bij Antwerp",
+   "samenvatting": "Radja Nainggolan waarschuwt dat het zonder ingrepen 'héél lastig' wordt voor Antwerp, dat na de overname volop zoekt naar een nieuwe richting.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-14/rode-duivel-voorbestemd-voor-de-absolute-top-wat-hem-ontbreekt-niets"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-13/nainggolan-trekt-aan-alarmbel-anders-wordt-het-het-heel-lastig-voor-antwerp"
   }
  ],
  "opkomend": [
+  {
+   "titel": "Eosine: nieuwe single 'Faust'",
+   "samenvatting": "Eosine laat met 'Faust' een nieuwe single los, gisteren op Dansende Beren besproken.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/15/nieuwe-single-eosine-faust/"
+  },
   {
    "titel": "Steven Rodriguez: 'No Good'",
    "samenvatting": "Nieuwe single van de Amerikaanse zanger, bekend als Poseidon uit de EPIC-soundtrack. Een bluesrocknummer met stevige gitaar en zwoele percussie.",
@@ -159,37 +187,43 @@
    "url": "https://www.dansendeberen.be/2026/12/14/nieuwe-single-steven-rodriguez-no-good/"
   },
   {
-   "titel": "I Believe in My Mess: 'Wipe Out The 60's'",
-   "samenvatting": "Het Amsterdamse duo Frank van Praag en Geert de Groot maakt een collage vol sixtiessfeer, met gebutste ritmes en stemfragmenten, tussen indie, elektronica en krautrock.",
+   "titel": "Ruby Plume: 'Biggest Deal'",
+   "samenvatting": "Nieuwe single van Ruby Plume, die met 'Biggest Deal' de aandacht van Dansende Beren trok.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/11/nieuwe-single-i-believe-in-my-mess-wipe-out-the-60s/"
+   "url": "https://www.dansendeberen.be/2026/12/14/nieuwe-single-ruby-plume-biggest-deal/"
   },
   {
-   "titel": "Isabèl Usher in Trix: sterke stem, tam publiek",
-   "samenvatting": "De jonge Nederlandstalige zangeres uit Assen speelde in Trix Club in Antwerpen. De recensent prees haar stem en gitaarwerk, maar miste een echte climax.",
+   "titel": "Juliet Garrett: 'The Coffee Song'",
+   "samenvatting": "Juliet Garrett brengt met 'The Coffee Song' een nieuwe single uit.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/13/isabel-usher-trix-club-waar-rook-is-is-niet-per-se-vuur/"
+   "url": "https://www.dansendeberen.be/2026/12/10/nieuwe-single-juliet-garrett-the-coffee-song/"
   },
   {
-   "titel": "MASSE: 'Can't Cry', derde single van het debuutalbum Head Guiding",
-   "samenvatting": "Soloproject van PREKOWSKI-gitarist Wout Van Tieghem. Het nummer start ingetogen en wordt halverwege flink rockiger; het album verschijnt op 17 mei 2027.",
+   "titel": "Ão: 'Lagartinha'",
+   "samenvatting": "Ão komt met de single 'Lagartinha'.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/11/nieuwe-single-masse-cant-cry/"
+   "url": "https://www.dansendeberen.be/2026/12/08/nieuwe-single-ao-lagartinha/"
   },
   {
-   "titel": "Michiel Libberecht debuteert met 'Adrienne'",
-   "samenvatting": "Debuutsingle van Michiel Libberecht, een naam om in het oog te houden.",
+   "titel": "Kookaburra: 'Alfred'",
+   "samenvatting": "Kookaburra lanceert de single 'Alfred'.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/03/debuutsingle-michiel-libberecht-adrienne/"
-  },
-  {
-   "titel": "Frans Kalf met 'Mooie Dag'",
-   "samenvatting": "Nieuwe single van Frans Kalf, die in april 2027 ook live te zien is in Antwerpen.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/09/nieuwe-single-frans-kalf-mooie-dag/"
+   "url": "https://www.dansendeberen.be/2026/12/03/nieuwe-single-kookaburra-alfred/"
   }
  ],
  "fire": [
+  {
+   "titel": "De meeste Belgen accepteren dat ze tot 67 werken. Moet dat?",
+   "samenvatting": "Curvo zet het FIRE-idee in een Belgische context: wat als je er niet op wacht tot je 67 bent?",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
+  },
+  {
+   "titel": "Vroeg met pensioen: een compleet plan",
+   "samenvatting": "Saxo loopt stap voor stap door hoe je vervroegd met pensioen plant, van spaarquote tot beleggen.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-early-a-complete-guide-to-planning-ahead"
+  },
   {
    "titel": "'Ik geloof dat FIRE haalbaar is voor Jan Modaal'",
    "samenvatting": "Spaarvarkens volgt Stefan Willems: FIRE begint met minder uitgeven, maar daarna zijn extra inkomsten nodig, zoals extra werkuren of schrijven met een gunstig auteursrechtenregime. Concrete bedragen noemt het artikel niet.",
@@ -197,28 +231,22 @@
    "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
   },
   {
-   "titel": "Wat is FIRE, en wat is het niet?",
-   "samenvatting": "FIRE draait om vermogen opbouwen tot het rendement je uitgaven dekt, niet om snel rijk worden. De auteur rekent realistisch met zo'n 7% per jaar op een gespreide ETF-portefeuille en waarschuwt voor beloftes van 10% of meer.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/wat-is-fire-en-wat-is-het-niet"
+   "titel": "De FIRE-beweging: financieel vrij vóór je pensioen",
+   "samenvatting": "De Belegger legt uit wat de FIRE-beweging inhoudt en hoe beleggers ermee omgaan.",
+   "bron": "De Belegger",
+   "url": "https://www.debelegger.nl/post/fire-beweging-financieel-vrij-voor-je-pensioen"
   },
   {
-   "titel": "Dividend fiscaal slim incasseren",
-   "samenvatting": "Op de eerste 800 euro aan dividenden kan je via codes 1437 en 2437 in je belastingbrief tot 240 euro roerende voorheffing terugvragen. Een verdubbeling van 15% naar 30% zou over 40 jaar meer dan 150.000 euro rendement kosten.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/fiscaal-voordelig-je-dividend-incasseren"
+   "titel": "Financiële onafhankelijkheid en vroeg met pensioen: een gids",
+   "samenvatting": "Saxo verklaart de FIRE-varianten en wat je kapitaal en rendement ervoor moeten zijn.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/learn/guides/trading-strategies/financial-independence-retire-early-fire-a-guide"
   },
   {
-   "titel": "4 nadelen van vervroegd pensioen",
-   "samenvatting": "Minder pensioenopbouw, een inkomensgat tot de pensioenleeftijd, beleggingsrisico rond de stopdatum en verlies van structuur. Het voorbeeld rekent op zo'n 180.000 euro voor vijf overbruggingsjaren bij 3.000 euro netto per maand (Nederlandse cijfers).",
+   "titel": "Wat is financiële onafhankelijkheid? Eerste stappen",
+   "samenvatting": "The Happy Investors geeft uitleg over financiële onafhankelijkheid en waar je mee begint.",
    "bron": "The Happy Investors",
-   "url": "https://thehappyinvestors.nl/nadelen-vervroegd-pensioen/"
-  },
-  {
-   "titel": "FIRE volgens Test-Aankoop: vrijheid, geen rijkdom",
-   "samenvatting": "Je bouwt genoeg vermogen op om niet meer van een vaste job af te hangen, eventueel met deeltijds werk. Vroeg beginnen en passief inkomen zoals dividend, huur of coupons helpen daarbij.",
-   "bron": "Test-Aankoop",
-   "url": "https://www.test-aankoop.be/invest/lexicon/f/fire"
+   "url": "https://thehappyinvestors.nl/financiele-onafhankelijkheid-uitleg/"
   },
   {
    "titel": "F.I.R.E. en het belang van je spaarpercentage",
@@ -227,22 +255,16 @@
    "url": "https://spaarvarkens.be/f-i-r-e-en-het-belang-van-je-spaarpercentage"
   },
   {
-   "titel": "Financiële vrijheid in België: hoe begin je eraan?",
-   "samenvatting": "Een gids over de stappen richting financiële vrijheid: sparen, beleggen en je uitgaven in kaart brengen.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/financiele-vrijheid-belgie"
+   "titel": "FIRE: financieel onafhankelijk worden",
+   "samenvatting": "De Consumentenbond bekijkt of vroeg stoppen met werken realistisch is en wat de risico's zijn.",
+   "bron": "Consumentenbond",
+   "url": "https://www.consumentenbond.nl/pensioen/fire"
   },
   {
-   "titel": "Tim Nijsmans deelt zijn drie ETF's",
-   "samenvatting": "Een vermogensgids legt uit met welke drie ETF's hij zelf belegt, nuttig als inspiratie voor een eenvoudige portefeuille.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/tim-nijsmans-deelt-zijn-drie-etfs"
-  },
-  {
-   "titel": "Pascal Paepen: 'Mijn allerbeste beleggingsjaar ooit'",
-   "samenvatting": "Een Vlaamse particuliere belegger blikt terug op zijn aanpak en resultaten.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/pascal-paepen-2025-was-mijn-allerbeste-beleggingsjaar-ooit"
+   "titel": "Hoe word je financieel onafhankelijk?",
+   "samenvatting": "Raisin schetst een route naar financiële onafhankelijkheid, van sparen tot beleggen.",
+   "bron": "Raisin",
+   "url": "https://www.raisin.com/nl-nl/financieel-onafhankelijk/"
   }
  ],
  "optredens": [
@@ -1269,45 +1291,41 @@
   }
  ],
  "gezondheid": {
-  "streak": 0,
+  "streak": 34,
   "laatste": {
-   "datum": "2026-12-13",
-   "stappen": 9821.0,
-   "slaap": 6.75,
-   "hrv": 55.0,
-   "rhr": 48.0,
-   "water": 3.33,
+   "datum": "2026-12-15",
+   "stappen": 1276.0,
+   "slaap": 7.19,
+   "hrv": 45.0,
+   "rhr": 47.0,
+   "water": 3.58,
    "sporttype": null,
-   "bedtijd": "23:35",
-   "opstaan": "06:35"
+   "bedtijd": "00:10",
+   "opstaan": "07:53"
   },
   "week": {
-   "stappen": 9686.38,
-   "slaap": 6.93,
-   "hrv": 57.69,
-   "rhr": 47.54,
-   "water": 2.5,
-   "diep": 37.31,
-   "rem": 107.08,
-   "dagen": 13,
+   "stappen": 8702.0,
+   "slaap": 7.08,
+   "hrv": 55.36,
+   "rhr": 47.14,
+   "water": 2.64,
+   "diep": 38.07,
+   "rem": 107.93,
+   "dagen": 14,
    "sportdagen": 2,
-   "alcoholvrij": 13,
-   "koffie": 0.92,
-   "stappen10k": 6,
-   "water3l": 1
+   "alcoholvrij": 14,
+   "koffie": 1.0,
+   "stappen10k": 5,
+   "water3l": 3
   },
   "jaar": {
-   "dagen": 95,
-   "sport_pct": 40,
-   "water": 2.59,
-   "alcohol_week": 5.7
+   "dagen": 97,
+   "sport_pct": 39,
+   "water": 2.6,
+   "alcohol_week": 5.6
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-12-01",
-     "v": 12051.0
-    },
     {
      "d": "2026-12-02",
      "v": 12000.0
@@ -1354,22 +1372,22 @@
     },
     {
      "d": "2026-12-13",
-     "v": 9821.0
+     "v": 9947.0
     },
     {
      "d": "2026-12-14",
-     "v": null
+     "v": 6554.0
     },
     {
      "d": "2026-12-15",
+     "v": 1276.0
+    },
+    {
+     "d": "2026-12-16",
      "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-01",
-     "v": 6.04
-    },
     {
      "d": "2026-12-02",
      "v": 6.3
@@ -1408,7 +1426,7 @@
     },
     {
      "d": "2026-12-11",
-     "v": 7.54
+     "v": 6.63
     },
     {
      "d": "2026-12-12",
@@ -1420,18 +1438,18 @@
     },
     {
      "d": "2026-12-14",
-     "v": null
+     "v": 8.81
     },
     {
      "d": "2026-12-15",
+     "v": 7.19
+    },
+    {
+     "d": "2026-12-16",
      "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-01",
-     "v": 57.0
-    },
     {
      "d": "2026-12-02",
      "v": 55.0
@@ -1478,22 +1496,26 @@
     },
     {
      "d": "2026-12-13",
-     "v": 55.0
+     "v": 49.0
     },
     {
      "d": "2026-12-14",
-     "v": null
+     "v": 43.0
     },
     {
      "d": "2026-12-15",
+     "v": 45.0
+    },
+    {
+     "d": "2026-12-16",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Slaap steeg naar gemiddeld 7,3 uur, tegenover 6,5 uur de week ervoor.",
-   "HRV zakte naar 53; de uitschieter van 115 op 4 dec vertekende het vorige gemiddelde.",
-   "Minder stappen (±8.100 per dag) in de rustige zwembaddagen: slaap wint, beweging blijft het aandachtspunt."
+   "Slaap beter: gemiddeld 7,3 u tegenover 6,9 u de week ervoor, en meer water (2,8 l).",
+   "Stappen zakten naar ±6.900 per dag door rustige zwembaddagen; piek op 4 dec (16.000, roeien en kajakken).",
+   "HRV zakte op 14–15 dec naar 43–45: een beetje beweging en rust kunnen helpen."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
