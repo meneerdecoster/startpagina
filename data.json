@@ -1,13 +1,6 @@
 {
- "bijgewerkt": "2026-12-16T04:20:00+07:00",
+ "bijgewerkt": "2026-12-17T04:21:34+07:00",
  "vandaag": [
-  {
-   "bron": "Mich",
-   "datum": "2026-12-10",
-   "tot": "2026-12-17",
-   "wanneer": "Do 10 – Do 17 dec",
-   "wat": "Verblijf in Rawai Palm Beach Resort (Phuket) t/m 17 dec"
-  },
   {
    "bron": "Samen",
    "datum": "2026-12-17",
@@ -33,7 +26,7 @@
    "bron": "ETF",
    "datum": "2026-12-17",
    "wanneer": "Do 17 dec",
-   "wat": "ECB, Bank of England en Bank of Japan beslissen over de rente: raakt je obligatie-ETF"
+   "wat": "ECB beslist over de rente: economen verwachten een verhoging naar 2,75%. Raakt je obligatie-ETF"
   },
   {
    "bron": "Mich",
@@ -45,10 +38,10 @@
  ],
  "markten": [
   {
-   "titel": "Nvidia schort leveringen aan Chinese klanten op, Dow zakt ruim 500 punten",
-   "samenvatting": "Volgens twee bronnen legt Nvidia de levering van vier producten aan China stil; het aandeel zakte tot ongeveer 120 dollar. De Dow verloor tijdelijk ruim 500 punten, de S&P 500 hield zich beter. Raakt je wereld-aandelen-ETF, want Nvidia weegt zwaar door in AI-aandelen.",
-   "bron": "De Belegger",
-   "url": "https://www.debelegger.nl/post/dow-jones-verliest-even-500-punten-en-nvidia-zakt-naar-de-laagste-koers-in-een-jaar"
+   "titel": "ECB beslist vandaag over de rente: verhoging naar 2,75% verwacht",
+   "samenvatting": "Alle 73 door Reuters ondervraagde economen rekenen op +0,25 punt, van 2,50% naar 2,75%, met een inflatie van 3,7% in november. Bijna de helft denkt dat dit de laatste stap is. Raakt je obligatie-ETF rechtstreeks.",
+   "bron": "Raisin",
+   "url": "https://www.raisin.com/nl-nl/nieuws/ecb-renteverwachting-17-december-2026/"
   },
   {
    "titel": "Amerikaanse producentenprijzen dalen in november, kerninflatie blijft hoog",
@@ -57,113 +50,113 @@
    "url": "https://www.debelegger.nl/post/amerikaanse-producentenprijzen-november-benzine-kerninflatie-fed"
   },
   {
-   "titel": "Bitcoin herstelt naar ongeveer 48.000 dollar, ETF's trekken weer geld aan",
-   "samenvatting": "Na de Fed-verhoging naar 4,00–4,25% zakte bitcoin eerst, maar de koers klom in een week bijna 10%. De Amerikaanse bitcoin-ETF's haalden netto zo'n 571 miljoen dollar op. De angstindex staat nog extreem laag (7 op 100). Raakt je bitcoin.",
+   "titel": "Bitcoin ruim 47.000 dollar na einde van negen verliesweken",
+   "samenvatting": "Bitcoin sloot de week af op 47.568 dollar (+2,5%), de eerste winstweek na negen verliesweken. De angstindex staat op extreme angst (6 op 100). Raakt je bitcoin.",
    "bron": "Cryptoticker",
-   "url": "https://cryptoticker.io/nl/cryptomarkt-week-50-2026-bitcoin-fed/"
+   "url": "https://cryptoticker.io/nl/verliesreeks-voorbij-bitcoin-koers-47200-dollar/"
   },
   {
-   "titel": "Zilver sluit de week op 43,84 dollar, goud op 3.732",
-   "samenvatting": "Op vrijdag 11 dec steeg zilver 1,6% en goud 1,3%, een herstel na de zware verliezen na de Fed-verhoging van een dag eerder. Raakt je zilverpositie.",
+   "titel": "Zilver +1,95% naar 42,78 dollar, goud boven 3.700",
+   "samenvatting": "Op 15 dec steeg zilver naar 42,78 dollar per ounce en goud met 1% naar 3.704 dollar. De zilverpremie in Shanghai lag ruim 10% boven de westerse prijs. Raakt je zilverpositie.",
    "bron": "MetalCharts",
-   "url": "https://metalcharts.org/market-report/2026-12-11"
+   "url": "https://metalcharts.org/market-report/2026-12-15"
   }
  ],
  "tech": [
   {
+   "label": "Wiskunde × AI",
+   "titel": "OpenAI claimt bewijs van een open wiskundeprobleem (Beal's vermoeden)",
+   "samenvatting": "Een OpenAI-manuscript beweert Beal's Conjecture uit 1993 te bewijzen; de machineleesbare bestanden slaagden voor de formele controle van een MIT-wiskundige. De beoordeling door vakwiskundigen is nog niet af, dus voorlopig onbevestigd.",
+   "bron": "The Neuron",
+   "url": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/"
+  },
+  {
    "label": "AI",
-   "titel": "Google toont Nano Banana 3: beelden met lagen en bewerkbare SVG",
-   "samenvatting": "Het nieuwe beeldmodel van Google werkt met lagen en transparante achtergronden en kan bewerkbare SVG-bestanden uitspuwen, zodat je het resultaat zelf kan verder aanpassen.",
+   "titel": "OpenAI Skydive: ChatGPT bestuurt je Mac in real time",
+   "samenvatting": "Via spraak of tekst bedient ChatGPT je computer, volgens OpenAI zelf 10 keer sneller dan de huidige computer-use. Voorlopig enkel voor geselecteerde Pro- en Business-gebruikers op macOS.",
+   "bron": "OpenAI",
+   "url": "https://openai.com/index/meet-skydive/"
+  },
+  {
+   "label": "Wetenschap × AI",
+   "titel": "Google toont casestudies van Gemini 4 bij wetenschappelijk werk",
+   "samenvatting": "DeepMind laat zien hoe AI hielp bij een geverifieerd kwantumresultaat, eiwitontwerpen en simulatiesoftware. De voorbeelden bewijzen niet dat AI zelfstandig wetenschap bedrijft.",
    "bron": "Google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
   },
   {
-   "label": "Robotica",
-   "titel": "Black Forest Labs neemt robotica-bedrijf mimic over",
-   "samenvatting": "Het AI-beeldbedrijf stapt in robotica door het Zwitserse mimic robotics over te nemen, met meer dan 60 nieuwe medewerkers. Het bedrijf noemt dit zelf zijn grootste verhaal van de maand.",
-   "bron": "Black Forest Labs",
-   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
-  },
-  {
-   "label": "Kosmologie",
-   "titel": "Een van de grootste aannames over donkere materie is mogelijk fout",
-   "samenvatting": "Een nieuwe studie zet vraagtekens bij een aanname die in veel modellen van donkere materie zit. Het is onderzoek, geen bewijs: andere teams moeten het nog bevestigen.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm"
-  },
-  {
-   "label": "Biotech",
-   "titel": "Onderzoekers vinden manier om verouderend bot te herstellen",
-   "samenvatting": "Wetenschappers beschrijven een aanpak om botverlies te vertragen en bot weer op te bouwen. Het gaat om vroeg onderzoek, nog niet om een behandeling voor patiënten.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261209235639.htm"
+   "label": "Agents",
+   "titel": "Googles nieuwe Gemini-agent werkt op de achtergrond",
+   "samenvatting": "De agent voert taken uit in Google-apps en levert ochtendupdates. Gratis voor gebruikers in de VS, Canada, Australië en Zuid-Korea.",
+   "bron": "The Decoder",
+   "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
   },
   {
    "label": "Geneeskunde",
-   "titel": "Bekend diabetesmiddel remt hartschadelijke ontsteking al na twee weken",
-   "samenvatting": "Een studie meldt dat een gewoon diabetesmedicijn binnen twee weken ontstekingen vermindert die het hart beschadigen. Voer het nog niet zelf in: het blijft onderzoek.",
+   "titel": "Aminozuur arginine vermindert Alzheimer-schade bij muizen",
+   "samenvatting": "Japanse onderzoekers zagen minder amyloïde plaques en minder hersenontsteking bij muizen en fruitvliegen. Enkel dierproeven: voor mensen is nog niets aangetoond.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm"
+   "url": "https://sciencedaily.com/releases/2026/12/261214203101.htm"
   },
   {
-   "label": "AI",
-   "titel": "Kyutai MIRAGE: open videomodellen die zelf beslissen wanneer ze iets zeggen",
-   "samenvatting": "Het Franse lab Kyutai brengt open streaming-modellen uit die tijdens een videostroom zelf kiezen wanneer ze reageren, wat realtime assistenten natuurlijker kan maken.",
-   "bron": "Kyutai",
-   "url": "https://kyutai.org/mirage"
+   "label": "Materialen",
+   "titel": "Kunststof die warmte tegenhoudt én vlamvertragend is",
+   "samenvatting": "Onderzoekers van UMass Amherst verstoorden de atoomtrillingen die warmte doorgeven: 17% minder warmtegeleiding zonder sterkte of flexibiliteit te verliezen.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209235654.htm"
   }
  ],
  "goednieuws": [
   {
-   "label": "Dieren",
-   "titel": "Eerste bevestigde mantarog-kraamkamer op de Malediven",
-   "samenvatting": "Duikers en onderzoekers bevestigden een kraamkamer van mantaroggen op de Malediven, de zesde bekende wereldwijd. Handig om die plek straks gericht te beschermen.",
-   "bron": "Divernet",
-   "url": "https://divernet.com/world-dives/indian-ocean/maldives-first-confirmed-manta-ray-nursery-revealed/"
-  },
-  {
    "label": "Energie",
-   "titel": "Grootste batterijschip ter wereld opgeleverd in Noorwegen",
-   "samenvatting": "De BRF Froan vaart op een batterij van 23,5 MWh, aangevuld met rotorzeilen en zonnepanelen. Zo gaat de bulkvaart een stuk schoner.",
-   "bron": "The Driven",
-   "url": "https://thedriven.io/2026/12/01/worlds-largest-battery-powered-bulk-carrier-officially-handed-over-complete-with-sails-and-solar-booster/"
-  },
-  {
-   "label": "Gezondheid",
-   "titel": "Engeland test bloedtest voor kankers waarvan de oorsprong onduidelijk is",
-   "samenvatting": "Naar verwachting wordt dit het eerste nationale programma van dit type: een gentest moet helpen vinden waar 'mysterieuze' kankers vandaan komen, zodat de behandeling gerichter kan.",
-   "bron": "The Guardian",
-   "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers"
-  },
-  {
-   "label": "Klimaat",
-   "titel": "Warmtepompkubussen vervangen verwarming van een flatgebouw in één dag",
-   "samenvatting": "Een Duits woningbedrijf zet plug-and-play warmtepompen in om bestaande verwarming snel te vervangen, zonder dat bewoners lang overlast hebben.",
-   "bron": "pv magazine",
-   "url": "https://www.pv-magazine.com/2026/12/01/heat-pump-cubes-offer-plug-and-play-solution-for-residential-heating-retrofits/"
+   "titel": "Synagogen in de VS krijgen zonnepanelen: 300.000 dollar steun voor 8 gebouwen",
+   "samenvatting": "Een Joodse zonne-uitdaging steunt acht synagogen in zes staten; verwacht wordt ongeveer 96.000 dollar per jaar minder elektriciteitskosten.",
+   "bron": "Good Good Good",
+   "url": "https://www.goodgoodgood.co/articles/jewish-nonprofit-solar-power-hanukkah"
   },
   {
    "label": "Natuur",
-   "titel": "Wooleen Station in de Australische outback wordt natuurreservaat",
-   "samenvatting": "Dankzij een schenking uit het Verenigd Koninkrijk wordt Wooleen Station, ongeveer 489 vierkante mijl, beschermd als reservaat voor wilde dieren.",
-   "bron": "The Guardian",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation"
+   "titel": "Overbevissing in de VS op een historisch laag niveau",
+   "samenvatting": "Het aandeel overbeviste vissoorten in de Amerikaanse wateren is zo laag als nooit tevoren.",
+   "bron": "Information is Beautiful",
+   "url": "https://informationisbeautiful.net/beautifulnews/3009-us-fish-stocks-overfishing/"
   },
   {
    "label": "Gezondheid",
-   "titel": "Rwanda haalt de hiv-doelen van UNAIDS dankzij gemeenschapstests",
-   "samenvatting": "Testen in de buurt en medicijnen voor zes maanden tegelijk hielpen Rwanda de 95-95-95-doelen te overtreffen.",
-   "bron": "Kenya Today",
-   "url": "https://kenya-today.com/report-rwanda-exceeds-unaids-959595-targets-through-community-testing-and-sixmonth-art-refills-38202/"
+   "titel": "Kloof in sterfte tussen zwarte en witte Amerikanen sterk verkleind",
+   "samenvatting": "Tussen 1993 en 2023 daalde de oversterfte bij zwarte mannen met meer dan de helft en bij zwarte vrouwen met bijna 70%.",
+   "bron": "The New York Times",
+   "url": "https://www.nytimes.com/2026/11/24/well/black-white-americans-health-death-rates.html"
+  },
+  {
+   "label": "Dieren",
+   "titel": "Otters keren terug in Wales: op 93% van de plekken aanwezig",
+   "samenvatting": "In 1977 vond men ze op 20% van de gemonitorde locaties. Positive News licht dit uit in het weekoverzicht.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-50-of-2026/"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Veilig water en sanitair redden sinds 2000 zo'n 3,8 miljoen levens",
+   "samenvatting": "Volgens de WHO is de sterfte door onveilig water en sanitair bijna gehalveerd.",
+   "bron": "WHO",
+   "url": "https://www.who.int/publications/m/item/burden-of-disease-from-unsafe-drinking-water--sanitation-and-hygiene--levels-and-trends-2000-2023"
+  },
+  {
+   "label": "Klimaat",
+   "titel": "Nieuwe Amtrak-trein New York–Pittsburgh: bijna dubbel zoveel reizigers",
+   "samenvatting": "In de eerste week reisden 12.897 mensen mee, 98,5% meer dan voorheen (6.497).",
+   "bron": "WTAJ",
+   "url": "https://www.wtaj.com/news/regional-news/new-amtrak-train-between-pittsburgh-new-york-nearly-doubles-ridership-in-first-week/"
   }
  ],
  "sport": [
   {
    "label": "Rode Duivels",
-   "titel": "Nicolas Raskin wint met Rangers de Schotse League Cup",
-   "samenvatting": "Rangers won de finale met 1-3 van Hibernian. Voor Raskin is het zijn eerste collectieve prijs, voor de club de eerste trofee sinds 2023.",
+   "titel": "Makelaar van Ronaldo ziet een grote toekomst voor één Rode Duivel",
+   "samenvatting": "Een bekende supermakelaar voorspelt een bijzonder grote toekomst voor een Rode Duivel; wie het is, staat in het artikel.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-14/rode-duivel-wint-eindelijk-eerste-trofee-eerste-van-een-lange-reeks"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-15/supermakelaar-van-cristiano-ronaldo-voorspelt-bijzonder-grote-toekomst-voor-een-rode-duivel"
   },
   {
    "label": "Royal Antwerp FC",
@@ -174,6 +167,18 @@
   }
  ],
  "opkomend": [
+  {
+   "titel": "MASSE: 'Can't Cry'",
+   "samenvatting": "Soloproject van Wout Van Tieghem (gitarist van PREKOWSKI). Derde single van het debuutalbum 'Head Guiding' (mei 2027): rustig singer-songwriter-begin dat halverwege rockt.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/11/nieuwe-single-masse-cant-cry/"
+  },
+  {
+   "titel": "Wyatt E. & Nina Saeidi: 'Attar-Ghazal 496'",
+   "samenvatting": "De Belgische doomband Wyatt E. werkt samen met zangeres Nina Saeidi (Lowen). Ingetogen single uit het album 'Armour of Surrender' (29 januari 2027).",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/10/nieuwe-single-wyatt-e-nina-saeidi-attar-ghazal-496/"
+  },
   {
    "titel": "Eosine: nieuwe single 'Faust'",
    "samenvatting": "Eosine laat met 'Faust' een nieuwe single los, gisteren op Dansende Beren besproken.",
@@ -191,80 +196,56 @@
    "samenvatting": "Nieuwe single van Ruby Plume, die met 'Biggest Deal' de aandacht van Dansende Beren trok.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/14/nieuwe-single-ruby-plume-biggest-deal/"
-  },
-  {
-   "titel": "Juliet Garrett: 'The Coffee Song'",
-   "samenvatting": "Juliet Garrett brengt met 'The Coffee Song' een nieuwe single uit.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/10/nieuwe-single-juliet-garrett-the-coffee-song/"
-  },
-  {
-   "titel": "Ão: 'Lagartinha'",
-   "samenvatting": "Ão komt met de single 'Lagartinha'.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/08/nieuwe-single-ao-lagartinha/"
-  },
-  {
-   "titel": "Kookaburra: 'Alfred'",
-   "samenvatting": "Kookaburra lanceert de single 'Alfred'.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/03/nieuwe-single-kookaburra-alfred/"
   }
  ],
  "fire": [
   {
-   "titel": "De meeste Belgen accepteren dat ze tot 67 werken. Moet dat?",
-   "samenvatting": "Curvo zet het FIRE-idee in een Belgische context: wat als je er niet op wacht tot je 67 bent?",
+   "titel": "Hoeveel moet je beleggen voor je pensioen?",
+   "samenvatting": "Curvo rekent voor: bij een tekort van 1.600 euro per maand heb je ongeveer 700.000 euro nodig, of zo'n 260 euro per maand vanaf je 25e tegenover 1.250 euro vanaf je 45e.",
    "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
+   "url": "https://curvo.eu/nl/artikel/hoeveel-beleggen-voor-pensioen"
   },
   {
-   "titel": "Vroeg met pensioen: een compleet plan",
-   "samenvatting": "Saxo loopt stap voor stap door hoe je vervroegd met pensioen plant, van spaarquote tot beleggen.",
-   "bron": "Saxo",
-   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-early-a-complete-guide-to-planning-ahead"
+   "titel": "Zij gingen heel vroeg met pensioen: 'Het kan echt, ook met weinig geld'",
+   "samenvatting": "Nieuwsuur volgt een IT'er die na zijn veertigste zijn bedrijf verkocht en een koppel dat zuinig leefde, hun huis verhuurde en een erfenis belegde.",
+   "bron": "NOS Nieuwsuur",
+   "url": "https://nos.nl/nieuwsuur/artikel/2298130-zij-gingen-heel-vroeg-met-pensioen-het-kan-echt-ook-met-weinig-geld"
   },
   {
-   "titel": "'Ik geloof dat FIRE haalbaar is voor Jan Modaal'",
-   "samenvatting": "Spaarvarkens volgt Stefan Willems: FIRE begint met minder uitgeven, maar daarna zijn extra inkomsten nodig, zoals extra werkuren of schrijven met een gunstig auteursrechtenregime. Concrete bedragen noemt het artikel niet.",
+   "titel": "Pensioensparen vervroegd opvragen? Dan betaal je veel meer belasting",
+   "samenvatting": "Opvragen voor je 60e kost tot 33,31% in plaats van de eindbelasting van 8%; volgens KBC is een lening tot 50.000 euro vaak goedkoper.",
+   "bron": "KBC",
+   "url": "https://www.kbc.be/particulieren/nl/pensioensparen/pensioensparen-vervroegd-opvragen.html"
+  },
+  {
+   "titel": "Met pensioen in het buitenland: wat met je wettelijk pensioen?",
+   "samenvatting": "Officiële uitleg van de EU over je pensioen meenemen als je in een ander EU-land gaat wonen.",
+   "bron": "Your Europe",
+   "url": "https://europa.eu/youreurope/citizens/work/retire-abroad/index_nl.htm"
+  },
+  {
+   "titel": "Steeds meer Belgen slijten hun pensioen in het buitenland",
+   "samenvatting": "VRT NWS over Belgen die hun pensioen in het buitenland doorbrengen: een relevant scenario voor wie vroeg stopt.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2023/03/01/steeds-meer-belgen-slijten-hun-pensioen-in-het-buitenland-frank/"
+  },
+  {
+   "titel": "Hoe je de beurstaks van een ETF berekent",
+   "samenvatting": "Spaarvarkens legt stap voor stap uit hoe je de beurstaks op een ETF berekent: een kostenpost die je rendement raakt.",
    "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
+   "url": "https://spaarvarkens.be/hoe-je-de-beurstaks-van-een-etf-berekent"
   },
   {
-   "titel": "De FIRE-beweging: financieel vrij vóór je pensioen",
-   "samenvatting": "De Belegger legt uit wat de FIRE-beweging inhoudt en hoe beleggers ermee omgaan.",
-   "bron": "De Belegger",
-   "url": "https://www.debelegger.nl/post/fire-beweging-financieel-vrij-voor-je-pensioen"
+   "titel": "Pensioensparen: hoe werkt het?",
+   "samenvatting": "Wikifin, de financiële-educatieplatform van de FSMA, legt de werking van pensioensparen uit.",
+   "bron": "Wikifin",
+   "url": "https://www.wikifin.be/nl/themas/pensioenen/pensioensparen/werking"
   },
   {
-   "titel": "Financiële onafhankelijkheid en vroeg met pensioen: een gids",
-   "samenvatting": "Saxo verklaart de FIRE-varianten en wat je kapitaal en rendement ervoor moeten zijn.",
-   "bron": "Saxo",
-   "url": "https://www.home.saxo/nl-be/learn/guides/trading-strategies/financial-independence-retire-early-fire-a-guide"
-  },
-  {
-   "titel": "Wat is financiële onafhankelijkheid? Eerste stappen",
-   "samenvatting": "The Happy Investors geeft uitleg over financiële onafhankelijkheid en waar je mee begint.",
-   "bron": "The Happy Investors",
-   "url": "https://thehappyinvestors.nl/financiele-onafhankelijkheid-uitleg/"
-  },
-  {
-   "titel": "F.I.R.E. en het belang van je spaarpercentage",
-   "samenvatting": "Hoe sneller je een groot deel van je inkomen opzij zet, hoe korter de weg naar financiële onafhankelijkheid.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/f-i-r-e-en-het-belang-van-je-spaarpercentage"
-  },
-  {
-   "titel": "FIRE: financieel onafhankelijk worden",
-   "samenvatting": "De Consumentenbond bekijkt of vroeg stoppen met werken realistisch is en wat de risico's zijn.",
-   "bron": "Consumentenbond",
-   "url": "https://www.consumentenbond.nl/pensioen/fire"
-  },
-  {
-   "titel": "Hoe word je financieel onafhankelijk?",
-   "samenvatting": "Raisin schetst een route naar financiële onafhankelijkheid, van sparen tot beleggen.",
-   "bron": "Raisin",
-   "url": "https://www.raisin.com/nl-nl/financieel-onafhankelijk/"
+   "titel": "Eerder stoppen met werken: wat zijn de mogelijkheden?",
+   "samenvatting": "Overzicht van Knab met de opties om vroeger te stoppen met werken (Nederlandse context, maar de rekenlogica geldt ook hier).",
+   "bron": "Knab",
+   "url": "https://bieb.knab.nl/pensioen/eerder-stoppen-met-werken-wat-zijn-de-mogelijkheden"
   }
  ],
  "optredens": [
@@ -587,6 +568,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/42920509-radio-guga-at-stadsschouwburg-antwerpen"
+  },
+  {
+   "datum": "2027-02-05",
+   "artiest": "Bart Peeters",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43221503-bart-peeters-at-de-roma"
   },
   {
    "datum": "2027-02-06",
@@ -1239,59 +1230,8 @@
    "url": "https://www.festivalinfo.nl/news/59665/alt-J-toegevoegd-aan-programma-Cactusfestival-2027/"
   }
  ],
- "podcasts": [
-  {
-   "show": "De Lange Termijn",
-   "show_url": "https://open.spotify.com/show/2s8EwhUs3YoaU5mnjtkBWz",
-   "afleveringen": [
-    {
-     "titel": "#210 · NVIDIA zonder Jensen voor 10x de winst? Een koopje.",
-     "datum": "2026-11-19",
-     "url": "https://www.delangetermijn.nl/210-nvidia-wat-grote-beleggers-doen-met-ai/",
-     "kort": "Na het vertrek van Jensen Huang noteert Nvidia aan zo'n 10 keer de verwachte winst: Jasper nam een positie van 3,5%, Twan blijft bij zijn ETF's. Ook: hoe grote fondsen hun AI-wedden verschuiven naar geheugenchips en AI-gebruikers."
-    },
-    {
-     "titel": "#209 · Stealth bear market: waarom Twan en Jasper kopen",
-     "datum": "2026-11-12",
-     "url": "https://www.delangetermijn.nl/209-stealth-bear-market-waarom-twan-en-jasper-kopen/",
-     "kort": "Waarom de grote index amper zakte terwijl veel aandelen hard onderuit gingen, en waarom Jasper en Twan net bijkochten. Jasper overloopt zijn 110 posities."
-    }
-   ],
-   "opmerking": "Nieuwere aflevering kon niet geverifieerd worden. Check Spotify."
-  },
-  {
-   "show": "Mind to Invest",
-   "show_url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
-   "afleveringen": [
-    {
-     "titel": "MTI EP86 · België zit in een schuldencrisis: hoe bereid je je voor?",
-     "datum": "2026-11-16",
-     "url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
-     "kort": "België zoekt 10 miljard en vindt geen begrotingsakkoord, terwijl de rentelast op de staatsschuld volgens een prognose tegen 2031 sterk kan oplopen. Wat betekent dat voor je geld en hoe bereid je je voor?"
-    },
-    {
-     "titel": "MTI EP85 · Trump verliest de midterms: dit verandert er aan je portefeuille",
-     "datum": "2026-11-09",
-     "url": "https://open.spotify.com/search/Mind%20to%20Invest/podcasts",
-     "kort": "De Democraten winnen de midterms zo overtuigend dat zelfs Trump zijn verlies moest erkennen, en de beurs reageert opvallend kalm."
-    }
-   ],
-   "opmerking": "Nieuwere aflevering kon niet geverifieerd worden. Check Spotify."
-  },
-  {
-   "show": "De Beursvoyeurs",
-   "show_url": "https://open.spotify.com/search/De%20Beursvoyeurs/podcasts",
-   "afleveringen": [
-    {
-     "titel": "Hongkong-trader Brecht Van de Vyvere: 'Voor mij staan alle AI-lichten nog op groen'",
-     "url": "https://omny.fm/shows/de-beursvoyeurs/hongkong-trader-brecht-van-de-vyvere-voor-mij-staan-alle-ai-lichten-nog-op-groen",
-     "kort": "Live special van Finance Avenue: panel over de volatiele markt en of er een eindejaarsrally komt, met Hongkong-trader en ex-Beursrally-winnaar Brecht Van de Vyvere."
-    }
-   ]
-  }
- ],
  "gezondheid": {
-  "streak": 34,
+  "streak": 0,
   "laatste": {
    "datum": "2026-12-15",
    "stappen": 1276.0,
@@ -1304,16 +1244,16 @@
    "opstaan": "07:53"
   },
   "week": {
-   "stappen": 8702.0,
-   "slaap": 7.08,
-   "hrv": 55.36,
-   "rhr": 47.14,
-   "water": 2.64,
-   "diep": 38.07,
-   "rem": 107.93,
-   "dagen": 14,
+   "stappen": 8779.31,
+   "slaap": 7.14,
+   "hrv": 55.38,
+   "rhr": 47.15,
+   "water": 2.7,
+   "diep": 38.62,
+   "rem": 109.38,
+   "dagen": 13,
    "sportdagen": 2,
-   "alcoholvrij": 14,
+   "alcoholvrij": 13,
    "koffie": 1.0,
    "stappen10k": 5,
    "water3l": 3
@@ -1326,10 +1266,6 @@
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-12-02",
-     "v": 12000.0
-    },
     {
      "d": "2026-12-03",
      "v": 15000.0
@@ -1364,7 +1300,7 @@
     },
     {
      "d": "2026-12-11",
-     "v": 6697.0
+     "v": 11000.0
     },
     {
      "d": "2026-12-12",
@@ -1385,13 +1321,13 @@
     {
      "d": "2026-12-16",
      "v": null
+    },
+    {
+     "d": "2026-12-17",
+     "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-02",
-     "v": 6.3
-    },
     {
      "d": "2026-12-03",
      "v": 6.42
@@ -1447,13 +1383,13 @@
     {
      "d": "2026-12-16",
      "v": null
+    },
+    {
+     "d": "2026-12-17",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-02",
-     "v": 55.0
-    },
     {
      "d": "2026-12-03",
      "v": 50.0
@@ -1509,13 +1445,17 @@
     {
      "d": "2026-12-16",
      "v": null
+    },
+    {
+     "d": "2026-12-17",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Slaap beter: gemiddeld 7,3 u tegenover 6,9 u de week ervoor, en meer water (2,8 l).",
-   "Stappen zakten naar ±6.900 per dag door rustige zwembaddagen; piek op 4 dec (16.000, roeien en kajakken).",
-   "HRV zakte op 14–15 dec naar 43–45: een beetje beweging en rust kunnen helpen."
+   "Slaap (7,3 u) en water (2,8 l) gingen vooruit; je stappen zakten naar ±7.500 per dag.",
+   "Je HRV zakte van 58 (11 dec) naar 43–45, ook al sliep je goed: even in de gaten houden.",
+   "Geen sport sinds het roeien op 5 dec; een stevige wandeling brengt de stappen terug op peil."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
