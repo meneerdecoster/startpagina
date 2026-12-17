@@ -544,5 +544,28 @@
   "Een fiets blijft rechtop door te rijden",
   "Een vlieger blijft hoog door de wind",
   "Een hert verliest elk jaar zijn gewei"
+ ],
+ "quiz": {
+  "vraag": "Hoeveel poten heeft een insect?",
+  "oplossing": "6",
+  "uitleg": "Alle insecten hebben 6 poten, zoals een mier, een bij en een vlieg. Een spin heeft er 8, dus die is geen insect.",
+  "opties": [
+   "4",
+   "6",
+   "8"
+  ]
+ },
+ "quiz_gebruikt": [
+  "Hoeveel poten heeft een insect?"
+ ],
+ "uitvinding": {
+  "emoji": "📞",
+  "titel": "De telefoon",
+  "tekst": "Met een telefoon kun je praten met iemand die ver weg is. Je stem wordt omgezet in elektrische signalen die door een draad reizen en aan de andere kant weer als geluid klinken. Alexander Graham Bell kreeg in 1876 het patent op de telefoon. Hij werd geboren in Schotland en woonde later in Amerika.",
+  "url": "https://en.wikipedia.org/wiki/Invention_of_the_telephone",
+  "bron": "Wikipedia"
+ },
+ "uitvinding_gebruikt": [
+  "De telefoon"
  ]
 }
