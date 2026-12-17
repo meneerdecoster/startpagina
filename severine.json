@@ -1,16 +1,16 @@
 {
- "bijgewerkt": "2026-12-17T04:27:36+07:00",
+ "bijgewerkt": "2026-12-18T05:20:00+07:00",
  "gezondheid": {
-  "streak": 35,
+  "streak": 36,
   "laatste": {
-   "datum": "2026-12-16",
-   "water": 3.08,
+   "datum": "2026-12-17",
+   "water": 1.83,
    "sporttype": null,
    "notitie": null
   },
   "week": {
    "dagen": 13,
-   "water": 2.78,
+   "water": 2.7,
    "koffie": 1.0,
    "sport": 0,
    "sauna": 0,
@@ -19,22 +19,18 @@
    "fysiek": 1.85,
    "mentaal": 2.0,
    "ziek": 0,
-   "water25": 11
+   "water25": 10
   },
   "jaar": {
-   "dagen": 65,
-   "sport_pct": 22,
-   "water": 2.34,
-   "alcohol_week": 2.4,
+   "dagen": 66,
+   "sport_pct": 21,
+   "water": 2.33,
+   "alcohol_week": 2.3,
    "sauna": 24,
    "oneup": 9
   },
   "reeksen": {
    "water": [
-    {
-     "d": "2026-12-04",
-     "v": 2.91
-    },
     {
      "d": "2026-12-05",
      "v": 2.83
@@ -85,15 +81,15 @@
     },
     {
      "d": "2026-12-17",
+     "v": 1.83
+    },
+    {
+     "d": "2026-12-18",
      "v": null
     }
    ],
    "koffie": [
     {
-     "d": "2026-12-04",
-     "v": 1.0
-    },
-    {
      "d": "2026-12-05",
      "v": 1.0
     },
@@ -143,15 +139,15 @@
     },
     {
      "d": "2026-12-17",
+     "v": 1.0
+    },
+    {
+     "d": "2026-12-18",
      "v": null
     }
    ],
    "alcohol": [
     {
-     "d": "2026-12-04",
-     "v": 0.0
-    },
-    {
      "d": "2026-12-05",
      "v": 0.0
     },
@@ -201,31 +197,35 @@
     },
     {
      "d": "2026-12-17",
+     "v": 0.0
+    },
+    {
+     "d": "2026-12-18",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Je dagelijkse water gemiddeld over 14 dagen: 2,78 l, dus boven je doel van 2,5 l.",
-   "Op 11 van de 13 dagen haalde je dat doel; laagste dag was 10 dec met 2,16 l.",
-   "Je beste waterdag was 15 dec met 3,58 l, en ook 16 dec zat met 3,08 l ruim boven je doel.",
-   "Je dronk geen alcohol: 13 van 13 dagen alcoholvrij, en je reeks staat nu op 35 dagen.",
-   "Koffie bleef stabiel op één per dag, maar je laatste sportdag was 16 nov (wandelen): de afgelopen 14 dagen was er geen beweging.",
-   "Conclusie: je hydratatie en alcoholvrije reeks zijn sterk; een korte wandeling of zwempartij zou de beweging aanvullen."
+   "Water: gemiddeld 2,7 l per dag over 13 dagen, boven het doel van 2,5 l.",
+   "De laatste 7 dagen kwamen op 2,75 l tegenover 2,68 l de week ervoor, en het doel werd 6 van de 7 dagen gehaald (eerder 5 van 7).",
+   "Uitschieters: hoogste waterdag 15/12 met 3,58 l, laagste 17/12 met 1,83 l.",
+   "Alcoholvrij: 13 van de 13 dagen.",
+   "Koffie bleef stabiel op 1 per dag, maar sport ontbreekt al 14 dagen; de laatste keer was 16/11 (wandelen).",
+   "Conclusie: je drinkt goed en blijft alcoholvrij, een wandeling zou de beweging weer aanvullen."
   ]
  },
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Sévérine",
-   "sub": "Vandaag lees je over winterwandelingen in de Hoge Kempen en kleinschalig logeren op de Peloponnesos."
+   "sub": "Vandaag lees je over de Escapardenne-wandelroute en winterse Ottolenghi-recepten."
   },
   "middag": {
    "titel": "Goeiemiddag Sévérine",
-   "sub": "Ontdek een Ottolenghi-soep met linzen en venkel en de interieurkleur van 2027."
+   "sub": "Ontdek interieurtrends voor 2027 en boetiekhotels in Portugal."
   },
   "avond": {
    "titel": "Fijne avond, Sévérine",
-   "sub": "Je boek van het moment is de Goodreads-winnaar Yesteryear."
+   "sub": "Je boek van het moment is Light Bringer van Pierce Brown."
   },
   "nacht": {
    "titel": "Slaap rustig, Sévérine",
@@ -258,165 +258,106 @@
   "Ain't Nobody's Fool",
   "Kiss Slay Replay",
   "A Parade of Horribles",
-  "Yesteryear"
+  "Yesteryear",
+  "Light Bringer"
  ],
  "boek": {
-  "titel": "Yesteryear",
-  "auteur": "Caro Claire Burke",
-  "samenvatting": "Natalie is een influencer die online het leven van een traditionele Amerikaanse huisvrouw op het platteland etaleert. Op een ochtend wordt ze wakker in een wereld die niet klopt en moet ze ontsnappen. Het boek is een satire met donkere humor over tradwife-cultuur, roem, geloof en de plaats van vrouwen.",
-  "waarom": "Het won de Goodreads Choice Award 2026 voor Fiction en voor Debuutroman.",
-  "sterren": 3.85,
-  "aantal": "ruim 997.000 beoordelingen",
+  "titel": "Light Bringer",
+  "auteur": "Pierce Brown",
+  "samenvatting": "Zesde deel van de Red Rising-reeks, een sciencefictionreeks over Darrow, die uit de laagste kaste opklimt in een wrede maatschappij verspreid over het zonnestelsel. De reeks mengt politieke intriges, grote oorlogsscènes en persoonlijke offers. Het is een deel voor wie de reeks al kent.",
+  "waarom": "Het staat hoog in de lijst van best beoordeelde boeken op Goodreads van deze week.",
+  "sterren": 4.78,
+  "aantal": "ruim 157.000 beoordelingen",
   "bron": "Goodreads",
-  "url": "https://www.goodreads.com/en/book/show/238226942-yesteryear"
+  "url": "https://booksofbrilliance.com/2026/12/15/the-25-best-books-on-goodreads/"
  },
  "ontdek": [
   {
-   "label": "Wandelroute",
-   "titel": "Drie warme winterwandelingen in Nationaal Park Hoge Kempen",
-   "samenvatting": "Routes van 5,5 km (vertrek Station As), 8,5 km (Abeekvallei, vertrek aan de kerk van Reppel in Bocholt) en 11,4 km (Pietersheim, vertrek La Butte aux Bois in Lanaken): rustig wandelen en daarna ergens opwarmen.",
-   "bron": "Nationaal Park Hoge Kempen",
-   "url": "https://nationaalparkhogekempen.be/en/print/63363"
+   "label": "Mode",
+   "titel": "7 trends voor 2027 die je nu al kunt dragen",
+   "samenvatting": "Who What Wear zet zeven trends op een rij die je nu al in je garderobe kunt opnemen, zodat de overstap naar 2027 vlot gaat.",
+   "bron": "Who What Wear",
+   "url": "https://www.whowhatwear.com/fashion/trends/2027-trends-to-wear-now"
   },
   {
    "label": "Recept",
-   "titel": "Ottolenghi: linzen-, venkel- en parmezaansoep met geroosterde tomatensalsa",
-   "samenvatting": "In zijn reeks over bonen en linzen deelt Ottolenghi een 'stoup' (iets tussen soep en stoofpot) met een salsa van geroosterde tomaat, plus een romige bonen-cavolo nero-soep met gremolata van gepekelde citroen.",
-   "bron": "Ottolenghi (Substack)",
-   "url": "https://ottolenghi.substack.com/p/chickpeas-lentils-and-every-bean"
+   "titel": "Ottolenghi's winterse groenterecepten",
+   "samenvatting": "Yotam Ottolenghi tovert winterse groenten om tot gerechten met veel smaak, die als volwaardige maaltijd kunnen dienen.",
+   "bron": "Ottolenghi via inkl",
+   "url": "https://www.inkl.com/news/bright-sparks-yotam-ottolenghi-s-winter-vegetable-recipes"
   },
   {
-   "label": "Koffietrend",
-   "titel": "Belg wereldkampioen koffiebranden",
-   "samenvatting": "Benjamin Brassart van Boo Coffee Roasters werd op 27 juni 2026 op World of Coffee in Brussel wereldkampioen koffiebranden.",
-   "bron": "Forbes België",
-   "url": "https://www.forbes.be/nl/belg-kroont-zich-tot-wereldkampioen-koffiebranden/"
-  },
-  {
-   "label": "Wijntrend",
-   "titel": "Alcoholvrije wijn: verkoop in Duitsland +25%",
-   "samenvatting": "Volgens een analyse van 12 december steeg de verkoop van alcoholvrije wijn in Duitsland met 25%, terwijl de klassieke wijnmarkt 7% kromp. Alcoholvrij is nu goed voor één op de 50 verkochte flessen.",
-   "bron": "Vinetur",
-   "url": "https://www.vinetur.com/en/20261212113104/sales-of-nonalcoholic-wine-rose-25-in-germany-a-report-finds.html"
-  },
-  {
-   "label": "Wonen",
-   "titel": "Renoveren in 2026: dit zijn de nieuwe regels",
-   "samenvatting": "KBC zet de belangrijkste wijzigingen op een rij: de Mijn VerbouwPremie voor hogere inkomens valt na februari weg voor dak, muren, vloeren en ramen (enkel warmtepomp blijft), en het btw-tarief van 6% geldt meestal bij renovatie van woningen ouder dan tien jaar met een aannemer.",
-   "bron": "KBC",
-   "url": "https://www.kbc.be/particulieren/nl/thema/myhome/artikels/renoveren-in-2026-dit-zijn-de-nieuwe-regels.html"
-  },
-  {
-   "label": "Citytrip",
-   "titel": "Maastricht met de trein: tips voor het weekend",
-   "samenvatting": "Je reist met de regionale trein naar Maastricht. Wie op vrijdag, zaterdag of zondag heen en op zaterdag of zondag terug gaat, krijgt 30% korting met het Weekendtarief. De Drielandentrein rijdt door naar Aken.",
-   "bron": "B-Europe",
-   "url": "https://www.b-europe.com/NL/Blog/citytrip-maastricht"
-  },
-  {
-   "label": "Mode",
-   "titel": "Modetrends najaar/winter 2026-2027 volgens een Nederlands modehuis",
-   "samenvatting": "Een Nederlands modehuis zet de belangrijkste trends voor het najaar en de winter van 2026-2027 op een rij, handig om je garderobe gericht aan te vullen.",
-   "bron": "Marjon Snieders",
-   "url": "https://marjonsnieders.nl/en/blogs/nieuws/fashion-trend-report-fall-winter-2026-2027"
-  },
-  {
-   "label": "Griekenland",
-   "titel": "Waar verblijf je op Kreta? De beste gebieden op een rij",
-   "samenvatting": "Een reisgids met de beste gebieden om op Kreta te verblijven, handig om een regio te kiezen voor een rustig verblijf op het eiland.",
-   "bron": "ZigZagOnEarth",
-   "url": "https://www.zigzagonearth.com/nl/waar-verblijven-kreta-beste-gebieden"
-  },
-  {
-   "label": "Gezond leven",
-   "titel": "Artsen over de belangrijkste tips voor gezonde darmen",
-   "samenvatting": "Een overzicht van adviezen van artsen om je darmen gezond te houden.",
-   "bron": "Welingelichte Kringen",
-   "url": "https://www.welingelichtekringen.nl/gezondheid/artsen-komen-met-de-belangrijkste-tips-om-je-darmen-gezond-te-houden"
+   "label": "Wandelroute",
+   "titel": "Escapardenne: een grote grensoverschrijdende wandelroute",
+   "samenvatting": "Escapardenne verbindt wandelpaden door de Ardennen in België en Luxemburg, met de Lee Trail aan Belgische kant en de Eisleck Trail in Luxemburg.",
+   "bron": "Visit Wallonia",
+   "url": "https://visitwallonia.be/nl/3/doen/ecoverantwoorde-vakanties/milieuvriendelijke-activiteiten/beste-milieuvriendelijke-activiteiten-in-wallonie/escapardenne-grote-grensoverschrijdende-wandelroute/13070"
   },
   {
    "label": "Interieur",
-   "titel": "Vijf woonkamertrends voor 2027 die je nu al kan invoeren",
-   "samenvatting": "Livingetc zet vijf woonkamertrends voor 2027 op een rij die je nu al in huis kan halen.",
-   "bron": "Livingetc",
-   "url": "https://www.livingetc.com/ideas/living-room-trends-2027"
+   "titel": "Interieurtrends 2027: wat ontwerpers voorspellen",
+   "samenvatting": "Decorilla verzamelt wat interieurontwerpers verwachten voor kleuren, materialen en stijlen in de komende jaren.",
+   "bron": "Decorilla",
+   "url": "https://www.decorilla.com/interior-design-trends-2027"
+  },
+  {
+   "label": "Citytrip",
+   "titel": "Kerstmarkten in Europa bereikbaar met Eurostar",
+   "samenvatting": "Eurostar zet een selectie van kerstmarkten in Europa op een rij die je vanuit Brussel vlot met de trein bereikt.",
+   "bron": "Eurostar",
+   "url": "https://www.eurostar.com/be-nl/bestemmingen/kerstmarkten-europa"
+  },
+  {
+   "label": "Gezond leven",
+   "titel": "Nieuw onderzoek naar het darmmicrobioom",
+   "samenvatting": "De VU Amsterdam zet nieuw onderzoek op naar het darmmicrobioom, de bacteriën die een rol spelen bij je spijsvertering en gezondheid.",
+   "bron": "Vrije Universiteit",
+   "url": "https://vu.nl/nl/nieuws/2026/nieuw-onderzoek-naar-het-darmmicrobioom"
+  },
+  {
+   "label": "Koffietrend",
+   "titel": "Weekoverzicht koffienieuws: indie-koffiebars en een groeiend festival",
+   "samenvatting": "Daily Coffee News bundelt de week: onafhankelijke koffiebars stuwen de boom in San Francisco en een koffiefestival breidt uit.",
+   "bron": "Daily Coffee News",
+   "url": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/"
   },
   {
    "label": "Antwerpen",
-   "titel": "Mercator-Orteliushuis wordt een nieuw museum over de 16e eeuw",
-   "samenvatting": "Antwerpen krijgt een nieuw museum in het Mercator-Orteliushuis, gewijd aan de 16e eeuw. Het nieuws verscheen bij VRT NWS.",
+   "titel": "Oudste museum van Antwerpen heropent na renovatie",
+   "samenvatting": "Het Antwerpse drukkerijmuseum Plantin-Moretus heeft na vier maanden renovatie opnieuw de deuren geopend, meldt VRT NWS.",
    "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/02/13/mercator-orteliushuis-antwerpen-nieuw-museum-16e-eeuw/"
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/05/na-4-maanden-renoveren-antwerpse-drukkerijmuseum-plantin-moretus/"
   },
   {
    "label": "Portugal",
-   "titel": "Winterzon in Portugal: Visit Portugal zet de beste winterplekken op een rij",
-   "samenvatting": "De officiële toeristische site van Portugal verzamelt tips voor wie in de winter naar de zon wil, handig om een regio of kust te kiezen.",
-   "bron": "Visit Portugal",
-   "url": "https://www.visitportugal.com/nl/content/winterzon"
+   "titel": "Boetiekhotels en guesthouses in Portugal",
+   "samenvatting": "Joandso selecteert boetiekhotels en guesthouses in Portugal, handig om een volgende reis naar het zuiden te plannen.",
+   "bron": "Joandso",
+   "url": "https://www.joandso.com/boutique-hotels-and-guesthouses-portugal"
+  },
+  {
+   "label": "Wijntrend",
+   "titel": "Italiaanse witte druiven op 70% van de Britse wijnkaarten",
+   "samenvatting": "Volgens een distributeur staan inheemse Italiaanse witte druivenrassen op ongeveer 70% van de wijnkaarten in Groot-Brittannië.",
+   "bron": "Vinetur",
+   "url": "https://www.vinetur.com/en/amp/20261214113232/native-italian-white-varieties-appear-on-70-of-british-wine-lists-in-a-distributors-review.html"
+  },
+  {
+   "label": "Wonen",
+   "titel": "9 tips om je huis winterklaar te maken en te besparen",
+   "samenvatting": "Test Aankoop zet negen tips op een rij om je woning voor te bereiden op de winter en energie te besparen.",
+   "bron": "Test Aankoop",
+   "url": "https://www.test-aankoop.be/woning-energie/huis-water-verwarmen/nieuws/woning-winterklaar-maken"
+  },
+  {
+   "label": "Recept",
+   "titel": "Ottolenghi's nieuwjaars-smorgasbord",
+   "samenvatting": "Ottolenghi dekt een nieuwjaarstafel vol kleine gerechten om te delen.",
+   "bron": "Ottolenghi Test Kitchen",
+   "url": "https://ottolenghi.substack.com/p/my-new-years-smorgasbord"
   }
  ],
  "ontdek_gebruikt": [
-  {
-   "datum": "2026-12-04",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Griekenland",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://ottolenghi.co.uk/pages/recipes/one-pan-black-chickpeas-baharat-orange",
-    "https://greekcitytimes.com/2026/11/23/greek-destinations-in-winter/",
-    "https://www.whowhatwear.com/fashion/winter/winter-fashion-trends-2026",
-    "https://www.travelvalley.nl/winter/zo-mooi-is-een-winterwandeling-door-de-hoge-venen-in-belgie",
-    "https://www.livingetc.com/news/instagram-interiors-trends",
-    "https://www.welingelichtekringen.nl/gezondheid/immuunsysteem-klok-winter",
-    "https://www.nsinternational.com/nl/kerstmarkten/trein-kerstmarkt-lille",
-    "https://decanter.com/decanter-awards/five-unexpected-stars-of-dwwa-2026-the-regions-and-grapes-to-watch",
-    "https://www.test-aankoop.be/woning-energie/isolatie/nieuws/veranderingen-verbouwpremies-vlaanderen",
-    "https://www.made-in.be/antwerpen/madmum-opent-officieel-de-deuren-in-voormalig-starbucks-pand/",
-    "https://www.brusselstimes.com/1903868/winter-in-antwerp-attracts-1-5-million-visitors",
-    "https://ottolenghi.co.uk/pages/recipes/gigli-chickpeas-zaatar"
-   ]
-  },
-  {
-   "datum": "2026-12-05",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Portugal",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.zigzagonearth.com/nl/waar-verblijven-portugal-beste-gebieden/",
-    "https://ottolenghi.co.uk/pages/recipes/warm-green-bean-and-lentil-salad",
-    "https://perfectdailygrind.com/2026/12/coffee-trends-2027/",
-    "https://www.elle.be/nl/438147-interieurtrends-najaar-deco-experts.html",
-    "https://www.visitflanders.com/nl/flandersfinestwandelroutes/bulskampveldwandelroute",
-    "https://www.elle.be/nl/361688-de-grootste-schoenentrends-voor-herfst-winter.html",
-    "https://www.nsinternational.com/nl/kerstmarkten/trein-kerstmarkt-brussel",
-    "https://www.test-aankoop.be/wijn/alcoholvrije-wijn/hoe-kiezen",
-    "https://www.elle.be/nl/?p=436168",
-    "https://purepascale.com/en/recipes/vistajine-met-tomaten-en-sperziebonen",
-    "https://www.elle.be/nl/416705-zo-maak-je-het-deze-winter-gezellig-in-huis.html",
-    "https://www.rituals.com/nl-be/mag/wellbeing/slaaphygiene-voor-de-donkere-maanden-64V15FCIfYx3ZyCGyk2KhM"
-   ]
-  },
   {
    "datum": "2026-12-06",
    "onderwerpen": [
@@ -808,29 +749,59 @@
     "https://www.vrt.be/vrtnws/nl/2026/02/13/mercator-orteliushuis-antwerpen-nieuw-museum-16e-eeuw/",
     "https://www.visitportugal.com/nl/content/winterzon"
    ]
+  },
+  {
+   "datum": "2026-12-18",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Portugal",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.whowhatwear.com/fashion/trends/2027-trends-to-wear-now",
+    "https://www.inkl.com/news/bright-sparks-yotam-ottolenghi-s-winter-vegetable-recipes",
+    "https://visitwallonia.be/nl/3/doen/ecoverantwoorde-vakanties/milieuvriendelijke-activiteiten/beste-milieuvriendelijke-activiteiten-in-wallonie/escapardenne-grote-grensoverschrijdende-wandelroute/13070",
+    "https://www.decorilla.com/interior-design-trends-2027",
+    "https://www.eurostar.com/be-nl/bestemmingen/kerstmarkten-europa",
+    "https://vu.nl/nl/nieuws/2026/nieuw-onderzoek-naar-het-darmmicrobioom",
+    "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/",
+    "https://www.vrt.be/vrtnws/nl/2026/12/05/na-4-maanden-renoveren-antwerpse-drukkerijmuseum-plantin-moretus/",
+    "https://www.joandso.com/boutique-hotels-and-guesthouses-portugal",
+    "https://www.vinetur.com/en/amp/20261214113232/native-italian-white-varieties-appear-on-70-of-british-wine-lists-in-a-distributors-review.html",
+    "https://www.test-aankoop.be/woning-energie/huis-water-verwarmen/nieuws/woning-winterklaar-maken",
+    "https://ottolenghi.substack.com/p/my-new-years-smorgasbord"
+   ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Je energie is vandaag goed te richten. Kies één ding dat je echt wil afwerken en geef dat je volledige aandacht.",
-   "stier": "Een rustig moment voor jezelf doet deugd. Geniet van iets eenvoudigs, zoals een warme drank of een korte wandeling.",
-   "tweelingen": "Een gesprek brengt je een nieuw idee. Luister aandachtig, want er zit iets bruikbaars tussen.",
-   "kreeft": "Je voelt je thuis bij wat vertrouwd is. Zorg vandaag goed voor jezelf en de mensen dicht bij je.",
-   "leeuw": "Je uitstraling doet vandaag haar werk. Deel iets wat je gelukkig maakt, kleine dingen tellen mee.",
-   "maagd": "Orde brengt je rust. Ruim iets kleins op en merk hoeveel lichter het daarna voelt.",
-   "weegschaal": "Een evenwichtige keuze ligt binnen handbereik. Neem de tijd, je weet meer dan je denkt.",
-   "schorpioen": "Je intuïtie geeft een zachte hint. Volg niet meteen, maar laat het even bezinken.",
-   "boogschutter": "Je hebt zin in beweging en nieuwe ideeën. Een plan voor later kan nu al vorm krijgen.",
-   "steenbok": "Stap voor stap kom je ver. Waardeer wat je al hebt bereikt voor je aan het volgende begint.",
-   "waterman": "Een originele invalshoek helpt je verder. Wees nieuwsgierig en laat je verrassen.",
-   "vissen": "Je fantasie is vandaag sterk. Gun jezelf ruimte om te dromen en iets creatiefs te doen."
+   "ram": "Vandaag helpt het om één ding af te maken en de rest te laten rusten. Een klein slot geeft je meer ruimte dan je denkt.",
+   "stier": "Een vertrouwd ritueel doet je goed. Neem de tijd voor iets lekkers en laat de haast even achterwege.",
+   "tweelingen": "Een korte babbel brengt je een lichte, vrolijke gedachte. Laat die gerust landen voor je er iets mee doet.",
+   "kreeft": "Zorg vandaag zacht voor jezelf. Een warme maaltijd en een rustige avond maken het verschil.",
+   "leeuw": "Je warmte wordt opgemerkt. Een compliment, hoe klein ook, komt op een mooi moment aan.",
+   "maagd": "Een opgeruimde hoek geeft een opgeruimd hoofd. Begin klein, dan loopt het vanzelf.",
+   "weegschaal": "Je voelt aan wat in balans is en wat niet. Vertrouw daarop bij een kleine keuze.",
+   "schorpioen": "Er is vandaag ruimte voor stilte. Wat je niet meteen begrijpt, hoeft niet meteen opgelost te worden.",
+   "boogschutter": "Een frisse wandeling opent je blik. Laat je gedachten even vrij rondlopen.",
+   "steenbok": "Geduld loont vandaag. Doe het volgende kleine ding en laat het grote even rusten.",
+   "waterman": "Een onverwachte invalshoek maakt iets gemakkelijk. Sta open voor een andere manier van kijken.",
+   "vissen": "Je gevoeligheid is een kracht. Kies voor een zachte omgeving en ga mee met wat deugd doet."
   },
-  "bron": "Eigen, rustig geschreven teksten (geen horoscoopbron met de datum van vandaag gevonden)"
+  "bron": "Eigen rustige teksten voor vandaag; geen externe bron met de datum van vandaag geraadpleegd."
  },
  "quote": {
-  "tekst": "Een mens wordt niet edel door te winnen, maar door zachtmoedig te zijn voor alle levende wezens.",
+  "tekst": "Wie zijn eigen geest beheerst, is een grotere overwinnaar dan wie duizend mensen verslaat in de strijd.",
   "auteur": "Dhammapada",
-  "bron": "Dhammapada, vrij vertaald"
+  "bron": "Dhammapada, vers 103, vrij vertaald"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -866,33 +837,29 @@
   "Zoals pijlenmakers hun pijlen recht maken,",
   "Wie bij zichzelf thuiskomt in de",
   "Soms is je vreugde de bron van",
-  "Een mens wordt niet edel door"
+  "Een mens wordt niet edel door",
+  "Wie zijn eigen geest beheerst, is"
  ],
  "vandaag": [
   {
    "bron": "Samen",
-   "wanneer": "Do 17 dec, 09:00",
-   "wat": "Oma vragen of de sleutel van de auto zeker in het vakantiehuisje ligt."
-  },
-  {
-   "bron": "Samen",
-   "wanneer": "Do 17 dec, 10:00",
-   "wat": "Arianne filmpje sturen van de miauw bij de vloerverwarming."
-  },
-  {
-   "bron": "België",
-   "wanneer": "Wo 16 dec",
-   "wat": "De koning aanvaardde het ontslag van de regering-De Wever; de Kamer is nog niet ontbonden en partijen praten over de vervolgstappen (VRT NWS)."
-  },
-  {
-   "bron": "Wereld",
-   "wanneer": "Wo 16 dec",
-   "wat": "Hulpverleners zoeken na de aardbeving in het noordwesten van China nog steeds slachtoffers; de vrieskou bemoeilijkt de hulp (NOS)."
+   "wanneer": "Za 19 dec",
+   "wat": "Terugvlucht naar België."
   },
   {
    "bron": "Wereld",
    "wanneer": "Do 17 dec",
-   "wat": "Na de renteverhoging van de Fed beslist vandaag ook de ECB over haar rente (NOS)."
+   "wat": "Rusland en Oekraïne beginnen aan de grootste gevangenenruil sinds het begin van de oorlog (NOS)."
+  },
+  {
+   "bron": "Wereld",
+   "wanneer": "Do 17 dec",
+   "wat": "De ECB verhoogt voor de derde keer dit jaar haar rente, naar 2,75 procent; lenen wordt duurder (VRT NWS)."
+  },
+  {
+   "bron": "België",
+   "wanneer": "Do 17 dec",
+   "wat": "Premier De Wever legde in de Kamer een verklaring af over de procedure voor grondwetsherziening; commentatoren vragen zich af of dat zijn partijcampagne aftrapt (VRT NWS)."
   }
  ]
 }

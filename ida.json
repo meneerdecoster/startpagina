@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17T04:27:14+07:00",
+ "bijgewerkt": "2026-12-18T05:20:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -37,139 +37,156 @@
   "Senegal",
   "IJsland",
   "Nigeria",
-  "India"
+  "India",
+  "Finland"
  ],
  "nieuws": [
   {
-   "titel": "Kamerleden zingen samen in een koor",
-   "samenvatting": "In Nederland zingen politici van verschillende partijen samen in een koor. Ze maken even geen ruzie, maar muziek.",
+   "titel": "De Kids Held van het Jaar is gekozen!",
+   "samenvatting": "Schaatsster Femke Kok is door kinderen gekozen als Kids Held van het Jaar. Ze wint veel wedstrijden en geeft ook schaatsles aan kinderen.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644039-kamerleden-zingen-samen-in-koor"
+   "url": "https://jeugdjournaal.nl/artikel/2644220-de-kids-held-van-het-jaar-is-gekozen-een-eer-dat-ik-ben-gekozen"
   },
   {
-   "titel": "Ochtendjournaal van woensdag 16 december",
-   "samenvatting": "Het Jeugdjournaal vertelt over de Olympische Spelen en over kerstfilms. Ook mag je laten weten wat jouw mooiste herinnering van 2026 is.",
+   "titel": "Kinderen organiseren een kerstlunch voor ouderen",
+   "samenvatting": "Kinderen in Heerhugowaard geven een kerstlunch voor oudere mensen. Zo is niemand alleen met de feestdagen.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2644124"
+   "url": "https://jeugdjournaal.nl/artikel/2644218-kinderen-in-heerhugowaard-organiseren-een-kerstlunch-voor-ouderen"
   },
   {
-   "titel": "Ochtendjournaal van dinsdag 15 december",
-   "samenvatting": "Het Jeugdjournaal van dinsdagochtend: het nieuws van de dag in korte items.",
+   "titel": "Dit is de kleinste kerstboom ter wereld!",
+   "samenvatting": "Het Jeugdjournaal laat een heel klein kerstboompje zien. Het past bijna in je hand.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2643912"
+   "url": "https://jeugdjournaal.nl/artikel/2644191-dit-is-de-kleinste-kerstboom-ter-wereld"
   },
   {
-   "titel": "'Koeltekaart' is Woord van het Jaar 2026",
-   "samenvatting": "Van Dale koos het woord 'koeltekaart'. Dat is een kaart die laat zien waar het koel is. Het woord kwam op tijdens de warmste zomer ooit gemeten.",
+   "titel": "Wow: deze bomen zitten vol vlinders",
+   "samenvatting": "In sommige bomen zitten ontzettend veel vlinders tegelijk. Dat ziet er prachtig uit.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2644011"
+   "url": "https://jeugdjournaal.nl/artikel/2644147-wow-deze-bomen-zitten-vol-vlinders"
   }
  ],
  "dieren": [
   {
-   "titel": "Baby capibara speelt in een modderplas",
+   "titel": "Een vrolijk babypinguïntje",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=FCdrp0rA1Ec",
+   "url": "https://www.youtube.com/watch?v=-fn-F-_OHWA",
    "soort": "video"
   },
   {
-   "titel": "Schattige babyotter speelt met zijn handjes",
+   "titel": "Tientallen babygeitjes springen en spelen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=VMolor3DvHw",
+   "url": "https://www.youtube.com/watch?v=r4PQIGl2LEc",
    "soort": "video"
   },
   {
-   "titel": "Babyotters hebben de leukste speeltijd",
+   "titel": "Een rode pandajong speelt in de dierentuin",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=HwVgTM_IOeM",
+   "url": "https://www.youtube.com/watch?v=jU6Y407x3jo",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-17",
-  "naam": "India",
-  "hoofdstad": "New Delhi",
-  "vlag": "🇮🇳",
-  "iso2": "in",
-  "iso": "356",
-  "lat": 22.35,
-  "lon": 78.67,
-  "inwoners": "ongeveer 1,4 miljard",
+  "datum": "2026-12-18",
+  "naam": "Finland",
+  "hoofdstad": "Helsinki",
+  "vlag": "🇫🇮",
+  "iso2": "fi",
+  "iso": "246",
+  "lat": 64.5,
+  "lon": 26.3,
+  "inwoners": "ongeveer 5,6 miljoen",
   "weetjes": [
-   "India is een van de grootste landen ter wereld en heeft bijna evenveel inwoners als heel Europa en Noord-Amerika samen.",
-   "In India spreken mensen heel veel verschillende talen. Op de bankbiljetten staan er wel meer dan tien naast elkaar.",
-   "India ligt in Zuid-Azië. Buurlanden zijn onder andere Pakistan, Nepal, China en Bangladesh, en in het zuiden is er de Indische Oceaan."
+   "Finland heeft ongeveer 188.000 meren. Daarom heet het ook wel het land van de duizend meren.",
+   "Er zijn in Finland bijna evenveel saunas als inwoners: ongeveer 3 miljoen. Bijna elk gezin heeft er wel een.",
+   "Finland ligt in het noorden van Europa. Buurlanden zijn Zweden, Noorwegen en Rusland, en in het zuiden ligt de Oostzee."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb een gezicht en twee handen, maar geen armen of benen. Wat ben ik?",
-  "oplossing": "een klok",
-  "uitleg": "Een klok heeft een wijzerplaat als gezicht en twee wijzers als handen.",
+  "vraag": "Ik word groter als je iets van mij wegneemt. Wat ben ik?",
+  "oplossing": "een gat",
+  "uitleg": "Als je iets uit de grond haalt, wordt het gat groter.",
   "opties": [
-   "een klok",
-   "een pop",
-   "een robot"
+   "een gat",
+   "een berg",
+   "een bal"
   ]
  },
  "mensen": [
   {
-   "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Erop of eronder' (lyric video)",
-   "samenvatting": "Kijk en zing mee met de tekst van dit nummer.",
-   "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=GUI8DNhx9PE",
-   "video": "https://www.youtube.com/watch?v=GUI8DNhx9PE"
-  },
-  {
-   "label": "Roxy Dekker",
-   "titel": "Roxy Dekker: 'GO BESTFRIEND' (officiële video)",
+   "label": "Camille",
+   "titel": "Camille: 'Magie' (officiële videoclip)",
    "samenvatting": "Bekijk de officiële clip van dit nummer.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=iH3hlsxBUAM",
-   "video": "https://www.youtube.com/watch?v=iH3hlsxBUAM"
+   "url": "https://www.youtube.com/watch?v=OBGMb_Mw79c",
+   "video": "https://www.youtube.com/watch?v=OBGMb_Mw79c"
+  },
+  {
+   "label": "Pommelien Thijs",
+   "titel": "Pommelien Thijs: 'Atlas' (officiële video)",
+   "samenvatting": "Kijk naar de officiële clip van dit nummer.",
+   "bron": "YouTube",
+   "url": "https://www.youtube.com/watch?v=C0FC1hO8aMc",
+   "video": "https://www.youtube.com/watch?v=C0FC1hO8aMc"
+  },
+  {
+   "label": "Aaron Blommaert",
+   "titel": "Aaron Blommaert: 'DNA'",
+   "samenvatting": "Luister en kijk naar dit nummer van Aaron.",
+   "bron": "YouTube",
+   "url": "https://www.youtube.com/watch?v=WZ2Xu2PdN8g",
+   "video": "https://www.youtube.com/watch?v=WZ2Xu2PdN8g"
+  },
+  {
+   "label": "Maksim",
+   "titel": "MAKSIM & Babet: 'Hoe Dan Ook' (officiële video)",
+   "samenvatting": "Bekijk de officiële clip van dit nummer.",
+   "bron": "YouTube",
+   "url": "https://www.youtube.com/watch?v=1Hq4TaP2sgY",
+   "video": "https://www.youtube.com/watch?v=1Hq4TaP2sgY"
   }
  ],
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Ida! ☀️",
-   "sub": "Vandaag reis je naar India en maak je een papieren giraf.",
+   "sub": "Vandaag reis je naar Finland en maak je een sneeuwbol.",
    "iconen": [
     "☀️",
-    "🦒",
-    "🐘",
-    "🌍",
+    "🇫🇮",
+    "❄️",
+    "🎄",
     "🎨",
     "📚"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🐘",
-   "sub": "Kijk naar een baby-capibara en babyotters en kook mee met gevulde paprika's.",
+   "titel": "Goeiemiddag Ida! 🐧",
+   "sub": "Kijk naar een babypinguïn en kook mee met pasta met bloemkool.",
    "iconen": [
-    "🐘",
-    "🦦",
-    "🫑",
+    "🐧",
+    "🐐",
+    "🐼",
+    "🧀",
     "🌍",
-    "🎨",
     "⭐"
    ]
   },
   "avond": {
    "titel": "Fijne avond, Ida! 🌙",
-   "sub": "Kan jij raden wie een gezicht en handen heeft, maar geen armen?",
+   "sub": "Kan jij het nieuwe raadsel oplossen?",
    "iconen": [
     "🌙",
     "🧩",
     "🎶",
-    "🫑",
+    "🍝",
     "⭐",
     "🍵"
    ]
   },
   "nacht": {
    "titel": "Slaap lekker, Ida! 😴",
-   "sub": "Morgen wacht er weer een nieuw land en een nieuw raadsel.",
+   "sub": "Morgen wacht er weer een nieuw land en een nieuwe knutsel.",
    "iconen": [
     "😴",
     "🌙",
@@ -181,55 +198,51 @@
   }
  },
  "knutsel": {
-  "titel": "Een giraf van papier",
-  "intro": "Met een paar papierstroken maak je een vrolijke giraf.",
+  "titel": "Een sneeuwbol in een potje",
+  "intro": "Met een klein potje maak je je eigen sneeuwbol.",
   "materiaal": [
-   "Geel en bruin papier",
-   "Een schaar",
-   "Lijm",
-   "Een zwarte stift",
-   "Een potlood"
+   "Een klein potje met schroefdeksel (liefst van plastic)",
+   "Water",
+   "Witte glitter",
+   "Een klein plastic figuurtje",
+   "Tape of lijm voor het deksel"
   ],
   "stappen": [
-   "Teken en knip een brede strook geel papier voor het lijf en een smalle lange strook voor de nek.",
-   "Knip een kleine ovaal voor het hoofd en twee kleine oortjes.",
-   "Knip uit bruin papier vlekjes en kleine hoorntjes.",
-   "Plak de nek aan het lijf en het hoofd bovenaan de nek.",
-   "Plak de vlekjes, oortjes en hoorntjes erop en teken ogen en een mondje met de stift.",
-   "Knip vier smalle pootjes en plak ze onder het lijf."
+   "Plak het figuurtje met lijm aan de binnenkant van het deksel en laat het even drogen.",
+   "Vul het potje bijna tot aan de rand met water.",
+   "Strooi er een beetje witte glitter in.",
+   "Draai het deksel met het figuurtje er stevig op, met hulp van een volwassene.",
+   "Plak tape rond het deksel zodat er geen water kan lekken.",
+   "Draai het potje om en schud: het sneeuwt!"
   ],
-  "tip": "Kijk eerst naar het filmpje voor de vorm en maak jouw giraf zo groot of klein als je wil.",
-  "video": "https://www.youtube.com/watch?v=5mOsDasRPj0",
-  "url": "https://www.youtube.com/watch?v=5mOsDasRPj0",
-  "bron": "YouTube"
+  "tip": "Gebruik op reis een plastic potje, dat breekt niet.",
+  "url": "https://www.kruidvat.nl/blog/knutselen-voor-kerst-van-kerstboom-tot-sneeuwbol/",
+  "bron": "Kruidvat"
  },
  "eten": {
-  "titel": "Gevulde paprika's met kippengehakt en rijst",
-  "intro": "Een kleurrijk ovengerecht waar je zelf de paprika's mag vullen.",
+  "titel": "Gegratineerde pasta met bloemkool en spinazie",
+  "intro": "Romige pasta met groenten onder een krokant kaaslaagje.",
   "ingredienten": [
-   "2 gele paprika's",
-   "2 rode paprika's",
-   "2 uien",
-   "4 teentjes knoflook",
-   "20 g platte peterselie",
-   "600 g kippengehakt",
-   "80 g geraspte kaas",
-   "300 g jasmijnrijst",
-   "2 blikken tomatenblokjes",
-   "1 kippenbouillonblokje",
-   "4 el olijfolie"
+   "320 g penne",
+   "1 kleine bloemkool (ongeveer 500 g)",
+   "200 g verse spinazie",
+   "40 g boter",
+   "40 g bloem",
+   "5 dl melk",
+   "120 g geraspte kaas",
+   "1 snuifje nootmuskaat",
+   "peper en zout"
   ],
   "stappen": [
-   "Zet de oven op 180 °C (met hulp van een volwassene).",
-   "Snijd de paprika's in de lengte door en haal de zaadjes eruit.",
-   "Meng het gehakt met de helft van de ui, knoflook en peterselie, en wat peper en zout.",
-   "Vul de paprika's met het gehakt en strooi er kaas over.",
-   "Zet ze 10 minuten afgedekt in de oven en nog 10 minuten zonder deksel (met hulp van een volwassene).",
-   "Bak ondertussen de rest van de ui en knoflook, voeg rijst, bouillon en tomatenblokjes toe en laat 10 tot 12 minuten zachtjes koken (met hulp van een volwassene).",
-   "Serveer de paprika's met de rijst en strooi er peterselie over."
+   "Zet de oven op 200 °C (met hulp van een volwassene).",
+   "Kook de pasta en de kleine roosjes bloemkool samen in water met zout, tot ze net zacht zijn, en giet af.",
+   "Laat de spinazie in de hete pan slinken en meng ze met de pasta.",
+   "Smelt de boter, roer de bloem erdoor en giet de melk er beetje bij beetje bij tot een gladde saus (met hulp van een volwassene).",
+   "Kruid de saus met nootmuskaat, peper en zout en meng ze door de pasta.",
+   "Schep alles in een ovenschaal, strooi de kaas erover en bak 15 minuten tot de kaas goudbruin is."
   ],
-  "tip": "Laat het pepertje weg, dan is het niet scherp.",
-  "url": "https://15gram.be/recepten/gevulde-paprika-s-met-kippengehakt-en-spaanse-rijst",
+  "tip": "Geef je pasta nog een handje extra spinazie als je van groen houdt.",
+  "url": "https://15gram.be/recepten/gegratineerde-pasta-met-bloemkool-spinazie-en-cheddar",
   "bron": "15gram"
  },
  "eten_gebruikt": [
@@ -265,6 +278,7 @@
   "Romige penne met kip, courgette en spinazie",
   "Veggie balletjes in tomatensaus",
   "Pasta met kip, spinazie en tomaat",
-  "Gevulde paprika's met kippengehakt en rijst"
+  "Gevulde paprika's met kippengehakt en rijst",
+  "Gegratineerde pasta met bloemkool en spinazie"
  ]
 }
