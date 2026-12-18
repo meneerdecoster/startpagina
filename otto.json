@@ -101,7 +101,7 @@
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Otto! ☀️",
-   "sub": "Vandaag reis je naar Finland en ontmoet je de dino Ceratosaurus.",
+   "sub": "Vandaag reis je naar Finland.",
    "iconen": [
     "☀️",
     "🇫🇮",
@@ -152,20 +152,6 @@
   "emoji": "💫",
   "titel": "Een lichtjaar is een afstand",
   "tekst": "Een lichtjaar is geen tijd, maar een afstand. Het is de afstand die licht in één jaar aflegt. Licht is superflink: in één seconde gaat het ruim zeven keer rond de aarde. In één jaar komt het ongeveer 9,5 biljoen kilometer ver. De dichtstbijzijnde ster na de zon staat meer dan vier lichtjaar van ons vandaan."
- },
- "dino": {
-  "emoji": "🦖",
-  "naam": "Ceratosaurus",
-  "betekenis": "gehoornde hagedis",
-  "periode": "Late Jura, ongeveer 150 miljoen jaar geleden",
-  "dieet": "Vleeseter",
-  "grootte": "ongeveer 5 tot 6 meter lang",
-  "gewicht": "ongeveer 500 tot 1000 kilo (een schatting)",
-  "plaats": "Noord-Amerika en Portugal",
-  "tekst": "De Ceratosaurus was een vleeseter met een opvallende hoorn op zijn snuit. Hij liep op twee sterke achterpoten en had scherpe, lange tanden. Zijn armpjes waren kort. Hij leefde in dezelfde streek als de Allosaurus.",
-  "weetje": "Boven zijn ogen had hij ook twee kleine hoorntjes. Misschien waren die vooral om op te vallen.",
-  "bron": "Wikipedia",
-  "url": "https://en.wikipedia.org/wiki/Ceratosaurus"
  },
  "engels": [
   {
