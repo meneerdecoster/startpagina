@@ -1,18 +1,11 @@
 {
- "bijgewerkt": "2026-12-18T04:40:00+07:00",
  "vandaag": [
   {
    "bron": "Mich",
    "datum": "2026-12-17",
    "tot": "2026-12-19",
-   "wanneer": "Do 17 – Vr 19 dec",
+   "wanneer": "Do 17 – Za 19 dec",
    "wat": "Verblijf in Hanoi Family Homestay (Hanoi) t/m 19 dec"
-  },
-  {
-   "bron": "ETF",
-   "datum": "2026-12-18",
-   "wanneer": "Vr 18 dec",
-   "wat": "Derde vrijdag van de maand: grote opties- en futuresexpiratie op Wall Street, vaak met extra koersschommelingen. Raakt je aandelen-ETF"
   },
   {
    "bron": "Mich",
@@ -33,6 +26,13 @@
    "tijd": "19:30",
    "wanneer": "Za 19 dec, 19:30 (BE)",
    "wat": "Vlucht Beijing → Brussel (CA 963)"
+  },
+  {
+   "bron": "Samen",
+   "datum": "2026-12-20",
+   "tijd": "14:00",
+   "wanneer": "Zo 20 dec, 14:00 (BE)",
+   "wat": "Drink A&J Warmste Week"
   }
  ],
  "markten": [
@@ -43,82 +43,103 @@
    "url": "https://tpo.nl/2026/12/17/ecb-depositotarief-omhoog-inflatieraming-energieschok/"
   },
   {
-   "titel": "Chipaandelen sleuren Wall Street omhoog: Nvidia bijna +8%",
-   "samenvatting": "In de voormiddag steeg de S&P 500 met 1,45% en de Nasdaq met 2,02%, een tweede dag van herstel voor chipaandelen na een zware maand. De S&P 500 staat nog ongeveer 11% onder zijn record. Raakt je wereld-aandelen-ETF.",
-   "bron": "Invezz",
-   "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
+   "titel": "Wall Street stijgt vrijdag sterk op triple witching: S&P 500 ruim +1,3%",
+   "samenvatting": "Op de dag dat voor zo'n 7,6 biljoen dollar aan opties en futures afliep, won de S&P 500 in de voormiddag 1,37% (7.295) en de Nasdaq 1,32%. Micron zakte 8% op voorzichtige geheugenchip-vooruitzichten, terwijl cybersecurity-aandelen als CrowdStrike (+7%) stegen; de Amerikaanse 10-jaarsrente zakte naar 4,98%. Raakt je wereld-aandelen-ETF en, via de rente, je obligatie-ETF.",
+   "bron": "Motley Fool",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"
   },
   {
-   "titel": "Zilver klimt boven 43 dollar, maar blijft ver onder het topniveau van vorig jaar",
-   "samenvatting": "Zilver steeg donderdagochtend 1,75% tot 43,14 dollar per ounce. Op maandbasis staat het nog bijna 9% lager en sinds begin dit jaar ongeveer 40% lager; het grootste deel van de vraag is industrieel. Raakt je zilverpositie.",
+   "titel": "Bitcoin zakt onder 44.000 dollar, ruim 30% lager dan een maand geleden",
+   "samenvatting": "Op 16 december kostte bitcoin zo'n 43.957 dollar, 2,9% minder dan de dag ervoor en ver onder de 64.895 dollar van een maand eerder. Het record van 126.198 dollar dateert van oktober 2025. Raakt je bitcoinpositie.",
+   "bron": "Fortune",
+   "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026/"
+  },
+  {
+   "titel": "Zilver op 43,42 dollar (+2,3%), goud rond 3.695 dollar",
+   "samenvatting": "Edelmetalen veerden donderdag op: zilver won 2,3% tot 43,42 dollar per ounce, goud bijna 1% tot 3.695 dollar. Een week eerder haalde zilver nog 43,84 dollar op de Comex-slotkoers, een teken dat de prijs al dagen rond dit niveau schommelt. Raakt je zilverpositie.",
    "bron": "MetalCharts",
-   "url": "https://metalcharts.org/silver-price"
-  },
-  {
-   "titel": "Bitcoin hangt rond 47.000 dollar, angstindex op 6 van 100",
-   "samenvatting": "Bitcoin kostte op 14 december zo'n 47.300 dollar, de eerste weekwinst sinds begin oktober, terwijl de Fear & Greed-index op extreme angst blijft staan. Na de Fed-renteverhoging van 9 december bleef het $50.000-niveau buiten bereik. Raakt je bitcoin.",
-   "bron": "Cryptoticker",
-   "url": "https://cryptoticker.io/en/crypto-market-december-14-2026/"
+   "url": "https://metalcharts.org/metals"
   }
  ],
  "tech": [
+  {
+   "label": "Wiskunde × AI",
+   "titel": "OpenAI's bewijs van Beal's vermoeden doorstaat eerste onafhankelijke controles",
+   "samenvatting": "OpenAI claimt een bewijs voor het open Beal-vermoeden (met 1 miljoen dollar prijzengeld); een MIT-wiskundige meldt dat de formele controles geslaagd zijn. Het blijft een claim van het bedrijf zelf, een officiële erkenning ontbreekt nog.",
+   "bron": "The Neuron",
+   "url": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/"
+  },
+  {
+   "label": "Neurowetenschap",
+   "titel": "Meta toont systeem dat beelden en geluiden reconstrueert uit hersenscans",
+   "samenvatting": "Het experimentele 'Brain Perception Decoder' van Meta maakt uit fMRI-data een ruwe reconstructie van wat iemand zag of hoorde in een film. Het is onderzoek, geen product; de beelden zijn bij benadering.",
+   "bron": "Meta AI Demos",
+   "url": "https://aidemos.atmeta.com/brain-perception-decoder/"
+  },
+  {
+   "label": "Muziek × AI",
+   "titel": "Google DeepMind lanceert Lyria 4 voor muziek maken en bewerken",
+   "samenvatting": "Het nieuwe model genereert en bewerkt muziek en voorziet alle audio van een onzichtbaar SynthID-watermerk, zodat AI-muziek herkenbaar blijft.",
+   "bron": "Google DeepMind",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+  },
+  {
+   "label": "AI",
+   "titel": "Anthropic: zo'n 43.000 AI-agents tegelijk aan het werk, tegenover 5.300 medewerkers",
+   "samenvatting": "Volgens Anthropic zelf schrijven agents meer dan 90% van de aanvaarde codewijzigingen. Het zijn cijfers van het bedrijf, niet onafhankelijk gecontroleerd.",
+   "bron": "Anthropic",
+   "url": "https://www.anthropic.com/institute/scaling-agents"
+  },
+  {
+   "label": "Open source",
+   "titel": "DeepSeek V4.1 Flash: open model onder MIT-licentie, heel goedkoop via de API",
+   "samenvatting": "De upgrade is vrij te gebruiken en kost via de API een fractie van wat Claude Opus 5.5 vraagt. Of de prestaties evenwaardig zijn, moet nog blijken uit onafhankelijke tests.",
+   "bron": "Tech Startups",
+   "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/"
+  },
   {
    "label": "Energie",
    "titel": "Chinese tokamak houdt 10 miljoen graden plasma ruim drie uur vast",
    "samenvatting": "Energy Singularity meldt dat zijn HH70-tokamak in Shanghai 11.339 seconden stabiel plasma haalde, met supergeleidende magneten als bouwsteen. Het is het eigen resultaat van het bedrijf; voor een centrale zijn nog veel hogere temperaturen nodig.",
    "bron": "Interesting Engineering",
    "url": "https://interestingengineering.com/energy/chinese-fusion-reactor-claims-plasma-record"
-  },
-  {
-   "label": "Wiskunde × AI",
-   "titel": "OpenAI claimt bewijs van een open wiskundeprobleem (Beal's vermoeden)",
-   "samenvatting": "OpenAI zegt dat zijn model een bewijs vond voor een beroemd open probleem met een prijs van een miljoen dollar. Het bewijs moet nog door wiskundigen worden gecontroleerd.",
-   "bron": "The Neuron",
-   "url": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/"
-  },
-  {
-   "label": "Quantum",
-   "titel": "Duitse startup bouwt quantumchips met ingebouwde foutbescherming",
-   "samenvatting": "Peak Quantum, een spin-off van TU München, ontwerpt supergeleidende chips waarvan de qubits minder gevoelig zijn voor storingen. Cijfers over de winst zijn nog niet bekend; het bedrijf mikt op een pilotlijn in Garching.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/innovation/quantum-chips-prevent-computing-errors"
-  },
-  {
-   "label": "Materialen",
-   "titel": "Oxford vindt een zonne-materiaal dat minder lading verliest",
-   "samenvatting": "Bismutsulfide absorbeert zonlicht sterk en verliest toch zo'n 75% minder elektrische lading dan vergelijkbare materialen. Het is een natuurkundig principe in Nature, nog geen werkende zonnecel.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
-  },
-  {
-   "label": "AI",
-   "titel": "OpenAI Skydive: ChatGPT bestuurt je Mac in real time",
-   "samenvatting": "OpenAI toont Skydive, waarmee ChatGPT live je Mac kan bedienen: klikken, typen en apps openen.",
-   "bron": "OpenAI",
-   "url": "https://openai.com/index/meet-skydive/"
-  },
-  {
-   "label": "Wetenschap × AI",
-   "titel": "Google toont casestudies van Gemini 4 bij wetenschappelijk werk",
-   "samenvatting": "Google DeepMind laat in voorbeelden zien hoe Gemini 4 onderzoekers helpt bij hypotheses en analyses.",
-   "bron": "Google DeepMind",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
   }
  ],
  "goednieuws": [
   {
-   "label": "Natuur",
-   "titel": "Tijgers keren terug naar verloren gebied in Thailand",
-   "samenvatting": "Na tien jaar natuurbescherming claimen tijgers weer terrein in Thailand, meldt Mongabay.",
-   "bron": "Mongabay",
-   "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/"
+   "label": "Klimaat",
+   "titel": "Grootste batterijaangedreven vrachtschip ter wereld opgeleverd in Noorwegen",
+   "samenvatting": "De BRF Froan vaart op een batterij van 23,5 MWh, met zeilen en zonnepanelen als extra duwtje. Het schip toont dat zware scheepvaart elektrisch kan.",
+   "bron": "The Driven",
+   "url": "https://thedriven.io/2026/12/01/worlds-largest-battery-powered-bulk-carrier-officially-handed-over-complete-with-sails-and-solar-booster/"
   },
   {
-   "label": "Klimaat",
-   "titel": "Bristol wordt de eerste 'wetland city' van Engeland",
-   "samenvatting": "In vijf jaar moet de stad meer natuurlijke wetlands krijgen tegen overstromingen en voor biodiversiteit.",
-   "bron": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/nov/14/bristol-first-uk-wetland-city-flood"
+   "label": "Gezondheid",
+   "titel": "Massavaccinatie met R21 halveert bijna het aantal malariagevallen",
+   "samenvatting": "Een Lancet-studie van 20 november zag de kans op infectie met 70% dalen in Gambia en 25% in Burkina Faso; klinische gevallen daalden met 47% en 30%.",
+   "bron": "LSHTM",
+   "url": "https://www.lshtm.ac.uk/newsevents/news/2026/seasonal-mass-vaccination-r21-vaccine-effective-reducing-malaria-infection"
+  },
+  {
+   "label": "België",
+   "titel": "UZ Gent en UGent onderzoeken kankerbehandeling met een nevel in plaats van een infuus",
+   "samenvatting": "Onderzoekers in Gent testen chemotherapie die je inademt als fijne nevel, een mogelijk mildere aanpak. Het gaat om onderzoek, nog geen standaardbehandeling.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/vernevelde-chemotherapie-gent-uz-ugent/"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Elke baby geboren in het SF General krijgt 400 gratis luiers",
+   "samenvatting": "Het plan van de burgemeester van San Francisco geeft elke nieuwe baby in het stadsziekenhuis 400 gratis luiers mee, een concrete steun voor jonge gezinnen.",
+   "bron": "Local News Matters",
+   "url": "https://localnewsmatters.org/2026/12/05/every-baby-born-at-sf-general-will-get-400-free-diapers-under-lurie-plan/"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Meer dan 4.800 scholen heropend in Oost-Syrië",
+   "samenvatting": "Volgens het Syrische persagentschap SANA zijn al meer dan 4.800 scholen in het oosten van het land weer open. Het is de eigen berichtgeving van de overheid.",
+   "bron": "SANA",
+   "url": "https://sana.sy/en/education/2364009/"
   },
   {
    "label": "Energie",
@@ -126,27 +147,6 @@
    "samenvatting": "Arroyo 2 is online gegaan en voedt het elektriciteitsnet van Colorado.",
    "bron": "Electrek",
    "url": "https://electrek.co/2026/12/04/colorados-largest-solar-farm-is-now-online/"
-  },
-  {
-   "label": "Klimaat",
-   "titel": "Hernieuwbare energie groeit wereldwijd, ondanks mislukte klimaattop",
-   "samenvatting": "Terwijl de klimaattop COP31 weinig opleverde, blijven zon en wind volgens AP wereldwijd groeien.",
-   "bron": "AP",
-   "url": "https://apnews.com/article/climate-talks-cop31-turkey-renewables-energy-a151e4c4ee699cb8a470b3f4e5fabc9f"
-  },
-  {
-   "label": "Samenleving",
-   "titel": "Compact systeem hergebruikt grijs water en draait nu in drie landen",
-   "samenvatting": "Cycleau filtert en hergebruikt afvalwater van huishoudens, volgens de VN al in drie landen in gebruik.",
-   "bron": "VN-nieuws",
-   "url": "https://news.un.org/en/story/2026/11/1168892"
-  },
-  {
-   "label": "Samenleving",
-   "titel": "Japanse rechtbank erkent voor het eerst een buitenlands homohuwelijk",
-   "samenvatting": "Het gaat om een Frans-Japans koppel, meldt Brussels Times.",
-   "bron": "Brussels Times",
-   "url": "https://www.brusselstimes.com/2435860/japanese-court-recognises-foreign-same-sex-marriage-for-first-time"
   }
  ],
  "sport": [
@@ -167,6 +167,24 @@
  ],
  "opkomend": [
   {
+   "titel": "MEROL @ De Roma: 'De feeks is definitief niet te temmen'",
+   "samenvatting": "Dansende Beren bespreekt het concert van Merol in De Roma van 18 december en looft haar scherpe, onbevreesde show.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/18/merol-de-roma-de-feeks-is-definitief-niet-te-temmen/"
+  },
+  {
+   "titel": "The Grogans: 'Six Weeks'",
+   "samenvatting": "De Australische rocktrio uit Melbourne brengt de vierde single van hun album 'Kiss Me Stupid', dat op 19 februari uitkomt.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/18/nieuwe-single-the-grogans-six-weeks/"
+  },
+  {
+   "titel": "Ylva-Li: 'Spider'",
+   "samenvatting": "De 21-jarige Noorse zit tussen indiepop en alternatieve rock; 'Spider' is een trage, donkere en filmische song over de grens tussen droom en werkelijkheid.",
+   "bron": "Dansende Beren",
+   "url": "https://dansendeberen.be/2026/12/18/nieuwe-single-ylva-li-spider"
+  },
+  {
    "titel": "Big Muffin': 'Avelo'",
    "samenvatting": "Stevig garagepunknummer met krachtige gitaarintro; vlak voor het refrein schakelt de zanger even over op Antwerps Nederlands.",
    "bron": "Dansende Beren",
@@ -179,60 +197,54 @@
    "url": "https://www.dansendeberen.be/2026/12/17/nieuwe-single-helena-deland-great-dreams/"
   },
   {
-   "titel": "Cassyette: 'Metamorphosis'",
-   "samenvatting": "Nieuwe single van Cassyette, op 15 december besproken door Dansende Beren.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/15/nieuwe-single-cassyette-metamorphosis/"
-  },
-  {
    "titel": "Eosine: nieuwe single 'Faust'",
    "samenvatting": "Eosine laat met 'Faust' een nieuwe single los.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/15/nieuwe-single-eosine-faust/"
-  },
-  {
-   "titel": "Ruby Plume: 'Biggest Deal'",
-   "samenvatting": "Nieuwe single van Ruby Plume.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/14/nieuwe-single-ruby-plume-biggest-deal/"
-  },
-  {
-   "titel": "MASSE: 'Can't Cry'",
-   "samenvatting": "Soloproject van Wout Van Tieghem (PREKOWSKI), derde single van het debuutalbum 'Head Guiding'.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/11/nieuwe-single-masse-cant-cry/"
   }
  ],
  "fire": [
+  {
+   "titel": "Hoe je FIRE aanpakt in België",
+   "samenvatting": "Curvo legt stap voor stap uit hoe je in België financieel onafhankelijk kunt worden en met welke Belgische regels (taksen, pensioen) je rekening moet houden.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/fire-financial-independence-retire-early-belgium"
+  },
+  {
+   "titel": "Hoeveel moet je beleggen voor je pensioen in België?",
+   "samenvatting": "Een rekenvoorbeeld van de maandelijkse inleg die je nodig hebt om later een aanvullend inkomen op te bouwen.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/how-much-invest-pension"
+  },
+  {
+   "titel": "Hangmatbelegger voor het leven: Yoran over zijn tweede jeugd als belegger",
+   "samenvatting": "Een Belgische belegger vertelt hoe hij met een eenvoudige ETF-strategie rust vond en zijn geld voor zich laat werken.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/hangmatbelegger-voor-het-leven-yoran-brondsema"
+  },
+  {
+   "titel": "Van een vage zorg over je pensioen naar een concreet plan",
+   "samenvatting": "Het verhaal van Rob, die zijn pensioenzorgen omzette in een concreet beleggingsplan met cijfers en doelen.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/nl/verhalen/rob-van-pensioenzorgen-naar-concreet-plan"
+  },
+  {
+   "titel": "Wat is FIRE, en wat is het niet?",
+   "samenvatting": "Spaarvarkens zet de misverstanden over FIRE op een rij: het gaat om vrijheid van keuze, niet om zo snel mogelijk niets meer doen.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/wat-is-fire-en-wat-is-het-niet"
+  },
+  {
+   "titel": "Hoe bereik je financiële vrijheid in België?",
+   "samenvatting": "Een overzicht van spaarquote, beleggen en pensioenopties om in België eerder financieel vrij te zijn.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/financial-freedom-belgium"
+  },
   {
    "titel": "ETF's of Belgisch pensioensparen: wat levert meer op?",
    "samenvatting": "Curvo zet de twee routes naar een pensioenpot naast elkaar, inclusief fiscaliteit.",
    "bron": "Curvo",
    "url": "https://curvo.eu/article/etf-vs-belgian-pension-saving"
-  },
-  {
-   "titel": "Nadelen van tak 23-fondsen: wat kun je doen?",
-   "samenvatting": "Waar tak 23 knelt (kosten, beurstaks) en welke alternatieven je hebt.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/branch-23-downsides"
-  },
-  {
-   "titel": "Pensioensparen in 2026: wat je moet weten",
-   "samenvatting": "Gids over het fiscale voordeel, de limieten en de afweging tegenover zelf beleggen.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/belgian-pension-saving-guide"
-  },
-  {
-   "titel": "401(k): is er een Belgisch equivalent?",
-   "samenvatting": "Welke Belgische opties het dichtst bij het Amerikaanse pensioenspaarplan komen.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/401k-belgium"
-  },
-  {
-   "titel": "Zo kunnen Belgische zelfstandigen op hun eigen voorwaarden met pensioen",
-   "samenvatting": "Pensioenopbouw voor freelancers: welke mogelijkheden je hebt buiten het wettelijk pensioen.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/how-belgian-freelancers-can-retire-on-their-own-terms"
   },
   {
    "titel": "FIRE: vroeg op pensioen, de spaarzame Gaetan",
@@ -241,22 +253,10 @@
    "url": "https://www.vrt.be/vrtmax/a-z/fire--vroeg-op-pensioen/1/fire--vroeg-op-pensioen-s1a1/"
   },
   {
-   "titel": "10 jaar is (te) lang…",
-   "samenvatting": "Stuk op Spaarvarkens over beleggen met een lange horizon.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/10-jaar-is-te-lang"
-  },
-  {
    "titel": "Hoe je de beurstaks van een ETF berekent",
    "samenvatting": "Praktisch: wat de taks op beursverrichtingen je kost bij ETF's.",
    "bron": "Spaarvarkens",
    "url": "https://spaarvarkens.be/hoe-je-de-beurstaks-van-een-etf-berekent"
-  },
-  {
-   "titel": "Hoeveel moet je beleggen voor je pensioen?",
-   "samenvatting": "Curvo rekent uit hoeveel kapitaal je nodig hebt.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/hoeveel-beleggen-voor-pensioen"
   }
  ],
  "optredens": [
@@ -1241,46 +1241,43 @@
    "url": "https://www.festivalinfo.nl/news/59665/alt-J-toegevoegd-aan-programma-Cactusfestival-2027/"
   }
  ],
+ "bijgewerkt": "2026-12-19T04:16:00+07:00",
  "gezondheid": {
-  "streak": 0,
+  "streak": 37,
   "laatste": {
-   "datum": "2026-12-15",
-   "stappen": 1276.0,
-   "slaap": 7.19,
-   "hrv": 45.0,
-   "rhr": 47.0,
-   "water": 3.58,
+   "datum": "2026-12-18",
+   "stappen": 9.0,
+   "slaap": null,
+   "hrv": 51.0,
+   "rhr": null,
+   "water": null,
    "sporttype": null,
-   "bedtijd": "00:10",
-   "opstaan": "07:53"
+   "bedtijd": null,
+   "opstaan": null
   },
   "week": {
-   "stappen": 8260.92,
-   "slaap": 7.2,
-   "hrv": 55.83,
-   "rhr": 47.08,
-   "water": 2.73,
-   "diep": 38.0,
-   "rem": 112.5,
-   "dagen": 12,
-   "sportdagen": 2,
-   "alcoholvrij": 12,
+   "stappen": 8991.14,
+   "slaap": 7.18,
+   "hrv": 51.0,
+   "rhr": 47.85,
+   "water": 2.7,
+   "diep": 41.08,
+   "rem": 111.54,
+   "dagen": 14,
+   "sportdagen": 1,
+   "alcoholvrij": 14,
    "koffie": 1.0,
-   "stappen10k": 4,
-   "water3l": 3
+   "stappen10k": 8,
+   "water3l": 4
   },
   "jaar": {
-   "dagen": 97,
-   "sport_pct": 39,
+   "dagen": 100,
+   "sport_pct": 38,
    "water": 2.6,
-   "alcohol_week": 5.6
+   "alcohol_week": 5.4
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-12-04",
-     "v": 16000.0
-    },
     {
      "d": "2026-12-05",
      "v": 8000.0
@@ -1311,38 +1308,38 @@
     },
     {
      "d": "2026-12-12",
-     "v": 6487.0
+     "v": 8500.0
     },
     {
      "d": "2026-12-13",
-     "v": 9947.0
+     "v": 12000.0
     },
     {
      "d": "2026-12-14",
-     "v": 6554.0
+     "v": 11000.0
     },
     {
      "d": "2026-12-15",
-     "v": 1276.0
+     "v": 12500.0
     },
     {
      "d": "2026-12-16",
-     "v": null
+     "v": 10000.0
     },
     {
      "d": "2026-12-17",
-     "v": null
+     "v": 13000.0
     },
     {
      "d": "2026-12-18",
+     "v": 9.0
+    },
+    {
+     "d": "2026-12-19",
      "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-04",
-     "v": 6.4
-    },
     {
      "d": "2026-12-05",
      "v": 5.82
@@ -1381,7 +1378,7 @@
     },
     {
      "d": "2026-12-14",
-     "v": 8.81
+     "v": 8.18
     },
     {
      "d": "2026-12-15",
@@ -1389,22 +1386,22 @@
     },
     {
      "d": "2026-12-16",
-     "v": null
+     "v": 6.41
     },
     {
      "d": "2026-12-17",
-     "v": null
+     "v": 7.56
     },
     {
      "d": "2026-12-18",
      "v": null
+    },
+    {
+     "d": "2026-12-19",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-04",
-     "v": 115.0
-    },
     {
      "d": "2026-12-05",
      "v": 53.0
@@ -1447,26 +1444,30 @@
     },
     {
      "d": "2026-12-15",
-     "v": 45.0
+     "v": 43.0
     },
     {
      "d": "2026-12-16",
-     "v": null
+     "v": 54.0
     },
     {
      "d": "2026-12-17",
-     "v": null
+     "v": 56.0
     },
     {
      "d": "2026-12-18",
+     "v": 51.0
+    },
+    {
+     "d": "2026-12-19",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Beter geslapen (7,3 u tegen 6,9 u) en meer water gedronken (2,8 l).",
-   "Stappen zakten naar 7.500 per dag: rustige zwembaddagen, geen sport sinds 5 dec.",
-   "HRV zakte naar 43–45 op 14–15 dec; beweeg weer wat en vul 16–18 dec aan."
+   "Stappen schoten omhoog: gemiddeld 11.100 de laatste week, daarvoor 8.000.",
+   "Slaap en HRV bleven stabiel; op de drukke reisdag naar Hanoi sliep je toch 7,6 u.",
+   "Veertien dagen alcoholvrij: hou dat vol, en drink wat meer water na de vluchten."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
