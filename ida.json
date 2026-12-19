@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-19T04:27:22+07:00",
+ "bijgewerkt": "2026-12-20T05:10:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -39,148 +39,149 @@
   "Nigeria",
   "India",
   "Finland",
-  "Zweden"
+  "Zweden",
+  "Costa Rica"
  ],
  "nieuws": [
   {
-   "titel": "Haaland verrast mensen verkleed als kerstman",
-   "samenvatting": "Voetballer Erling Haaland trok een kerstmankostuum aan en verraste mensen. Ze vonden het geweldig: 'Het voelt als een droom!'",
+   "titel": "Bijzondere vriendschap tussen een babyneushoorn en een schaap",
+   "samenvatting": "Een babyneushoorn en een schaap zijn dikke vrienden geworden. Best bijzonder, want ze lijken helemaal niet op elkaar!",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644377-haaland-verrast-mensen-verkleed-als-kerstman-het-voelt-als-een-droom"
+   "url": "https://jeugdjournaal.nl/artikel/2644471-bijzondere-vriendschap-tussen-babyneushoorn-en-schaap"
   },
   {
-   "titel": "Deze kinderen eten kerstdiner in een restaurant",
-   "samenvatting": "Sommige kinderen hebben dit jaar geen kerstdiner op school. Zij gaan lekker eten in een restaurant.",
+   "titel": "De toren van Pisa staat iets minder scheef",
+   "samenvatting": "De beroemde scheve toren in Italië helt een beetje minder over dan voorheen.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644387-deze-kinderen-hebben-geen-kerstdiner-op-school-maar-in-een-restaurant"
+   "url": "https://jeugdjournaal.nl/artikel/2644453-beroemde-toren-van-pisa-staat-iets-minder-scheef"
   },
   {
-   "titel": "Grootste ijsfestival ter wereld is begonnen",
-   "samenvatting": "Het grootste ijsfestival van de wereld is gestart. Ijs en sneeuw zijn de hoofdrol.",
+   "titel": "Pakketbezorger krijgt een cadeau",
+   "samenvatting": "Een pakketbezorger kreeg een verrassend cadeau. In de Nieuwswekker hoor je ook over een verbod op vuurwerk.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644351-grootste-ijsfestival-ter-wereld-begonnen"
+   "url": "https://jeugdjournaal.nl/artikel/2644601-nieuwswekker-pakketbezorger-krijgt-cadeau-vuurwerkverbod"
   },
   {
-   "titel": "Kinderen drukken de hele dag op Clickeez",
-   "samenvatting": "Een klein speeltje dat een leuk geluid maakt is razend populair: kinderen drukken er de hele dag op.",
+   "titel": "Deze kat heeft het record voor hardst miauwen",
+   "samenvatting": "Er is een kat die harder miauwt dan alle andere katten. Dat is nu een officieel record.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644394-kinderen-drukken-hele-dag-op-clickeez-maakt-een-leuk-geluid"
+   "url": "https://jeugdjournaal.nl/artikel/2644524-miauw-deze-kat-heeft-een-record-voor-het-hardst-miauwen"
   }
  ],
  "dieren": [
   {
-   "titel": "Een babycapibara rijdt mee op mama's rug",
+   "titel": "Het eerste babyluiaardje in een dierentuin in Londen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=tzO9f-fVoqM",
+   "url": "https://www.youtube.com/watch?v=N2ptOCR94WE",
    "soort": "video"
   },
   {
-   "titel": "De liefste baby-otters",
+   "titel": "Een baby-rode panda in een Japanse dierentuin",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=jR_i7hFYWzE",
+   "url": "https://www.youtube.com/watch?v=Je8bV0G1IZc",
    "soort": "video"
   },
   {
-   "titel": "Konijntjes, eendjes en lammetjes samen",
+   "titel": "De kleinste, schattigste babydieren van de dierentuin",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=5QL1ofNHbp8",
+   "url": "https://www.youtube.com/watch?v=jES1Cypy-1Q",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-19",
-  "naam": "Zweden",
-  "hoofdstad": "Stockholm",
-  "vlag": "🇸🇪",
-  "iso2": "se",
-  "iso": "752",
-  "lat": 62.0,
-  "lon": 15.0,
-  "inwoners": "ongeveer 10,6 miljoen",
+  "datum": "2026-12-20",
+  "naam": "Costa Rica",
+  "hoofdstad": "San José",
+  "vlag": "🇨🇷",
+  "iso2": "cr",
+  "iso": "188",
+  "lat": 9.75,
+  "lon": -83.75,
+  "inwoners": "ongeveer 5,2 miljoen",
   "weetjes": [
-   "Elk jaar op 10 december krijgen in Stockholm de winnaars van de Nobelprijzen hun prijs. Dat is de sterfdag van Alfred Nobel, de uitvinder van dynamiet.",
-   "In Zweden leven honderdduizenden elanden. In het bos moet je dus echt opletten als je met de auto rijdt.",
-   "Zweden ligt in het noorden van Europa, tussen Noorwegen en Finland. Via een lange brug over de Öresund rijd je naar Denemarken."
+   "Costa Rica heeft sinds 1949 geen leger meer. Het geld gaat vooral naar scholen en natuur.",
+   "In het regenwoud leven luiaards, kleurrijke papegaaien en felgroene kikkers. Zoveel natuur op zo'n klein land!",
+   "Costa Rica ligt in Midden-Amerika, tussen Nicaragua en Panama. Er is kust aan de Caribische Zee en aan de Grote Oceaan."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb sleutels maar geen sloten, ik heb een spatie maar geen kamer. Wat ben ik?",
-  "oplossing": "een toetsenbord",
-  "uitleg": "Op een toetsenbord zitten toetsen (sleutels in het Engels), een spatiebalk en geen echte kamers.",
+  "vraag": "Hoe meer je ervan neemt, hoe meer je er achterlaat. Wat zijn het?",
+  "oplossing": "voetstappen",
+  "uitleg": "Elke stap die je zet, laat een voetstap achter.",
   "opties": [
-   "een toetsenbord",
-   "een piano",
-   "een huis"
+   "voetstappen",
+   "koekjes",
+   "kleren"
   ]
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille: 'Kleur' (officiële videoclip)",
-   "samenvatting": "Bekijk de officiële clip van dit nummer.",
+   "titel": "Camille - Oostende (officiële videoclip)",
+   "samenvatting": "Een clip van Camille aan zee. Zet het geluid aan en zing mee!",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=_d-EDhZWQsw",
-   "video": "https://www.youtube.com/watch?v=_d-EDhZWQsw"
+   "url": "https://www.youtube.com/watch?v=_uT_zhur7Rk",
+   "video": "https://www.youtube.com/watch?v=_uT_zhur7Rk"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs: 'Erop Of Eronder' (officiële video)",
-   "samenvatting": "Bekijk de officiële video van dit nummer.",
+   "titel": "Pommelien Thijs - Ongewoon (officiële clip)",
+   "samenvatting": "Een clip van Pommelien Thijs voor tussendoor.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=htvk20gtIQk",
-   "video": "https://www.youtube.com/watch?v=htvk20gtIQk"
+   "url": "https://www.youtube.com/watch?v=WAFLYQPPVEg",
+   "video": "https://www.youtube.com/watch?v=WAFLYQPPVEg"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Roxy Dekker: 'Ga Dan!' (officiële video)",
-   "samenvatting": "Bekijk de officiële video van dit nummer.",
+   "titel": "Huisfeestje - Roxy Dekker & De Bankzitters",
+   "samenvatting": "Een vrolijk nummer van Roxy Dekker samen met De Bankzitters.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=52u4NREAkDU",
-   "video": "https://www.youtube.com/watch?v=52u4NREAkDU"
+   "url": "https://www.youtube.com/watch?v=1IkniTH037o",
+   "video": "https://www.youtube.com/watch?v=1IkniTH037o"
   },
   {
    "label": "Maksim",
-   "titel": "Maksim & Emma Heesters: 'Dat Hadden Wij Moeten Zijn'",
-   "samenvatting": "Bekijk dit nummer van Maksim.",
+   "titel": "Hannah Mae & Maksim - Ik wil dat je liegt",
+   "samenvatting": "Een duet van Maksim met Hannah Mae.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=PuMgaNOLsnM",
-   "video": "https://www.youtube.com/watch?v=PuMgaNOLsnM"
+   "url": "https://www.youtube.com/watch?v=1Wvtkgi-3eI",
+   "video": "https://www.youtube.com/watch?v=1Wvtkgi-3eI"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! 🦊",
-   "sub": "Vandaag reis je naar Zweden en vouw je een papieren vosje.",
+   "titel": "Goeiemorgen Ida! 🦥",
+   "sub": "Vandaag reis je naar Costa Rica en maak je een rendier van een bordje.",
    "iconen": [
-    "🦊",
-    "🇸🇪",
-    "🫎",
-    "📄",
-    "🍚",
+    "🦥",
+    "🇨🇷",
+    "🦌",
+    "🍲",
+    "🌴",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🦦",
-   "sub": "Kijk naar de baby-otters en kook mee met een kleurrijke wok.",
+   "titel": "Goeiemiddag Ida! 🐼",
+   "sub": "Kijk naar de babyluiaard en de baby-rode panda.",
    "iconen": [
-    "🦦",
-    "🐹",
-    "🐰",
-    "🥕",
+    "🦥",
+    "🐼",
+    "🌿",
+    "🧩",
     "🌍",
     "⭐"
    ]
   },
   "avond": {
    "titel": "Fijne avond, Ida! 🌙",
-   "sub": "Kan jij het nieuwe raadsel oplossen?",
+   "sub": "Kan jij het raadsel over de voetstappen oplossen?",
    "iconen": [
     "🌙",
-    "🧩",
+    "👣",
     "🎶",
-    "🏺",
+    "🧩",
     "⭐",
     "🍵"
    ]
@@ -199,51 +200,53 @@
   }
  },
  "knutsel": {
-  "titel": "Een vosje van gevouwen papier",
-  "intro": "Van één vierkant papiertje vouw je een slim vosje.",
+  "titel": "Een rendier van een kartonnen bordje",
+  "intro": "Van een gewoon bordje maak je een lief rendier met gewei.",
   "materiaal": [
-   "Een vierkant oranje papier (15 x 15 cm)",
-   "Een zwarte stift",
-   "Een beetje wit papier of een wit stukje van het papier (voor de snuit, optioneel)"
+   "Een kartonnen bordje",
+   "Bruin papier of bruine verf",
+   "Twee wiebeloogjes (of teken ze met stift)",
+   "Een rode pompon of rood papier voor de neus",
+   "Schaar en lijm"
   ],
   "stappen": [
-   "Leg het vierkante papier als een ruit voor je (een punt naar boven).",
-   "Vouw het dubbel tot een driehoek met de punt naar beneden.",
-   "Vouw de twee zijpunten naar beneden zoals in het filmpje, zo krijg je de oortjes en wangetjes.",
-   "Vouw de punt bovenaan een klein stukje om, dat wordt de snuit.",
-   "Teken twee oogjes en een neusje met de zwarte stift.",
-   "Maak er nog een paar in verschillende kleuren: een vossenfamilie!"
+   "Verf het bordje bruin of plak er bruin papier op en laat het drogen.",
+   "Teken je handen na op bruin papier en knip ze uit; dat worden de geweien.",
+   "Plak de twee handen achteraan bovenaan het bordje, met de vingers naar boven.",
+   "Plak de oogjes in het midden van het bordje.",
+   "Plak de rode neus onderaan en teken een lachende mond.",
+   "Kijk het filmpje voor meer ideetjes en versier je rendier zoals jij wil."
   ],
-  "tip": "Pauzeer het filmpje na elke stap en vouw rustig mee.",
-  "video": "https://www.youtube.com/watch?v=-EYqt8r9h4I",
+  "tip": "Heb je geen wiebeloogjes? Teken twee grote ogen met een zwarte stift.",
+  "video": "https://www.youtube.com/watch?v=BRWd_TZ7HrU",
   "bron": "YouTube"
  },
  "eten": {
-  "titel": "Wok met kip, rijst en groentjes",
-  "intro": "Een kleurrijke wok die je in 20 minuten op tafel hebt.",
+  "titel": "Aardappel-seldersoep met visballetjes",
+  "intro": "Een warme, zachte soep met kleine visballetjes, ideaal voor een koude dag.",
   "ingredienten": [
-   "4 kipfilets, in blokjes",
-   "250 g rijst",
-   "4 wortelen, in schijfjes",
-   "2 rode paprika's, in reepjes",
-   "300 g erwtjes",
-   "2 el olie of braadboter",
-   "2 dl kookroom (of plantaardige room)",
-   "1 tl milde currypoeder",
-   "een paar takjes verse koriander (optioneel)",
-   "peper en zout"
+   "3 l kippen- of groentebouillon",
+   "1 selder (knol)",
+   "1 stengel prei",
+   "2 uien",
+   "3 aardappelen",
+   "2 teentjes look",
+   "300 g witte vis",
+   "50 ml room",
+   "1 eiwit",
+   "1/2 citroen"
   ],
   "stappen": [
-   "Kook de rijst volgens de verpakking.",
-   "Bak de kipblokjes goudbruin in een wok met een beetje olie, met hulp van een volwassene, en kruid met peper en zout.",
-   "Haal de kip even uit de wok en bak de wortelen, daarna de paprika en de erwtjes, tot ze knapperig zijn.",
-   "Doe de kip terug in de wok en strooi er een beetje curry over.",
-   "Roer de rijst en de room erdoor en laat het even warm worden.",
-   "Strooi er koriander over als je dat lekker vindt en eet smakelijk!"
+   "Snijd de groenten en de aardappelen grof, met hulp van een volwassene.",
+   "Stoof de ui, look, prei en selder even in een klontje boter en voeg de aardappelen toe.",
+   "Giet de bouillon erbij en laat de soep een half uurtje zachtjes pruttelen.",
+   "Mix de vis met het eiwit, de room, een beetje citroensap, peper en zout tot een stevige pasta; een volwassene helpt met de mixer.",
+   "Vorm met twee lepels kleine balletjes van het viscreme.",
+   "Mix de soep glad, met hulp van een volwassene, en laat de visballetjes erin garen tot ze bovendrijven."
   ],
-  "tip": "Wil je het zachter? Laat de wortelen een paar minuten langer garen.",
-  "url": "https://njam.tv/recepten/wok-met-kip-en-groentjes",
-  "bron": "njam!"
+  "tip": "Strooi er wat peterselie over voor de kleur.",
+  "url": "https://dagelijksekost.vrt.be/gerechten/aardappel-seldersoep-met-visballetjes",
+  "bron": "Dagelijkse kost"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -280,6 +283,7 @@
   "Pasta met kip, spinazie en tomaat",
   "Gevulde paprika's met kippengehakt en rijst",
   "Gegratineerde pasta met bloemkool en spinazie",
-  "Wok met kip, rijst en groentjes"
+  "Wok met kip, rijst en groentjes",
+  "Aardappel-seldersoep met visballetjes"
  ]
 }
