@@ -1,23 +1,23 @@
 {
- "bijgewerkt": "2026-12-20T05:10:00+07:00",
+ "bijgewerkt": "2026-12-21T04:15:48+07:00",
  "nieuws": [
+  {
+   "titel": "Serious Request is begonnen in Arnhem",
+   "samenvatting": "Bekende radio-dj's zitten een week in een glazen huis en eten niets. Zo halen ze geld op voor kinderen met brandwonden.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2644450"
+  },
+  {
+   "titel": "Cadeaubonnen werken even niet",
+   "samenvatting": "Hackers hebben gegevens gestolen van het bedrijf achter de cadeaubonnen. Daarom zijn veel bonnen geblokkeerd.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/artikel/2644796-kinderen-balen-van-problemen-met-cadeaubonnen-net-nu-ik-iets-wilde-kopen"
+  },
   {
    "titel": "Zeven baby-capibara's geboren in een dierentuin",
    "samenvatting": "In een dierentuin in Amsterdam zijn zeven baby-capibara's geboren. Capibara's zijn de grootste knaagdieren ter wereld.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/artikel/2644505-zeven-capibara-baby-s-geboren-in-amsterdamse-dierentuin"
-  },
-  {
-   "titel": "Dit zijn de populairste filmpjes van de week",
-   "samenvatting": "Kijk welke filmpjes deze week het meest bekeken werden.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644473-dit-zijn-de-populairste-filmpjes-van-de-week"
-  },
-  {
-   "titel": "Speel de Jeugdjournaal Nieuwsquiz",
-   "samenvatting": "Weet jij wat er deze week in het nieuws was? Test het met de quiz.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644600-speel-de-jeugdjournaal-nieuwsquiz"
   },
   {
    "titel": "Deze kat heeft het record voor hardst miauwen",
@@ -28,109 +28,109 @@
  ],
  "wetenschap": [
   {
-   "emoji": "🧬",
-   "titel": "Een tardigraad overleeft bijna alles",
-   "tekst": "Een tardigraad of beerdiertje is kleiner dan een stipje. Hij kan zonder water, in de kou en zelfs in de ruimte overleven."
+   "emoji": "🐜",
+   "titel": "Een mierenleeuw graaft een val van zand",
+   "tekst": "Het diertje graaft een trechter in het zand en wacht onderin. Als een mier naar beneden glijdt, kan hij hem pakken."
   },
   {
-   "emoji": "🦢",
-   "titel": "Een ooievaar bouwt elk jaar verder aan zijn nest",
-   "tekst": "Ooievaars komen vaak terug naar hetzelfde nest. Elk jaar maken ze het groter, tot het heel zwaar wordt."
+   "emoji": "🐠",
+   "titel": "Een clownvis woont veilig in een zeeanemoon",
+   "tekst": "De zeeanemoon prikt andere vissen weg. De clownvis kan er veilig tussen zwemmen."
   },
   {
-   "emoji": "🦋",
-   "titel": "Een vlinder proeft met zijn voeten",
-   "tekst": "Een vlinder heeft smaakzintuigjes in zijn pootjes. Als hij op een blad of bloem landt, proeft hij meteen of het lekker is."
+   "emoji": "🦆",
+   "titel": "Een eend heeft waterdichte veren",
+   "tekst": "Een eend smeert haar veren in met olie uit een klier bij haar staart. Daardoor blijft haar buik droog in het water."
   },
   {
-   "emoji": "🐱",
-   "titel": "Een kat voelt met haar snorharen",
-   "tekst": "Snorharen zijn gevoelig. Zo voelt een kat of er een opening is waar ze doorheen past."
+   "emoji": "🦡",
+   "titel": "Een das woont in een grote burcht",
+   "tekst": "Een das graaft ondergronds lange gangen met slaapkamers. In één burcht kunnen wel meerdere dassen samenwonen."
   },
   {
-   "emoji": "🌊",
-   "titel": "Zeewater is zout",
-   "tekst": "Regen spoelt zout uit rotsen. Rivieren brengen dat zout naar de zee, en daar blijft het."
+   "emoji": "🍃",
+   "titel": "Een blad maakt eten van zonlicht",
+   "tekst": "Met zonlicht, water en lucht maakt een blad suiker voor de plant. Daarbij komt zuurstof vrij, die jij nodig hebt om te ademen."
   }
  ],
  "duivels": [
   {
-   "titel": "Doku maakt indruk bij zijn club",
-   "samenvatting": "Rode Duivel Jérémy Doku speelde een sterke match, schrijft Voetbalkrant.",
+   "titel": "Jonge Rode Duivel scoort voor Newcastle en Brentford",
+   "samenvatting": "Matias Fernandez-Pardo maakte zijn eerste twee goals bij Newcastle en scoorde daarna ook bij Brentford. De trainer noemt hem 'een ongelooflijk getalenteerde speler'.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-19/haaland-doet-het-twee-keer-doku-maakt-indruk-en-donnarumma-zorgt-nog-voor-onnodige-spanning"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-19/een-ongelooflijk-getalenteerde-speler-deze-rode-duivel-beseft-dat-lukaku-niet-meer-terugkomt"
   },
   {
-   "titel": "Een Rode Duivel krijgt weer speelkansen",
-   "samenvatting": "Een Rode Duivel mag opnieuw meer spelen bij zijn club. Of hij in de winter verhuist, is nog niet beslist.",
+   "titel": "Oud-Duivels Van Damme en Defour praten over voetbal van vroeger",
+   "samenvatting": "Jelle Van Damme en Steven Defour vergelijken het voetbal van nu met dat van hun tijd.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-18/rode-duivel-krijgt-opnieuw-kansen-maar-wintertransfer-nog-steeds-op-de-agenda"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-20/twee-ex-rode-duivels-halen-uit-naar-huidige-generatie-ze-zouden-niet-eens-op-de-bank-zitten"
   },
   {
-   "titel": "Waar spelen de Rode Duivels de Final Four van de Nations League?",
-   "samenvatting": "Als de Duivels Duitsland kloppen, weten we mogelijk welk land de eindronde organiseert.",
+   "titel": "Nieuwe beslissing over het Koning Boudewijnstadion",
+   "samenvatting": "Er is een beslissing gevallen over het stadion van de Rode Duivels, en die heeft gevolgen voor waar ze spelen.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-07/rode-duivels-kennen-mogelijk-gastland-final-four-nations-league-als-ze-duitsland-kloppen"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-12/ingrijpende-beslissing-over-koning-boudewijnstadion-is-gevallen-grote-gevolgen-voor-rode-duivels"
   }
  ],
  "raadsel": {
-  "vraag": "Otto heeft 4 vellen met elk 6 stickers. Hij plakt er 9 op zijn schrift. Hoeveel stickers heeft hij nog over?",
-  "oplossing": "15",
-  "uitleg": "4 keer 6 is 24. Dan 24 min 9 is 15."
+  "vraag": "Otto heeft 3 zakjes met elk 8 knikkers. Hij geeft er 5 weg. Hoeveel knikkers heeft hij nog?",
+  "oplossing": "19",
+  "uitleg": "3 keer 8 is 24. Dan 24 min 5 is 19."
  },
  "mop": {
-  "vraag": "Wat zegt een nul tegen een acht?",
-  "antwoord": "Mooie riem!"
+  "vraag": "Wat doet een kat achter de computer?",
+  "antwoord": "Op muizen jagen!"
  },
  "land": {
-  "datum": "2026-12-20",
-  "naam": "Costa Rica",
-  "hoofdstad": "San José",
-  "vlag": "🇨🇷",
-  "iso2": "cr",
-  "iso": "188",
-  "lat": 9.75,
-  "lon": -83.75,
-  "inwoners": "ongeveer 5,2 miljoen",
+  "datum": "2026-12-21",
+  "naam": "Ecuador",
+  "hoofdstad": "Quito",
+  "vlag": "🇪🇨",
+  "iso2": "ec",
+  "iso": "218",
+  "lat": -1.4,
+  "lon": -78.5,
+  "inwoners": "ongeveer 18 miljoen",
   "weetjes": [
-   "Costa Rica heeft veel regenwoud. Daar wonen luiaards die heel langzaam bewegen.",
-   "Er zijn felgekleurde papegaaien en kleine groene kikkers.",
-   "Costa Rica ligt tussen Nicaragua en Panama, met zee aan twee kanten."
+   "Ecuador heet zo omdat het op de evenaar ligt: 'ecuador' betekent evenaar in het Spaans.",
+   "Bij Ecuador horen de Galápagoseilanden, waar reuzenschildpadden en zeeleguanen leven.",
+   "Ecuador ligt in Zuid-Amerika, tussen Colombia en Peru, met de Stille Oceaan aan de westkant."
   ]
  },
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Otto! 🦥",
-   "sub": "Vandaag reis je naar Costa Rica.",
+   "titel": "Goeiemorgen Otto! 🐜",
+   "sub": "Vandaag reis je naar Ecuador.",
    "iconen": [
-    "🦥",
-    "🇨🇷",
-    "🕳️",
+    "🐜",
+    "🇪🇨",
+    "🌌",
+    "🥤",
     "⚽",
-    "🔋",
     "🐾"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Otto! 🕳️",
-   "sub": "Ontdek wat een zwart gat is en lees de nieuwe mop.",
+   "titel": "Goeiemiddag Otto! 🌌",
+   "sub": "Ontdek het Andromedastelsel en lees de nieuwe mop.",
    "iconen": [
-    "🕳️",
+    "🌌",
     "🚀",
     "😂",
-    "🐊",
-    "🔋",
+    "🐠",
+    "🥤",
     "⚽"
    ]
   },
   "avond": {
    "titel": "Fijne avond, Otto! 🌙",
-   "sub": "Los het raadsel over de stickers op.",
+   "sub": "Los het raadsel over de knikkers op.",
    "iconen": [
     "🌙",
     "🧩",
     "⭐",
-    "🏷️",
+    "🔮",
     "🍵",
     "⚽"
    ]
@@ -149,34 +149,34 @@
   }
  },
  "heelal": {
-  "emoji": "🕳️",
-  "titel": "Zwarte gaten: plekken waar niets aan ontsnapt",
-  "tekst": "Een zwart gat is een plek in de ruimte met een supersterke aantrekkingskracht. Zelfs licht kan er niet uit weg, daarom zie je het niet. Veel zwarte gaten ontstaan als een grote ster aan het einde van zijn leven in elkaar stort. In 2019 maakten sterrenkundigen de eerste foto van de rand van een zwart gat, ver weg in een ander sterrenstelsel."
+  "emoji": "🌌",
+  "titel": "Het Andromedastelsel: onze grote buur",
+  "tekst": "Een sterrenstelsel is een enorme groep sterren. Ons eigen stelsel heet de Melkweg. Het Andromedastelsel is het grote stelsel dat het dichtst bij ons staat. Je kan het in het donker met je blote ogen zien als een vaag vlekje."
  },
  "engels": [
   {
-   "emoji": "🍎",
-   "en": "to chew",
-   "uitspraak": "tsjoe",
-   "nl": "kauwen",
-   "voorbeeld": "Chew your food slowly.",
-   "voorbeeld_nl": "Kauw je eten langzaam."
+   "emoji": "🌱",
+   "en": "lawn",
+   "uitspraak": "loon",
+   "nl": "gazon",
+   "voorbeeld": "We play football on the lawn.",
+   "voorbeeld_nl": "We voetballen op het gazon."
   },
   {
-   "emoji": "📬",
-   "en": "mailbox",
-   "uitspraak": "meel-box",
-   "nl": "de brievenbus",
-   "voorbeeld": "The letter is in the mailbox.",
-   "voorbeeld_nl": "De brief zit in de brievenbus."
+   "emoji": "🪮",
+   "en": "hairbrush",
+   "uitspraak": "hèr-brosj",
+   "nl": "haarborstel",
+   "voorbeeld": "Where is my hairbrush?",
+   "voorbeeld_nl": "Waar is mijn haarborstel?"
   },
   {
-   "emoji": "💪",
-   "en": "elbow",
-   "uitspraak": "el-bow",
-   "nl": "de elleboog",
-   "voorbeeld": "I hurt my elbow.",
-   "voorbeeld_nl": "Ik heb mijn elleboog bezeerd."
+   "emoji": "⚽",
+   "en": "to bounce",
+   "uitspraak": "tu bauns",
+   "nl": "stuiteren",
+   "voorbeeld": "The ball can bounce very high.",
+   "voorbeeld_nl": "De bal kan heel hoog stuiteren."
   }
  ],
  "dino_gebruikt": [
@@ -327,7 +327,10 @@
   "hammer",
   "to chew",
   "mailbox",
-  "elbow"
+  "elbow",
+  "lawn",
+  "hairbrush",
+  "to bounce"
  ],
  "mop_gebruikt": [
   "Waarom is een spin zo goed met computers?",
@@ -370,7 +373,8 @@
   "Wat doet een clown in de keuken?",
   "Wat zegt het ene ijsblokje tegen het andere?",
   "Waarom kijkt het wiskundeboek zo droevig?",
-  "Wat zegt een nul tegen een acht?"
+  "Wat zegt een nul tegen een acht?",
+  "Wat doet een kat achter de computer?"
  ],
  "wetenschap_gebruikt": [
   "Een octopus heeft drie harten",
@@ -557,33 +561,40 @@
   "Een ooievaar bouwt elk jaar verder aan zijn nest",
   "Een vlinder proeft met zijn voeten",
   "Een kat voelt met haar snorharen",
-  "Zeewater is zout"
+  "Zeewater is zout",
+  "Een mierenleeuw graaft een val van zand",
+  "Een clownvis woont veilig in een zeeanemoon",
+  "Een eend heeft waterdichte veren",
+  "Een das woont in een grote burcht",
+  "Een blad maakt eten van zonlicht"
  ],
  "quiz": {
-  "vraag": "Welke kleur krijg je als je blauw en geel mengt?",
-  "oplossing": "groen",
-  "uitleg": "Blauw en geel samen geven groen, zoals gras.",
+  "vraag": "Wat is de hoofdstad van België?",
+  "oplossing": "Brussel",
+  "uitleg": "Brussel is de hoofdstad van België, en ook van Europa.",
   "opties": [
-   "groen",
-   "oranje",
-   "paars"
+   "Brussel",
+   "Antwerpen",
+   "Gent"
   ]
  },
  "quiz_gebruikt": [
   "Hoeveel poten heeft een insect?",
   "Welk dier is het grootste landdier ter wereld?",
   "Hoeveel poten heeft een spin?",
-  "Welke kleur krijg je als je blauw en geel mengt?"
+  "Welke kleur krijg je als je blauw en geel mengt?",
+  "Wat is de hoofdstad van België?"
  ],
  "uitvinding": {
-  "emoji": "🔋",
-  "titel": "De batterij",
-  "tekst": "De Italiaan Alessandro Volta maakte rond het jaar 1800 de eerste batterij. Hij stapelde schijfjes van twee soorten metaal met natte lapjes ertussen. Zo kreeg hij voor het eerst een stroompje dat bleef lopen. Nu zit een batterij in je zaklamp, afstandsbediening en speelgoed."
+  "emoji": "🥤",
+  "titel": "De thermosfles",
+  "tekst": "De Schotse wetenschapper James Dewar bedacht in 1892 een fles met twee wanden en lucht ertussen weggezogen. Zo blijft warme thee warm en koude drank koud. Later werd er een fles voor in de winkel gemaakt, en die noemen we nu een thermos."
  },
  "uitvinding_gebruikt": [
   "De telefoon",
   "De gloeilamp",
   "De ritssluiting",
-  "De batterij"
+  "De batterij",
+  "De thermosfles"
  ]
 }

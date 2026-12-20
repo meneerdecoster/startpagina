@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-20T05:10:00+07:00",
+ "bijgewerkt": "2026-12-21T04:15:48+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -40,146 +40,147 @@
   "India",
   "Finland",
   "Zweden",
-  "Costa Rica"
+  "Costa Rica",
+  "Ecuador"
  ],
  "nieuws": [
   {
-   "titel": "Bijzondere vriendschap tussen een babyneushoorn en een schaap",
-   "samenvatting": "Een babyneushoorn en een schaap zijn dikke vrienden geworden. Best bijzonder, want ze lijken helemaal niet op elkaar!",
+   "titel": "Glazen Huis: al 4,2 miljoen euro op dag één",
+   "samenvatting": "Bij de actie Serious Request is op de eerste dag al 4,2 miljoen euro opgehaald voor kinderen en mensen met brandwonden.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644471-bijzondere-vriendschap-tussen-babyneushoorn-en-schaap"
+   "url": "https://jeugdjournaal.nl/l/2644732"
+  },
+  {
+   "titel": "Sopheya heeft brandwonden en is blij met de grote radio-actie",
+   "samenvatting": "Sopheya vertelt waarom het geld van het Glazen Huis zo belangrijk is voor kinderen zoals zij.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/artikel/2644544-sopheya-heeft-brandwonden-en-is-blij-met-grote-radio-actie"
+  },
+  {
+   "titel": "Kinderen balen: cadeaubonnen werken even niet",
+   "samenvatting": "Hackers hebben gegevens gestolen van het bedrijf achter cadeaubonnen van meer dan 800 winkels. Daardoor zijn veel bonnen geblokkeerd.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/artikel/2644796-kinderen-balen-van-problemen-met-cadeaubonnen-net-nu-ik-iets-wilde-kopen"
   },
   {
    "titel": "De toren van Pisa staat iets minder scheef",
    "samenvatting": "De beroemde scheve toren in Italië helt een beetje minder over dan voorheen.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/artikel/2644453-beroemde-toren-van-pisa-staat-iets-minder-scheef"
-  },
-  {
-   "titel": "Pakketbezorger krijgt een cadeau",
-   "samenvatting": "Een pakketbezorger kreeg een verrassend cadeau. In de Nieuwswekker hoor je ook over een verbod op vuurwerk.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644601-nieuwswekker-pakketbezorger-krijgt-cadeau-vuurwerkverbod"
-  },
-  {
-   "titel": "Deze kat heeft het record voor hardst miauwen",
-   "samenvatting": "Er is een kat die harder miauwt dan alle andere katten. Dat is nu een officieel record.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644524-miauw-deze-kat-heeft-een-record-voor-het-hardst-miauwen"
   }
  ],
  "dieren": [
   {
-   "titel": "Het eerste babyluiaardje in een dierentuin in Londen",
+   "titel": "Baby-otters spelen in de dierentuin van Londen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=N2ptOCR94WE",
+   "url": "https://www.youtube.com/watch?v=G2xAHB-L6do",
    "soort": "video"
   },
   {
-   "titel": "Een baby-rode panda in een Japanse dierentuin",
+   "titel": "Schattige pinguïnkuikens geboren in Chester Zoo",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=Je8bV0G1IZc",
+   "url": "https://www.youtube.com/watch?v=e9Dy2CdjehY",
    "soort": "video"
   },
   {
-   "titel": "De kleinste, schattigste babydieren van de dierentuin",
+   "titel": "Kleine kittens ontmoeten babykonijntjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=jES1Cypy-1Q",
+   "url": "https://www.youtube.com/watch?v=LoSWqpl_Z0M",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-20",
-  "naam": "Costa Rica",
-  "hoofdstad": "San José",
-  "vlag": "🇨🇷",
-  "iso2": "cr",
-  "iso": "188",
-  "lat": 9.75,
-  "lon": -83.75,
-  "inwoners": "ongeveer 5,2 miljoen",
+  "datum": "2026-12-21",
+  "naam": "Ecuador",
+  "hoofdstad": "Quito",
+  "vlag": "🇪🇨",
+  "iso2": "ec",
+  "iso": "218",
+  "lat": -1.4,
+  "lon": -78.5,
+  "inwoners": "ongeveer 18 miljoen",
   "weetjes": [
-   "Costa Rica heeft sinds 1949 geen leger meer. Het geld gaat vooral naar scholen en natuur.",
-   "In het regenwoud leven luiaards, kleurrijke papegaaien en felgroene kikkers. Zoveel natuur op zo'n klein land!",
-   "Costa Rica ligt in Midden-Amerika, tussen Nicaragua en Panama. Er is kust aan de Caribische Zee en aan de Grote Oceaan."
+   "Ecuador heet zo omdat het op de evenaar ligt: 'ecuador' betekent evenaar in het Spaans.",
+   "Bij Ecuador horen de Galápagoseilanden, waar reuzenschildpadden en zeeleguanen leven.",
+   "Ecuador ligt in Zuid-Amerika, tussen Colombia en Peru, met de Stille Oceaan aan de westkant."
   ]
  },
  "raadsel": {
-  "vraag": "Hoe meer je ervan neemt, hoe meer je er achterlaat. Wat zijn het?",
-  "oplossing": "voetstappen",
-  "uitleg": "Elke stap die je zet, laat een voetstap achter.",
+  "vraag": "Ik heb een nek, maar geen hoofd. Ik heb een bodem, maar geen voeten. Wat ben ik?",
+  "oplossing": "fles",
+  "uitleg": "Een fles heeft een hals (nek) en een bodem.",
   "opties": [
-   "voetstappen",
-   "koekjes",
-   "kleren"
+   "fles",
+   "kast",
+   "schoen"
   ]
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille - Oostende (officiële videoclip)",
-   "samenvatting": "Een clip van Camille aan zee. Zet het geluid aan en zing mee!",
+   "titel": "Camille - Isabella (officiële videoclip)",
+   "samenvatting": "Een officiële clip van Camille om bij te zingen.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=_uT_zhur7Rk",
-   "video": "https://www.youtube.com/watch?v=_uT_zhur7Rk"
+   "url": "https://www.youtube.com/watch?v=Ju4o4_zpVTA",
+   "video": "https://www.youtube.com/watch?v=Ju4o4_zpVTA"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs - Ongewoon (officiële clip)",
-   "samenvatting": "Een clip van Pommelien Thijs voor tussendoor.",
+   "titel": "Pommelien Thijs - ZILVER (official video)",
+   "samenvatting": "Een glinsterende clip van Pommelien Thijs.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=WAFLYQPPVEg",
-   "video": "https://www.youtube.com/watch?v=WAFLYQPPVEg"
+   "url": "https://www.youtube.com/watch?v=zPwa5uW01oY",
+   "video": "https://www.youtube.com/watch?v=zPwa5uW01oY"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Huisfeestje - Roxy Dekker & De Bankzitters",
-   "samenvatting": "Een vrolijk nummer van Roxy Dekker samen met De Bankzitters.",
+   "titel": "Gaan We Weg - Roxy Dekker & Ronnie Flex",
+   "samenvatting": "Een clip van Roxy Dekker met Ronnie Flex.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=1IkniTH037o",
-   "video": "https://www.youtube.com/watch?v=1IkniTH037o"
+   "url": "https://www.youtube.com/watch?v=e3RX3Isz7TQ",
+   "video": "https://www.youtube.com/watch?v=e3RX3Isz7TQ"
   },
   {
    "label": "Maksim",
-   "titel": "Hannah Mae & Maksim - Ik wil dat je liegt",
-   "samenvatting": "Een duet van Maksim met Hannah Mae.",
+   "titel": "MAKSIM & Hannah Mae - 'Ik Wil Dat Je Liegt'",
+   "samenvatting": "Maksim zingt samen met Hannah Mae.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=1Wvtkgi-3eI",
-   "video": "https://www.youtube.com/watch?v=1Wvtkgi-3eI"
+   "url": "https://www.youtube.com/watch?v=OFA3kVlhUGU",
+   "video": "https://www.youtube.com/watch?v=OFA3kVlhUGU"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! 🦥",
-   "sub": "Vandaag reis je naar Costa Rica en maak je een rendier van een bordje.",
+   "titel": "Goeiemorgen Ida! 🐟",
+   "sub": "Vandaag reis je naar Ecuador en maak je een vrolijke papieren vis.",
    "iconen": [
-    "🦥",
-    "🇨🇷",
-    "🦌",
-    "🍲",
-    "🌴",
+    "🐟",
+    "🇪🇨",
+    "🐢",
+    "🌋",
+    "🍝",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🐼",
-   "sub": "Kijk naar de babyluiaard en de baby-rode panda.",
+   "titel": "Goeiemiddag Ida! 🦦",
+   "sub": "Kijk naar de baby-otters, de pinguïnkuikens en de kittens met konijntjes.",
    "iconen": [
-    "🦥",
-    "🐼",
-    "🌿",
-    "🧩",
+    "🦦",
+    "🐧",
+    "🐱",
+    "🐰",
     "🌍",
     "⭐"
    ]
   },
   "avond": {
    "titel": "Fijne avond, Ida! 🌙",
-   "sub": "Kan jij het raadsel over de voetstappen oplossen?",
+   "sub": "Kan jij het raadsel over de nek zonder hoofd oplossen?",
    "iconen": [
     "🌙",
-    "👣",
+    "🍾",
     "🎶",
     "🧩",
     "⭐",
@@ -200,53 +201,53 @@
   }
  },
  "knutsel": {
-  "titel": "Een rendier van een kartonnen bordje",
-  "intro": "Van een gewoon bordje maak je een lief rendier met gewei.",
+  "titel": "Een vrolijke papieren vis",
+  "intro": "Van een stukje papier maak je een kleurrijke vis met schubben.",
   "materiaal": [
-   "Een kartonnen bordje",
-   "Bruin papier of bruine verf",
-   "Twee wiebeloogjes (of teken ze met stift)",
-   "Een rode pompon of rood papier voor de neus",
-   "Schaar en lijm"
+   "Een vel gekleurd papier",
+   "Kleurpotloden of stiften",
+   "Een schaar",
+   "Lijm",
+   "Twee wiebeloogjes (of teken ze)"
   ],
   "stappen": [
-   "Verf het bordje bruin of plak er bruin papier op en laat het drogen.",
-   "Teken je handen na op bruin papier en knip ze uit; dat worden de geweien.",
-   "Plak de twee handen achteraan bovenaan het bordje, met de vingers naar boven.",
-   "Plak de oogjes in het midden van het bordje.",
-   "Plak de rode neus onderaan en teken een lachende mond.",
-   "Kijk het filmpje voor meer ideetjes en versier je rendier zoals jij wil."
+   "Teken een grote ovaal met een driehoekige staart op het papier en knip hem uit.",
+   "Knip uit een ander kleurtje papier kleine halve cirkels voor de schubben.",
+   "Plak de schubben als dakpannetjes op het lijf, van de staart naar het hoofd.",
+   "Plak een oogje op het hoofd en teken een lachende mond.",
+   "Knip kleine driehoekjes voor de vinnen en plak ze boven en onder het lijf.",
+   "Hang je vis aan een draadje voor het raam."
   ],
-  "tip": "Heb je geen wiebeloogjes? Teken twee grote ogen met een zwarte stift.",
-  "video": "https://www.youtube.com/watch?v=BRWd_TZ7HrU",
-  "bron": "YouTube"
+  "tip": "Maak er meerdere in verschillende kleuren: dan heb je een heel aquarium.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/6880-papieren-vis-knutselen-eenvoudige-handleiding-met-fotos-en-video",
+  "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Aardappel-seldersoep met visballetjes",
-  "intro": "Een warme, zachte soep met kleine visballetjes, ideaal voor een koude dag.",
+  "titel": "Lasagne met spinazie en ricotta",
+  "intro": "Een zachte, romige lasagne met groenten die je zelf mag opbouwen.",
   "ingredienten": [
-   "3 l kippen- of groentebouillon",
-   "1 selder (knol)",
-   "1 stengel prei",
-   "2 uien",
-   "3 aardappelen",
+   "9 lasagnebladen",
+   "500 g spinazie (diepvries mag)",
+   "250 g ricotta",
+   "500 ml tomatensaus",
+   "1 ui",
    "2 teentjes look",
-   "300 g witte vis",
-   "50 ml room",
-   "1 eiwit",
-   "1/2 citroen"
+   "100 g geraspte kaas",
+   "2 el olijfolie",
+   "1 snuifje nootmuskaat",
+   "peper en zout"
   ],
   "stappen": [
-   "Snijd de groenten en de aardappelen grof, met hulp van een volwassene.",
-   "Stoof de ui, look, prei en selder even in een klontje boter en voeg de aardappelen toe.",
-   "Giet de bouillon erbij en laat de soep een half uurtje zachtjes pruttelen.",
-   "Mix de vis met het eiwit, de room, een beetje citroensap, peper en zout tot een stevige pasta; een volwassene helpt met de mixer.",
-   "Vorm met twee lepels kleine balletjes van het viscreme.",
-   "Mix de soep glad, met hulp van een volwassene, en laat de visballetjes erin garen tot ze bovendrijven."
+   "Zet de oven op 190 °C, met hulp van een volwassene.",
+   "Fruit de ui en de look in olijfolie en laat de spinazie erin ontdooien en slinken, met hulp van een volwassene.",
+   "Meng de spinazie met de ricotta, nootmuskaat, peper en zout.",
+   "Leg wat tomatensaus onderin een ovenschaal, dan lasagnebladen, dan de spinaziemix. Herhaal.",
+   "Eindig met tomatensaus en de geraspte kaas.",
+   "Laat 35 à 40 minuten bakken in de oven (een volwassene zet de schaal erin en haalt hem eruit) tot de kaas goudbruin is."
   ],
-  "tip": "Strooi er wat peterselie over voor de kleur.",
-  "url": "https://dagelijksekost.vrt.be/gerechten/aardappel-seldersoep-met-visballetjes",
-  "bron": "Dagelijkse kost"
+  "tip": "Laat de lasagne 10 minuten rusten, dan snijd je mooiere stukken.",
+  "url": "https://15gram.be/recepten/lasagne-met-spinazie-en-ricotta",
+  "bron": "15gram"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -284,6 +285,7 @@
   "Gevulde paprika's met kippengehakt en rijst",
   "Gegratineerde pasta met bloemkool en spinazie",
   "Wok met kip, rijst en groentjes",
-  "Aardappel-seldersoep met visballetjes"
+  "Aardappel-seldersoep met visballetjes",
+  "Lasagne met spinazie en ricotta"
  ]
 }
