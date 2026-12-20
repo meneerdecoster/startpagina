@@ -277,6 +277,11 @@ footer{margin-top:28px; font-family:var(--mono); font-size:11.5px; color:var(--m
       <div class="fin" id="fin"></div>
     </section>
 
+    <section class="card span-12" aria-labelledby="h-huis" id="c-huis">
+      <div class="card-h"><h2 id="h-huis"><span class="dot" style="background:#06B6D4"></span>Home Assistant</h2><span class="meta">Batterij &amp; energie</span></div>
+      <div id="huis"></div>
+    </section>
+
     <section class="card span-7" aria-labelledby="h-markt">
       <div class="card-h"><h2 id="h-markt"><span class="dot" style="background:var(--gold)"></span>Financieel nieuws</h2><span class="meta">Wereld · België · ETF</span></div>
       <ul class="news" id="markten"></ul>
@@ -443,6 +448,23 @@ function renderHealth(g){
       <div class="yr" style="border:0; padding-top:0; margin-top:8px">${w.sportdagen ?? 0} sportdagen en ${w.alcoholvrij ?? 0} alcoholvrije dagen deze week${L.sporttype ? ` · laatst: ${esc(L.sporttype).toLowerCase()}` : ""}.</div>
     </div>`;
   $("health").innerHTML = left + right;
+}
+
+function renderHuis(h){
+  if (!h){ $("c-huis").remove(); return; }
+  const nd = (n,d) => n == null ? "–" : Number(n).toLocaleString("nl-BE", {minimumFractionDigits:d, maximumFractionDigits:d});
+  const kpi = (l, v, unit, s) => `<div class="kpi"><span class="l">${l}</span><span class="v">${v}<small>${unit}</small></span><span class="s">${s}</span></div>`;
+  const vk = h.kwh_vandaag, pv = h.pv_vandaag, pb = h.prijs_betaald, pm = h.prijs_markt, bsp = h.besparing;
+  const diff = (pb != null && pm != null) ? pb - pm : null;
+  $("huis").innerHTML = `
+    <div class="kpis">
+      ${kpi("Verbruik", nd(vk,1), "kWh", "vandaag")}
+      ${kpi("Zon", nd(pv,1), "kWh", "opgewekt")}
+      ${kpi("Betaalde prijs", nd(pb,3), "€/kWh", diff!=null?`markt: ${nd(pm,3)} (${diff<=0?"−":"+"}${nd(Math.abs(diff),3)})`:"")}
+      ${kpi("Besparing", nd(bsp,2), "€", "t.o.v. zonder sturing")}
+    </div>
+    ${h.oordeel ? `<div class="yr" style="margin-top:14px">${esc(h.oordeel)}</div>` : ""}
+    ${h.netladen ? `<div class="yr" style="border:0; padding-top:0; margin-top:8px">${esc(h.netladen)}</div>` : ""}`;
 }
 
 function renderNews(id, items, nolead){
@@ -686,6 +708,7 @@ fetch("data.json", {cache:"no-store"}).then(r => { if (!r.ok) throw new Error(r.
     .map((c,i)=>[c,i]).sort((a,b)=>{ const k=x=>x.datum?(x.datum<today?today:x.datum)+(x.tijd||"00:00"):"9999"; return k(a[0])<k(b[0])?-1:k(a[0])>k(b[0])?1:a[1]-b[1]; }).map(x=>x[0]);
   $("chips").innerHTML = vd.map(c => { const ag = c.bron==="Mich"||c.bron==="Samen"; return `<span class="chip${ag?" ag":""}"><i class="cb">${esc(c.bron||"Nieuws")}</i><em>${esc(c.wanneer)}</em>${esc(c.wat)}</span>`; }).join("");
   renderHealth(d.gezondheid);
+  renderHuis(d.huis);
 
   renderNews("markten", (d.markten||[]).slice(0,4));
   Promise.all([fetch("quotes.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()), fetch("portfolio.json?"+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([q,P])=>renderFin(q,P)).catch(()=>{ $("c-verm").remove(); });

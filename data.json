@@ -1477,5 +1477,14 @@
    "HRV zakte op 14 en 15/12 naar 43, daarna herstel."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
+ },
+ "huis": {
+  "kwh_vandaag": 0.0,
+  "pv_vandaag": 1.3,
+  "prijs_betaald": 0.1646,
+  "prijs_markt": 0.19041,
+  "besparing": 0.0,
+  "oordeel": "Er waren momenten waarop netladen startte terwijl niet aan alle voorwaarden voldaan was (zie logboek in Home Assistant).",
+  "netladen": "Netladen gestart om 02:00 (voorwaarden niet voldaan)."
  }
 }
