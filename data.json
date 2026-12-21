@@ -1240,13 +1240,13 @@
   }
  ],
  "huis": {
-  "kwh_vandaag": 0.0,
-  "pv_vandaag": 1.3,
-  "prijs_betaald": 0.1646,
-  "prijs_markt": 0.19041,
-  "besparing": 0.0,
-  "oordeel": "Vandaag is er niet via het net geladen. De batterij werd dus enkel door PV of helemaal niet geladen.",
-  "netladen": "Er is vandaag niet via het net geladen."
+  "kwh_vandaag": 11.1,
+  "pv_vandaag": 0.0,
+  "prijs_betaald": 0.1814,
+  "prijs_markt": 0.2252,
+  "besparing": 0.49,
+  "oordeel": "Vannacht werd er via het net geladen in de goedkope uren, tegen een gemiddelde prijs van €0,1814/kWh (daggemiddelde: €0,2252/kWh) — een besparing van €0,49 t.o.v. geen sturing.",
+  "netladen": "Netladen gestart om 01:05 (voorwaarden voldaan, goedkope uren)."
  },
  "gezondheid": {
   "streak": 0,
