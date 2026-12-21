@@ -1245,8 +1245,8 @@
   "prijs_betaald": 0.1646,
   "prijs_markt": 0.19041,
   "besparing": 0.0,
-  "oordeel": "Er waren momenten waarop netladen startte terwijl niet aan alle voorwaarden voldaan was (zie logboek in Home Assistant).",
-  "netladen": "Netladen gestart om 02:00 (voorwaarden niet voldaan)."
+  "oordeel": "Vandaag is er niet via het net geladen. De batterij werd dus enkel door PV of helemaal niet geladen.",
+  "netladen": "Er is vandaag niet via het net geladen."
  },
  "gezondheid": {
   "streak": 0,
