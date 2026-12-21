@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21T04:15:48+07:00",
+ "bijgewerkt": "2026-12-22T04:50:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -41,148 +41,149 @@
   "Finland",
   "Zweden",
   "Costa Rica",
-  "Ecuador"
+  "Ecuador",
+  "Turkije"
  ],
  "nieuws": [
   {
-   "titel": "Glazen Huis: al 4,2 miljoen euro op dag één",
-   "samenvatting": "Bij de actie Serious Request is op de eerste dag al 4,2 miljoen euro opgehaald voor kinderen en mensen met brandwonden.",
+   "titel": "Kortste dag van het jaar, en te felle fietslampen",
+   "samenvatting": "Op 21 december is het de kortste dag van het jaar. Het Jeugdjournaal vertelt ook over fietslampen die zo fel zijn dat ze andere mensen kunnen verblinden.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2644732"
+   "url": "https://jeugdjournaal.nl/artikel/2644855-nieuwswekker-felle-fietslampen-kortste-dag"
   },
   {
-   "titel": "Sopheya heeft brandwonden en is blij met de grote radio-actie",
-   "samenvatting": "Sopheya vertelt waarom het geld van het Glazen Huis zo belangrijk is voor kinderen zoals zij.",
+   "titel": "Surfen maar: golven van 25 meter hoog in Portugal",
+   "samenvatting": "In Portugal zijn golven gemeten van wel 25 meter hoog. Het Jeugdjournaal heeft er een filmpje van.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644544-sopheya-heeft-brandwonden-en-is-blij-met-grote-radio-actie"
+   "url": "https://jeugdjournaal.nl/l/2644896"
   },
   {
-   "titel": "Kinderen balen: cadeaubonnen werken even niet",
-   "samenvatting": "Hackers hebben gegevens gestolen van het bedrijf achter cadeaubonnen van meer dan 800 winkels. Daardoor zijn veel bonnen geblokkeerd.",
+   "titel": "Haaland verrast mensen verkleed als kerstman",
+   "samenvatting": "De voetballer Erling Haaland verraste kinderen door zich als kerstman te verkleden. Sommige kinderen herkenden hem eerst niet.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644796-kinderen-balen-van-problemen-met-cadeaubonnen-net-nu-ik-iets-wilde-kopen"
+   "url": "https://jeugdjournaal.nl/l/2644377"
   },
   {
-   "titel": "De toren van Pisa staat iets minder scheef",
-   "samenvatting": "De beroemde scheve toren in Italië helt een beetje minder over dan voorheen.",
+   "titel": "Een van de grootste clubs ter wereld staat laatste",
+   "samenvatting": "Manchester United staat laatste in de Premier League. Aanvoerder Bruno Fernandes is er zeker van dat de club niet zakt.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644453-beroemde-toren-van-pisa-staat-iets-minder-scheef"
+   "url": "https://jeugdjournaal.nl/artikel/2644890-een-van-de-grootste-clubs-ter-wereld-staat-laatste-in-de-competitie"
   }
  ],
  "dieren": [
   {
-   "titel": "Baby-otters spelen in de dierentuin van Londen",
+   "titel": "Twee nieuwe babycapibara's in Cape May Zoo",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=G2xAHB-L6do",
+   "url": "https://www.youtube.com/watch?v=zgURKFHDfWM",
    "soort": "video"
   },
   {
-   "titel": "Schattige pinguïnkuikens geboren in Chester Zoo",
+   "titel": "Geitenkindjes dansen op de berg",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=e9Dy2CdjehY",
+   "url": "https://www.youtube.com/watch?v=kQbAyKKDc1k",
    "soort": "video"
   },
   {
-   "titel": "Kleine kittens ontmoeten babykonijntjes",
+   "titel": "Pluizige gele eendenkuikens spelen buiten",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=LoSWqpl_Z0M",
+   "url": "https://www.youtube.com/watch?v=chkVwg5jjnE",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-21",
-  "naam": "Ecuador",
-  "hoofdstad": "Quito",
-  "vlag": "🇪🇨",
-  "iso2": "ec",
-  "iso": "218",
-  "lat": -1.4,
-  "lon": -78.5,
-  "inwoners": "ongeveer 18 miljoen",
+  "datum": "2026-12-22",
+  "naam": "Turkije",
+  "hoofdstad": "Ankara",
+  "vlag": "🇹🇷",
+  "iso2": "tr",
+  "iso": "792",
+  "lat": 39.0,
+  "lon": 35.2,
+  "inwoners": "ongeveer 85 miljoen",
   "weetjes": [
-   "Ecuador heet zo omdat het op de evenaar ligt: 'ecuador' betekent evenaar in het Spaans.",
-   "Bij Ecuador horen de Galápagoseilanden, waar reuzenschildpadden en zeeleguanen leven.",
-   "Ecuador ligt in Zuid-Amerika, tussen Colombia en Peru, met de Stille Oceaan aan de westkant."
+   "De grootste stad van Turkije is Istanbul, en die stad ligt op twee werelddelen tegelijk: een stuk in Europa en een stuk in Azië.",
+   "De hoofdstad is niet Istanbul maar Ankara.",
+   "Sint-Nicolaas, de man achter Sinterklaas, leefde lang geleden in Myra, in het huidige Turkije."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb een nek, maar geen hoofd. Ik heb een bodem, maar geen voeten. Wat ben ik?",
-  "oplossing": "fles",
-  "uitleg": "Een fles heeft een hals (nek) en een bodem.",
+  "vraag": "Ik heb een rug, maar geen benen. Je leest me soms voor het slapengaan. Wat ben ik?",
+  "oplossing": "boek",
+  "uitleg": "Een boek heeft een rug (de kant waar de bladzijden aan vastzitten) en je kan er verhalen uit lezen.",
   "opties": [
-   "fles",
-   "kast",
-   "schoen"
+   "boek",
+   "bed",
+   "kussen"
   ]
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille - Isabella (officiële videoclip)",
+   "titel": "Camille - Geen Tranen Meer Over (officiële videoclip)",
    "samenvatting": "Een officiële clip van Camille om bij te zingen.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=Ju4o4_zpVTA",
-   "video": "https://www.youtube.com/watch?v=Ju4o4_zpVTA"
+   "url": "https://www.youtube.com/watch?v=o6bQaCUQ6ss",
+   "video": "https://www.youtube.com/watch?v=o6bQaCUQ6ss"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs - ZILVER (official video)",
-   "samenvatting": "Een glinsterende clip van Pommelien Thijs.",
+   "titel": "Pommelien Thijs & MEAU - Het midden (official video)",
+   "samenvatting": "Een clip van Pommelien Thijs met MEAU.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=zPwa5uW01oY",
-   "video": "https://www.youtube.com/watch?v=zPwa5uW01oY"
+   "url": "https://www.youtube.com/watch?v=u5JtktdlSWs",
+   "video": "https://www.youtube.com/watch?v=u5JtktdlSWs"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Gaan We Weg - Roxy Dekker & Ronnie Flex",
-   "samenvatting": "Een clip van Roxy Dekker met Ronnie Flex.",
+   "titel": "Roxy Dekker - Hoe Het Is (met Idaly en Ronnie Flex)",
+   "samenvatting": "Een clip van Roxy Dekker met Idaly en Ronnie Flex.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=e3RX3Isz7TQ",
-   "video": "https://www.youtube.com/watch?v=e3RX3Isz7TQ"
+   "url": "https://www.youtube.com/watch?v=Sk3LM7ydWoo",
+   "video": "https://www.youtube.com/watch?v=Sk3LM7ydWoo"
   },
   {
    "label": "Maksim",
-   "titel": "MAKSIM & Hannah Mae - 'Ik Wil Dat Je Liegt'",
+   "titel": "Hannah Mae & Maksim - Ik wil dat je liegt",
    "samenvatting": "Maksim zingt samen met Hannah Mae.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=OFA3kVlhUGU",
-   "video": "https://www.youtube.com/watch?v=OFA3kVlhUGU"
+   "url": "https://www.youtube.com/watch?v=3S75TFRwuSo",
+   "video": "https://www.youtube.com/watch?v=3S75TFRwuSo"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! 🐟",
-   "sub": "Vandaag reis je naar Ecuador en maak je een vrolijke papieren vis.",
+   "titel": "Goeiemorgen Ida! ✈️",
+   "sub": "Vandaag reis je naar Turkije en vouw je een papieren vliegtuigje.",
    "iconen": [
-    "🐟",
-    "🇪🇨",
-    "🐢",
-    "🌋",
-    "🍝",
+    "✈️",
+    "🇹🇷",
+    "🕌",
+    "🎈",
+    "🍚",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🦦",
-   "sub": "Kijk naar de baby-otters, de pinguïnkuikens en de kittens met konijntjes.",
+   "titel": "Goeiemiddag Ida! 🐐",
+   "sub": "Kijk naar de babycapibara's, de dansende geitenkindjes en de eendenkuikens.",
    "iconen": [
-    "🦦",
-    "🐧",
-    "🐱",
-    "🐰",
+    "🐐",
+    "🦆",
+    "🐹",
     "🌍",
+    "✈️",
     "⭐"
    ]
   },
   "avond": {
    "titel": "Fijne avond, Ida! 🌙",
-   "sub": "Kan jij het raadsel over de nek zonder hoofd oplossen?",
+   "sub": "Kan jij het raadsel over de rug zonder benen oplossen?",
    "iconen": [
     "🌙",
-    "🍾",
-    "🎶",
+    "📖",
     "🧩",
+    "🎶",
     "⭐",
     "🍵"
    ]
@@ -201,52 +202,51 @@
   }
  },
  "knutsel": {
-  "titel": "Een vrolijke papieren vis",
-  "intro": "Van een stukje papier maak je een kleurrijke vis met schubben.",
+  "titel": "Een papieren vliegtuigje dat ver vliegt",
+  "intro": "Met één vel papier vouw je een vliegtuigje dat een heel eind zweeft.",
   "materiaal": [
-   "Een vel gekleurd papier",
-   "Kleurpotloden of stiften",
-   "Een schaar",
-   "Lijm",
-   "Twee wiebeloogjes (of teken ze)"
+   "Een A4-vel papier",
+   "Stiften of kleurpotloden",
+   "Een liniaal om de vouwen strak te strijken (mag ook je duim zijn)"
   ],
   "stappen": [
-   "Teken een grote ovaal met een driehoekige staart op het papier en knip hem uit.",
-   "Knip uit een ander kleurtje papier kleine halve cirkels voor de schubben.",
-   "Plak de schubben als dakpannetjes op het lijf, van de staart naar het hoofd.",
-   "Plak een oogje op het hoofd en teken een lachende mond.",
-   "Knip kleine driehoekjes voor de vinnen en plak ze boven en onder het lijf.",
-   "Hang je vis aan een draadje voor het raam."
+   "Vouw het vel in de lengte dubbel en vouw het weer open, zodat er een middenlijn ligt.",
+   "Vouw de twee bovenste hoeken naar de middenlijn: je krijgt een punt, als een huisje.",
+   "Vouw de twee schuine randen nog eens naar de middenlijn, zodat de punt smaller wordt.",
+   "Vouw het vliegtuig dubbel langs de middenlijn, met de vouwen aan de buitenkant.",
+   "Vouw elke kant naar beneden als vleugel en strijk alle vouwen goed plat.",
+   "Versier de vleugels met stiften en laat het vliegtuigje zacht los."
   ],
-  "tip": "Maak er meerdere in verschillende kleuren: dan heb je een heel aquarium.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/6880-papieren-vis-knutselen-eenvoudige-handleiding-met-fotos-en-video",
+  "tip": "Vouw de achterkant van de vleugels een klein beetje omhoog: dan stijgt je vliegtuigje beter.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/4148-eenvoudig-papieren-vliegtuigje-snel-gevouwen-en-vliegt-goed",
   "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Lasagne met spinazie en ricotta",
-  "intro": "Een zachte, romige lasagne met groenten die je zelf mag opbouwen.",
+  "titel": "Mexicaanse rijstschotel met bonen, paprika en wortel",
+  "intro": "Een kleurrijke schotel met rijst en bonen, met een toefje zure room.",
   "ingredienten": [
-   "9 lasagnebladen",
-   "500 g spinazie (diepvries mag)",
-   "250 g ricotta",
-   "500 ml tomatensaus",
-   "1 ui",
-   "2 teentjes look",
+   "2 sjalotten",
+   "4 wortelen",
+   "2 gele paprika's",
+   "250 g witte rijst",
+   "800 g tomatenpulp (passata)",
+   "1 blokje groentebouillon",
+   "4 kl tex-mexkruiden",
+   "320 g kidneybonen (uitgelekt)",
    "100 g geraspte kaas",
-   "2 el olijfolie",
-   "1 snuifje nootmuskaat",
-   "peper en zout"
+   "200 g zure room",
+   "2 el olijfolie"
   ],
   "stappen": [
-   "Zet de oven op 190 °C, met hulp van een volwassene.",
-   "Fruit de ui en de look in olijfolie en laat de spinazie erin ontdooien en slinken, met hulp van een volwassene.",
-   "Meng de spinazie met de ricotta, nootmuskaat, peper en zout.",
-   "Leg wat tomatensaus onderin een ovenschaal, dan lasagnebladen, dan de spinaziemix. Herhaal.",
-   "Eindig met tomatensaus en de geraspte kaas.",
-   "Laat 35 à 40 minuten bakken in de oven (een volwassene zet de schaal erin en haalt hem eruit) tot de kaas goudbruin is."
+   "Snijd de sjalot fijn, de wortel in plakjes en de paprika in reepjes, met hulp van een volwassene.",
+   "Bak de groenten 6 à 8 minuten in olijfolie, met hulp van een volwassene.",
+   "Roer de rijst erdoor en bak even mee.",
+   "Giet de tomatenpulp erbij, verkruimel het bouillonblokje en voeg de kruiden en wat water toe.",
+   "Laat alles ongeveer 20 minuten zachtjes koken met deksel erop, met hulp van een volwassene, tot de rijst gaar is.",
+   "Roer de bonen erdoor, strooi de kaas erover en serveer met een lepel zure room."
   ],
-  "tip": "Laat de lasagne 10 minuten rusten, dan snijd je mooiere stukken.",
-  "url": "https://15gram.be/recepten/lasagne-met-spinazie-en-ricotta",
+  "tip": "Zet de schotel nog 5 minuten in de oven met de kaas erop voor een knapperig korstje, met hulp van een volwassene.",
+  "url": "https://15gram.be/recepten/mexicaanse-rijstschotel-met-bonen-paprika-wortel-en-zure-room",
   "bron": "15gram"
  },
  "eten_gebruikt": [
@@ -286,6 +286,7 @@
   "Gegratineerde pasta met bloemkool en spinazie",
   "Wok met kip, rijst en groentjes",
   "Aardappel-seldersoep met visballetjes",
-  "Lasagne met spinazie en ricotta"
+  "Lasagne met spinazie en ricotta",
+  "Mexicaanse rijstschotel met bonen, paprika en wortel"
  ]
 }
