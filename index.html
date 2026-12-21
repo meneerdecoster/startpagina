@@ -464,7 +464,9 @@ function renderHuis(h){
       ${kpi("Besparing", nd(bsp,2), "€", "t.o.v. zonder sturing")}
     </div>
     ${h.oordeel ? `<div class="yr" style="margin-top:14px">${esc(h.oordeel)}</div>` : ""}
-    ${h.netladen ? `<div class="yr" style="border:0; padding-top:0; margin-top:8px">${esc(h.netladen)}</div>` : ""}`;
+    ${h.netladen ? `<div class="yr" style="border:0; padding-top:0; margin-top:8px">${esc(h.netladen)}</div>` : ""}
+    ${h.laaduren_vandaag ? `<div class="yr" style="border:0; padding-top:0; margin-top:8px">Geplande laaduren vandaag: ${esc(h.laaduren_vandaag)}</div>` : ""}
+    ${h.besparing_totaal != null ? `<div class="yr" style="border:0; padding-top:0; margin-top:8px">Besparing sinds 21/12/2026: € ${nd(h.besparing_totaal,2)}</div>` : ""}`;
 }
 
 function renderNews(id, items, nolead){
