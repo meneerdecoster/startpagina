@@ -240,6 +240,30 @@ body.priv #c-verm{display:none}
 footer{margin-top:28px; font-family:var(--mono); font-size:11.5px; color:var(--muted); text-align:center}
 .err{padding:40px; text-align:center; color:var(--muted)}
 @media (prefers-reduced-motion: reduce){.hero canvas{display:none}}
+
+.hz{display:grid; grid-template-columns:1fr 1.5fr 1fr; gap:14px}
+.hz-box{border-radius:16px; padding:18px 18px 16px; background:linear-gradient(145deg,var(--surface-2),var(--surface)); border:1px solid var(--line)}
+.hz-b1{display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; background:linear-gradient(145deg,rgba(6,182,212,.16),var(--surface-2))}
+.hz-b2{background:linear-gradient(145deg,rgba(99,102,241,.16),var(--surface-2))}
+.hz-b3{background:linear-gradient(145deg,rgba(52,211,153,.20),var(--surface-2))}
+.hz-lab{font:600 11.5px var(--mono,monospace); text-transform:uppercase; letter-spacing:.06em; color:var(--muted)}
+.hz-big{font-size:26px; font-weight:700; line-height:1.15; margin-top:4px; letter-spacing:-.01em}
+.hz-money{font-size:34px; color:#10B981} .hz-tot{font-size:40px; color:#059669}
+.hz-cap{font-size:12.5px; color:var(--muted); margin-top:10px}
+.hz-bigicon{font-size:54px; line-height:1}
+.hz-bat{display:flex; align-items:center}
+.hz-batbody{position:relative; width:150px; height:64px; border:3px solid var(--ink); border-radius:12px; overflow:hidden; display:flex; align-items:center; justify-content:center}
+.hz-batfill{position:absolute; left:0; top:0; bottom:0; opacity:.85}
+.hz-batbody span{position:relative; font-size:26px; font-weight:800}
+.hz-batcap{width:7px; height:26px; background:var(--ink); border-radius:0 4px 4px 0; margin-left:2px}
+.hz-tl{display:grid; grid-template-columns:repeat(24,1fr); gap:3px; margin-top:14px}
+.hz-tl i{height:26px; border-radius:5px; background:var(--line)}
+.hz-tl i.on{background:linear-gradient(180deg,#818CF8,#06B6D4)}
+.hz-tlx{display:flex; justify-content:space-between; font:10.5px var(--mono,monospace); color:var(--muted); margin-top:4px}
+.hz-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:14px}
+.hz-chip{padding:8px 14px; border-radius:99px; background:var(--surface-2); border:1px solid var(--line); font-size:13px; color:var(--muted)}
+.hz-chip b{color:var(--ink)} .hz-chip em{font-style:normal; font-weight:700; color:#10B981}
+@media (max-width:760px){.hz{grid-template-columns:1fr}.hz-money{font-size:30px}}
 </style>
 </head>
 <body>
@@ -453,20 +477,46 @@ function renderHealth(g){
 function renderHuis(h){
   if (!h){ $("c-huis").remove(); return; }
   const nd = (n,d) => n == null ? "–" : Number(n).toLocaleString("nl-BE", {minimumFractionDigits:d, maximumFractionDigits:d});
-  const kpi = (l, v, unit, s) => `<div class="kpi"><span class="l">${l}</span><span class="v">${v}<small>${unit}</small></span><span class="s">${s}</span></div>`;
-  const vk = h.kwh_vandaag, pv = h.pv_vandaag, pb = h.prijs_betaald, pm = h.prijs_markt, bsp = h.besparing;
-  const diff = (pb != null && pm != null) ? pb - pm : null;
-  $("huis").innerHTML = `
-    <div class="kpis">
-      ${kpi("Verbruik", nd(vk,1), "kWh", "vandaag")}
-      ${kpi("Zon", nd(pv,1), "kWh", "opgewekt")}
-      ${kpi("Betaalde prijs", nd(pb,3), "€/kWh", diff!=null?`markt: ${nd(pm,3)} (${diff<=0?"−":"+"}${nd(Math.abs(diff),3)})`:"")}
-      ${kpi("Besparing", nd(bsp,2), "€", "t.o.v. zonder sturing")}
+  const pad = n => String(n).padStart(2,"0");
+  // laaduren: lijst of tekst als "[0, 1, 2]" -> uren-set + aaneengesloten vensters
+  let uren = h.laaduren;
+  if (!Array.isArray(uren)){ const m = String(h.laaduren_vandaag||"").match(/\d+/g); uren = m ? m.map(Number) : []; }
+  uren = [...new Set(uren.filter(x => x>=0 && x<24))].sort((x,y)=>x-y);
+  const ranges = []; uren.forEach(u => { const r = ranges[ranges.length-1]; if (r && r[1]===u-1) r[1]=u; else ranges.push([u,u]); });
+  const venster = ranges.map(r => `${pad(r[0])}:00–${pad((r[1]+1)%24)}:00`).join(" · ");
+  const pct = h.batterij_pct != null ? Math.max(0, Math.min(100, Number(h.batterij_pct))) : null;
+  const col = pct == null ? "#06B6D4" : pct < 20 ? "#F87171" : pct < 50 ? "#FBBF24" : "#34D399";
+  const bat = pct != null ? `
+    <div class="hz-bat" aria-label="Batterij ${nd(pct,0)} procent">
+      <div class="hz-batbody"><div class="hz-batfill" style="width:${pct}%;background:${col}"></div><span>${nd(pct,0)}%</span></div><i class="hz-batcap"></i>
     </div>
-    ${h.oordeel ? `<div class="yr" style="margin-top:14px">${esc(h.oordeel)}</div>` : ""}
-    ${h.netladen ? `<div class="yr" style="border:0; padding-top:0; margin-top:8px">${esc(h.netladen)}</div>` : ""}
-    ${h.laaduren_vandaag ? `<div class="yr" style="border:0; padding-top:0; margin-top:8px">Geplande laaduren vandaag: ${esc(h.laaduren_vandaag)}</div>` : ""}
-    ${h.besparing_totaal != null ? `<div class="yr" style="border:0; padding-top:0; margin-top:8px">Besparing sinds 21/12/2026: € ${nd(h.besparing_totaal,2)}</div>` : ""}`;
+    <div class="hz-cap">Batterij opgeladen</div>`
+    : `<div class="hz-bigicon">🔋</div><div class="hz-cap">${h.soc_start != null ? `Batterij startte het laden op ${nd(h.soc_start,0)}%` : "Batterij"}</div>`;
+  const ticks = Array.from({length:24}, (_,i) => `<i class="${uren.includes(i)?"on":""}" title="${pad(i)}:00"></i>`).join("");
+  const pb = h.prijs_betaald, pm = h.prijs_markt;
+  const pctLager = (pb != null && pm) ? Math.round((1 - pb/pm)*100) : null;
+  $("huis").innerHTML = `
+  <div class="hz">
+    <div class="hz-box hz-b1">${bat}</div>
+    <div class="hz-box hz-b2">
+      <div class="hz-lab">⚡ Geladen tussen</div>
+      <div class="hz-big">${venster || "Niet via het net geladen"}</div>
+      <div class="hz-tl" role="img" aria-label="Laaduren">${ticks}</div>
+      <div class="hz-tlx"><span>0u</span><span>6u</span><span>12u</span><span>18u</span><span>24u</span></div>
+    </div>
+    <div class="hz-box hz-b3">
+      <div class="hz-lab">💰 Bespaard vandaag</div>
+      <div class="hz-big hz-money">€ ${nd(h.besparing,2)}</div>
+      <div class="hz-lab" style="margin-top:12px">🏆 Bespaard sinds start</div>
+      <div class="hz-big hz-money hz-tot">€ ${nd(h.besparing_totaal,2)}</div>
+    </div>
+  </div>
+  <div class="hz-row">
+    <div class="hz-chip"><b>${nd(pb,3)}</b> €/kWh betaald${pm!=null?` · markt ${nd(pm,3)}`:""}${pctLager!=null&&pctLager>0?` <em>−${pctLager}%</em>`:""}</div>
+    <div class="hz-chip">🏠 <b>${nd(h.kwh_vandaag,1)}</b> kWh verbruikt</div>
+    <div class="hz-chip">☀️ <b>${nd(h.pv_vandaag,1)}</b> kWh zon</div>
+  </div>
+  ${h.oordeel ? `<div class="yr" style="margin-top:14px">${esc(h.oordeel)}</div>` : ""}`;
 }
 
 function renderNews(id, items, nolead){
