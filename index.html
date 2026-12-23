@@ -421,7 +421,7 @@ $("datum").textContent = datumTxt.charAt(0).toUpperCase() + datumTxt.slice(1);
 function clocks(){
   const t = (tz) => new Date().toLocaleTimeString("nl-BE", {hour:"2-digit", minute:"2-digit", timeZone:tz});
   const here = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  const items = [["Hier", here]];
+  const items = [];
   if (here !== "Europe/Brussels") items.push(["Antwerpen", "Europe/Brussels"]);
   $("clocks").innerHTML = items.map(([n,tz]) => `<span>${esc(n)}<b>${t(tz)}</b></span>`).join("");
 }

@@ -1245,38 +1245,38 @@
   }
  ],
  "gezondheid": {
-  "streak": 41,
+  "streak": 42,
   "laatste": {
-   "datum": "2026-12-22",
-   "stappen": 6305.0,
-   "slaap": 5.6,
-   "hrv": 39.0,
-   "rhr": 52.0,
-   "water": null,
-   "sporttype": null,
-   "bedtijd": "01:25",
-   "opstaan": "07:05"
+   "datum": "2026-12-23",
+   "stappen": 6227.0,
+   "slaap": 6.95,
+   "hrv": 44.0,
+   "rhr": 49.0,
+   "water": 0.99,
+   "sporttype": "Lopen",
+   "bedtijd": "23:12",
+   "opstaan": "06:26"
   },
   "week": {
-   "stappen": 10647.21,
-   "slaap": 7.16,
-   "hrv": 52.64,
-   "rhr": 48.92,
-   "water": 2.7,
-   "diep": 39.0,
-   "rem": 115.5,
+   "stappen": 10674.21,
+   "slaap": 7.04,
+   "hrv": 52.79,
+   "rhr": 48.85,
+   "water": 2.16,
+   "diep": 40.17,
+   "rem": 113.5,
    "dagen": 14,
-   "sportdagen": 0,
-   "alcoholvrij": 14,
-   "koffie": 1.0,
+   "sportdagen": 1,
+   "alcoholvrij": 11,
+   "koffie": 1.36,
    "stappen10k": 10,
    "water3l": 4
   },
   "jaar": {
-   "dagen": 104,
+   "dagen": 105,
    "sport_pct": 37,
-   "water": 2.6,
-   "alcohol_week": 5.2
+   "water": 2.53,
+   "alcohol_week": 5.9
   },
   "reeksen": {
    "stappen": [
@@ -1334,11 +1334,11 @@
     },
     {
      "d": "2026-12-22",
-     "v": 6305.0
+     "v": 6917.0
     },
     {
      "d": "2026-12-23",
-     "v": null
+     "v": 6227.0
     }
    ],
    "slaap": [
@@ -1400,7 +1400,7 @@
     },
     {
      "d": "2026-12-23",
-     "v": null
+     "v": 6.95
     }
    ],
    "hrv": [
@@ -1458,18 +1458,18 @@
     },
     {
      "d": "2026-12-22",
-     "v": 39.0
+     "v": 49.0
     },
     {
      "d": "2026-12-23",
-     "v": null
+     "v": 44.0
     }
    ]
   },
   "inzichten": [
-   "HRV steeg deze week naar gemiddeld 55, maar zakte gisteren naar 39.",
-   "Slaap viel terug: 5,6 uur na bedtijd 01:25.",
-   "Stappen bleven stabiel; vroeger slapen helpt je herstel."
+   "Water zakte van gemiddeld 2,9 naar 1,5 liter sinds de terugreis.",
+   "Op 22/12 kwamen kater, 5,6 uur slaap en maar 6.917 stappen samen.",
+   "Vandaag lopen en sauna: ideaal moment om water bij te tanken."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
