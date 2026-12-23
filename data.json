@@ -9,7 +9,27 @@
   "besparing_totaal": 1.56,
   "laaduren_vandaag": "[3, 4, 2, 1, 5, 23, 0, 22, 21, 6]",
   "oordeel": "De EMS-sturing was in lijn met je regels: alle netlaadmomenten voldeden aan de voorwaarden (goedkope uren, SoC < 50%, forecast < 4 kWh, netladen toegestaan).",
-  "netladen": "Netladen gestart om 00:05 en 02:15 (voorwaarden voldaan, goedkope uren)."
+  "netladen": "Netladen gestart om 00:05 en 02:15 (voorwaarden voldaan, goedkope uren).",
+  "rapport_datum": "2026-12-22",
+  "start_datum": "2026-12-21",
+  "laadbeurten": [
+   {
+    "tijd": "00:05",
+    "soc_start": 34,
+    "soc_eind": null
+   },
+   {
+    "tijd": "02:15",
+    "soc_start": 82,
+    "soc_eind": null
+   }
+  ],
+  "laatste_netladen": {
+   "datum": "2026-12-22",
+   "tijd": "02:15",
+   "soc_start": 82,
+   "soc_eind": null
+  }
  },
  "vandaag": [
   {
