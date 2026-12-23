@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-22T04:50:00+07:00",
+ "bijgewerkt": "2026-12-23T11:43:08+07:00",
  "gezondheid": {
   "streak": 0,
   "laatste": {
@@ -9,17 +9,17 @@
    "notitie": null
   },
   "week": {
-   "dagen": 11,
-   "water": 2.51,
+   "dagen": 9,
+   "water": 2.49,
    "koffie": 1.0,
    "sport": 0,
    "sauna": 0,
-   "alcoholvrij": 11,
+   "alcoholvrij": 9,
    "alcohol": 0,
-   "fysiek": 1.91,
+   "fysiek": 1.89,
    "mentaal": 2.0,
    "ziek": 0,
-   "water25": 7
+   "water25": 6
   },
   "jaar": {
    "dagen": 67,
@@ -31,14 +31,6 @@
   },
   "reeksen": {
    "water": [
-    {
-     "d": "2026-12-08",
-     "v": 2.74
-    },
-    {
-     "d": "2026-12-09",
-     "v": 2.49
-    },
     {
      "d": "2026-12-10",
      "v": 2.16
@@ -86,17 +78,17 @@
     {
      "d": "2026-12-21",
      "v": null
+    },
+    {
+     "d": "2026-12-22",
+     "v": null
+    },
+    {
+     "d": "2026-12-23",
+     "v": null
     }
    ],
    "koffie": [
-    {
-     "d": "2026-12-08",
-     "v": 1.0
-    },
-    {
-     "d": "2026-12-09",
-     "v": 1.0
-    },
     {
      "d": "2026-12-10",
      "v": 1.0
@@ -143,19 +135,19 @@
     },
     {
      "d": "2026-12-21",
+     "v": null
+    },
+    {
+     "d": "2026-12-22",
+     "v": null
+    },
+    {
+     "d": "2026-12-23",
      "v": null
     }
    ],
    "alcohol": [
     {
-     "d": "2026-12-08",
-     "v": 0.0
-    },
-    {
-     "d": "2026-12-09",
-     "v": 0.0
-    },
-    {
      "d": "2026-12-10",
      "v": 0.0
     },
@@ -202,30 +194,38 @@
     {
      "d": "2026-12-21",
      "v": null
+    },
+    {
+     "d": "2026-12-22",
+     "v": null
+    },
+    {
+     "d": "2026-12-23",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Over de laatste 14 dagen dronk je gemiddeld 2,51 l water per dag, net boven je doel van 2,5 l.",
-   "De laatste 7 geregistreerde dagen (12 t/m 18/12) kwam je gemiddeld op 2,51 l, tegenover 2,65 l de week ervoor; beide weken haalde je het doel op 5 van de 7 dagen.",
-   "Uitschieters: 15/12 was je beste waterdag (3,58 l) en 18/12 de laagste (1,0 l); de laatste twee dagen vielen dus terug (1,83 l en 1,0 l).",
-   "Koffie bleef stabiel op 1 per dag en alle 11 geregistreerde dagen waren alcoholvrij.",
+   "Je water lag de laatste 14 dagen gemiddeld op 2,49 l, net onder je doel van 2,5 l.",
+   "Op 6 van de 9 geregistreerde dagen haalde je dat doel.",
+   "De hoogste waterdag was 15/12 met 3,58 l; daarna zakte je water tot 1,0 l op 18/12.",
+   "Alle 9 dagen waren alcoholvrij en je dronk telkens één koffie.",
    "Sport ontbreekt: er was geen sportdag in de laatste 14 dagen, de laatste was 16/11 (wandelen).",
-   "Conclusie: je hydratatie zit goed, maar de laatste invoer is van 18/12 en wat extra beweging zou de balans herstellen."
+   "Conclusie: een goede basis, maar de laatste invoer is van 18/12 en wat beweging zou je week aanvullen."
   ]
  },
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Sévérine",
-   "sub": "Vandaag: een wandeling over de Kalmthoutse Heide en geroosterde pompoen met harissa."
+   "sub": "Vandaag: een roadtrip door de Peloponnesos en een winterwandeling door het Kluisbos."
   },
   "middag": {
    "titel": "Goeiemiddag Sévérine",
-   "sub": "Ontdek een roadtrip van Lissabon naar Porto en een winterse citytrip in Lissabon."
+   "sub": "Ontdek een goedkope citytrip naar Luxemburg en zwarte kikkererwten met baharat."
   },
   "avond": {
    "titel": "Fijne avond, Sévérine",
-   "sub": "Je boek van het moment is een kerstromance van Abby Jimenez."
+   "sub": "Je boek van het moment is een roadtrip door een wereld die ten einde loopt."
   },
   "nacht": {
    "titel": "Slaap rustig, Sévérine",
@@ -263,135 +263,105 @@
   "Hollow Bones",
   "The Calamity Club",
   "Mad Mabel",
-  "A Married Little Christmas"
+  "A Married Little Christmas",
+  "We Burned So Bright"
  ],
  "boek": {
-  "titel": "A Married Little Christmas",
-  "auteur": "Abby Jimenez",
-  "samenvatting": "Een verzameling geïllustreerde kerstromances. De verhalen zijn luchtig en komisch, met onder meer een kattenreddingsactie en een zombie-Kerstman in een restaurant. Ideaal om tussen de feestdagen in te duiken.",
-  "waarom": "Staat deze week in de lijst van meest gelezen boeken op Goodreads, als kerstverhaal van een BookTok-favoriet.",
-  "sterren": 3.9,
-  "aantal": "bijna 21.000 lezers deze week",
-  "bron": "Goodreads",
-  "url": "https://bookriot.com/most-read-books-on-goodreads-december-18-2026/"
+  "titel": "We Burned So Bright",
+  "auteur": "TJ Klune",
+  "samenvatting": "Een speculatieve roman over het oudere koppel Don en Rodney, die op roadtrip trekken door een wereld die op zijn einde loopt. Onderweg blikken ze terug op hun gedeelde verleden. Het boek mengt tederheid met een naderende ondergang, zonder dat je spoilers hoeft te vrezen.",
+  "waarom": "Staat in de lijst van de grootste BookTok-hits van 2026.",
+  "sterren": 4.13,
+  "bron": "StoryGraph",
+  "url": "https://app.thestorygraph.com/book_reviews/ed4e7a67-f45b-4a37-9825-9a84248a2cec?page=18"
  },
  "ontdek": [
   {
-   "label": "Mode",
-   "titel": "Zomermodetrends van de Copenhagen Fashion Week",
-   "samenvatting": "Elle zet de twaalf trends van de Copenhagen Fashion Week voor zomer op een rij.",
-   "bron": "Elle",
-   "url": "https://www.elle.be/nl/383475-12-trends-zomer-copenhagen-fashion-week.html"
+   "label": "Citytrip",
+   "titel": "Luxemburg-Stad als goedkope stedentrip",
+   "samenvatting": "Een compacte stad die goed bereikbaar is, met tips om te besparen: slaap in een hostel, shop kleding en schoenen (10 à 20% goedkoper) en pik in de zomer gratis openluchtconcerten mee.",
+   "bron": "Reisgraag",
+   "url": "https://www.reisgraag.nl/vakantie-luxemburg/luxemburg-stad-goedkope-stedentrip"
   },
   {
    "label": "Recept",
-   "titel": "Geroosterde pompoen met pistachenoten en granaatappelsiroop",
-   "samenvatting": "Pompoen uit de oven met kruiden, granaatappelmelasse en pistachenoten. Plantaardig, kruidig en seizoensgebonden.",
-   "bron": "The Happy Foodie",
-   "url": "https://thehappyfoodie.co.uk/recipes/spiced-roasted-squash-with-pomegranate-molasses-and-pistachios/"
+   "titel": "One-pan zwarte kikkererwten met baharat en sinaasappel",
+   "samenvatting": "Een warme, gekruide ovenschotel met zwarte kikkererwten, cherrytomaten, groene olijven, knoflook en sinaasappel, afgewerkt met Griekse yoghurt. Vegetarisch en vol Midden-Oosterse smaak.",
+   "bron": "The Week",
+   "url": "https://theweek.com/culture-life/food-drink/one-pan-black-chickpeas-with-baharat-and-orange-recipe"
   },
   {
-   "label": "Wandelroute",
-   "titel": "Kalmthoutse Heide: 6 km rond De Heusche Bollaert",
-   "samenvatting": "Een rondwandeling van 6 km (ongeveer 1u20) door loof- en naaldbos, heide, stuifzand en duinen. Je start en eindigt bij De Heusche Bollaert in Putte; de route is gemarkeerd en grotendeels onverhard.",
-   "bron": "Visit Brabant",
-   "url": "https://www.visitbrabant.com/en/routes-overview/3890243451/top-scenic-route-walk-kalmthoutse-heide"
+   "label": "Mode",
+   "titel": "Herfst/winter 2027: klassiekers in nieuwe combinaties",
+   "samenvatting": "FashionUnited bundelt de modetrends en nieuwe collecties voor herfst/winter 2027. Het trendrapport noemt blazers en rokken in persoonlijke combinaties, volume met kant of satijn en kleuren als Luminous Blue, Russet en Deep Green.",
+   "bron": "FashionUnited",
+   "url": "https://fashionunited.de/specials/herbst-winter-2027-modetrends"
   },
   {
-   "label": "Interieur",
-   "titel": "Symbiotec Red is de trendkleur voor 2027",
-   "samenvatting": "Colora en BOSS paints kiezen een levendig rood als kleur van 2027. Het werkt goed met natuurlijke tinten, zachte pastels of diepe kleuren.",
-   "bron": "Bouwinfo",
-   "url": "https://www.bouwinfo.be/news/inrichting/wand-en-plafond/schilderen/partner/colora/wat-de-trendkleur-voor-2027-volgens-colora-en-hoe-combineer-je-die-ontdek-symbiotec-red"
-  },
-  {
-   "label": "Koffietrend",
-   "titel": "Derlin Roa wint het World AeroPress Championship 2026",
-   "samenvatting": "De Colombiaanse producent won het wereldkampioenschap in Mexico City, voor Akira Kato (VS) en Douglas Carranza Hernández (El Salvador).",
-   "bron": "Daily Coffee News",
-   "url": "https://dailycoffeenews.com/2026/12/18/weekly-coffee-news-the-world-aeropress-champion-supporting-public-broadcasting/"
-  },
-  {
-   "label": "Citytrip",
-   "titel": "Winter in Lissabon: zon, terrasjes en minder drukte",
-   "samenvatting": "Lissabon is ook in de winter een goed idee: vaak rond 15 °C, open terrasjes, minder toeristen en lagere prijzen. De vlucht vanuit Nederland duurt ongeveer 3 uur.",
-   "bron": "Travelvalley",
-   "url": "https://www.travelvalley.nl/stedentrips/5-reden-waarom-winterse-trip-naar-lissabon-een-topidee-is"
-  },
-  {
-   "label": "Portugal",
-   "titel": "Roadtrip van Lissabon naar Porto in 7 dagen",
-   "samenvatting": "Een route langs Sintra, Óbidos, Batalha, Coimbra, Luso en Aveiro, met telkens maximaal een uur rijden. Tip: reis in mei of oktober en let op tol in het zuiden, waar je niet contant kan betalen.",
-   "bron": "Zigzag on Earth",
-   "url": "https://www.zigzagonearth.com/nl/road-trip-portugal-reisroute/"
-  },
-  {
-   "label": "Wijntrend",
-   "titel": "Magnumfles: waarom het grote champagneformaat zo goed werkt",
-   "samenvatting": "Decanter legt uit waarom de magnum in de feestdagen een slimme keuze is voor wie champagne wil schenken.",
-   "bron": "Decanter",
-   "url": "https://decanter.com/wine/champagne/magnum-force-why-this-larger-champagne-format-is-perfect-in-every-way"
-  },
-  {
-   "label": "Wonen",
-   "titel": "De nieuwe verftrendkleuren van Levis Ambiance voor 2027",
-   "samenvatting": "Levis Ambiance stelt de verfkleuren voor die in 2027 de woonkamer kleuren.",
-   "bron": "Hubo",
-   "url": "https://www.hubo.be/nl/hulp-en-advies/verf-en-behang/levis-ambiance-trendkleuren-2027/"
+   "label": "Griekenland",
+   "titel": "Roadtrip door de Peloponnesos",
+   "samenvatting": "Een autoroute die begint in Nafplio en via Nemea, Mycene, de Lousioskloof, Olympia en Mystras naar de stenen torens van de Mani loopt. Onderweg zijn er wijnproeverijen, wandelingen en overnachtingen in oude torens en herenhuizen.",
+   "bron": "Lonely Planet",
+   "url": "https://www.lonelyplanet.com/greece/the-peloponnese/travel-tips-and-articles/a-road-trip-in-the-peloponnese"
   },
   {
    "label": "Gezond leven",
-   "titel": "Fibermaxxing: zoveel mogelijk vezels eten",
-   "samenvatting": "Fibermaxxing, een trend op sociale media, draait om meer vezels eten. VRT NWS zet de voeding-tips op een rij.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/11/27/fibermaxxing-vezels-sociale-media-voeding-tips/"
+   "titel": "Hoe voeding je slaap beïnvloedt",
+   "samenvatting": "Meer vezels en een gevarieerd plantaardig dieet gaan samen met meer diepe slaap, terwijl cafeïne, alcohol en late maaltijden de nachtrust kunnen verstoren. De studies tonen verbanden, geen zeker oorzaak-gevolg.",
+   "bron": "Welingelichte Kringen",
+   "url": "https://www.welingelichtekringen.nl/wetenschap/hoe-voeding-onze-slaap-beinvloedt"
+  },
+  {
+   "label": "Wandelroute",
+   "titel": "Winterwandeling door het Kluisbos",
+   "samenvatting": "De Winterwandeling van Omloop Kluisbergen biedt tochten van 7, 14, 21 en 28 km door het Kluisbos, met start aan de kerk van Ruien. Check de datum op de website.",
+   "bron": "Wandelen.be",
+   "url": "https://www.wandelen.be/winterwandeling.html"
   },
   {
    "label": "Antwerpen",
-   "titel": "M HKA blikt terug en zet een nieuwe koers uit",
-   "samenvatting": "Het Museum van Hedendaagse Kunst Antwerpen kijkt terug op het afgelopen jaar: het publiek bleef komen en het museum kiest een nieuwe richting.",
-   "bron": "Trip by Trip",
-   "url": "https://tripbytrip.org/2026/10/07/antwerp-contemporary-art-museum-m-hka-one-year-on-audience-remains-as-museum-sets-new-course/"
+   "titel": "Antwerpen viert 450 jaar Rubens",
+   "samenvatting": "In 2027 volgt een jaarprogramma met tentoonstellingen, concerten en straatkunst. Plantin-Moretus opent met 'Out of Rubens' shadow' en in vier kerken gaan hedendaagse kunstenaars zoals Tracey Emin en Luc Tuymans in dialoog met Rubens.",
+   "bron": "TripByTrip",
+   "url": "https://tripbytrip.org/2026/11/12/antwerp-marks-450-years-since-the-birth-of-peter-paul-rubens-with-year-long-programme/"
+  },
+  {
+   "label": "Wijn",
+   "titel": "Wine Spectator test alcoholvrije wijn",
+   "samenvatting": "Van 50 ontalcoholiseerde wijnen smaken de meeste onnatuurlijk, met onevenwichtige zuren. Toch zijn enkele mousserende, witte en rode wijnen volgens de proevers de moeite waard.",
+   "bron": "Wine Spectator",
+   "url": "https://www.winespectator.com/articles/best-nonalcoholic-dealcoholized-wine-2026-blind-tasting-na"
+  },
+  {
+   "label": "Interieur",
+   "titel": "Interieurtrends: stijlen, kleuren en materialen",
+   "samenvatting": "Een overzicht van stijlen, kleuren en materialen die het interieur bepalen. Handig om te zien wat past bij je eigen huis.",
+   "bron": "Genroom",
+   "url": "https://genroom.io/nl/blog/interior-design-trends-2026"
+  },
+  {
+   "label": "Griekenland",
+   "titel": "De Griekse eilanden met het hele jaar zon",
+   "samenvatting": "Culture Trip zet de Griekse eilanden op een rij die ook buiten het zomerseizoen mooi weer bieden. Handig om een eiland te kiezen voor een rustige reis in de tussenseizoenen.",
+   "bron": "Culture Trip",
+   "url": "https://theculturetrip.com/europe/greece/greek-islands/articles/the-best-greek-islands-for-year-round-sun"
+  },
+  {
+   "label": "Wonen",
+   "titel": "Een woontrend die je interieur chiquer maakt",
+   "samenvatting": "Welingelichte Kringen belicht een woontrend die je interieur in één klap chiquer maakt, zonder grote verbouwing. Een kleine ingreep voor het nieuwe jaar.",
+   "bron": "Welingelichte Kringen",
+   "url": "https://www.welingelichtekringen.nl/samenleving/deze-woontrend-maakt-je-interieur-dit-najaar-in-een-klap-chiquer-zonder-grote-verbouwing"
   },
   {
    "label": "Antwerpen",
-   "titel": "Antwerp Pride-tentoonstelling in het MAS vanaf 26 februari",
-   "samenvatting": "Het Museum aan de Stroom toont vanaf 26 februari tot 30 augustus 2027 een tentoonstelling over queer ruimtes, naar aanleiding van 20 jaar Antwerp Pride.",
-   "bron": "Trip by Trip",
-   "url": "https://tripbytrip.org/2026/07/15/antwerp-between-us-exploring-queer-spaces-museum-aan-de-stroom-hosts-exhibition-for-20-years-antwerp-pride-from-26-february-to-30-august-2027/"
+   "titel": "Antwerpen schrapt Rubensjaar 2030, 2027 blijft",
+   "samenvatting": "Het geplande Rubensjaar in 2030 (1,5 miljoen euro) is geschrapt om te besparen. Het programma voor de 450e geboortedag van Rubens in 2027 gaat wel door.",
+   "bron": "TripByTrip",
+   "url": "https://tripbytrip.org/2026/12/13/antwerp-scraps-plans-for-2030-rubens-year-ahead-of-450th-anniversary-celebrations-in-2027/"
   }
  ],
  "ontdek_gebruikt": [
-  {
-   "datum": "2026-12-09",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Portugal",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.komoot.com/nl-nl/guide/206916/wandelen-rond-foret-de-soignes-zonienwoud",
-    "https://purepascale.com/recepten/linzen-met-pompoen-shiitake-en-wakame",
-    "https://www.whowhatwear.com/holiday-fashion-trends",
-    "https://www.visitmaastricht.com/en/blog/3-days-in-magical-maastricht",
-    "https://www.made-in.be/antwerpen/sterrenchef-bart-de-pooter-opent-visrestaurant-in-antwerpse-hangar-26-27/",
-    "https://www.elle.be/nl/426121-grootste-badkamertrends-2026-experts.html",
-    "https://www.decanter.com/learn/the-worlds-top-chefs-embrace-natural-wine-546201/",
-    "https://www.test-aankoop.be/woning-energie/isolatie/dossier/stapsgewijs-renoveren",
-    "https://thehappyfoodie.co.uk/articles/best-ottolenghi-aubergine-recipes/",
-    "https://www.worldcoffeeportal.com/news/frances-terres-de-cafe-launches-in-belgium-with-brussels-outlet/",
-    "https://www.welingelichtekringen.nl/gezondheid/zo-voorkom-je-een-winterdip-en-nee-het-is-niet-gewoon-even-doorzetten",
-    "https://www.joandso.com/best-boutique-hotels-portugal"
-   ]
-  },
   {
    "datum": "2026-12-10",
    "onderwerpen": [
@@ -781,29 +751,58 @@
     "https://tripbytrip.org/2026/10/07/antwerp-contemporary-art-museum-m-hka-one-year-on-audience-remains-as-museum-sets-new-course/",
     "https://tripbytrip.org/2026/07/15/antwerp-between-us-exploring-queer-spaces-museum-aan-de-stroom-hosts-exhibition-for-20-years-antwerp-pride-from-26-february-to-30-august-2027/"
    ]
+  },
+  {
+   "datum": "2026-12-23",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Griekenland",
+    "Interieur",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijn",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.reisgraag.nl/vakantie-luxemburg/luxemburg-stad-goedkope-stedentrip",
+    "https://theweek.com/culture-life/food-drink/one-pan-black-chickpeas-with-baharat-and-orange-recipe",
+    "https://fashionunited.de/specials/herbst-winter-2027-modetrends",
+    "https://www.lonelyplanet.com/greece/the-peloponnese/travel-tips-and-articles/a-road-trip-in-the-peloponnese",
+    "https://www.welingelichtekringen.nl/wetenschap/hoe-voeding-onze-slaap-beinvloedt",
+    "https://www.wandelen.be/winterwandeling.html",
+    "https://tripbytrip.org/2026/11/12/antwerp-marks-450-years-since-the-birth-of-peter-paul-rubens-with-year-long-programme/",
+    "https://www.winespectator.com/articles/best-nonalcoholic-dealcoholized-wine-2026-blind-tasting-na",
+    "https://genroom.io/nl/blog/interior-design-trends-2026",
+    "https://theculturetrip.com/europe/greece/greek-islands/articles/the-best-greek-islands-for-year-round-sun",
+    "https://www.welingelichtekringen.nl/samenleving/deze-woontrend-maakt-je-interieur-dit-najaar-in-een-klap-chiquer-zonder-grote-verbouwing",
+    "https://tripbytrip.org/2026/12/13/antwerp-scraps-plans-for-2030-rubens-year-ahead-of-450th-anniversary-celebrations-in-2027/"
+   ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Je hebt vandaag energie om iets aan te pakken. Begin met één ding en geniet van het gevoel dat het opschiet.",
-   "stier": "Een rustig moment aan tafel doet je deugd. Neem de tijd om te proeven en bij te komen.",
-   "tweelingen": "Een babbel met iemand die je lang niet sprak, brengt een glimlach. Laat de ander gerust het woord nemen.",
-   "kreeft": "Thuis voelt vandaag extra warm. Een klein gebaar voor iemand dichtbij maakt de dag zachter.",
-   "leeuw": "Je hoeft vandaag niets te bewijzen. Doe wat je graag doet en laat de rest even rusten.",
-   "maagd": "Een lijstje helpt je vandaag overzicht te houden. Schrap gerust één punt om ruimte voor jezelf te maken.",
-   "weegschaal": "Zoek vandaag het evenwicht tussen doen en nietsdoen. Een korte wandeling kan wonderen verrichten.",
-   "schorpioen": "Je intuïtie zit goed. Luister ernaar, maar neem de tijd voordat je iets beslist.",
-   "boogschutter": "Een nieuw idee of plan kriebelt. Schrijf het op en laat het rustig rijpen.",
-   "steenbok": "Je doorzettingsvermogen betaalt zich uit. Gun jezelf vanavond een moment van rust.",
-   "waterman": "Een onverwachte ingeving kan je dag kleuren. Wees nieuwsgierig en volg het gevoel.",
-   "vissen": "Je voelt je vandaag gevoelig voor sfeer. Zoek een rustige plek en adem even diep door."
+   "ram": "Je voelt vandaag een rustige drive om iets af te ronden. Neem de tijd en gun jezelf een pauze achteraf.",
+   "stier": "Een vertrouwd gesprek brengt je rust. Geniet van de kleine, warme momenten in je dag.",
+   "tweelingen": "Je nieuwsgierigheid is wakker. Laat een idee even rusten voor je beslist, dan wordt het helderder.",
+   "kreeft": "Thuis voelt vandaag extra gezellig. Een kleine attentie voor iemand die je lief is, doet jou ook deugd.",
+   "leeuw": "Je straalt vandaag zonder moeite. Gebruik die energie om iets liefs te doen voor de mensen om je heen.",
+   "maagd": "Orde in je agenda geeft je lucht. Begin met één klein klusje en kijk hoe de rest vanzelf volgt.",
+   "weegschaal": "Zoek vandaag evenwicht tussen doen en rusten. Een wandeling kan je gedachten ordenen.",
+   "schorpioen": "Je intuïtie is scherp, maar je hoeft niet alles meteen te weten. Laat dingen op hun tijd komen.",
+   "boogschutter": "Een plan voor later zet je in beweging. Dromen mag, en een eerste klein stapje helpt al.",
+   "steenbok": "Je doorzettingsvermogen wordt gezien. Neem vandaag ook de tijd om te genieten van wat al gelukt is.",
+   "waterman": "Een onverwachte ingeving brengt een frisse kijk op een oud probleem. Deel ze gerust met iemand.",
+   "vissen": "Je gevoeligheid is vandaag een kracht. Zorg voor een stil moment en luister naar wat je nodig hebt."
   },
-  "bron": "Eigen rustige teksten; geen horoscoopbron met de datum van vandaag gevonden."
+  "bron": "Eigen rustige teksten van vandaag, zonder externe bron."
  },
  "quote": {
-  "tekst": "Zonder modder geen lotus.",
-  "auteur": "Thich Nhat Hanh",
-  "bron": "Vrij vertaald uit zijn bekende uitspraak 'No mud, no lotus'"
+  "tekst": "Een dwaas die zijn dwaasheid inziet, is in zoverre al wijs.",
+  "auteur": "Dhammapada",
+  "bron": "Dhammapada, vers 63 (vrij vertaald)"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -844,38 +843,29 @@
   "Haat komt nooit ten einde door haat; haa",
   "Wie in de strijd duizend keer",
   "Er is geen weg naar geluk: geluk is de w",
-  "Zonder modder geen lotus."
+  "Zonder modder geen lotus.",
+  "Een dwaas die zijn dwaasheid inziet,"
  ],
  "vandaag": [
-  {
-   "bron": "Samen",
-   "wanneer": "Di 22 dec",
-   "wat": "Nick en Eva (hele dag)."
-  },
-  {
-   "bron": "Samen",
-   "wanneer": "Di 22 dec, 12:50",
-   "wat": "VW Tiguan: terugroepactie bij D'Ieteren Antwerpen, aanmelden om 12:50."
-  },
   {
    "bron": "Samen",
    "wanneer": "Wo 23 dec, 13:00",
    "wat": "Mammie en pappie."
   },
   {
+   "bron": "Wereld",
+   "wanneer": "Di 22 dec",
+   "wat": "Trump ontving de Israëlische premier Eisenkot in Washington."
+  },
+  {
+   "bron": "Wereld",
+   "wanneer": "Di 22 dec",
+   "wat": "Volgens The New York Times viel Rusland een munitiefabriek in Servië aan met bewapende drones."
+  },
+  {
    "bron": "België",
-   "wanneer": "Ma 21 dec",
-   "wat": "De Belgische regeringscrisis duurt voort: de partijen praten over een grondwetsherziening en mogelijke vervroegde verkiezingen."
-  },
-  {
-   "bron": "Wereld",
-   "wanneer": "Ma 21 dec",
-   "wat": "Polen zegt een door Rusland aangestuurde brandstichting in een magazijn voor het Oekraïense leger te hebben verijdeld."
-  },
-  {
-   "bron": "Wereld",
-   "wanneer": "Ma 21 dec",
-   "wat": "In het oosten van Congo rukken door Rwanda gesteunde rebellen op naar de stad Uvira."
+   "wanneer": "Di 22 dec",
+   "wat": "Tijdens oudejaarsnacht komen er extra militairen op straat in Brussel."
   }
  ]
 }

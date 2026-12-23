@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-22T04:50:00+07:00",
+ "bijgewerkt": "2026-12-23T11:43:08+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -42,147 +42,148 @@
   "Zweden",
   "Costa Rica",
   "Ecuador",
-  "Turkije"
+  "Turkije",
+  "Namibië"
  ],
  "nieuws": [
   {
-   "titel": "Kortste dag van het jaar, en te felle fietslampen",
-   "samenvatting": "Op 21 december is het de kortste dag van het jaar. Het Jeugdjournaal vertelt ook over fietslampen die zo fel zijn dat ze andere mensen kunnen verblinden.",
+   "titel": "Baby geboren in een vliegtuig",
+   "samenvatting": "In een vliegtuig boven Frankrijk is een baby geboren. Er was gelukkig een dokter aan boord, en de baby krijgt van de vliegmaatschappij elk jaar een gratis vlucht tot hij 18 is.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644855-nieuwswekker-felle-fietslampen-kortste-dag"
+   "url": "https://jeugdjournaal.nl/artikel/2644965-nieuwswekker-baby-geboren-in-vliegtuig-influencers-gaan-veldrijden"
   },
   {
-   "titel": "Surfen maar: golven van 25 meter hoog in Portugal",
-   "samenvatting": "In Portugal zijn golven gemeten van wel 25 meter hoog. Het Jeugdjournaal heeft er een filmpje van.",
+   "titel": "Cadeaubonnen werken niet meer",
+   "samenvatting": "Door een hack bij een bedrijf dat cadeaubonnen regelt, zijn veel kaarten geblokkeerd. Kinderen die hun bon wilden gebruiken, moeten wachten op een nieuwe.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2644896"
+   "url": "https://jeugdjournaal.nl/artikel/2644796-kinderen-balen-van-problemen-met-cadeaubonnen-net-nu-ik-iets-wilde-kopen"
   },
   {
-   "titel": "Haaland verrast mensen verkleed als kerstman",
-   "samenvatting": "De voetballer Erling Haaland verraste kinderen door zich als kerstman te verkleden. Sommige kinderen herkenden hem eerst niet.",
+   "titel": "'Faaah' is het kinderwoord van 2026",
+   "samenvatting": "Het Jeugdjournaal koos 'Faaah' als kinderwoord van het jaar. De organisatie van de Olympische Spelen wil ook een paar sporten schrappen, zoals hockey en paardensport.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2644377"
+   "url": "https://jeugdjournaal.nl/l/2644113"
   },
   {
-   "titel": "Een van de grootste clubs ter wereld staat laatste",
-   "samenvatting": "Manchester United staat laatste in de Premier League. Aanvoerder Bruno Fernandes is er zeker van dat de club niet zakt.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2644890-een-van-de-grootste-clubs-ter-wereld-staat-laatste-in-de-competitie"
+   "titel": "Koelsysteem van het ruimtestation ISS is kapot",
+   "samenvatting": "Eén van de twee koelsystemen van het ISS is uitgevallen. De astronauten zijn veilig en wetenschappers proberen het systeem te repareren.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/koelsysteem-van-iss-uitgevallen/"
   }
  ],
  "dieren": [
   {
-   "titel": "Twee nieuwe babycapibara's in Cape May Zoo",
+   "titel": "Schattige babydieren uit Afrika die graag spelen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=zgURKFHDfWM",
+   "url": "https://www.youtube.com/watch?v=JPYUFXBcHFk",
    "soort": "video"
   },
   {
-   "titel": "Geitenkindjes dansen op de berg",
+   "titel": "Dieren en hun supergrappige jongen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=kQbAyKKDc1k",
+   "url": "https://www.youtube.com/watch?v=PCRia3kIFw4",
    "soort": "video"
   },
   {
-   "titel": "Pluizige gele eendenkuikens spelen buiten",
+   "titel": "Een hele reeks schattige babydieren",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=chkVwg5jjnE",
+   "url": "https://www.youtube.com/watch?v=4425IF6-hCg",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-22",
-  "naam": "Turkije",
-  "hoofdstad": "Ankara",
-  "vlag": "🇹🇷",
-  "iso2": "tr",
-  "iso": "792",
-  "lat": 39.0,
-  "lon": 35.2,
-  "inwoners": "ongeveer 85 miljoen",
+  "datum": "2026-12-23",
+  "naam": "Namibië",
+  "hoofdstad": "Windhoek",
+  "vlag": "🇳🇦",
+  "iso2": "na",
+  "iso": "516",
+  "lat": -22.0,
+  "lon": 17.0,
+  "inwoners": "ongeveer 3 miljoen",
   "weetjes": [
-   "De grootste stad van Turkije is Istanbul, en die stad ligt op twee werelddelen tegelijk: een stuk in Europa en een stuk in Azië.",
-   "De hoofdstad is niet Istanbul maar Ankara.",
-   "Sint-Nicolaas, de man achter Sinterklaas, leefde lang geleden in Myra, in het huidige Turkije."
+   "In Namibië ligt de Namibwoestijn, een van de oudste woestijnen ter wereld, met reusachtige zandduinen van wel 300 meter hoog.",
+   "In het Etosha National Park kom je olifanten, leeuwen en giraffen tegen bij de waterpoelen.",
+   "Namibië ligt in het zuiden van Afrika, aan de Atlantische Oceaan. Buurlanden zijn onder meer Angola, Botswana en Zuid-Afrika."
   ]
  },
  "raadsel": {
-  "vraag": "Ik heb een rug, maar geen benen. Je leest me soms voor het slapengaan. Wat ben ik?",
-  "oplossing": "boek",
-  "uitleg": "Een boek heeft een rug (de kant waar de bladzijden aan vastzitten) en je kan er verhalen uit lezen.",
+  "vraag": "Ik heb een bed, maar ik slaap nooit. Ik heb een mond, maar ik praat niet. Ik loop altijd door, maar ik heb geen benen. Wat ben ik?",
+  "oplossing": "rivier",
+  "uitleg": "Een rivier heeft een rivierbed en een monding, en het water stroomt altijd verder.",
   "opties": [
-   "boek",
-   "bed",
-   "kussen"
+   "rivier",
+   "wolk",
+   "weg"
   ]
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille - Geen Tranen Meer Over (officiële videoclip)",
-   "samenvatting": "Een officiële clip van Camille om bij te zingen.",
+   "titel": "Camille - Oeh La La La (officiële videoclip)",
+   "samenvatting": "Een vrolijke officiële clip van Camille om mee te zingen.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=o6bQaCUQ6ss",
-   "video": "https://www.youtube.com/watch?v=o6bQaCUQ6ss"
+   "url": "https://www.youtube.com/watch?v=Y1SOQwWvbvc",
+   "video": "https://www.youtube.com/watch?v=Y1SOQwWvbvc"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs & MEAU - Het midden (official video)",
-   "samenvatting": "Een clip van Pommelien Thijs met MEAU.",
+   "titel": "Pommelien Thijs - Medeplichtig (Official Video)",
+   "samenvatting": "De officiële videoclip van Pommelien Thijs.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=u5JtktdlSWs",
-   "video": "https://www.youtube.com/watch?v=u5JtktdlSWs"
+   "url": "https://www.youtube.com/watch?v=Evh7CeTIAlM",
+   "video": "https://www.youtube.com/watch?v=Evh7CeTIAlM"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Roxy Dekker - Hoe Het Is (met Idaly en Ronnie Flex)",
-   "samenvatting": "Een clip van Roxy Dekker met Idaly en Ronnie Flex.",
+   "titel": "Roxy Dekker - Ga Dan! (Official Video)",
+   "samenvatting": "De officiële clip van Roxy Dekker.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=Sk3LM7ydWoo",
-   "video": "https://www.youtube.com/watch?v=Sk3LM7ydWoo"
+   "url": "https://www.youtube.com/watch?v=52u4NREAkDU",
+   "video": "https://www.youtube.com/watch?v=52u4NREAkDU"
   },
   {
    "label": "Maksim",
-   "titel": "Hannah Mae & Maksim - Ik wil dat je liegt",
-   "samenvatting": "Maksim zingt samen met Hannah Mae.",
+   "titel": "Hannah Mae & Maksim - Ik Wil Dat Je Liegt (Official Video)",
+   "samenvatting": "Maksim zingt samen met Hannah Mae in deze officiële clip.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=3S75TFRwuSo",
-   "video": "https://www.youtube.com/watch?v=3S75TFRwuSo"
+   "url": "https://www.youtube.com/watch?v=1Wvtkgi-3eI",
+   "video": "https://www.youtube.com/watch?v=1Wvtkgi-3eI"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! ✈️",
-   "sub": "Vandaag reis je naar Turkije en vouw je een papieren vliegtuigje.",
+   "titel": "Goeiemorgen Ida! 🦒",
+   "sub": "Vandaag ontdek je Namibië en maak je een papieren kat met veerpoten.",
    "iconen": [
-    "✈️",
-    "🇹🇷",
-    "🕌",
-    "🎈",
-    "🍚",
+    "🦒",
+    "🇳🇦",
+    "🐱",
+    "🏜️",
+    "🥕",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🐐",
-   "sub": "Kijk naar de babycapibara's, de dansende geitenkindjes en de eendenkuikens.",
+   "titel": "Goeiemiddag Ida! 🐘",
+   "sub": "Kijk naar schattige babydieren uit Afrika en leer meer over Namibië.",
    "iconen": [
-    "🐐",
-    "🦆",
-    "🐹",
+    "🐘",
+    "🦁",
+    "🐾",
     "🌍",
-    "✈️",
+    "📺",
     "⭐"
    ]
   },
   "avond": {
    "titel": "Fijne avond, Ida! 🌙",
-   "sub": "Kan jij het raadsel over de rug zonder benen oplossen?",
+   "sub": "Kan jij raden welke rivier geen benen heeft maar toch altijd loopt?",
    "iconen": [
     "🌙",
-    "📖",
     "🧩",
+    "🌊",
     "🎶",
     "⭐",
     "🍵"
@@ -202,52 +203,53 @@
   }
  },
  "knutsel": {
-  "titel": "Een papieren vliegtuigje dat ver vliegt",
-  "intro": "Met één vel papier vouw je een vliegtuigje dat een heel eind zweeft.",
+  "titel": "Een kat van papier met veerpoten",
+  "intro": "Met stroken papier maak je een kat die wiebelt op zijn veerkrachtige pootjes.",
   "materiaal": [
-   "Een A4-vel papier",
-   "Stiften of kleurpotloden",
-   "Een liniaal om de vouwen strak te strijken (mag ook je duim zijn)"
+   "Gekleurd papier of karton",
+   "Een kinderschaar",
+   "Lijm of plakband",
+   "Een stift voor het gezichtje"
   ],
   "stappen": [
-   "Vouw het vel in de lengte dubbel en vouw het weer open, zodat er een middenlijn ligt.",
-   "Vouw de twee bovenste hoeken naar de middenlijn: je krijgt een punt, als een huisje.",
-   "Vouw de twee schuine randen nog eens naar de middenlijn, zodat de punt smaller wordt.",
-   "Vouw het vliegtuig dubbel langs de middenlijn, met de vouwen aan de buitenkant.",
-   "Vouw elke kant naar beneden als vleugel en strijk alle vouwen goed plat.",
-   "Versier de vleugels met stiften en laat het vliegtuigje zacht los."
+   "Teken een ovaal lichaam en een ronde kop op gekleurd papier en knip ze uit.",
+   "Knip acht smalle stroken van ongeveer 1 cm breed: voor vier poten en een staart.",
+   "Maak 'muizentrapjes': lijm twee stroken haaks op elkaar en vouw ze om en om over elkaar, tot de strook op is.",
+   "Plak de veertjes als poten onder het lichaam, en één als staart achteraan.",
+   "Plak de kop vooraan en teken ogen, neus en snorharen.",
+   "Duw zachtjes op je kat en kijk hoe hij wiebelt."
   ],
-  "tip": "Vouw de achterkant van de vleugels een klein beetje omhoog: dan stijgt je vliegtuigje beter.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/4148-eenvoudig-papieren-vliegtuigje-snel-gevouwen-en-vliegt-goed",
-  "bron": "Tutkit"
+  "tip": "Gebruik twee kleuren voor de stroken: dan zie je de trapjes mooier.",
+  "url": "https://www.youtube.com/watch?v=3-2ZeConoRc",
+  "video": "https://www.youtube.com/watch?v=3-2ZeConoRc",
+  "bron": "YouTube"
  },
  "eten": {
-  "titel": "Mexicaanse rijstschotel met bonen, paprika en wortel",
-  "intro": "Een kleurrijke schotel met rijst en bonen, met een toefje zure room.",
+  "titel": "Ovenschotel met kippengehakt en bloemkoolsaus",
+  "intro": "Een zachte, romige schotel met veel groenten en een laagje gesmolten kaas.",
   "ingredienten": [
-   "2 sjalotten",
-   "4 wortelen",
-   "2 gele paprika's",
-   "250 g witte rijst",
-   "800 g tomatenpulp (passata)",
-   "1 blokje groentebouillon",
-   "4 kl tex-mexkruiden",
-   "320 g kidneybonen (uitgelekt)",
+   "600 g kippengehakt",
+   "1 scheutje olijfolie",
+   "10 wortels",
+   "1 grote bloemkool",
+   "200 ml amandeldrink",
+   "1,5 kl groentebouillonpoeder",
+   "1 kl tijm",
+   "een snuifje nootmuskaat",
    "100 g geraspte kaas",
-   "200 g zure room",
-   "2 el olijfolie"
+   "peper en zout"
   ],
   "stappen": [
-   "Snijd de sjalot fijn, de wortel in plakjes en de paprika in reepjes, met hulp van een volwassene.",
-   "Bak de groenten 6 à 8 minuten in olijfolie, met hulp van een volwassene.",
-   "Roer de rijst erdoor en bak even mee.",
-   "Giet de tomatenpulp erbij, verkruimel het bouillonblokje en voeg de kruiden en wat water toe.",
-   "Laat alles ongeveer 20 minuten zachtjes koken met deksel erop, met hulp van een volwassene, tot de rijst gaar is.",
-   "Roer de bonen erdoor, strooi de kaas erover en serveer met een lepel zure room."
+   "Bak het kippengehakt aan in een scheutje olijfolie, met hulp van een volwassene.",
+   "Schil de wortels en snijd ze in dunne schijfjes. Snijd de bloemkool in roosjes.",
+   "Stoom de wortel en de bloemkool apart tot ze zacht zijn, met hulp van een volwassene.",
+   "Mix de gestoomde bloemkool met de amandeldrink, bouillonpoeder, tijm, nootmuskaat, peper en zout tot een gladde saus, met hulp van een volwassene.",
+   "Leg het gehakt in een ovenschotel, daarop de wortels, en giet de bloemkoolsaus erover.",
+   "Strooi de kaas erover en zet de schotel onder de grill tot de kaas gesmolten is, met hulp van een volwassene."
   ],
-  "tip": "Zet de schotel nog 5 minuten in de oven met de kaas erop voor een knapperig korstje, met hulp van een volwassene.",
-  "url": "https://15gram.be/recepten/mexicaanse-rijstschotel-met-bonen-paprika-wortel-en-zure-room",
-  "bron": "15gram"
+  "tip": "De saus smaakt bijna als puree: ideaal voor kleine groentetwijfelaars.",
+  "url": "https://njam.tv/recepten/mamas-ovenschotel-met-kippengehakt-en-bloemkoolsaus",
+  "bron": "Njam!"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -287,6 +289,7 @@
   "Wok met kip, rijst en groentjes",
   "Aardappel-seldersoep met visballetjes",
   "Lasagne met spinazie en ricotta",
-  "Mexicaanse rijstschotel met bonen, paprika en wortel"
+  "Mexicaanse rijstschotel met bonen, paprika en wortel",
+  "Ovenschotel met kippengehakt en bloemkoolsaus"
  ]
 }
