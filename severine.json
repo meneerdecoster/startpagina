@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-23T11:43:08+07:00",
+ "bijgewerkt": "2026-12-24T11:51:52+07:00",
  "gezondheid": {
   "streak": 0,
   "laatste": {
@@ -9,14 +9,14 @@
    "notitie": null
   },
   "week": {
-   "dagen": 9,
-   "water": 2.49,
+   "dagen": 8,
+   "water": 2.53,
    "koffie": 1.0,
    "sport": 0,
    "sauna": 0,
-   "alcoholvrij": 9,
+   "alcoholvrij": 8,
    "alcohol": 0,
-   "fysiek": 1.89,
+   "fysiek": 1.88,
    "mentaal": 2.0,
    "ziek": 0,
    "water25": 6
@@ -31,10 +31,6 @@
   },
   "reeksen": {
    "water": [
-    {
-     "d": "2026-12-10",
-     "v": 2.16
-    },
     {
      "d": "2026-12-11",
      "v": 2.66
@@ -86,13 +82,13 @@
     {
      "d": "2026-12-23",
      "v": null
+    },
+    {
+     "d": "2026-12-24",
+     "v": null
     }
    ],
    "koffie": [
-    {
-     "d": "2026-12-10",
-     "v": 1.0
-    },
     {
      "d": "2026-12-11",
      "v": 1.0
@@ -143,15 +139,15 @@
     },
     {
      "d": "2026-12-23",
+     "v": null
+    },
+    {
+     "d": "2026-12-24",
      "v": null
     }
    ],
    "alcohol": [
     {
-     "d": "2026-12-10",
-     "v": 0.0
-    },
-    {
      "d": "2026-12-11",
      "v": 0.0
     },
@@ -202,34 +198,38 @@
     {
      "d": "2026-12-23",
      "v": null
+    },
+    {
+     "d": "2026-12-24",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Je water lag de laatste 14 dagen gemiddeld op 2,49 l, net onder je doel van 2,5 l.",
-   "Op 6 van de 9 geregistreerde dagen haalde je dat doel.",
-   "De hoogste waterdag was 15/12 met 3,58 l; daarna zakte je water tot 1,0 l op 18/12.",
-   "Alle 9 dagen waren alcoholvrij en je dronk telkens één koffie.",
-   "Sport ontbreekt: er was geen sportdag in de laatste 14 dagen, de laatste was 16/11 (wandelen).",
-   "Conclusie: een goede basis, maar de laatste invoer is van 18/12 en wat beweging zou je week aanvullen."
+   "Je water kwam over de laatste dagen met invoer gemiddeld uit op 2,53 l, net boven je doel van 2,5 l.",
+   "Op 6 van de 8 ingevulde dagen haalde je dat doel; de eerste vier dagen (gemiddeld 2,68 l) scoorden beter dan de laatste vier (gemiddeld 2,37 l).",
+   "Je hoogste waterdag was 15/12 met 3,58 l en de laagste 18/12 met 1,0 l.",
+   "Je dronk elke ingevulde dag 1 koffie en bleef 8 van 8 dagen alcoholvrij.",
+   "Sport ontbreekt: de laatste sportdag was 16/11 (wandelen), en in de laatste 14 dagen staat er geen beweging in het logboek.",
+   "De laatste invoer is van 18/12; vul het logboek aan voor een correct beeld en probeer deze week weer een wandeling te plannen."
   ]
  },
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Sévérine",
-   "sub": "Vandaag: een roadtrip door de Peloponnesos en een winterwandeling door het Kluisbos."
+   "sub": "Vandaag: een roadtrip door Zuid-Portugal en een wandeling in de Hoge Venen."
   },
   "middag": {
    "titel": "Goeiemiddag Sévérine",
-   "sub": "Ontdek een goedkope citytrip naar Luxemburg en zwarte kikkererwten met baharat."
+   "sub": "Ontdek een citytrip naar Düsseldorf en een shawarma-bloemkool met groene tahini."
   },
   "avond": {
    "titel": "Fijne avond, Sévérine",
-   "sub": "Je boek van het moment is een roadtrip door een wereld die ten einde loopt."
+   "sub": "Je boek van het moment en de rust van een Boeddhistische wijsheid wachten op je."
   },
   "nacht": {
    "titel": "Slaap rustig, Sévérine",
-   "sub": "Morgen wachten er weer nieuwe ontdekkingen."
+   "sub": "Morgen weer nieuwe ideeën voor reizen, wandelen en lekker eten."
   }
  },
  "boek_gebruikt": [
@@ -277,121 +277,91 @@
  },
  "ontdek": [
   {
-   "label": "Citytrip",
-   "titel": "Luxemburg-Stad als goedkope stedentrip",
-   "samenvatting": "Een compacte stad die goed bereikbaar is, met tips om te besparen: slaap in een hostel, shop kleding en schoenen (10 à 20% goedkoper) en pik in de zomer gratis openluchtconcerten mee.",
-   "bron": "Reisgraag",
-   "url": "https://www.reisgraag.nl/vakantie-luxemburg/luxemburg-stad-goedkope-stedentrip"
-  },
-  {
-   "label": "Recept",
-   "titel": "One-pan zwarte kikkererwten met baharat en sinaasappel",
-   "samenvatting": "Een warme, gekruide ovenschotel met zwarte kikkererwten, cherrytomaten, groene olijven, knoflook en sinaasappel, afgewerkt met Griekse yoghurt. Vegetarisch en vol Midden-Oosterse smaak.",
-   "bron": "The Week",
-   "url": "https://theweek.com/culture-life/food-drink/one-pan-black-chickpeas-with-baharat-and-orange-recipe"
+   "label": "Portugal",
+   "titel": "Roadtrip door Zuid-Portugal: Algarve, Alentejo en Comporta",
+   "samenvatting": "Een route van zeven dagen vanaf Faro langs het Spaanse grensgebied, de Alentejo en Comporta met een ferry over de Sado naar Setúbal, om te eindigen in Lissabon. Tips: ontbijt bij Quinta de Cima en de zoutpannen van Salmarim; reken op kuilen op de weg naar Comporta.",
+   "bron": "Country Life",
+   "url": "https://www.countrylife.co.uk/travel/road-tripping-through-the-magical-european-holiday-destination-that-hasnt-been-ruined-by-overtourism"
   },
   {
    "label": "Mode",
-   "titel": "Herfst/winter 2027: klassiekers in nieuwe combinaties",
-   "samenvatting": "FashionUnited bundelt de modetrends en nieuwe collecties voor herfst/winter 2027. Het trendrapport noemt blazers en rokken in persoonlijke combinaties, volume met kant of satijn en kleuren als Luminous Blue, Russet en Deep Green.",
+   "titel": "Herenmode herfst/winter 2027/28: volume, lichtheid en natuur",
+   "samenvatting": "Het trendrapport voor herenmode FW27/28 van FashionUnited zet volume, lichtheid en natuur centraal. Vooral interessant als je wilt zien welke richting de volgende wintercollecties uitgaan.",
    "bron": "FashionUnited",
-   "url": "https://fashionunited.de/specials/herbst-winter-2027-modetrends"
-  },
-  {
-   "label": "Griekenland",
-   "titel": "Roadtrip door de Peloponnesos",
-   "samenvatting": "Een autoroute die begint in Nafplio en via Nemea, Mycene, de Lousioskloof, Olympia en Mystras naar de stenen torens van de Mani loopt. Onderweg zijn er wijnproeverijen, wandelingen en overnachtingen in oude torens en herenhuizen.",
-   "bron": "Lonely Planet",
-   "url": "https://www.lonelyplanet.com/greece/the-peloponnese/travel-tips-and-articles/a-road-trip-in-the-peloponnese"
-  },
-  {
-   "label": "Gezond leven",
-   "titel": "Hoe voeding je slaap beïnvloedt",
-   "samenvatting": "Meer vezels en een gevarieerd plantaardig dieet gaan samen met meer diepe slaap, terwijl cafeïne, alcohol en late maaltijden de nachtrust kunnen verstoren. De studies tonen verbanden, geen zeker oorzaak-gevolg.",
-   "bron": "Welingelichte Kringen",
-   "url": "https://www.welingelichtekringen.nl/wetenschap/hoe-voeding-onze-slaap-beinvloedt"
+   "url": "https://fashionunited.com/news/fashion/menswear-trends-for-fall-winter-2027-28-volume-lightness-and-nature/2026093074910"
   },
   {
    "label": "Wandelroute",
-   "titel": "Winterwandeling door het Kluisbos",
-   "samenvatting": "De Winterwandeling van Omloop Kluisbergen biedt tochten van 7, 14, 21 en 28 km door het Kluisbos, met start aan de kerk van Ruien. Check de datum op de website.",
-   "bron": "Wandelen.be",
-   "url": "https://www.wandelen.be/winterwandeling.html"
+   "titel": "Hoge Venen-Eifel: 41 wandelroutes in het natuurpark",
+   "samenvatting": "In het natuurpark Hoge Venen-Eifel (provincie Luik) vind je 41 routes van gemiddelde moeilijkheid. Een voorbeeld is een lus van ongeveer 10,6 km (zo'n 3 uur) vanaf de voetgangersbrug Belleheid in Jalhay.",
+   "bron": "Decathlon Outdoor",
+   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/natural-park-high-fens-eifel"
+  },
+  {
+   "label": "Recept",
+   "titel": "Shawarma-bloemkool met groene tahini",
+   "samenvatting": "Een plantaardig gerecht uit de Ottolenghi Test Kitchen: bloemkool gemarineerd in shawarmakruiden (paprika, kurkuma, komijn, koriander), met rode kool, rode ui, citroensap en een groene tahini met peterselie.",
+   "bron": "The Happy Foodie",
+   "url": "https://thehappyfoodie.co.uk/recipes/the-ottolenghi-test-kitchens-shawarma-cauliflower-with-green-tahini/"
+  },
+  {
+   "label": "Koffietrend",
+   "titel": "Eigen branderij als besparing voor koffiebars",
+   "samenvatting": "Volgens data van Bellwether Coffee (zelf aangeleverd door het bedrijf) kan een café de kosten van specialty-koffie ongeveer halveren door zelf te branden, met een mediane terugverdientijd van vijf maanden. Neem de cijfers dus met een korrel zout.",
+   "bron": "Sprudge",
+   "url": "https://sprudge.com/bellwether-debuts-new-shop-roaster-as-data-shows-cafes-can-cut-coffee-costs-in-half-by-roasting-in-house-1457452.html"
   },
   {
    "label": "Antwerpen",
-   "titel": "Antwerpen viert 450 jaar Rubens",
-   "samenvatting": "In 2027 volgt een jaarprogramma met tentoonstellingen, concerten en straatkunst. Plantin-Moretus opent met 'Out of Rubens' shadow' en in vier kerken gaan hedendaagse kunstenaars zoals Tracey Emin en Luc Tuymans in dialoog met Rubens.",
-   "bron": "TripByTrip",
-   "url": "https://tripbytrip.org/2026/11/12/antwerp-marks-450-years-since-the-birth-of-peter-paul-rubens-with-year-long-programme/"
+   "titel": "Plantin-Moretus heropent met keuken uit de 18e eeuw",
+   "samenvatting": "Het Antwerpse museum heropende op 5 december na vier maanden sluiting, met een nieuwe tentoonstelling, een bezoekersapp en voor het eerst een toegankelijke 18e-eeuwse keuken, waar je tien herbouwde recepten kunt ontdekken. Het museum viert 150 jaar bestaan.",
+   "bron": "Finestre sull'Arte",
+   "url": "https://www.finestresullarte.info/en/museums/antwerp-the-plantin-moretus-museum-reopens-and-for-the-first-time-visitors-can-tour-the-kitchen-of-the"
   },
   {
-   "label": "Wijn",
-   "titel": "Wine Spectator test alcoholvrije wijn",
-   "samenvatting": "Van 50 ontalcoholiseerde wijnen smaken de meeste onnatuurlijk, met onevenwichtige zuren. Toch zijn enkele mousserende, witte en rode wijnen volgens de proevers de moeite waard.",
-   "bron": "Wine Spectator",
-   "url": "https://www.winespectator.com/articles/best-nonalcoholic-dealcoholized-wine-2026-blind-tasting-na"
+   "label": "Wijntrend",
+   "titel": "0%-bubbels voor kerst: meer verkocht dan in Dry January",
+   "samenvatting": "Volgens NielsenIQ-cijfers over het Verenigd Koninkrijk verkoopt alcoholvrije mousserende wijn in de week voor kerst meer dan in Dry January en Sober October samen. De 'low & no'-verkoop groeide er in een jaar 11%.",
+   "bron": "BeverageDaily",
+   "url": "https://www.beveragedaily.com/Article/2026/12/08/non-alcoholic-sparkling-sales-at-christmas-outpace-january/"
+  },
+  {
+   "label": "Citytrip",
+   "titel": "Düsseldorf: Altstadt, musea en kerstmarkt",
+   "samenvatting": "Düsseldorf is een haalbare citytrip vanuit België. De Altstadt heeft de meeste bezienswaardigheden, daarnaast kun je musea bezoeken, een stadstour per bus, boot of te voet doen en de kerstmarkt meepikken.",
+   "bron": "Reisgraag",
+   "url": "https://www.reisgraag.nl/vakantie-duitsland/ontdek-dusseldorf"
+  },
+  {
+   "label": "Gezond leven",
+   "titel": "Winterdip voorkomen: licht, beweging en vaste ritmes",
+   "samenvatting": "Tips tegen een winterdip: ga elke ochtend naar buiten of gebruik lichttherapie van 10.000 lux (een half uur), beweeg drie tot vier keer per week en houd vaste bed- en opstaantijden aan. Aanhoudende somberheid bespreek je met je huisarts.",
+   "bron": "Welingelichte Kringen",
+   "url": "https://www.welingelichtekringen.nl/gezondheid/zo-voorkom-je-een-winterdip-en-nee-het-is-niet-gewoon-even-doorzetten"
   },
   {
    "label": "Interieur",
-   "titel": "Interieurtrends: stijlen, kleuren en materialen",
-   "samenvatting": "Een overzicht van stijlen, kleuren en materialen die het interieur bepalen. Handig om te zien wat past bij je eigen huis.",
-   "bron": "Genroom",
-   "url": "https://genroom.io/nl/blog/interior-design-trends-2026"
+   "titel": "Romantisch minimalisme en punchy groen",
+   "samenvatting": "Livingetc noemt onder meer 'Romantic Minimalism' (kaal, met zachte, sierlijke accenten), punchy groentinten als selderij, contrast in textuur binnen één kleur en 'Modern Medieval' met zware materialen en antiek.",
+   "bron": "Livingetc",
+   "url": "https://www.livingetc.com/news/instagram-interiors-trends"
   },
   {
-   "label": "Griekenland",
-   "titel": "De Griekse eilanden met het hele jaar zon",
-   "samenvatting": "Culture Trip zet de Griekse eilanden op een rij die ook buiten het zomerseizoen mooi weer bieden. Handig om een eiland te kiezen voor een rustige reis in de tussenseizoenen.",
-   "bron": "Culture Trip",
-   "url": "https://theculturetrip.com/europe/greece/greek-islands/articles/the-best-greek-islands-for-year-round-sun"
+   "label": "Wijntrend",
+   "titel": "Alcoholvrije wijn: zo kies je er een",
+   "samenvatting": "Alcoholvrije wijn bevat maximaal 0,5% alcohol en heeft ongeveer 18 kcal per 100 ml, tegenover 67 tot 96 kcal bij gewone wijn. Drink ze jong (binnen één tot drie jaar) en gekoeld, want de smaak is lichter en zoeter.",
+   "bron": "Test Aankoop",
+   "url": "https://www.test-aankoop.be/wijn/alcoholvrije-wijn/hoe-kiezen"
   },
   {
    "label": "Wonen",
-   "titel": "Een woontrend die je interieur chiquer maakt",
-   "samenvatting": "Welingelichte Kringen belicht een woontrend die je interieur in één klap chiquer maakt, zonder grote verbouwing. Een kleine ingreep voor het nieuwe jaar.",
-   "bron": "Welingelichte Kringen",
-   "url": "https://www.welingelichtekringen.nl/samenleving/deze-woontrend-maakt-je-interieur-dit-najaar-in-een-klap-chiquer-zonder-grote-verbouwing"
-  },
-  {
-   "label": "Antwerpen",
-   "titel": "Antwerpen schrapt Rubensjaar 2030, 2027 blijft",
-   "samenvatting": "Het geplande Rubensjaar in 2030 (1,5 miljoen euro) is geschrapt om te besparen. Het programma voor de 450e geboortedag van Rubens in 2027 gaat wel door.",
-   "bron": "TripByTrip",
-   "url": "https://tripbytrip.org/2026/12/13/antwerp-scraps-plans-for-2030-rubens-year-ahead-of-450th-anniversary-celebrations-in-2027/"
+   "titel": "Klein wonen, groots inrichten",
+   "samenvatting": "Begin met de functies van elke ruimte en test indelingen op een plattegrond. Kies een paar passende meubels op slanke poten in lichte kleuren en natuurlijke materialen, en gebruik hoge kasten met ingebouwde opbergruimte.",
+   "bron": "Nieuws.nl",
+   "url": "https://nieuws.nl/lifestyle/klein-wonen-groots-inrichten-zo-haal-je-meer-uit-de-beschikbare-ruimte"
   }
  ],
  "ontdek_gebruikt": [
-  {
-   "datum": "2026-12-10",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Griekenland",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.countryandtownhouse.com/interiors/interior-design-trends-2027/",
-    "https://thehappyfoodie.co.uk/recipes/roasted-cauliflower-with-chickpeas-spring-greens-lemon-and-tahini/",
-    "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-la-hulpe",
-    "https://www.thebicestercollection.com/maasmechelen-village/nl/verhalen/gids-dresscode-partywear-producten-dit-seizoen",
-    "https://www.ferryhopper.com/en/blog/featured/top-greek-islands-visit-winter",
-    "https://www.rodi.nl/wonen/accessoires/514198/pantone-onthult-de-trendkleur-voor-2027-dit-is-m-",
-    "https://www.interrail.com/nl/plan-your-trip/trip-ideas/recommended-routes/seasonal-routes/ultimate-christmas-market-itinerary",
-    "https://www.elle.be/nl/426403-8-ochtendrituelen-die-je-welzijn-een-subtiele-boost-geven.html",
-    "https://www.vinetur.com/en/amp/20261020109348/german-wineries-bet-on-alcohol-free-wines-after-traditional-demand-weakens.html",
-    "https://www.anwb.nl/vakantie/belgie/kerstmarkt/antwerpen",
-    "https://theculturetrip.com/europe/belgium/antwerp/articles/the-10-best-coffee-bars-in-antwerp",
-    "https://www.noordernieuws.be/en/recipes/gluten-free-carrot-ginger-coconut-soup/"
-   ]
-  },
   {
    "datum": "2026-12-11",
    "onderwerpen": [
@@ -780,29 +750,59 @@
     "https://www.welingelichtekringen.nl/samenleving/deze-woontrend-maakt-je-interieur-dit-najaar-in-een-klap-chiquer-zonder-grote-verbouwing",
     "https://tripbytrip.org/2026/12/13/antwerp-scraps-plans-for-2030-rubens-year-ahead-of-450th-anniversary-celebrations-in-2027/"
    ]
+  },
+  {
+   "datum": "2026-12-24",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Portugal",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.countrylife.co.uk/travel/road-tripping-through-the-magical-european-holiday-destination-that-hasnt-been-ruined-by-overtourism",
+    "https://fashionunited.com/news/fashion/menswear-trends-for-fall-winter-2027-28-volume-lightness-and-nature/2026093074910",
+    "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/natural-park-high-fens-eifel",
+    "https://thehappyfoodie.co.uk/recipes/the-ottolenghi-test-kitchens-shawarma-cauliflower-with-green-tahini/",
+    "https://sprudge.com/bellwether-debuts-new-shop-roaster-as-data-shows-cafes-can-cut-coffee-costs-in-half-by-roasting-in-house-1457452.html",
+    "https://www.finestresullarte.info/en/museums/antwerp-the-plantin-moretus-museum-reopens-and-for-the-first-time-visitors-can-tour-the-kitchen-of-the",
+    "https://www.beveragedaily.com/Article/2026/12/08/non-alcoholic-sparkling-sales-at-christmas-outpace-january/",
+    "https://www.reisgraag.nl/vakantie-duitsland/ontdek-dusseldorf",
+    "https://www.welingelichtekringen.nl/gezondheid/zo-voorkom-je-een-winterdip-en-nee-het-is-niet-gewoon-even-doorzetten",
+    "https://www.livingetc.com/news/instagram-interiors-trends",
+    "https://www.test-aankoop.be/wijn/alcoholvrije-wijn/hoe-kiezen",
+    "https://nieuws.nl/lifestyle/klein-wonen-groots-inrichten-zo-haal-je-meer-uit-de-beschikbare-ruimte"
+   ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Je voelt vandaag een rustige drive om iets af te ronden. Neem de tijd en gun jezelf een pauze achteraf.",
-   "stier": "Een vertrouwd gesprek brengt je rust. Geniet van de kleine, warme momenten in je dag.",
-   "tweelingen": "Je nieuwsgierigheid is wakker. Laat een idee even rusten voor je beslist, dan wordt het helderder.",
-   "kreeft": "Thuis voelt vandaag extra gezellig. Een kleine attentie voor iemand die je lief is, doet jou ook deugd.",
-   "leeuw": "Je straalt vandaag zonder moeite. Gebruik die energie om iets liefs te doen voor de mensen om je heen.",
-   "maagd": "Orde in je agenda geeft je lucht. Begin met één klein klusje en kijk hoe de rest vanzelf volgt.",
-   "weegschaal": "Zoek vandaag evenwicht tussen doen en rusten. Een wandeling kan je gedachten ordenen.",
-   "schorpioen": "Je intuïtie is scherp, maar je hoeft niet alles meteen te weten. Laat dingen op hun tijd komen.",
-   "boogschutter": "Een plan voor later zet je in beweging. Dromen mag, en een eerste klein stapje helpt al.",
-   "steenbok": "Je doorzettingsvermogen wordt gezien. Neem vandaag ook de tijd om te genieten van wat al gelukt is.",
-   "waterman": "Een onverwachte ingeving brengt een frisse kijk op een oud probleem. Deel ze gerust met iemand.",
-   "vissen": "Je gevoeligheid is vandaag een kracht. Zorg voor een stil moment en luister naar wat je nodig hebt."
+   "ram": "Je hebt zin om iets af te ronden. Doe het rustig en gun jezelf daarna een warme pauze.",
+   "stier": "Vertrouwde gewoontes geven je vandaag houvast. Geniet van een gezellig moment aan tafel.",
+   "tweelingen": "Je nieuwsgierigheid is wakker, maar niet alles hoeft vandaag beslist te worden. Laat een idee even rusten.",
+   "kreeft": "Een zachte, warme sfeer past bij je. Neem de tijd voor mensen die je dierbaar zijn.",
+   "leeuw": "Je straalt vandaag rustig en dat wordt opgemerkt. Laat anderen ook even aan het woord.",
+   "maagd": "Een kleine opruimactie brengt overzicht in je hoofd. Houd het haalbaar en wees mild voor jezelf.",
+   "weegschaal": "Zoek vandaag de balans tussen doen en niets doen. Een wandeling kan helderheid brengen.",
+   "schorpioen": "Je voelt goed aan wat er echt toe doet. Een eerlijk gesprek kan opluchten.",
+   "boogschutter": "Een plan voor later geeft je energie. Droom gerust even, maar blijf vandaag bij je voeten op de grond.",
+   "steenbok": "Je verantwoordelijkheidszin is groot. Plan bewust een moment voor jezelf in.",
+   "waterman": "Een onverwachte inval of een gesprek brengt je een frisse kijk. Deel die gerust met iemand.",
+   "vissen": "Je gevoelig aanvoelen is een kracht. Zorg voor rust en prikkelarme momenten."
   },
-  "bron": "Eigen rustige teksten van vandaag, zonder externe bron."
+  "bron": "Eigen, rustig geschreven teksten (geen bron met de datum van vandaag gevonden)"
  },
  "quote": {
-  "tekst": "Een dwaas die zijn dwaasheid inziet, is in zoverre al wijs.",
+  "tekst": "Beter dan duizend lege woorden is één woord dat vrede brengt.",
   "auteur": "Dhammapada",
-  "bron": "Dhammapada, vers 63 (vrij vertaald)"
+  "bron": "Dhammapada, vers 100 (vrij vertaald)"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -844,28 +844,24 @@
   "Wie in de strijd duizend keer",
   "Er is geen weg naar geluk: geluk is de w",
   "Zonder modder geen lotus.",
-  "Een dwaas die zijn dwaasheid inziet,"
+  "Een dwaas die zijn dwaasheid inziet,",
+  "Beter dan duizend lege woorden is"
  ],
  "vandaag": [
   {
-   "bron": "Samen",
-   "wanneer": "Wo 23 dec, 13:00",
-   "wat": "Mammie en pappie."
+   "bron": "Wereld",
+   "wanneer": "Wo 23 dec",
+   "wat": "Een kerstbestand tussen Oekraïne en Rusland gaat in, enkele uren na een aanval op het Rode Kruis in Kiev."
   },
   {
    "bron": "Wereld",
-   "wanneer": "Di 22 dec",
-   "wat": "Trump ontving de Israëlische premier Eisenkot in Washington."
-  },
-  {
-   "bron": "Wereld",
-   "wanneer": "Di 22 dec",
-   "wat": "Volgens The New York Times viel Rusland een munitiefabriek in Servië aan met bewapende drones."
+   "wanneer": "Wo 23 dec",
+   "wat": "Hongarije ontvangt miljarden euro's uit het Europese coronaherstelfonds die geblokkeerd waren zolang Orbán premier was."
   },
   {
    "bron": "België",
-   "wanneer": "Di 22 dec",
-   "wat": "Tijdens oudejaarsnacht komen er extra militairen op straat in Brussel."
+   "wanneer": "Wo 23 dec",
+   "wat": "Het parket start een gerechtelijk onderzoek na de bestorming van de ambassade van Kameroen in Vorst."
   }
  ]
 }
