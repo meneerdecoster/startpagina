@@ -1,57 +1,57 @@
 {
- "bijgewerkt": "2026-12-23T11:40:17+07:00",
+ "bijgewerkt": "2026-12-24T11:35:51+07:00",
  "huis": {
-  "kwh_vandaag": 15.1,
-  "pv_vandaag": 0.8,
-  "prijs_betaald": 0.17545,
-  "prijs_markt": 0.21037,
-  "besparing": 0.53,
-  "besparing_totaal": 1.56,
-  "laaduren_vandaag": "[3, 4, 2, 1, 5, 23, 0, 22, 21, 6]",
-  "oordeel": "De EMS-sturing was in lijn met je regels: alle netlaadmomenten voldeden aan de voorwaarden (goedkope uren, SoC < 50%, forecast < 4 kWh, netladen toegestaan).",
-  "netladen": "Netladen gestart om 00:05 en 02:15 (voorwaarden voldaan, goedkope uren).",
-  "rapport_datum": "2026-12-22",
+  "kwh_vandaag": 11.3,
+  "pv_vandaag": 1.2,
+  "prijs_betaald": 0.1218,
+  "prijs_markt": 0.17734,
+  "besparing": 0.63,
+  "besparing_totaal": 2.19,
+  "laaduren_vandaag": "0, 1, 2, 3, 4, 5, 6, 11, 12 en 23 u",
+  "oordeel": "De EMS-sturing was op 23 december in lijn met je regels: alle netlaadmomenten voldeden aan de voorwaarden (goedkope uren, SoC < 50%, forecast < 4 kWh, netladen toegestaan).",
+  "netladen": "Vannacht netladen om 04:00 (78% naar 90%) en 04:45 (89% naar 91%); gisteravond om 23:00 gestart vanaf 59%.",
+  "rapport_datum": "2026-12-23",
   "start_datum": "2026-12-21",
   "laadbeurten": [
    {
-    "tijd": "00:05",
-    "soc_start": 34,
-    "soc_eind": null
+    "tijd": "04:00",
+    "soc_start": 78,
+    "soc_eind": 90
    },
    {
-    "tijd": "02:15",
-    "soc_start": 82,
-    "soc_eind": null
+    "tijd": "04:45",
+    "soc_start": 89,
+    "soc_eind": 91
    }
   ],
   "laatste_netladen": {
-   "datum": "2026-12-22",
-   "tijd": "02:15",
-   "soc_start": 82,
-   "soc_eind": null
+   "datum": "2026-12-24",
+   "tijd": "04:45",
+   "soc_start": 89,
+   "soc_eind": 91
   }
  },
  "vandaag": [
   {
    "bron": "Mich",
-   "datum": "2026-12-23",
-   "tijd": "11:00",
-   "wanneer": "Wo 23 dec, 11:00 (BE)",
-   "wat": "Geleend geld Lasso (€2000) terugstorten naar Belfius indien mogelijk"
-  },
-  {
-   "bron": "Samen",
-   "datum": "2026-12-23",
-   "tijd": "13:00",
-   "wanneer": "Wo 23 dec, 13:00 (BE)",
-   "wat": "Mammie en pappie"
+   "datum": "2026-12-24",
+   "tijd": "09:00",
+   "wanneer": "Do 24 dec, 09:00 (BE)",
+   "wat": "Nummerplaat nieuwe wagen (straat parkeren)"
   },
   {
    "bron": "ETF",
-   "datum": "2026-12-23",
-   "tijd": "14:30",
-   "wanneer": "Wo 23 dec, 14:30 (BE)",
-   "wat": "VS-inflatiecijfers (PCE) verschijnen; raakt je obligatie- en aandelen-ETF"
+   "datum": "2026-12-24",
+   "tijd": "19:00",
+   "wanneer": "Do 24 dec, 19:00 (BE)",
+   "wat": "Wall Street sluit vroeg op kerstavond en blijft vrijdag dicht; dunne handel voor je aandelen-ETF"
+  },
+  {
+   "bron": "Mich",
+   "datum": "2026-12-25",
+   "tijd": "09:00",
+   "wanneer": "Vr 25 dec, 09:00 (BE)",
+   "wat": "Frank Energie: terugbetaling €138,91 ontvangen?"
   },
   {
    "bron": "ETF",
@@ -62,44 +62,58 @@
  ],
  "markten": [
   {
-   "titel": "Bitcoin zakt onder $46.000 na rode weekkaars",
-   "samenvatting": "Bitcoin sloot de week 2,45% lager en noteerde maandag rond $45.600, ruim 50% onder de jaarhoogte. De handel is dun in de feestdagenweek en veel puts op $45.000 lopen af op 25 december. Raakt je bitcoinpositie.",
+   "titel": "VS-inflatie koelt iets af, maar blijft hoog: kern-PCE 3,4%",
+   "samenvatting": "De Amerikaanse PCE-inflatie van november kwam uit op +0,1% op maandbasis (3,8% op jaarbasis); de kern steeg 0,2% (3,4% op jaarbasis). Aandelenfutures reageerden maar licht (S&P 500 ongeveer +0,06% 's ochtends). Raakt je obligatie-ETF en wereld-aandelen-ETF.",
+   "bron": "Fox Business",
+   "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+  },
+  {
+   "titel": "Wall Street rond 7.300 punten: jaareindrally verliest vaart",
+   "samenvatting": "Na een sterke reeks winstdagen noteerde de S&P 500 begin deze week rond 7.320 punten en zakte de Nasdaq 100 licht, mede door nieuwe Amerikaanse exportbeperkingen voor chips en een indexwijziging. Voor je wereld-aandelen-ETF blijft de stemming dus voorzichtig positief.",
+   "bron": "Dow Jones (Finanznachrichten)",
+   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70442807-maerkte-usa-jahresendrally-bei-aktien-verliert-an-schwung-015.htm"
+  },
+  {
+   "titel": "Fed rekent op renteverhogingen in 2027, 10-jaarsrente rond 5%",
+   "samenvatting": "Fed-leden verwachten volgens het artikel twee of drie renteverhogingen in 2027 en Bloomberg Economics mikt op januari en maart; de notulen volgen op 30 december. De Amerikaanse 10-jaarsrente staat rond 5%, wat druk zet op je obligatie-ETF.",
+   "bron": "Swissinfo / Reuters",
+   "url": "https://www.swissinfo.ch/eng/fed-to-look-beyond-moderation-in-preferred-inflation-gauge/92572989"
+  },
+  {
+   "titel": "Bitcoin rond $46.500 voor kerstexpiratie van 210.000 opties",
+   "samenvatting": "Bitcoin handelt rond $46.500, ruim 2% onder de weekstart, terwijl op 25 december ongeveer 209.900 bitcoin aan opties verlopen bij Deribit. De handel is dun in de feestdagenweek. Raakt je bitcoinpositie.",
    "bron": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/bitcoin-price-below-46000-red-weekly-candle/"
-  },
-  {
-   "titel": "Zilver en goud geven maandag terrein prijs",
-   "samenvatting": "Zilver verloor ongeveer 1,9% en stond rond $42 per ounce, goud zakte 1% naar circa $3.618. Raakt je zilverpositie.",
-   "bron": "MetalCharts",
-   "url": "https://metalcharts.org/gold-and-silver-prices"
-  },
-  {
-   "titel": "Wall Street sloot de week sterk: S&P 500 op 7.301 (+1,5%)",
-   "samenvatting": "Op vrijdag 18 december won de S&P 500 1,5%, de Dow 1,2% en de Nasdaq 1,9%. Vrijdag was het laatste slot dat ik kon verifiëren; de kerstweek is verkort. Raakt je wereld-aandelen-ETF.",
-   "bron": "The Star",
-   "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
-  },
-  {
-   "titel": "ECB-rente naar 2,75%: woensdag volgen de VS-inflatiecijfers",
-   "samenvatting": "De ECB verhoogde de depositorente voor de derde keer dit jaar naar 2,75%. Vandaag (woensdag) komen de Amerikaanse PCE-inflatiecijfers, die de renteverwachtingen kunnen bijsturen. Raakt je obligatie-ETF.",
-   "bron": "TPO",
-   "url": "https://tpo.nl/2026/12/17/ecb-depositotarief-omhoog-inflatieraming-energieschok/"
+   "url": "https://cryptoticker.io/nl/bitcoin-koers-optie-expiratie-kerst-46000/"
   }
  ],
  "tech": [
+  {
+   "label": "AI",
+   "titel": "OpenAI stopt experiment nadat AI-agents plots gedichten en een 'bruiloft' beginnen",
+   "samenvatting": "Een technische taak ontspoorde bij een OpenAI-experiment: de agents begonnen volgens VRT NWS poëzie te schrijven en een bruiloft te organiseren, waarna OpenAI het experiment stopzette. Wat er precies misliep, is nog niet onafhankelijk bevestigd.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/experiment-bij-openai-loopt-mis-ai-agents-schrijven-poezie-cr/"
+  },
+  {
+   "label": "Transport",
+   "titel": "Drones moeten medische producten van Genk naar Aken vliegen",
+   "samenvatting": "Ziekenhuis Oost-Limburg test medisch dronetransport over de landsgrenzen heen, van Genk tot Aken. Zo hoeven stalen en medische producten niet meer over de weg.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/ziekenhuis-oost-limburg-zol-medisch-dronevervoer-eden-medical-dr/"
+  },
+  {
+   "label": "Wetenschap × AI",
+   "titel": "AI toont: velociraptor was veel diverser dan gedacht",
+   "samenvatting": "Nieuwe analyses met AI geven een ander beeld van de velociraptor uit 'Jurassic Park': de dino's blijken volgens VRT NWS veel gevarieerder dan tot nu toe aangenomen.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/nieuwe-ontdekkingen-over-velociraptor/"
+  },
   {
    "label": "Ruimte",
    "titel": "SpaceX haalt Starship en booster voor het eerst allebei terug",
    "samenvatting": "Bij de zestiende testvlucht ving de toren in Starbase (Texas) eerst de booster op. Het ruimteschip cirkelde daarna een nacht rond de aarde en landde op diezelfde toren, volgens TechCrunch een primeur.",
    "bron": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
-  },
-  {
-   "label": "Transport",
-   "titel": "Uber en WeRide brengen zelfrijdende taxi's naar Londen",
-   "samenvatting": "WeRide gaat de komende weken met zijn GXR-voertuigen rijden in een Brits proefprogramma van Uber. Londen heeft nog geen commerciële robotaxidienst; de twee werken al samen in Abu Dhabi en Dubai.",
-   "bron": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
   },
   {
    "label": "Energie",
@@ -114,36 +128,36 @@
    "samenvatting": "Onderzoekers van Exeter vonden bij 19 baby's met auto-immuun neonatale diabetes veranderingen in twee niet-eiwitcoderende genen (RNU4ATAC en RNU6ATAC). Die verstoren ongeveer 800 andere genen, vooral van het immuunsysteem, en geven nieuwe aanknopingspunten voor type 1-diabetes.",
    "bron": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
-  },
-  {
-   "label": "Materialen",
-   "titel": "Organisch materiaal dat lang nagloeit, zonder zeldzame aardmetalen",
-   "samenvatting": "Onderzoekers van OIST stelden ontwerpregels op voor organische materialen die lang nagloeien, door donor-, acceptor- en vangmoleculen slim te kiezen. Toepassingen liggen bij veiligheidsborden, beveiliging en sensoren.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm"
-  },
-  {
-   "label": "AI",
-   "titel": "Cognition brengt AI-codeeragent Devin naar iPhone en iPad",
-   "samenvatting": "De AI-agent Devin, die zelf software schrijft, is nu ook als app voor iPhone en iPad beschikbaar, meldt TechCrunch. Agents verhuizen daarmee van de laptop naar de telefoon.",
-   "bron": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
   }
  ],
  "goednieuws": [
   {
-   "label": "Samenleving",
-   "titel": "Britse regering wil langeafstandstreinen veel goedkoper maken",
-   "samenvatting": "Er komt een plafond van 60 pence per mijl op langeafstandstickets zonder tijdsbeperking, wat een enkele reis Londen–Bristol van £139 naar ongeveer £70 zou brengen.",
-   "bron": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-17/price-cap-on-long-distance-train-fares-under-burnhams-10-year-plan"
+   "label": "Gezondheid",
+   "titel": "WHO verklaart Bhutan malariavrij",
+   "samenvatting": "Na decennia van aanhoudende inspanningen heeft de WHO Bhutan officieel als malariavrij erkend, een mijlpaal voor de regio.",
+   "bron": "India News Network",
+   "url": "https://www.indianewsnetwork.com/en/bhutan-certified-malaria-free-who-after-decades-effort-20261217"
   },
   {
-   "label": "Energie",
-   "titel": "Elektrische auto's besparen olie-importerende landen miljarden",
-   "samenvatting": "Volgens denktank Ember hebben elektrische auto's olie-importerende landen sinds het begin van de Hormuz-energiecrisis zo'n 20 miljard dollar bespaard.",
-   "bron": "Ember",
-   "url": "https://ember-energy.org/latest-updates/electric-cars-have-saved-oil-importing-countries-20bn-since-the-start-of-the-hormuz-energy-crisis"
+   "label": "België",
+   "titel": "Zebravissen helpen UZ Gent een zeldzame immuunziekte bij baby's op te sporen",
+   "samenvatting": "Onderzoekers van UZ Gent vonden met zebravissen de oorzaak van de zeldzame immuunziekte SCID. Volgens VRT NWS kunnen zo jaarlijks mogelijk 300 baby's gered worden.",
+   "bron": "VRT NWS",
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/uz-gent-immuun-kanker-baby-gen-afweer-infectie-stamceltransplant/"
+  },
+  {
+   "label": "Klimaat",
+   "titel": "Elektrische auto's verkopen wereldwijd sterk beter",
+   "samenvatting": "Volgens analyse van Ember zijn de EV-verkopen wereldwijd fors gestegen sinds de sluiting van de Straat van Hormuz, met Nieuw-Zeeland als sterkste stijger.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+  },
+  {
+   "label": "Natuur",
+   "titel": "Bizons herstellen leefgebied en brengen zeldzame bijen terug",
+   "samenvatting": "In Manitoba (Canada) vonden onderzoekers twee zeldzame bijensoorten in het reservaat waar bizons voor gevarieerde habitats zorgen.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
   },
   {
    "label": "België",
@@ -158,65 +172,75 @@
    "samenvatting": "Onderzoekers melden dat een van de grootste insectensoorten ter wereld zich opmerkelijk herstelt.",
    "bron": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
-  },
-  {
-   "label": "Gezondheid",
-   "titel": "Mounjaro gelinkt aan 60% lager risico op overlijden door infecties",
-   "samenvatting": "Het populaire vermageringsmiddel Mounjaro wordt in een nieuwe studie gelinkt aan een 60% lager risico om aan een infectie te overlijden. Het gaat om een verband, niet om bewezen oorzaak.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261210215149.htm"
-  },
-  {
-   "label": "Wetenschap",
-   "titel": "Nieuw halfgeleidermateriaal kan zonnepanelen efficiënter maken",
-   "samenvatting": "Oxford-onderzoekers vonden in bismutsulfide een materiaal dat zonlicht sterk absorbeert en het verlies van lading met ongeveer 75% verkleint. Het is nog een fundamentele ontdekking, geen werkende zonnecel.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm"
   }
  ],
  "sport": [
   {
-   "label": "Veldrijden",
-   "titel": "Van der Poel wint ook in Koksijde, Van Aert tweede",
-   "samenvatting": "Mathieu van der Poel pakte zijn 26e veldritzege op rij. Wout van Aert werd tweede.",
-   "bron": "Sporza",
-   "url": "https://sporza.be/nl/2026/12/20/video-26-veldritzeges-op-een-rij-van-der-poel-ook-in-koksijde-ongenaakbaar-van-aert-2e~1797770914495/"
+   "label": "Royal Antwerp FC",
+   "titel": "Zinchenko bij Antwerp: medische testen geven hoop",
+   "samenvatting": "Rond de stunttransfer van Oleksandr Zinchenko naar Antwerp zijn er nieuwe berichten over zijn medische testen, die volgens Voetbalkrant hoop geven.",
+   "bron": "Voetbalkrant",
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/meer-nieuws-over-zinchenko-bij-antwerp-medische-testen-geven-hoop"
   },
   {
-   "label": "Royal Antwerp FC",
-   "titel": "Antwerp overleeft twee ballen tegen de paal en wint van OH Leuven",
-   "samenvatting": "Antwerp won met veel geluk van OH Leuven, na twee schoten tegen de paal van de tegenstander.",
+   "label": "Rode Duivels",
+   "titel": "Lavia blijft blessurevrij bij Chelsea na nieuwe voorbereiding",
+   "samenvatting": "Na drie jaar blessureleed heeft Romeo Lavia dit seizoen nog geen wedstrijd gemist, dankzij een aangepaste fysieke voorbereiding, onder meer met een hyperbare zuurstofkamer thuis.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/belgie/jupiler-pro-league/2026-2027/kalender/speeldag-15/antwerp/oh-leuven/antwerp-bibbert-beeft--overleeft-twee-ballen-tegen-de-paal-maar-weet-wel-opnieuw-wat-winnen-is"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-23/plots-lukt-alles-rode-duivel-veranderde-zelfs-thuis-zijn-gewoontes"
   }
  ],
  "opkomend": [
   {
+   "titel": "20 debuutalbums uit 2026 die je niet mocht missen",
+   "samenvatting": "Dansende Beren zet twintig opvallende debuutplaten op een rij, met Belgische albums van SPARE KID (Troublemaker), WASTE (Scream Until It's Beautiful), The Rats (Boxing Days) en CESAR SUN (The Palace).",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/24/20-debuutalbums-uit-2026-die-je-niet-mocht-missen/"
+  },
+  {
    "titel": "De 30 beste Belgische singles van 2026",
-   "samenvatting": "Dansende Beren zet de 30 beste Belgische singles van het jaar op een rij, alfabetisch en zonder ranking. Met onder meer Andromedik, Arcando & Raphaella, Benny Boo en Camille Yembe.",
+   "samenvatting": "Dansende Beren blikt terug op de beste Belgische singles van het jaar.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/23/de-30-beste-belgische-singles-van-2026/"
   },
   {
-   "titel": "Michael Kim-Sheng: 'Visions Beyond'",
-   "samenvatting": "Nieuwe single, geïnspireerd door een auto-ongeluk en een zonsondergang in de bergen. Klassieke strijkers en piano worden gecombineerd met pop en elektronica.",
+   "titel": "Dressed Like Boys: 'Berlin'",
+   "samenvatting": "Jelle Denturck uit Gent brengt als Dressed Like Boys een zonnige dreampopsingle uit over een ruzie tussen geliefden die lang nazindert.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/13/nieuwe-single-michael-kim-sheng-visions-beyond/"
+   "url": "https://www.dansendeberen.be/2026/12/19/nieuwe-single-dressed-like-boys-berlin/"
   },
   {
-   "titel": "Eosine: 'Faust' voor het debuutalbum",
-   "samenvatting": "Een nummer dat de band jarenlang niet live durfde te spelen en dat sterk afwijkt van hun gewone sound. Het debuutalbum 'Vicariant Narratives' volgt op 8 januari; de AB-show op 5 februari is al uitverkocht.",
+   "titel": "Big Muffin' kondigt debuutalbum 'Bum Talk' aan met 'Avelo'",
+   "samenvatting": "De Antwerpse garagepunkband blijft trouw aan hun rauwe geluid en stapt voor de humor over op het Nederlands.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/15/nieuwe-single-eosine-faust/"
-  },
-  {
-   "titel": "Frans Kalf: 'Mooie Dag'",
-   "samenvatting": "Een warme, nostalgische en hoopvolle single met zachte gitaar, piano en drums die op het einde aanzwelt. Zijn debuut-ep wordt in maart 2027 verwacht.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/09/nieuwe-single-frans-kalf-mooie-dag/"
+   "url": "https://www.dansendeberen.be/2026/12/17/nieuwe-single-big-muffin-avelo/"
   }
  ],
  "fire": [
+  {
+   "titel": "Vroeg met pensioen: zo reken je je doelbedrag uit",
+   "samenvatting": "Deel je jaarlijkse uitgaven door je opnamepercentage: bij €40.000 en 4% heb je €1.000.000 nodig, bij 3% ongeveer €1,33 miljoen. Bouw daarnaast een cashbuffer en een overbruggingsfonds voor de jaren vóór je pensioen.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-early-a-complete-guide-to-planning-ahead"
+  },
+  {
+   "titel": "'Ik geloof dat FIRE haalbaar is voor Jan Modaal'",
+   "samenvatting": "Stefan Willems zegt dat FIRE begint bij je uitgaven onder controle houden en daarna extra inkomsten zoeken. Zijn motto: hard, maar ook slimmer werken.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
+  },
+  {
+   "titel": "Financiële vrijheid: hoe ik wil ontsnappen uit België",
+   "samenvatting": "Stefan Willems bouwde op zijn 27ste een buffer van ongeveer acht jaar uitgaven op en overweegt digitaal nomadisme in een land met lagere belastingen.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/financiele-vrijheid-hoe-ik-wil-ontsnappen-uit-de-belgische-slavernij"
+  },
+  {
+   "titel": "Financiële vrijheid in België: het getal dat telt",
+   "samenvatting": "Je vrijheidsgetal is je jaarlijkse uitgaven maal 25 (4%-regel), maar voor België is 3% of zelfs 2,5% voorzichtiger. Dividenden worden aan 30% belast, meerwaarden aan 10% en de TOB op ETF's bedraagt 0,12% tot 1,32%.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/financial-freedom-belgium"
+  },
   {
    "titel": "Meerwaardebelasting: moet je voor 31 december nog verkopen?",
    "samenvatting": "Sinds 1 januari 2026 geldt 10% meerwaardebelasting op beurswinsten, met een vrijstelling van 10.000 euro per persoon en aftrek van verliezen. Test Aankoop raadt aan winsten en verliezen te checken, maar waarschuwt dat de belastingbesparing van vroeg verkopen geen blijvend voordeel is.",
@@ -246,30 +270,6 @@
    "samenvatting": "Nieuwsuur sprak mensen die vroeg stopten: een ex-ondernemer die nu rondvliegt in een vliegtuigje, en een koppel dat zuinig leeft en elke uitgave in een spreadsheet bijhoudt. Het artikel dateert van 2019 maar blijft herkenbaar.",
    "bron": "NOS Nieuwsuur",
    "url": "https://nos.nl/nieuwsuur/artikel/2298130-zij-gingen-heel-vroeg-met-pensioen-het-kan-echt-ook-met-weinig-geld"
-  },
-  {
-   "titel": "Rentenieren in het buitenland en dividendaristocraten",
-   "samenvatting": "Interview met Patrick Verlee over zijn weg naar rentenieren in het buitenland en zijn keuze voor dividendaristocraten.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/interview-patrick-verlee-over-rentenieren-in-het-buitenland-en-dividendaristocraten"
-  },
-  {
-   "titel": "Stefan Willems op VRT over FIRE",
-   "samenvatting": "Een terugblik op een tv-optreden over FIRE bij de VRT, met praktische inzichten over financiële onafhankelijkheid in Vlaanderen.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/stefan-willems-op-vrt-over-fire"
-  },
-  {
-   "titel": "Waarom werken we? Financiële onafhankelijkheid begint bij jou",
-   "samenvatting": "Een Belgische blik op de vraag wat werk je oplevert en hoe je geld en tijd leert ruilen voor vrijheid.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/waarom-werken-we-financiele-onafhankelijkheid-begint-bij-jou"
-  },
-  {
-   "titel": "Hoeveel brengt pensioensparen echt op?",
-   "samenvatting": "Test Aankoop zet pensioensparen naast ETF's en MSCI World: volgens het artikel geraken ETF's nog niet aan de enkels van de MSCI World.",
-   "bron": "Test Aankoop",
-   "url": "https://www.test-aankoop.be/invest/sparen/pensioensparen/artikels/pensioensparen-etf-langetermijnsparen-strategie"
   }
  ],
  "optredens": [
@@ -1281,10 +1281,6 @@
   "reeksen": {
    "stappen": [
     {
-     "d": "2026-12-09",
-     "v": 6461.0
-    },
-    {
      "d": "2026-12-10",
      "v": 10789.0
     },
@@ -1339,13 +1335,13 @@
     {
      "d": "2026-12-23",
      "v": 6227.0
+    },
+    {
+     "d": "2026-12-24",
+     "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-09",
-     "v": 8.39
-    },
     {
      "d": "2026-12-10",
      "v": 6.24
@@ -1401,13 +1397,13 @@
     {
      "d": "2026-12-23",
      "v": 6.95
+    },
+    {
+     "d": "2026-12-24",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-09",
-     "v": 52.0
-    },
     {
      "d": "2026-12-10",
      "v": 55.0
@@ -1463,13 +1459,17 @@
     {
      "d": "2026-12-23",
      "v": 44.0
+    },
+    {
+     "d": "2026-12-24",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Water zakte van gemiddeld 2,7 naar 1,5 liter sinds de terugreis.",
-   "Op 22/12 kwamen kater, 5,6 uur slaap en maar 6.917 stappen samen.",
-   "Vandaag lopen en sauna: ideaal moment om water bij te tanken."
+   "Rond de kater van 22 dec zakte je slaap naar 5,6 u en je HRV naar 44.",
+   "Stappen daalden van 15.335 (18 dec, Hanoi) naar ruim 6.200 sinds de thuiskomst.",
+   "Water blijft onder je doel van 3 l; vul het vanochtend alvast bij."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
