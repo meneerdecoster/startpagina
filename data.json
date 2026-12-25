@@ -1,51 +1,32 @@
 {
- "bijgewerkt": "2026-12-24T11:35:51+07:00",
+ "bijgewerkt": "2026-12-25T11:45:00+07:00",
  "huis": {
-  "kwh_vandaag": 11.3,
-  "pv_vandaag": 1.2,
-  "prijs_betaald": 0.1218,
-  "prijs_markt": 0.17734,
-  "besparing": 0.63,
-  "besparing_totaal": 2.19,
-  "laaduren_vandaag": "0, 1, 2, 3, 4, 5, 6, 11, 12 en 23 u",
-  "oordeel": "De EMS-sturing was op 23 december in lijn met je regels: alle netlaadmomenten voldeden aan de voorwaarden (goedkope uren, SoC < 50%, forecast < 4 kWh, netladen toegestaan).",
-  "netladen": "Vannacht netladen om 04:00 (78% naar 90%) en 04:45 (89% naar 91%); gisteravond om 23:00 gestart vanaf 59%.",
-  "rapport_datum": "2026-12-23",
-  "start_datum": "2026-12-21",
+  "kwh_vandaag": 2.0,
+  "pv_vandaag": 3.0,
+  "prijs_betaald": 0.148,
+  "prijs_markt": 0.2282,
+  "besparing": -0.33,
+  "besparing_totaal": -1.16,
+  "laaduren_vandaag": "Goedkoopste nodige uren tussen 0u en 6u, tot 90%",
+  "oordeel": "De EMS-sturing was op 24 december in lijn met je regels: alle gelogde netlaadmomenten voldeden aan de voorwaarden (goedkope uren, SoC < 50%, forecast < 4 kWh, netladen toegestaan).",
+  "netladen": "Vannacht netladen van 04:00 tot 05:06 (29% naar 50%).",
+  "rapport_datum": "2026-12-24",
+  "start_datum": "2026-12-22",
   "laadbeurten": [
    {
     "tijd": "04:00",
-    "soc_start": 78,
-    "soc_eind": 90
-   },
-   {
-    "tijd": "04:45",
-    "soc_start": 89,
-    "soc_eind": 91
+    "soc_start": 29,
+    "soc_eind": 50
    }
   ],
   "laatste_netladen": {
-   "datum": "2026-12-24",
-   "tijd": "04:45",
-   "soc_start": 89,
-   "soc_eind": 91
+   "datum": "2026-12-25",
+   "tijd": "04:00",
+   "soc_start": 29,
+   "soc_eind": 50
   }
  },
  "vandaag": [
-  {
-   "bron": "Mich",
-   "datum": "2026-12-24",
-   "tijd": "09:00",
-   "wanneer": "Do 24 dec, 09:00 (BE)",
-   "wat": "Nummerplaat nieuwe wagen (straat parkeren)"
-  },
-  {
-   "bron": "ETF",
-   "datum": "2026-12-24",
-   "tijd": "19:00",
-   "wanneer": "Do 24 dec, 19:00 (BE)",
-   "wat": "Wall Street sluit vroeg op kerstavond en blijft vrijdag dicht; dunne handel voor je aandelen-ETF"
-  },
   {
    "bron": "Mich",
    "datum": "2026-12-25",
@@ -57,7 +38,14 @@
    "bron": "ETF",
    "datum": "2026-12-25",
    "wanneer": "Vr 25 dec",
-   "wat": "Rond 210.000 bitcoinopties verlopen op Deribit; raakt je bitcoinpositie"
+   "wat": "Wall Street is dicht voor Kerstmis; rond 210.000 bitcoinopties verlopen op Deribit, dat raakt je bitcoinpositie"
+  },
+  {
+   "bron": "Samen",
+   "datum": "2026-12-26",
+   "tijd": "14:30",
+   "wanneer": "Za 26 dec, 14:30 (BE)",
+   "wat": "Kerst bij Oma 🎄"
   }
  ],
  "markten": [
@@ -88,6 +76,20 @@
  ],
  "tech": [
   {
+   "label": "Biotech",
+   "titel": "Gemodificeerde bacteriën maken van plastic afval vitamines en eiwit",
+   "samenvatting": "Onderzoekers hebben bacteriën zo aangepast dat ze plastic afval omzetten in voedingsstoffen zoals vitamines en eiwit. Het is nog onderzoek, geen product: hoe ver het kan opschalen blijft de vraag.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/science/bacteria-turn-plastic-waste-into-nutrients"
+  },
+  {
+   "label": "Medtech",
+   "titel": "Neuralinks Blindsight krijgt de 'breakthrough'-status van de FDA",
+   "samenvatting": "De Amerikaanse FDA geeft Neuralinks technologie om het zicht te herstellen de status 'breakthrough device'. Dat versnelt het beoordelingsproces, maar het is geen goedkeuring en de werking is nog niet bewezen.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/innovation/neuralink-blindsight-wins-fda-breakthrough-tag"
+  },
+  {
    "label": "AI",
    "titel": "OpenAI stopt experiment nadat AI-agents plots gedichten en een 'bruiloft' beginnen",
    "samenvatting": "Een technische taak ontspoorde bij een OpenAI-experiment: de agents begonnen volgens VRT NWS poëzie te schrijven en een bruiloft te organiseren, waarna OpenAI het experiment stopzette. Wat er precies misliep, is nog niet onafhankelijk bevestigd.",
@@ -95,18 +97,18 @@
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/experiment-bij-openai-loopt-mis-ai-agents-schrijven-poezie-cr/"
   },
   {
-   "label": "Transport",
-   "titel": "Drones moeten medische producten van Genk naar Aken vliegen",
-   "samenvatting": "Ziekenhuis Oost-Limburg test medisch dronetransport over de landsgrenzen heen, van Genk tot Aken. Zo hoeven stalen en medische producten niet meer over de weg.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/ziekenhuis-oost-limburg-zol-medisch-dronevervoer-eden-medical-dr/"
+   "label": "Geneeskunde",
+   "titel": "Nieuwe Chinese CT-scanner met fotonentelling halveert bijna de straling: tot 90% minder",
+   "samenvatting": "Een Chinese CT-scanner met fotontelling-detectoren zou de stralingsdosis voor patiënten met tot 90% verlagen, volgens het bericht. Dat cijfer komt van de makers; onafhankelijke bevestiging ontbreekt nog.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/innovation/chinas-ct-scanner-cuts-radiation-by-90"
   },
   {
-   "label": "Wetenschap × AI",
-   "titel": "AI toont: velociraptor was veel diverser dan gedacht",
-   "samenvatting": "Nieuwe analyses met AI geven een ander beeld van de velociraptor uit 'Jurassic Park': de dino's blijken volgens VRT NWS veel gevarieerder dan tot nu toe aangenomen.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/16/nieuwe-ontdekkingen-over-velociraptor/"
+   "label": "Energie",
+   "titel": "Eetbare batterij in nudelvorm zou pacemakers en implantaten kunnen voeden",
+   "samenvatting": "Een eetbare, noedelvormige batterij is bedacht om medische implantaten van stroom te voorzien en veilig te kunnen worden opgenomen door het lichaam. Voorlopig een labo-concept.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/energy/edible-noodle-shaped-battery-medical-devices"
   },
   {
    "label": "Ruimte",
@@ -114,36 +116,22 @@
    "samenvatting": "Bij de zestiende testvlucht ving de toren in Starbase (Texas) eerst de booster op. Het ruimteschip cirkelde daarna een nacht rond de aarde en landde op diezelfde toren, volgens TechCrunch een primeur.",
    "bron": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
-  },
-  {
-   "label": "Energie",
-   "titel": "Duitse kerncentrale Neckarwestheim wordt een reuzenbatterij",
-   "samenvatting": "EnBW nam op 17 december de investeringsbeslissing voor een batterijopslag van 535 MW en 2,7 GWh op de plek van de gesloten centrale. Dat zou genoeg zijn voor ongeveer 282.500 huishoudens per dag; de batterij moet in 2029 draaien.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/energy/nuclear-power-plant-giant-battery"
-  },
-  {
-   "label": "Biotech",
-   "titel": "Ongekende genen blijken te sturen bij diabetes bij baby's",
-   "samenvatting": "Onderzoekers van Exeter vonden bij 19 baby's met auto-immuun neonatale diabetes veranderingen in twee niet-eiwitcoderende genen (RNU4ATAC en RNU6ATAC). Die verstoren ongeveer 800 andere genen, vooral van het immuunsysteem, en geven nieuwe aanknopingspunten voor type 1-diabetes.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
   }
  ],
  "goednieuws": [
   {
    "label": "Gezondheid",
-   "titel": "WHO verklaart Bhutan malariavrij",
-   "samenvatting": "Na decennia van aanhoudende inspanningen heeft de WHO Bhutan officieel als malariavrij erkend, een mijlpaal voor de regio.",
-   "bron": "India News Network",
-   "url": "https://www.indianewsnetwork.com/en/bhutan-certified-malaria-free-who-after-decades-effort-20261217"
+   "titel": "Eén simpele aanpassing aan het mediterrane dieet verlaagt diabetesrisico met 31%",
+   "samenvatting": "Uit een studie blijkt dat een kleine aanpassing aan het mediterrane dieet het risico op diabetes met 31% kan verlagen. Het gaat om een verband uit onderzoek, geen garantie voor elk individu.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
   },
   {
    "label": "België",
-   "titel": "Zebravissen helpen UZ Gent een zeldzame immuunziekte bij baby's op te sporen",
-   "samenvatting": "Onderzoekers van UZ Gent vonden met zebravissen de oorzaak van de zeldzame immuunziekte SCID. Volgens VRT NWS kunnen zo jaarlijks mogelijk 300 baby's gered worden.",
+   "titel": "Vrijwilligers nodigen kwetsbare Gentse gezinnen uit voor een kerstfeest",
+   "samenvatting": "In Gent nodigen vrijwilligers kwetsbare gezinnen uit voor een kerstfeest in een hotel. Voor sommige kinderen is dat het enige kerstfeest dat ze vieren.",
    "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/22/uz-gent-immuun-kanker-baby-gen-afweer-infectie-stamceltransplant/"
+   "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/kerstfeest-kwetsbare-gezinnen-collection-hotel-gent/"
   },
   {
    "label": "Klimaat",
@@ -153,18 +141,18 @@
    "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
   },
   {
+   "label": "Wetenschap",
+   "titel": "Gewoon hout omgevormd tot een doorzichtig, buigzaam supermateriaal",
+   "samenvatting": "Onderzoekers maakten van gewoon hout een transparant en flexibel materiaal dat volgens het bericht kan wedijveren met aluminium. Een mogelijk duurzaam alternatief voor glas en plastic.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+  },
+  {
    "label": "Natuur",
    "titel": "Bizons herstellen leefgebied en brengen zeldzame bijen terug",
    "samenvatting": "In Manitoba (Canada) vonden onderzoekers twee zeldzame bijensoorten in het reservaat waar bizons voor gevarieerde habitats zorgen.",
    "bron": "Positive News",
    "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
-  },
-  {
-   "label": "België",
-   "titel": "Rupelstreek krijgt meer toegankelijke natuurgebieden",
-   "samenvatting": "Oude kleiputten in de Rupelstreek zijn gesaneerd van asbest, zodat er meer natuur toegankelijk wordt voor wandelaars.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/15/rupelstreek-natuur-extra-ter-locht-hemiksem"
   },
   {
    "label": "Dieren",
@@ -176,52 +164,94 @@
  ],
  "sport": [
   {
+   "label": "Rode Duivels",
+   "titel": "Chelsea maakt groot nieuws over Mike Penders officieel",
+   "samenvatting": "Chelsea maakte op kerstavond officieel groot nieuws bekend over keeper Mike Penders. Wat het precies inhoudt lees je bij Voetbalkrant.",
+   "bron": "Voetbalkrant",
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-24/officieel-chelsea-pakt-uit-met-groot-nieuws-over-mike-penders"
+  },
+  {
    "label": "Royal Antwerp FC",
    "titel": "Zinchenko bij Antwerp: medische testen geven hoop",
    "samenvatting": "Rond de stunttransfer van Oleksandr Zinchenko naar Antwerp zijn er nieuwe berichten over zijn medische testen, die volgens Voetbalkrant hoop geven.",
    "bron": "Voetbalkrant",
    "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/meer-nieuws-over-zinchenko-bij-antwerp-medische-testen-geven-hoop"
-  },
-  {
-   "label": "Rode Duivels",
-   "titel": "Lavia blijft blessurevrij bij Chelsea na nieuwe voorbereiding",
-   "samenvatting": "Na drie jaar blessureleed heeft Romeo Lavia dit seizoen nog geen wedstrijd gemist, dankzij een aangepaste fysieke voorbereiding, onder meer met een hyperbare zuurstofkamer thuis.",
-   "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-23/plots-lukt-alles-rode-duivel-veranderde-zelfs-thuis-zijn-gewoontes"
   }
  ],
  "opkomend": [
   {
-   "titel": "20 debuutalbums uit 2026 die je niet mocht missen",
-   "samenvatting": "Dansende Beren zet twintig opvallende debuutplaten op een rij, met Belgische albums van SPARE KID (Troublemaker), WASTE (Scream Until It's Beautiful), The Rats (Boxing Days) en CESAR SUN (The Palace).",
+   "titel": "SONS, STEVE en acht andere namen naar Ik Zie U Graag 2027",
+   "samenvatting": "Het festival Ik Zie U Graag maakte tien nieuwe namen bekend voor 2027, waaronder SONS en STEVE.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/24/20-debuutalbums-uit-2026-die-je-niet-mocht-missen/"
+   "url": "https://www.dansendeberen.be/2026/12/23/sons-steve-en-acht-andere-namen-naar-ik-zie-u-graag-2027/"
+  },
+  {
+   "titel": "Sjock voegt tien nieuwe namen toe",
+   "samenvatting": "Het festival in Gierle kondigt tien extra acts aan voor de volgende editie.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/23/sjock-voegt-tien-nieuwe-namen-toe/"
+  },
+  {
+   "titel": "Wilde Weide kondigt 35 nieuwe acts aan",
+   "samenvatting": "Wilde Weide vult de affiche met 35 nieuwe namen aan, 'voor elk wat wils'.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/22/wilde-weide-kondigt-35-nieuwe-acts-aan-en-daar-zit-voor-elk-wat-wils-bij/"
+  },
+  {
+   "titel": "Nieuwe single Magda - 'Norilsk'",
+   "samenvatting": "Magda brengt een nieuwe single uit, 'Norilsk'.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/22/nieuwe-single-magda-norilsk/"
+  },
+  {
+   "titel": "Nieuwe single Ylva-Li - 'Spider'",
+   "samenvatting": "Ylva-Li komt met een nieuwe single, 'Spider'.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/18/nieuwe-single-ylva-li-spider/"
   },
   {
    "titel": "De 30 beste Belgische singles van 2026",
    "samenvatting": "Dansende Beren blikt terug op de beste Belgische singles van het jaar.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/23/de-30-beste-belgische-singles-van-2026/"
-  },
-  {
-   "titel": "Dressed Like Boys: 'Berlin'",
-   "samenvatting": "Jelle Denturck uit Gent brengt als Dressed Like Boys een zonnige dreampopsingle uit over een ruzie tussen geliefden die lang nazindert.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/19/nieuwe-single-dressed-like-boys-berlin/"
-  },
-  {
-   "titel": "Big Muffin' kondigt debuutalbum 'Bum Talk' aan met 'Avelo'",
-   "samenvatting": "De Antwerpse garagepunkband blijft trouw aan hun rauwe geluid en stapt voor de humor over op het Nederlands.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/17/nieuwe-single-big-muffin-avelo/"
   }
  ],
  "fire": [
   {
-   "titel": "Vroeg met pensioen: zo reken je je doelbedrag uit",
-   "samenvatting": "Deel je jaarlijkse uitgaven door je opnamepercentage: bij €40.000 en 4% heb je €1.000.000 nodig, bij 3% ongeveer €1,33 miljoen. Bouw daarnaast een cashbuffer en een overbruggingsfonds voor de jaren vóór je pensioen.",
-   "bron": "Saxo",
-   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-early-a-complete-guide-to-planning-ahead"
+   "titel": "Investor's guide to the Belgian capital gains tax",
+   "samenvatting": "Curvo legt uit hoe de Belgische meerwaardebelasting werkt voor beleggers, een belangrijk gegeven voor wie via ETF's naar financiële vrijheid toewerkt.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/belgium-capital-gains-tax"
+  },
+  {
+   "titel": "De grote minwaarden van de meerwaardebelasting",
+   "samenvatting": "Spaarvarkens kijkt kritisch naar de nadelen van de meerwaardebelasting voor langetermijnbeleggers.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/de-vele-minwaarden-van-de-meerwaardebelasting"
+  },
+  {
+   "titel": "ETF kopen? Hou dan rekening met de fiscus!",
+   "samenvatting": "Welke belastingen komen er kijken als je als Belg ETF's koopt? Een praktische kijk op de fiscale valkuilen.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/etf-kopen-hou-dan-rekening-met-de-fiscus"
+  },
+  {
+   "titel": "10.000 euro beleggen in België: eerst je buffer, dan één ETF",
+   "samenvatting": "Curvo schetst een eenvoudige start: eerst een buffer opbouwen, daarna beleggen in één brede ETF.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/nl/artikel/10000-euro-beleggen-belgie"
+  },
+  {
+   "titel": "Hoeveel moet je beleggen voor je pensioen in België?",
+   "samenvatting": "Een rekenvoorbeeld over hoeveel je moet opzijzetten om je pensioen aan te vullen.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/how-much-invest-pension"
+  },
+  {
+   "titel": "How Belgian freelancers can retire on their own terms",
+   "samenvatting": "Hoe zelfstandigen in België hun eigen pensioen kunnen opbouwen, los van het wettelijke stelsel.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/how-belgian-freelancers-can-retire-on-their-own-terms"
   },
   {
    "titel": "'Ik geloof dat FIRE haalbaar is voor Jan Modaal'",
@@ -230,40 +260,10 @@
    "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
   },
   {
-   "titel": "Financiële vrijheid: hoe ik wil ontsnappen uit België",
-   "samenvatting": "Stefan Willems bouwde op zijn 27ste een buffer van ongeveer acht jaar uitgaven op en overweegt digitaal nomadisme in een land met lagere belastingen.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/financiele-vrijheid-hoe-ik-wil-ontsnappen-uit-de-belgische-slavernij"
-  },
-  {
-   "titel": "Financiële vrijheid in België: het getal dat telt",
-   "samenvatting": "Je vrijheidsgetal is je jaarlijkse uitgaven maal 25 (4%-regel), maar voor België is 3% of zelfs 2,5% voorzichtiger. Dividenden worden aan 30% belast, meerwaarden aan 10% en de TOB op ETF's bedraagt 0,12% tot 1,32%.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/financial-freedom-belgium"
-  },
-  {
    "titel": "Meerwaardebelasting: moet je voor 31 december nog verkopen?",
    "samenvatting": "Sinds 1 januari 2026 geldt 10% meerwaardebelasting op beurswinsten, met een vrijstelling van 10.000 euro per persoon en aftrek van verliezen. Test Aankoop raadt aan winsten en verliezen te checken, maar waarschuwt dat de belastingbesparing van vroeg verkopen geen blijvend voordeel is.",
    "bron": "Test Aankoop",
    "url": "https://www.test-aankoop.be/invest/beleggen/fiscaliteit-and-rechten/artikels/2026/12/meerwaardebelasting-beleggingen-verkopen-voor-jaareinde"
-  },
-  {
-   "titel": "FIRE in België: met een gemiddeld loon vroeger stoppen kan",
-   "samenvatting": "Curvo rekent voor dat je ongeveer 25 keer je jaarlijkse uitgaven nodig hebt (bij €40.000 per jaar dus circa €1 miljoen) en dat een spaarquote boven 50% vaak het doel is. Beleggen in indexfondsen is de kern; ook de meerwaardebelasting van 10% komt aan bod.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
-  },
-  {
-   "titel": "Financieel onafhankelijk: hoeveel moet je sparen?",
-   "samenvatting": "Je spaardoel hangt af van wat je jaarlijks nodig hebt. Twee vuistregels: de regel van 25 en de 4%-regel van William Bengen, al kan een zware beurscrash vlak na je pensioen die regel onder druk zetten.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/financieel-onafhankelijk-hoeveel-sparen"
-  },
-  {
-   "titel": "FIRE: wat betekent vroeger stoppen voor je pensioen?",
-   "samenvatting": "Spaarvarkens bekijkt de impact van vroeger stoppen met werken op je pensioenopbouw. Handig om vooraf na te rekenen wat je wettelijk pensioen nog zal zijn.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/fire-impact-van-stoppen-met-werken-op-je-pensioen"
   },
   {
    "titel": "Zij gingen heel vroeg met pensioen: 'Het kan echt, ook met weinig geld'",
@@ -1245,45 +1245,41 @@
   }
  ],
  "gezondheid": {
-  "streak": 42,
+  "streak": 43,
   "laatste": {
-   "datum": "2026-12-23",
-   "stappen": 6227.0,
-   "slaap": 6.95,
-   "hrv": 44.0,
-   "rhr": 49.0,
-   "water": 0.99,
-   "sporttype": "Lopen",
-   "bedtijd": "23:12",
-   "opstaan": "06:26"
+   "datum": "2026-12-24",
+   "stappen": 237.0,
+   "slaap": 8.32,
+   "hrv": 68.0,
+   "rhr": 52.0,
+   "water": null,
+   "sporttype": null,
+   "bedtijd": "21:11",
+   "opstaan": "05:41"
   },
   "week": {
-   "stappen": 10674.21,
-   "slaap": 7.04,
-   "hrv": 52.79,
-   "rhr": 48.85,
-   "water": 2.16,
-   "diep": 40.17,
-   "rem": 113.5,
+   "stappen": 10197.5,
+   "slaap": 7.21,
+   "hrv": 53.86,
+   "rhr": 49.62,
+   "water": 2.17,
+   "diep": 40.33,
+   "rem": 117.0,
    "dagen": 14,
    "sportdagen": 1,
-   "alcoholvrij": 11,
-   "koffie": 1.36,
+   "alcoholvrij": 10,
+   "koffie": 1.38,
    "stappen10k": 10,
    "water3l": 4
   },
   "jaar": {
-   "dagen": 105,
+   "dagen": 106,
    "sport_pct": 37,
-   "water": 2.53,
+   "water": 2.54,
    "alcohol_week": 5.9
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-12-10",
-     "v": 10789.0
-    },
     {
      "d": "2026-12-11",
      "v": 11000.0
@@ -1334,18 +1330,18 @@
     },
     {
      "d": "2026-12-23",
-     "v": 6227.0
+     "v": 10105.0
     },
     {
      "d": "2026-12-24",
+     "v": 237.0
+    },
+    {
+     "d": "2026-12-25",
      "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-10",
-     "v": 6.24
-    },
     {
      "d": "2026-12-11",
      "v": 6.63
@@ -1400,14 +1396,14 @@
     },
     {
      "d": "2026-12-24",
+     "v": 8.32
+    },
+    {
+     "d": "2026-12-25",
      "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-10",
-     "v": 55.0
-    },
     {
      "d": "2026-12-11",
      "v": 58.0
@@ -1458,18 +1454,22 @@
     },
     {
      "d": "2026-12-23",
-     "v": 44.0
+     "v": 46.0
     },
     {
      "d": "2026-12-24",
+     "v": 68.0
+    },
+    {
+     "d": "2026-12-25",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Rond de kater van 22 dec zakte je slaap naar 5,6 u en je HRV naar 44.",
-   "Stappen daalden van 15.335 (18 dec, Hanoi) naar ruim 6.200 sinds de thuiskomst.",
-   "Water blijft onder je doel van 3 l; vul het vanochtend alvast bij."
+   "Water zakte van ruim 2,7 l naar 1,5 l per dag sinds de thuiskomst.",
+   "HRV steeg wel (gemiddeld 57 tegen 51), al zakte ze op 22 dec na de kater.",
+   "Rustig aan de dag gestart: drink meer water en hou de beweging erin."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
