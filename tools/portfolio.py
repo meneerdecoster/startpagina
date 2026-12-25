@@ -26,6 +26,21 @@ DOELEN = {"bitcoin": 50, "zilver": 60}  # verkoopdoel in % boven gemiddelde aank
 NAAM = {"SPYI.DE": "Wereld-ETF", "0GGH.L": "Obligaties", "XS2940466316.SG": "Bitcoin", "PHAG.AS": "Zilver"}
 
 
+def laad_plan(data, src):
+    """Maandelijkse inleg: bij voorkeur rechtstreeks uit planning.json (naast data.json, privé repo),
+    zodat elke wijziging in de planning meteen meetelt. Anders data.json -> "plan"."""
+    import os
+    plan = dict(data.get("plan") or {})
+    try:
+        pj = json.load(open(os.path.join(os.path.dirname(os.path.abspath(src)), "planning.json")))
+        posten = {x["post"]: float(x["maand"]) for x in pj.get("posten", [])}
+        if "Wereld-ETF Michaël" in posten: plan["inlegMijn"] = posten["Wereld-ETF Michaël"]
+        if "Gezin-ETF" in posten: plan["inlegGezin"] = posten["Gezin-ETF"]
+    except Exception:
+        pass
+    return plan
+
+
 def prognose(belegd, cash, r, vandaag, plan=None, inflatie=None):
     inflatie = INFLATIE if inflatie is None else inflatie
     plan = plan or {}
@@ -82,9 +97,10 @@ def main():
 
     vandaag = datetime.date.today()
     prog = {"doel": DOEL, "inflatie": INFLATIE, "scenario": {}}
+    plan = laad_plan(data, sys.argv[1])
     for k, r in SCENARIO.items():
-        leeftijd, maand, nominaal = prognose(belegd, cash, r, vandaag, data.get("plan"))
-        l0, maand0, _ = prognose(belegd, cash, r, vandaag, data.get("plan"), inflatie=0.0)
+        leeftijd, maand, nominaal = prognose(belegd, cash, r, vandaag, plan)
+        l0, maand0, _ = prognose(belegd, cash, r, vandaag, plan, inflatie=0.0)
         prog["scenario"][k] = {"rendement": r, "leeftijd": leeftijd, "maand": maand, "doel_nominaal": nominaal,
                                "maand_nominaal": maand0, "leeftijd_nominaal": l0}
     prog["rendementen"] = SCENARIO
