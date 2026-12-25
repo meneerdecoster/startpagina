@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-24T11:51:52+07:00",
+ "bijgewerkt": "2026-12-25T12:30:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -44,101 +44,97 @@
   "Ecuador",
   "Turkije",
   "Namibië",
-  "Kazachstan"
+  "Kazachstan",
+  "Jordanië"
  ],
  "nieuws": [
   {
-   "titel": "Zeehondencentrum gered en kan open blijven",
-   "samenvatting": "Het zeehondencentrum in Pieterburen moest dicht door geldproblemen. Maar mensen haalden 1,3 miljoen euro op, dus het centrum blijft open!",
+   "titel": "Jess vindt mammoettand van 700.000 jaar oud",
+   "samenvatting": "Jess vond een tand van een mammoet. De tand is wel 700.000 jaar oud!",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2645131-zeehondencentrum-gered-en-kan-open-blijven"
+   "url": "https://jeugdjournaal.nl/l/2645209"
   },
   {
-   "titel": "Waarom krijgt deze aap nagellak na een operatie?",
-   "samenvatting": "Aap Kibanzi had een gebroken arm en wilde aan haar hechtingen krabben. Roze nagellak leidde haar zo goed af dat ze ermee stopte.",
+   "titel": "Lucas kijkt achter de schermen bij de nieuwe Harry Potter-serie",
+   "samenvatting": "Lucas van het Jeugdjournaal mocht meekijken achter de schermen bij de nieuwe Harry Potter-serie.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2645099-waarom-krijgt-deze-aap-nagellak-na-een-operatie"
-  },
-  {
-   "titel": "Eerste beelden van de Zelda-film zijn te zien",
-   "samenvatting": "Het populaire spel The Legend of Zelda krijgt een eigen film in de bioscoop. Nu zijn de eerste beelden te zien.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2645132-eerste-beelden-van-de-zelda-film-zijn-te-zien"
+   "url": "https://jeugdjournaal.nl/l/2645117"
   },
   {
    "titel": "Appelgooier gooit appels naar varkens",
-   "samenvatting": "Een boer bedacht een machine die appels naar zijn varkens gooit. Mensen kunnen de appels kopen en live meekijken. Een deel van het geld gaat naar goede doelen.",
+   "samenvatting": "Een man gooit appels naar varkens. Het Jeugdjournaal laat zien hoe dat gaat.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2645106-appelgooier-gooit-appels-naar-varkens"
+   "url": "https://jeugdjournaal.nl/l/2645106"
+  },
+  {
+   "titel": "Nieuwswekker: baby geboren in vliegtuig en influencers gaan veldrijden",
+   "samenvatting": "In de Nieuwswekker hoor je dat er een baby in een vliegtuig is geboren. En ook dat influencers gaan veldrijden.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2644965"
   }
  ],
  "dieren": [
   {
-   "titel": "Babycapibara's gaan voor het eerst zwemmen",
+   "titel": "Irresistible Baby Animals: de schattigste babydieren",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=xzGlieGR7wM",
+   "url": "https://www.youtube.com/watch?v=h5QrgLG5_9A",
    "soort": "video"
   },
   {
-   "titel": "Een otterbaby met grappige gezichtjes",
+   "titel": "Lieve babykonijntjes, eendjes en kuikentjes",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=2mAJgUyxl98",
+   "url": "https://www.youtube.com/watch?v=F00BCdenvpc",
    "soort": "video"
   },
   {
-   "titel": "Een kleine capibara speelt graag",
+   "titel": "Schattige otterbaby's",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=yVx41506Kw0",
+   "url": "https://www.youtube.com/watch?v=WyTe9TVksJo",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-24",
-  "naam": "Kazachstan",
-  "hoofdstad": "Astana",
-  "vlag": "🇰🇿",
-  "iso2": "kz",
-  "iso": "398",
-  "lat": 48.0,
-  "lon": 68.0,
-  "inwoners": "ongeveer 20 miljoen",
+  "datum": "2026-12-25",
+  "naam": "Jordanië",
+  "hoofdstad": "Amman",
+  "vlag": "🇯🇴",
+  "iso2": "jo",
+  "iso": "400",
+  "lat": 31.0,
+  "lon": 36.5,
+  "inwoners": "ongeveer 11 miljoen",
   "weetjes": [
-   "Kazachstan is het grootste land ter wereld zonder zeekust. Het is bijna even groot als heel West-Europa!",
-   "Vanaf Kazachstan vertrekken raketten naar het ruimtestation ISS. De ruimtehaven heet Baikonoer.",
-   "Het land grenst onder andere aan Rusland en China. Appels komen oorspronkelijk uit de bergen van Kazachstan."
+   "In Jordanië ligt Petra, een hele stad die in roze rotsen is uitgehouwen. Dat deden mensen al meer dan 2000 jaar geleden.",
+   "De Dode Zee is zó zout dat je erin blijft drijven, ook als je niet kan zwemmen. Het is een van de laagste plekken op aarde.",
+   "Jordanië grenst aan onder andere Syrië, Irak, Saoedi-Arabië en Israël. Een groot deel van het land is woestijn."
   ]
  },
  "raadsel": {
-  "vraag": "Wat komt één keer voor in een minuut, twee keer in een moment, en nooit in duizend jaar?",
-  "oplossing": "de letter M",
-  "uitleg": "In 'minuut' staat één m, in 'moment' staan twee m's en in 'duizend jaar' staat er geen enkele.",
-  "opties": [
-   "de letter M",
-   "de letter E",
-   "de letter T"
-  ]
+  "vraag": "Wat wordt natter naarmate het meer droogt?",
+  "oplossing": "Een handdoek",
+  "uitleg": "Een handdoek droogt je af, en daardoor wordt hij zelf steeds natter."
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille - Ademnood (officiële videoclip)",
+   "titel": "Camille - Insomnia (officiële videoclip)",
    "samenvatting": "Een officiële clip van Camille om naar te kijken.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=AQBCUWnOkLU",
-   "video": "https://www.youtube.com/watch?v=AQBCUWnOkLU"
+   "url": "https://www.youtube.com/watch?v=hLp60RQZH5g",
+   "video": "https://www.youtube.com/watch?v=hLp60RQZH5g"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Jaap Reesema & Pommelien Thijs - Nu Wij Niet Meer Praten (officiële videoclip)",
-   "samenvatting": "Pommelien zingt samen met Jaap Reesema in deze officiële clip.",
+   "titel": "Pommelien Thijs - Het Beste Moet Nog Komen (official video)",
+   "samenvatting": "De officiële clip van Pommelien Thijs.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=osujHfmze_Y",
-   "video": "https://www.youtube.com/watch?v=osujHfmze_Y"
+   "url": "https://www.youtube.com/watch?v=sB6mOJdrxGY",
+   "video": "https://www.youtube.com/watch?v=sB6mOJdrxGY"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Roxy Dekker - Ga Dan! (Official Video)",
+   "titel": "Roxy Dekker - Ga Dan! (official video)",
    "samenvatting": "De officiële clip van Roxy Dekker.",
    "bron": "YouTube",
    "url": "https://www.youtube.com/watch?v=52u4NREAkDU",
@@ -146,33 +142,33 @@
   },
   {
    "label": "Maksim",
-   "titel": "Hannah Mae & Maksim - Ik Wil Dat Je Liegt (Official Video)",
-   "samenvatting": "Maksim zingt samen met Hannah Mae in deze officiële clip.",
+   "titel": "Maksim - Als Ik Voor Jou Kon Kiezen",
+   "samenvatting": "Een nummer van Maksim om naar te luisteren.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=1Wvtkgi-3eI",
-   "video": "https://www.youtube.com/watch?v=1Wvtkgi-3eI"
+   "url": "https://www.youtube.com/watch?v=nfAw86BJZgw",
+   "video": "https://www.youtube.com/watch?v=nfAw86BJZgw"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! 🍎",
-   "sub": "Vandaag ontdek je Kazachstan en vouw je een cadeauzakje van papier.",
+   "titel": "Goeiemorgen Ida! 🎄",
+   "sub": "Vandaag ontdek je Jordanië en knutsel je een papieren kip.",
    "iconen": [
-    "🍎",
-    "🇰🇿",
-    "🎁",
-    "🚀",
+    "🎄",
+    "🇯🇴",
+    "🐔",
+    "🦦",
     "🥣",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🦦",
-   "sub": "Kijk naar babycapibara's en een otterbaby en lees over het gered zeehondencentrum.",
+   "titel": "Goeiemiddag Ida! 🐰",
+   "sub": "Kijk naar schattige babykonijntjes, eendjes en otters.",
    "iconen": [
+    "🐰",
+    "🦆",
     "🦦",
-    "🐹",
-    "🦭",
     "🌍",
     "📺",
     "⭐"
@@ -180,12 +176,12 @@
   },
   "avond": {
    "titel": "Fijne avond, Ida! 🌙",
-   "sub": "Kan jij het raadsel van de letter oplossen?",
+   "sub": "Kan jij raden wat natter wordt naarmate het meer droogt?",
    "iconen": [
     "🌙",
     "🧩",
-    "🔤",
     "🎶",
+    "🐟",
     "⭐",
     "🍵"
    ]
@@ -197,61 +193,59 @@
     "😴",
     "🌙",
     "⭐",
-    "🛌",
     "🧸",
+    "🌍",
     "💤"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een cadeauzakje van papier vouwen",
-  "intro": "Van één vel papier vouw je een zakje voor een klein cadeautje of een lekkernij.",
+  "titel": "Een papieren kip knutselen",
+  "intro": "Met gekleurd papier maak je een vrolijke kip.",
   "materiaal": [
-   "Een vel A4-papier (liefst met een mooi patroon of kleur)",
+   "Gekleurd papier",
    "Een kinderschaar",
-   "Lijm of plakband",
-   "Een lintje of touwtje",
-   "Stiften om te versieren"
+   "Lijm",
+   "Een stift",
+   "Eventueel wiebeloogjes"
   ],
   "stappen": [
-   "Bekijk het filmpje eerst één keer helemaal.",
-   "Vouw het papier volgens het filmpje in de lengte en plak de rand dicht.",
-   "Vouw de onderkant om en maak de bodem vast met lijm of plakband.",
-   "Vouw de zijkanten naar binnen zodat het zakje een rechte vorm krijgt.",
-   "Knip of maak met een volwassene een klein gaatje bovenaan en haal er een lintje door.",
-   "Versier het zakje met stiften en doe er een cadeautje in."
+   "Bekijk eerst de foto's op de pagina.",
+   "Knip een grote eivorm uit papier voor het lichaam.",
+   "Knip een kleine kam, een snavel en een vleugel uit ander papier.",
+   "Plak de kam, de snavel en de vleugel op het lichaam.",
+   "Teken of plak een oogje op je kip.",
+   "Knip eventueel pootjes en plak ze onderaan."
   ],
-  "tip": "Gebruik papier met een kerstprint of teken zelf sterretjes en bolletjes.",
-  "video": "https://www.youtube.com/watch?v=eFnFS2EBcj0",
-  "bron": "YouTube"
+  "tip": "Maak er meerdere in verschillende kleuren, dan heb je een hele kippenfamilie.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/4593-eenvoudige-papieren-kip-maken-creatief-knutselidee-voor-kinderen",
+  "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Milde pompoen-linzensoep met broodstokjes",
-  "intro": "Een zachte, warme soep met veel groenten die lekker vult op een koude dag.",
+  "titel": "Zalm met broccoli en aardappelpuree",
+  "intro": "Een zachte, gezonde visschotel die iedereen aan tafel kan eten.",
   "ingredienten": [
-   "1 kleine pompoen (ongeveer 600 g)",
-   "2 wortels",
-   "1 ui",
-   "150 g rode linzen",
-   "1 liter groentebouillon",
+   "4 zalmfilets (ca. 500 g)",
+   "800 g aardappelen",
+   "1 broccoli (ca. 400 g)",
+   "1 citroen",
    "2 el olijfolie",
-   "1 tl komijnpoeder (mild)",
-   "peper en een snuifje zout",
-   "4 sneetjes volkorenbrood",
-   "1 el zaadjes (zonnebloempitten)"
+   "50 ml melk",
+   "1 el boter",
+   "peper en zout",
+   "een handvol verse dille of peterselie"
   ],
   "stappen": [
-   "Snij de ui, de wortels en de pompoen in blokjes, met hulp van een volwassene.",
-   "Verwarm de olie in een grote pan en bak de ui met de komijn even zacht (met hulp van een volwassene).",
-   "Doe de wortels, de pompoen en de linzen in de pan en giet de bouillon erbij.",
-   "Laat alles 20 minuten zachtjes koken tot de groenten zacht zijn (met hulp van een volwassene).",
-   "Pureer de soep met een staafmixer, door een volwassene.",
-   "Rooster het brood en snij het in stokjes om in de soep te dopen.",
-   "Strooi de zaadjes over de soep en eet smakelijk!"
+   "Schil de aardappelen en snijd ze in stukken (met hulp van een volwassene).",
+   "Kook de aardappelen ongeveer 15 minuten, met hulp van een volwassene.",
+   "Verdeel de broccoli in roosjes en stoom of kook ze de laatste 5 minuten mee.",
+   "Wrijf de zalm in met olijfolie, peper en zout en bak hem in de pan of oven, met hulp van een volwassene.",
+   "Stamp de aardappelen met melk en boter tot puree.",
+   "Leg alles op het bord en knijp er wat citroen over."
   ],
-  "tip": "Voeg wat extra water toe als de soep te dik is.",
-  "url": "https://www.innerbuddies.com/nl/pages/recipe/thai-pumpkin-lentil-soup",
-  "bron": "InnerBuddies (inspiratie, hier in een milde versie)"
+  "tip": "Hou je niet van dille? Gebruik gewoon peterselie.",
+  "url": "https://www.weightwatchers.com/nl/recept/zalm-la-bordelaise-broccoli-aardappelpannetje/5cebf5902326d5001cfc8a9e",
+  "bron": "WW"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -293,6 +287,7 @@
   "Lasagne met spinazie en ricotta",
   "Mexicaanse rijstschotel met bonen, paprika en wortel",
   "Ovenschotel met kippengehakt en bloemkoolsaus",
-  "Milde pompoen-linzensoep met broodstokjes"
+  "Milde pompoen-linzensoep met broodstokjes",
+  "Zalm met broccoli en aardappelpuree"
  ]
 }
