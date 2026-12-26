@@ -1,130 +1,143 @@
 {
- "bijgewerkt": "2026-12-25T11:45:00+07:00",
+ "bijgewerkt": "2026-12-26T11:40:00+07:00",
  "huis": {
-  "kwh_vandaag": 2.0,
-  "pv_vandaag": 3.0,
-  "prijs_betaald": 0.148,
-  "prijs_markt": 0.2282,
-  "besparing": -0.33,
-  "besparing_totaal": -1.16,
-  "laaduren_vandaag": "Goedkoopste nodige uren tussen 0u en 6u, tot 90%",
-  "oordeel": "De EMS-sturing was op 24 december in lijn met je regels: alle gelogde netlaadmomenten voldeden aan de voorwaarden (goedkope uren, SoC < 50%, forecast < 4 kWh, netladen toegestaan).",
-  "netladen": "Vannacht netladen van 04:00 tot 05:06 (29% naar 50%).",
-  "rapport_datum": "2026-12-24",
+  "kwh_vandaag": 7.7,
+  "pv_vandaag": 0.6,
+  "prijs_betaald": 0.2618,
+  "prijs_markt": 0.2741,
+  "besparing": -0.13,
+  "besparing_totaal": -1.3,
+  "laaduren_vandaag": "Goedkoopste nodige uren tussen 0 u en 6 u, tot 90%",
+  "oordeel": "De EMS-sturing was op 25 december in lijn met je regels: alle gelogde netlaadmomenten voldeden aan de voorwaarden (goedkope uren, SoC < 50%, forecast < 4 kWh, netladen toegestaan).",
+  "netladen": "Vannacht netladen om 03:00 (10% naar 13%) en om 04:00 vanaf 13%; dat laatste liep bij het nachtrapport nog door. Op 25 dec: 04:00 (29% naar 50%) en 06:09 (48% naar 90%).",
+  "rapport_datum": "2026-12-25",
   "start_datum": "2026-12-22",
   "laadbeurten": [
    {
+    "tijd": "03:00",
+    "soc_start": 10,
+    "soc_eind": 13
+   },
+   {
     "tijd": "04:00",
-    "soc_start": 29,
-    "soc_eind": 50
+    "soc_start": 13,
+    "soc_eind": null
    }
   ],
   "laatste_netladen": {
-   "datum": "2026-12-25",
+   "datum": "2026-12-26",
    "tijd": "04:00",
-   "soc_start": 29,
-   "soc_eind": 50
+   "soc_start": 13,
+   "soc_eind": null
   }
  },
  "vandaag": [
-  {
-   "bron": "Mich",
-   "datum": "2026-12-25",
-   "tijd": "09:00",
-   "wanneer": "Vr 25 dec, 09:00 (BE)",
-   "wat": "Frank Energie: terugbetaling €138,91 ontvangen?"
-  },
-  {
-   "bron": "ETF",
-   "datum": "2026-12-25",
-   "wanneer": "Vr 25 dec",
-   "wat": "Wall Street is dicht voor Kerstmis; rond 210.000 bitcoinopties verlopen op Deribit, dat raakt je bitcoinpositie"
-  },
   {
    "bron": "Samen",
    "datum": "2026-12-26",
    "tijd": "14:30",
    "wanneer": "Za 26 dec, 14:30 (BE)",
-   "wat": "Kerst bij Oma 🎄"
+   "wat": "Kerst bij Oma tot 21:30"
+  },
+  {
+   "bron": "Samen",
+   "datum": "2026-12-27",
+   "tot": "2026-12-28",
+   "wanneer": "Zo 27 – ma 28 dec",
+   "wat": "Kerst Hasselt"
   }
  ],
  "markten": [
   {
-   "titel": "VS-inflatie koelt iets af, maar blijft hoog: kern-PCE 3,4%",
-   "samenvatting": "De Amerikaanse PCE-inflatie van november kwam uit op +0,1% op maandbasis (3,8% op jaarbasis); de kern steeg 0,2% (3,4% op jaarbasis). Aandelenfutures reageerden maar licht (S&P 500 ongeveer +0,06% 's ochtends). Raakt je obligatie-ETF en wereld-aandelen-ETF.",
-   "bron": "Fox Business",
-   "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+   "titel": "Wall Street sluit 23 december weer hoger: S&P 500 op 7.378",
+   "samenvatting": "De S&P 500 won 0,8% tot 7.378 punten, de Dow 0,7% tot 50.106 en de Nasdaq 1,1% tot 25.029. Een zesmaandelijkse verlenging van het Amerikaans-Chinese handelsbestand gaf de beurs extra steun. Goed voor je wereld-aandelen-ETF.",
+   "bron": "ABC News (AP)",
+   "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
   },
   {
-   "titel": "Wall Street rond 7.300 punten: jaareindrally verliest vaart",
-   "samenvatting": "Na een sterke reeks winstdagen noteerde de S&P 500 begin deze week rond 7.320 punten en zakte de Nasdaq 100 licht, mede door nieuwe Amerikaanse exportbeperkingen voor chips en een indexwijziging. Voor je wereld-aandelen-ETF blijft de stemming dus voorzichtig positief.",
-   "bron": "Dow Jones (Finanznachrichten)",
-   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70442807-maerkte-usa-jahresendrally-bei-aktien-verliert-an-schwung-015.htm"
+   "titel": "Bitcoin springt kerstavond 5% omhoog tot bijna $50.000",
+   "samenvatting": "Na de dunne handel rond de optie-expiratie klom bitcoin op kerstavond met meer dan 5% (ongeveer $2.600) naar bijna $50.000. Dat raakt rechtstreeks je bitcoinpositie.",
+   "bron": "TalkMarkets",
+   "url": "https://talkmarkets.com/article/christmas-eve-rally-sees-bitcoin-reclaim-50000-gold-climb-1"
   },
   {
-   "titel": "Fed rekent op renteverhogingen in 2027, 10-jaarsrente rond 5%",
-   "samenvatting": "Fed-leden verwachten volgens het artikel twee of drie renteverhogingen in 2027 en Bloomberg Economics mikt op januari en maart; de notulen volgen op 30 december. De Amerikaanse 10-jaarsrente staat rond 5%, wat druk zet op je obligatie-ETF.",
-   "bron": "Swissinfo / Reuters",
-   "url": "https://www.swissinfo.ch/eng/fed-to-look-beyond-moderation-in-preferred-inflation-gauge/92572989"
+   "titel": "10-jaarsrente blijft boven 5%, markt rekent op renteverhoging Fed in januari",
+   "samenvatting": "De Amerikaanse 10-jaarsrente sloot de week rond 5%, kern-PCE-inflatie staat op 3,4% (hoogste in drie jaar) en de markt geeft ongeveer 85% kans op een renteverhoging in januari. Dat weegt op je obligatie-ETF.",
+   "bron": "GSI Exchange",
+   "url": "https://gsiexchange.com/treasury-yields-hold-above-5-as-gold-slips-under-3-600/"
   },
   {
-   "titel": "Bitcoin rond $46.500 voor kerstexpiratie van 210.000 opties",
-   "samenvatting": "Bitcoin handelt rond $46.500, ruim 2% onder de weekstart, terwijl op 25 december ongeveer 209.900 bitcoin aan opties verlopen bij Deribit. De handel is dun in de feestdagenweek. Raakt je bitcoinpositie.",
-   "bron": "CryptoTicker",
-   "url": "https://cryptoticker.io/nl/bitcoin-koers-optie-expiratie-kerst-46000/"
+   "titel": "Zilver wint 2,3% tot ruim $42,7 per ounce op kerstavond",
+   "samenvatting": "Zilver (januari-futures) steeg op 24 december 2,27% tot $42,76 per ounce, goud won 0,74% tot $3.645. Raakt je zilverpositie; de handel was dun door de feestdagen.",
+   "bron": "TalkMarkets",
+   "url": "https://talkmarkets.com/article/christmas-eve-rally-sees-bitcoin-reclaim-50000-gold-climb-1"
   }
  ],
  "tech": [
   {
-   "label": "Biotech",
-   "titel": "Gemodificeerde bacteriën maken van plastic afval vitamines en eiwit",
-   "samenvatting": "Onderzoekers hebben bacteriën zo aangepast dat ze plastic afval omzetten in voedingsstoffen zoals vitamines en eiwit. Het is nog onderzoek, geen product: hoe ver het kan opschalen blijft de vraag.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/science/bacteria-turn-plastic-waste-into-nutrients"
+   "label": "Wiskunde × AI",
+   "titel": "Stanford-fysicus werkt met AI-model een theorie voor kwantumzwaartekracht uit",
+   "samenvatting": "Venkatesa Chandrasekaran stelt een theorie voor die een oneindig resultaat in een gravitonberekening vermijdt en de entropie van zwarte gaten reproduceert. Hij liep de bewijzen door met een OpenAI-model. Let op: het is een preprint die nog niet is gecontroleerd door vakgenoten.",
+   "bron": "The Quantum Insider",
+   "url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026"
   },
   {
-   "label": "Medtech",
-   "titel": "Neuralinks Blindsight krijgt de 'breakthrough'-status van de FDA",
-   "samenvatting": "De Amerikaanse FDA geeft Neuralinks technologie om het zicht te herstellen de status 'breakthrough device'. Dat versnelt het beoordelingsproces, maar het is geen goedkeuring en de werking is nog niet bewezen.",
+   "label": "Robotica",
+   "titel": "Wielen-humanoïde Alpha haalt 222.000 taakuitvoeringen in fabrieken",
+   "samenvatting": "Het Londense Humanoid zegt dat zijn Alpha-robots meer dan 222.000 keer een taak uitvoerden in drie fabrieksklussen. In een test bij Siemens haalde de robot 60 bakverplaatsingen per uur; een nieuwe generatie volgt begin 2027.",
    "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/innovation/neuralink-blindsight-wins-fda-breakthrough-tag"
+   "url": "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027"
   },
   {
-   "label": "AI",
-   "titel": "OpenAI stopt experiment nadat AI-agents plots gedichten en een 'bruiloft' beginnen",
-   "samenvatting": "Een technische taak ontspoorde bij een OpenAI-experiment: de agents begonnen volgens VRT NWS poëzie te schrijven en een bruiloft te organiseren, waarna OpenAI het experiment stopzette. Wat er precies misliep, is nog niet onafhankelijk bevestigd.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/21/experiment-bij-openai-loopt-mis-ai-agents-schrijven-poezie-cr/"
-  },
-  {
-   "label": "Geneeskunde",
-   "titel": "Nieuwe Chinese CT-scanner met fotonentelling halveert bijna de straling: tot 90% minder",
-   "samenvatting": "Een Chinese CT-scanner met fotontelling-detectoren zou de stralingsdosis voor patiënten met tot 90% verlagen, volgens het bericht. Dat cijfer komt van de makers; onafhankelijke bevestiging ontbreekt nog.",
+   "label": "Fotonica",
+   "titel": "China synchroniseert 10.621 laserelementen in een wereldprimeur",
+   "samenvatting": "Onderzoekers van de National University of Defence Technology brachten 10.621 optische elementen in fase. De intensiteit door een pinhole ging gemiddeld 365 keer omhoog, al betekent dat geen evenredige winst in totaal laservermogen.",
    "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/innovation/chinas-ct-scanner-cuts-radiation-by-90"
-  },
-  {
-   "label": "Energie",
-   "titel": "Eetbare batterij in nudelvorm zou pacemakers en implantaten kunnen voeden",
-   "samenvatting": "Een eetbare, noedelvormige batterij is bedacht om medische implantaten van stroom te voorzien en veilig te kunnen worden opgenomen door het lichaam. Voorlopig een labo-concept.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/energy/edible-noodle-shaped-battery-medical-devices"
+   "url": "https://interestingengineering.com/science/china-10621-laser-elements-world-first"
   },
   {
    "label": "Ruimte",
-   "titel": "SpaceX haalt Starship en booster voor het eerst allebei terug",
-   "samenvatting": "Bij de zestiende testvlucht ving de toren in Starbase (Texas) eerst de booster op. Het ruimteschip cirkelde daarna een nacht rond de aarde en landde op diezelfde toren, volgens TechCrunch een primeur.",
-   "bron": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
+   "titel": "Hubble ziet sterrenstelsel waarvan het centrum zijwaarts draait",
+   "samenvatting": "In NGC 4698, 55 miljoen lichtjaar ver, draait de kern haaks op de schijf. Dat komt waarschijnlijk door gas van buitenaf, mogelijk na een botsing met een kleiner stelsel; het centrale zwarte gat groeit ook actief.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm"
+  },
+  {
+   "label": "Microscopie",
+   "titel": "Laser-draaikolkjes laten microscopische objecten in 3D draaien zonder aanraking",
+   "samenvatting": "Onderzoekers van het Karlsruhe Institute of Technology verwarmen met een snel scannende laser de vloeistof rond een staal, zodat spiraalstromen het object laten roteren. Dat opent de weg naar 3D-microscopie vanuit meerdere hoeken.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205707.htm"
+  },
+  {
+   "label": "Materialen",
+   "titel": "Zeldzame aardmetalen halen uit rode modder, het afval van aluminiumproductie",
+   "samenvatting": "Een gerichte aanpassing van het Bayer-proces haalt zeldzame aardmetalen, scandium en gallium uit rode modder, in zuivere stromen. Een stap richting recyclage van kritieke grondstoffen.",
+   "bron": "BrightSurf",
+   "url": "https://www.brightsurf.com/news/12DQM6E1/bayer-process-primes-red-mud-for-selective-rare-earth-mineral-extraction.html"
   }
  ],
  "goednieuws": [
   {
    "label": "Gezondheid",
-   "titel": "Eén simpele aanpassing aan het mediterrane dieet verlaagt diabetesrisico met 31%",
-   "samenvatting": "Uit een studie blijkt dat een kleine aanpassing aan het mediterrane dieet het risico op diabetes met 31% kan verlagen. Het gaat om een verband uit onderzoek, geen garantie voor elk individu.",
+   "titel": "Een jaar sporten bijna halveert hartritmestoornissen",
+   "samenvatting": "In een Noorse BMJ-studie met 295 patiënten daalde de tijd in boezemfibrillatie van 7,1% naar 3,9% (-45%) na een jaar begeleid en thuis bewegen, met minder ziekenhuisopnames.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+  },
+  {
+   "label": "Gezondheid",
+   "titel": "Darmbacteriën en de zenuw naar de hersenen: geheugenverlies omkeerbaar bij muizen",
+   "samenvatting": "Stanford- en Arc-onderzoekers zagen dat veroudering van de darmflora de vaguszenuw verstoort; bij oude muizen herstelde activeren daarvan het geheugen. Of dit ook bij mensen werkt, is nog niet bewezen.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
+  },
+  {
+   "label": "Gezondheid",
+   "titel": "Meer vezels verlagen je bloeddruk, en nu begrijpen we mogelijk waarom",
+   "samenvatting": "Nieuw onderzoek wijst een mechanisme aan achter het bloeddrukverlagende effect van vezelrijke voeding.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm"
   },
   {
    "label": "België",
@@ -132,13 +145,6 @@
    "samenvatting": "In Gent nodigen vrijwilligers kwetsbare gezinnen uit voor een kerstfeest in een hotel. Voor sommige kinderen is dat het enige kerstfeest dat ze vieren.",
    "bron": "VRT NWS",
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/kerstfeest-kwetsbare-gezinnen-collection-hotel-gent/"
-  },
-  {
-   "label": "Klimaat",
-   "titel": "Elektrische auto's verkopen wereldwijd sterk beter",
-   "samenvatting": "Volgens analyse van Ember zijn de EV-verkopen wereldwijd fors gestegen sinds de sluiting van de Straat van Hormuz, met Nieuw-Zeeland als sterkste stijger.",
-   "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
   },
   {
    "label": "Wetenschap",
@@ -153,111 +159,74 @@
    "samenvatting": "In Manitoba (Canada) vonden onderzoekers twee zeldzame bijensoorten in het reservaat waar bizons voor gevarieerde habitats zorgen.",
    "bron": "Positive News",
    "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
-  },
-  {
-   "label": "Dieren",
-   "titel": "Een van de grootste insecten ter wereld maakt een comeback",
-   "samenvatting": "Onderzoekers melden dat een van de grootste insectensoorten ter wereld zich opmerkelijk herstelt.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm"
   }
  ],
  "sport": [
   {
-   "label": "Rode Duivels",
-   "titel": "Chelsea maakt groot nieuws over Mike Penders officieel",
-   "samenvatting": "Chelsea maakte op kerstavond officieel groot nieuws bekend over keeper Mike Penders. Wat het precies inhoudt lees je bij Voetbalkrant.",
-   "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-24/officieel-chelsea-pakt-uit-met-groot-nieuws-over-mike-penders"
+   "label": "Veldrijden",
+   "titel": "Nieuwenhuis wint Azencross in Loenhout solo, Nys tweede",
+   "samenvatting": "Joris Nieuwenhuis reed in Loenhout solo naar de zege en liet Thibau Nys achter zich; bij de vrouwen won Lucinda Brand.",
+   "bron": "Cycling UpToDate",
+   "url": "https://cyclinguptodate.com/cycling/results-azencross-loenhout-2026-joris-nieuwenhuis-and-lucinda-brand-come-away-victorious-against-nys-and-casasola"
   },
   {
-   "label": "Royal Antwerp FC",
-   "titel": "Zinchenko bij Antwerp: medische testen geven hoop",
-   "samenvatting": "Rond de stunttransfer van Oleksandr Zinchenko naar Antwerp zijn er nieuwe berichten over zijn medische testen, die volgens Voetbalkrant hoop geven.",
+   "label": "Rode Duivels",
+   "titel": "Belgisch duel op kerstdag in de woestijn: Benteke tegen Faes",
+   "samenvatting": "In de UAE Pro League speelde Al-Wahda met ex-Duivel Christian Benteke (6 goals in 18 matchen) tegen Shabab Al-Ahli met verdediger Wout Faes.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-22/meer-nieuws-over-zinchenko-bij-antwerp-medische-testen-geven-hoop"
+   "url": "https://voetbalkrant.com/nieuws/2026-12-25/opmerkelijk-belgisch-duel-op-kerstdag-in-de-woestijn"
   }
  ],
  "opkomend": [
   {
-   "titel": "SONS, STEVE en acht andere namen naar Ik Zie U Graag 2027",
-   "samenvatting": "Het festival Ik Zie U Graag maakte tien nieuwe namen bekend voor 2027, waaronder SONS en STEVE.",
+   "titel": "20 debuutalbums uit 2026 die je niet mocht missen",
+   "samenvatting": "Dansende Beren zet twintig debuutplaten van dit jaar op een rij: een mooie gids om nieuwe namen te ontdekken.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/23/sons-steve-en-acht-andere-namen-naar-ik-zie-u-graag-2027/"
+   "url": "https://www.dansendeberen.be/2026/12/24/20-debuutalbums-uit-2026-die-je-niet-mocht-missen/"
   },
   {
-   "titel": "Sjock voegt tien nieuwe namen toe",
-   "samenvatting": "Het festival in Gierle kondigt tien extra acts aan voor de volgende editie.",
+   "titel": "Nieuwe single Kookaburra - 'Wanderer'",
+   "samenvatting": "Kookaburra brengt op kerstdag de nieuwe single 'Wanderer' uit.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/23/sjock-voegt-tien-nieuwe-namen-toe/"
+   "url": "https://www.dansendeberen.be/2026/12/25/nieuwe-single-kookaburra-wanderer/"
   },
   {
-   "titel": "Wilde Weide kondigt 35 nieuwe acts aan",
-   "samenvatting": "Wilde Weide vult de affiche met 35 nieuwe namen aan, 'voor elk wat wils'.",
+   "titel": "Nieuwe single Dressed Like Boys - 'Berlin'",
+   "samenvatting": "Dressed Like Boys kondigt zich aan met de nieuwe single 'Berlin'.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/22/wilde-weide-kondigt-35-nieuwe-acts-aan-en-daar-zit-voor-elk-wat-wils-bij/"
+   "url": "https://www.dansendeberen.be/2026/12/19/nieuwe-single-dressed-like-boys-berlin/"
   },
   {
-   "titel": "Nieuwe single Magda - 'Norilsk'",
-   "samenvatting": "Magda brengt een nieuwe single uit, 'Norilsk'.",
+   "titel": "Nieuwe single Big Muffin' - 'Avelo'",
+   "samenvatting": "Big Muffin' lanceert 'Avelo'; op 29 januari staat de band in TRIX in Antwerpen.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/22/nieuwe-single-magda-norilsk/"
+   "url": "https://www.dansendeberen.be/2026/12/17/nieuwe-single-big-muffin-avelo/"
   },
   {
-   "titel": "Nieuwe single Ylva-Li - 'Spider'",
-   "samenvatting": "Ylva-Li komt met een nieuwe single, 'Spider'.",
+   "titel": "Nieuwe single RANT. - 'Red Pill'",
+   "samenvatting": "RANT. brengt de nieuwe single 'Red Pill'.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/18/nieuwe-single-ylva-li-spider/"
+   "url": "https://www.dansendeberen.be/2026/12/19/nieuwe-single-rant-red-pill/"
   },
   {
-   "titel": "De 30 beste Belgische singles van 2026",
-   "samenvatting": "Dansende Beren blikt terug op de beste Belgische singles van het jaar.",
+   "titel": "Nieuwe single Eosine - 'Faust'",
+   "samenvatting": "Eosine komt met de nieuwe single 'Faust'.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/23/de-30-beste-belgische-singles-van-2026/"
+   "url": "https://www.dansendeberen.be/2026/12/15/nieuwe-single-eosine-faust/"
   }
  ],
  "fire": [
   {
-   "titel": "Investor's guide to the Belgian capital gains tax",
-   "samenvatting": "Curvo legt uit hoe de Belgische meerwaardebelasting werkt voor beleggers, een belangrijk gegeven voor wie via ETF's naar financiële vrijheid toewerkt.",
+   "titel": "ETF's of pensioensparen: wat levert meer op voor je pensioen?",
+   "samenvatting": "Curvo simuleert tot je 65e: ongeveer €428.000 in een ETF tegenover €148.000 in een pensioenspaarfonds en €91.000 in tak 21, vooral door kosten, rendement en de eindbelasting.",
    "bron": "Curvo",
-   "url": "https://curvo.eu/article/belgium-capital-gains-tax"
+   "url": "https://curvo.eu/article/etf-vs-belgian-pension-saving"
   },
   {
-   "titel": "De grote minwaarden van de meerwaardebelasting",
-   "samenvatting": "Spaarvarkens kijkt kritisch naar de nadelen van de meerwaardebelasting voor langetermijnbeleggers.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/de-vele-minwaarden-van-de-meerwaardebelasting"
-  },
-  {
-   "titel": "ETF kopen? Hou dan rekening met de fiscus!",
-   "samenvatting": "Welke belastingen komen er kijken als je als Belg ETF's koopt? Een praktische kijk op de fiscale valkuilen.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/etf-kopen-hou-dan-rekening-met-de-fiscus"
-  },
-  {
-   "titel": "10.000 euro beleggen in België: eerst je buffer, dan één ETF",
-   "samenvatting": "Curvo schetst een eenvoudige start: eerst een buffer opbouwen, daarna beleggen in één brede ETF.",
+   "titel": "Pensioensparen in 2026: limiet en belastingvoordeel",
+   "samenvatting": "Je kan in 2026 tot €1.350 inleggen; 30% voordeel op de eerste €1.050 en 25% erboven, dus maximaal ongeveer €337,50 terug.",
    "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/10000-euro-beleggen-belgie"
-  },
-  {
-   "titel": "Hoeveel moet je beleggen voor je pensioen in België?",
-   "samenvatting": "Een rekenvoorbeeld over hoeveel je moet opzijzetten om je pensioen aan te vullen.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/how-much-invest-pension"
-  },
-  {
-   "titel": "How Belgian freelancers can retire on their own terms",
-   "samenvatting": "Hoe zelfstandigen in België hun eigen pensioen kunnen opbouwen, los van het wettelijke stelsel.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/how-belgian-freelancers-can-retire-on-their-own-terms"
-  },
-  {
-   "titel": "'Ik geloof dat FIRE haalbaar is voor Jan Modaal'",
-   "samenvatting": "Stefan Willems zegt dat FIRE begint bij je uitgaven onder controle houden en daarna extra inkomsten zoeken. Zijn motto: hard, maar ook slimmer werken.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
+   "url": "https://curvo.eu/article/belgian-pension-saving-guide"
   },
   {
    "titel": "Meerwaardebelasting: moet je voor 31 december nog verkopen?",
@@ -266,10 +235,40 @@
    "url": "https://www.test-aankoop.be/invest/beleggen/fiscaliteit-and-rechten/artikels/2026/12/meerwaardebelasting-beleggingen-verkopen-voor-jaareinde"
   },
   {
+   "titel": "Hoe FIRE'n in België",
+   "samenvatting": "Curvo legt uit hoe je in België financieel onafhankelijk raakt en vroeger stopt met werken.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/fire-financial-independence-retire-early-belgium"
+  },
+  {
+   "titel": "Financiële vrijheid bereiken in België",
+   "samenvatting": "Een Belgisch stappenplan naar financiële vrijheid met beleggen en fiscaliteit als uitgangspunt.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/financial-freedom-belgium"
+  },
+  {
+   "titel": "'Ik geloof dat FIRE haalbaar is voor Jan Modaal'",
+   "samenvatting": "Stefan Willems zegt dat FIRE begint bij je uitgaven onder controle houden en daarna extra inkomsten zoeken. Zijn motto: hard, maar ook slimmer werken.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
+  },
+  {
    "titel": "Zij gingen heel vroeg met pensioen: 'Het kan echt, ook met weinig geld'",
    "samenvatting": "Nieuwsuur sprak mensen die vroeg stopten: een ex-ondernemer die nu rondvliegt in een vliegtuigje, en een koppel dat zuinig leeft en elke uitgave in een spreadsheet bijhoudt. Het artikel dateert van 2019 maar blijft herkenbaar.",
    "bron": "NOS Nieuwsuur",
    "url": "https://nos.nl/nieuwsuur/artikel/2298130-zij-gingen-heel-vroeg-met-pensioen-het-kan-echt-ook-met-weinig-geld"
+  },
+  {
+   "titel": "Financieel onafhankelijk: hoeveel moet je sparen?",
+   "samenvatting": "Legt de regel van 25 en de 4%-regel uit en wijst op het risico van een beurscrash vlak na je pensioen. Tijdloos artikel uit 2020.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/financieel-onafhankelijk-hoeveel-sparen"
+  },
+  {
+   "titel": "Rentenieren in het buitenland met dividendaristocraten",
+   "samenvatting": "Interview met Patrick Verlee, FIRE-liefhebber die dividendinkomen wil laten opbouwen als vervanging van het Belgisch pensioen. Interview uit 2021.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/interview-patrick-verlee-over-rentenieren-in-het-buitenland-en-dividendaristocraten"
   }
  ],
  "optredens": [
@@ -415,16 +414,6 @@
   },
   {
    "datum": "2027-01-27",
-   "artiest": "Madou",
-   "titel": null,
-   "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": null,
-   "url": "https://www.deroma.be/nl/event/madou-12"
-  },
-  {
-   "datum": "2027-01-27",
    "artiest": "madou",
    "titel": null,
    "soort": "muziek",
@@ -432,6 +421,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43221499-madou-at-de-roma"
+  },
+  {
+   "datum": "2027-01-27",
+   "artiest": "Madou",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": "20:00",
+   "status": null,
+   "url": "https://www.deroma.be/nl/event/madou-12"
   },
   {
    "datum": "2027-01-28",
@@ -464,14 +463,14 @@
    "url": "https://songkick.com/concerts/43118397-dewolff-at-chasse-theater-x-mezz"
   },
   {
-   "datum": "2027-01-30",
-   "artiest": "SONS",
+   "datum": "2027-01-29",
+   "artiest": "Big Muffin",
    "titel": null,
    "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": "uitverkocht",
-   "url": "https://www.deroma.be/nl/event/sons-5"
+   "zaal": "TRIX (Antwerpen)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43513862-big-muffin-at-trix"
   },
   {
    "datum": "2027-01-30",
@@ -492,6 +491,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43546476-naft-at-club-k"
+  },
+  {
+   "datum": "2027-01-30",
+   "artiest": "SONS",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": "20:00",
+   "status": "uitverkocht",
+   "url": "https://www.deroma.be/nl/event/sons-5"
   },
   {
    "datum": "2027-01-31",
@@ -555,16 +564,6 @@
   },
   {
    "datum": "2027-02-05",
-   "artiest": "Bart Peeters & De Ideale Mannen",
-   "titel": "Ook 6 feb",
-   "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": "uitverkocht",
-   "url": "https://www.deroma.be/nl/event/bart-peeters-de-ideale-mannen"
-  },
-  {
-   "datum": "2027-02-05",
    "artiest": "Dagny",
    "titel": null,
    "soort": "muziek",
@@ -592,6 +591,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43221503-bart-peeters-at-de-roma"
+  },
+  {
+   "datum": "2027-02-05",
+   "artiest": "Bart Peeters & De Ideale Mannen",
+   "titel": "Ook 6 feb",
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": "20:00",
+   "status": "uitverkocht",
+   "url": "https://www.deroma.be/nl/event/bart-peeters-de-ideale-mannen"
   },
   {
    "datum": "2027-02-06",
@@ -625,16 +634,6 @@
   },
   {
    "datum": "2027-02-13",
-   "artiest": "Cage The Elephant",
-   "titel": null,
-   "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": "uitverkocht",
-   "url": "https://www.deroma.be/nl/event/cage-the-elephant"
-  },
-  {
-   "datum": "2027-02-13",
    "artiest": "Floor Jansen",
    "titel": null,
    "soort": "muziek",
@@ -644,14 +643,14 @@
    "url": "https://www.songkick.com/fr/concerts/43298332-floor-jansen-at-013"
   },
   {
-   "datum": "2027-02-18",
-   "artiest": "NAFT",
+   "datum": "2027-02-13",
+   "artiest": "Cage The Elephant",
    "titel": null,
    "soort": "muziek",
    "zaal": "De Roma (Borgerhout)",
    "uur": "20:00",
-   "status": null,
-   "url": "https://www.deroma.be/nl/event/naft-1"
+   "status": "uitverkocht",
+   "url": "https://www.deroma.be/nl/event/cage-the-elephant"
   },
   {
    "datum": "2027-02-18",
@@ -674,14 +673,14 @@
    "url": "https://www.stadsschouwburg-antwerpen.be/en/event/xander-de-rycke-46a78cca"
   },
   {
-   "datum": "2027-02-19",
-   "artiest": "Bart Peeters & De Ideale Mannen",
-   "titel": "Extra concert",
+   "datum": "2027-02-18",
+   "artiest": "NAFT",
+   "titel": null,
    "soort": "muziek",
    "zaal": "De Roma (Borgerhout)",
    "uur": "20:00",
    "status": null,
-   "url": "https://www.deroma.be/nl/event/bart-peeters-de-ideale-mannen-6"
+   "url": "https://www.deroma.be/nl/event/naft-1"
   },
   {
    "datum": "2027-02-19",
@@ -692,6 +691,16 @@
    "uur": null,
    "status": null,
    "url": "https://www.songkick.com/concerts/43288844-editors-at-afas-dome"
+  },
+  {
+   "datum": "2027-02-19",
+   "artiest": "Bart Peeters & De Ideale Mannen",
+   "titel": "Extra concert",
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": "20:00",
+   "status": null,
+   "url": "https://www.deroma.be/nl/event/bart-peeters-de-ideale-mannen-6"
   },
   {
    "datum": "2027-02-22",
@@ -705,16 +714,6 @@
   },
   {
    "datum": "2027-02-24",
-   "artiest": "Charlotte Adigéry & Bolis Pupul",
-   "titel": null,
-   "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": null,
-   "url": "https://www.deroma.be/nl/event/charlotte-adigery-bolis-pupul"
-  },
-  {
-   "datum": "2027-02-24",
    "artiest": "Marissa Nadler",
    "titel": null,
    "soort": "muziek",
@@ -722,6 +721,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43477657-marissa-nadler-at-mezz"
+  },
+  {
+   "datum": "2027-02-24",
+   "artiest": "Charlotte Adigéry & Bolis Pupul",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": "20:00",
+   "status": null,
+   "url": "https://www.deroma.be/nl/event/charlotte-adigery-bolis-pupul"
   },
   {
    "datum": "2027-02-25",
@@ -795,16 +804,6 @@
   },
   {
    "datum": "2027-03-12",
-   "artiest": "Black Box Revelation",
-   "titel": null,
-   "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": null,
-   "url": "https://www.deroma.be/nl/event/black-box-revelation-7"
-  },
-  {
-   "datum": "2027-03-12",
    "artiest": "Trixie Whitley",
    "titel": null,
    "soort": "muziek",
@@ -812,6 +811,16 @@
    "uur": null,
    "status": null,
    "url": "https://songkick.com/concerts/43473993-trixie-whitley-at-mezz-breda"
+  },
+  {
+   "datum": "2027-03-12",
+   "artiest": "Black Box Revelation",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": "20:00",
+   "status": null,
+   "url": "https://www.deroma.be/nl/event/black-box-revelation-7"
   },
   {
    "datum": "2027-03-13",
@@ -822,16 +831,6 @@
    "uur": null,
    "status": "uitverkocht",
    "url": "https://www.schouwburgnoord.be/nl/event/daan"
-  },
-  {
-   "datum": "2027-03-13",
-   "artiest": "Dressed Like Boys",
-   "titel": "Showcase nieuw album op 22 jan",
-   "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": "uitverkocht",
-   "url": "https://www.deroma.be/nl/event/dressed-like-boys-3"
   },
   {
    "datum": "2027-03-13",
@@ -852,6 +851,16 @@
    "uur": null,
    "status": null,
    "url": "https://www.songkick.com/concerts/43555884-bongloard-at-mezz-breda"
+  },
+  {
+   "datum": "2027-03-13",
+   "artiest": "Dressed Like Boys",
+   "titel": "Showcase nieuw album op 22 jan",
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": "20:00",
+   "status": "uitverkocht",
+   "url": "https://www.deroma.be/nl/event/dressed-like-boys-3"
   },
   {
    "datum": "2027-03-15",
@@ -925,16 +934,6 @@
   },
   {
    "datum": "2027-03-26",
-   "artiest": "BLUAI",
-   "titel": "Voorstelling tweede album",
-   "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": null,
-   "url": "https://www.deroma.be/en/event/bluai-8"
-  },
-  {
-   "datum": "2027-03-26",
    "artiest": "Teddy Swims",
    "titel": null,
    "soort": "muziek",
@@ -942,6 +941,16 @@
    "uur": null,
    "status": null,
    "url": "https://www.stereoboard.com/teddy-swims-tickets/antwerp/2027-03-26"
+  },
+  {
+   "datum": "2027-03-26",
+   "artiest": "BLUAI",
+   "titel": "Voorstelling tweede album",
+   "soort": "muziek",
+   "zaal": "De Roma (Borgerhout)",
+   "uur": "20:00",
+   "status": null,
+   "url": "https://www.deroma.be/en/event/bluai-8"
   },
   {
    "datum": "2027-03-27",
@@ -1194,6 +1203,16 @@
    "url": "https://songkick.com/concerts/43509765-blackwave-at-olt-rivierenhof"
   },
   {
+   "datum": "2027-06-11",
+   "artiest": "Jennifer Lopez",
+   "titel": null,
+   "soort": "muziek",
+   "zaal": "AFAS Dome / Sportpaleis (Merksem)",
+   "uur": null,
+   "status": null,
+   "url": "https://songkick.com/concerts/43557223-jennifer-lopez-at-afas-dome"
+  },
+  {
    "datum": "2027-06-13",
    "artiest": "Dan Mangan",
    "titel": null,
@@ -1245,45 +1264,41 @@
   }
  ],
  "gezondheid": {
-  "streak": 43,
+  "streak": 44,
   "laatste": {
-   "datum": "2026-12-24",
-   "stappen": 237.0,
-   "slaap": 8.32,
-   "hrv": 68.0,
-   "rhr": 52.0,
+   "datum": "2026-12-25",
+   "stappen": 147.0,
+   "slaap": 6.82,
+   "hrv": 38.0,
+   "rhr": null,
    "water": null,
    "sporttype": null,
-   "bedtijd": "21:11",
-   "opstaan": "05:41"
+   "bedtijd": "22:25",
+   "opstaan": "05:18"
   },
   "week": {
-   "stappen": 10197.5,
-   "slaap": 7.21,
-   "hrv": 53.86,
-   "rhr": 49.62,
-   "water": 2.17,
-   "diep": 40.33,
-   "rem": 117.0,
+   "stappen": 9987.64,
+   "slaap": 6.93,
+   "hrv": 51.0,
+   "rhr": 50.08,
+   "water": 2.11,
+   "diep": 39.83,
+   "rem": 110.92,
    "dagen": 14,
    "sportdagen": 1,
-   "alcoholvrij": 10,
-   "koffie": 1.38,
-   "stappen10k": 10,
+   "alcoholvrij": 9,
+   "koffie": 1.46,
+   "stappen10k": 9,
    "water3l": 4
   },
   "jaar": {
-   "dagen": 106,
-   "sport_pct": 37,
-   "water": 2.54,
-   "alcohol_week": 5.9
+   "dagen": 107,
+   "sport_pct": 36,
+   "water": 2.53,
+   "alcohol_week": 6.1
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-12-11",
-     "v": 11000.0
-    },
     {
      "d": "2026-12-12",
      "v": 8500.0
@@ -1334,18 +1349,18 @@
     },
     {
      "d": "2026-12-24",
-     "v": 237.0
+     "v": 8152.0
     },
     {
      "d": "2026-12-25",
+     "v": 147.0
+    },
+    {
+     "d": "2026-12-26",
      "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-11",
-     "v": 6.63
-    },
     {
      "d": "2026-12-12",
      "v": 7.16
@@ -1384,7 +1399,7 @@
     },
     {
      "d": "2026-12-21",
-     "v": 8.76
+     "v": 5.22
     },
     {
      "d": "2026-12-22",
@@ -1400,14 +1415,14 @@
     },
     {
      "d": "2026-12-25",
+     "v": 6.82
+    },
+    {
+     "d": "2026-12-26",
      "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-11",
-     "v": 58.0
-    },
     {
      "d": "2026-12-12",
      "v": 55.0
@@ -1458,18 +1473,22 @@
     },
     {
      "d": "2026-12-24",
-     "v": 68.0
+     "v": 48.0
     },
     {
      "d": "2026-12-25",
+     "v": 38.0
+    },
+    {
+     "d": "2026-12-26",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Water zakte van ruim 2,7 l naar 1,5 l per dag sinds de thuiskomst.",
-   "HRV steeg wel (gemiddeld 57 tegen 51), al zakte ze op 22 dec na de kater.",
-   "Rustig aan de dag gestart: drink meer water en hou de beweging erin."
+   "Slaap zakte van gemiddeld 7,2 naar 6,7 uur; 21 en 22 dec waren het kortst (5,2 en 5,6 u).",
+   "Water viel na de reis terug van ruim 2,5 naar zo'n 1,5 liter per dag, ver onder je doel van 3 liter.",
+   "Sinds thuiskomst staat bijna elke dag alcohol genoteerd; HRV bleef stabiel, maar daalde op 25 dec naar 38."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
