@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-25T12:30:00+07:00",
+ "bijgewerkt": "2026-12-26T11:55:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -45,143 +45,149 @@
   "Turkije",
   "Namibië",
   "Kazachstan",
-  "Jordanië"
+  "Jordanië",
+  "Portugal"
  ],
  "nieuws": [
   {
-   "titel": "Jess vindt mammoettand van 700.000 jaar oud",
-   "samenvatting": "Jess vond een tand van een mammoet. De tand is wel 700.000 jaar oud!",
+   "titel": "Politie vindt voedsel dat 14 jaar over datum is in Duitse supermarkt",
+   "samenvatting": "In een supermarkt in Duisburg vond de politie ongeveer 250 producten die te oud waren, vooral blikken groenten. Eén ding was zelfs 14 jaar over datum. De winkel mocht weer open nadat het weggegooid was.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645209"
+   "url": "https://jeugdjournaal.nl/l/2645326"
   },
   {
-   "titel": "Lucas kijkt achter de schermen bij de nieuwe Harry Potter-serie",
-   "samenvatting": "Lucas van het Jeugdjournaal mocht meekijken achter de schermen bij de nieuwe Harry Potter-serie.",
+   "titel": "Gesmokkelde papegaaieneieren zijn uitgekomen",
+   "samenvatting": "Bijna alle papegaaieneieren die op Schiphol werden gevonden, zijn uitgekomen. De vogels zijn flink gegroeid en wonen nu in een speciaal opvangcentrum.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645117"
+   "url": "https://jeugdjournaal.nl/l/2645320"
   },
   {
-   "titel": "Appelgooier gooit appels naar varkens",
-   "samenvatting": "Een man gooit appels naar varkens. Het Jeugdjournaal laat zien hoe dat gaat.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645106"
+   "titel": "Karrewiet van vrijdag 25 december",
+   "samenvatting": "Bekijk het kindernieuws van Karrewiet van kerstdag.",
+   "bron": "Karrewiet (VRT)",
+   "url": "https://www.vrt.be/vrtmax/a-z/karrewiet/2026/karrewiet-d20261226/"
   },
   {
-   "titel": "Nieuwswekker: baby geboren in vliegtuig en influencers gaan veldrijden",
-   "samenvatting": "In de Nieuwswekker hoor je dat er een baby in een vliegtuig is geboren. En ook dat influencers gaan veldrijden.",
+   "titel": "Pascal Jansen is de nieuwe trainer van Feyenoord",
+   "samenvatting": "Voetbalclub Feyenoord heeft een nieuwe trainer: Pascal Jansen.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2644965"
+   "url": "https://jeugdjournaal.nl/l/2645355"
   }
  ],
  "dieren": [
   {
-   "titel": "Irresistible Baby Animals: de schattigste babydieren",
+   "titel": "Baby capybara's spelen: superschattig",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=h5QrgLG5_9A",
+   "url": "https://www.youtube.com/watch?v=m9UE83BCROM",
    "soort": "video"
   },
   {
-   "titel": "Lieve babykonijntjes, eendjes en kuikentjes",
+   "titel": "Baby panda's spelen met de verzorger",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=F00BCdenvpc",
+   "url": "https://www.youtube.com/watch?v=l73rmrLTHQc",
    "soort": "video"
   },
   {
-   "titel": "Schattige otterbaby's",
+   "titel": "Een schattige baby-luiaard",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=WyTe9TVksJo",
+   "url": "https://www.youtube.com/watch?v=mBFihubuOW0",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-25",
-  "naam": "Jordanië",
-  "hoofdstad": "Amman",
-  "vlag": "🇯🇴",
-  "iso2": "jo",
-  "iso": "400",
-  "lat": 31.0,
-  "lon": 36.5,
-  "inwoners": "ongeveer 11 miljoen",
+  "datum": "2026-12-26",
+  "naam": "Portugal",
+  "hoofdstad": "Lissabon",
+  "vlag": "🇵🇹",
+  "iso2": "pt",
+  "iso": "620",
+  "lat": 39.6,
+  "lon": -8.0,
+  "inwoners": "ongeveer 10,5 miljoen",
   "weetjes": [
-   "In Jordanië ligt Petra, een hele stad die in roze rotsen is uitgehouwen. Dat deden mensen al meer dan 2000 jaar geleden.",
-   "De Dode Zee is zó zout dat je erin blijft drijven, ook als je niet kan zwemmen. Het is een van de laagste plekken op aarde.",
-   "Jordanië grenst aan onder andere Syrië, Irak, Saoedi-Arabië en Israël. Een groot deel van het land is woestijn."
+   "Portugal ligt aan de Atlantische Oceaan en heeft maar één buurland: Spanje.",
+   "Pastéis de nata zijn kleine roomtaartjes met een knapperig korstje. Ze zijn in Portugal supergewild.",
+   "Bij het stadje Nazaré komen enorme golven aan land. Surfers komen er van heinde en verre om erop te surfen."
   ]
  },
  "raadsel": {
-  "vraag": "Wat wordt natter naarmate het meer droogt?",
-  "oplossing": "Een handdoek",
-  "uitleg": "Een handdoek droogt je af, en daardoor wordt hij zelf steeds natter."
+  "vraag": "Wat heeft tanden maar kan niet bijten?",
+  "oplossing": "Een kam",
+  "uitleg": "Een kam heeft tanden om door je haar te gaan, maar bijten kan hij niet.",
+  "opties": [
+   "Een kam",
+   "Een haai",
+   "Een slang"
+  ]
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille - Insomnia (officiële videoclip)",
+   "titel": "Camille - Vuurwerk (officiële videoclip)",
    "samenvatting": "Een officiële clip van Camille om naar te kijken.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=hLp60RQZH5g",
-   "video": "https://www.youtube.com/watch?v=hLp60RQZH5g"
+   "url": "https://www.youtube.com/watch?v=vRqlmR2t5Iw",
+   "video": "https://www.youtube.com/watch?v=vRqlmR2t5Iw"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs - Het Beste Moet Nog Komen (official video)",
-   "samenvatting": "De officiële clip van Pommelien Thijs.",
+   "titel": "Pommelien Thijs - Erop Of Eronder (lyric video)",
+   "samenvatting": "De lyric video van Pommelien Thijs.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=sB6mOJdrxGY",
-   "video": "https://www.youtube.com/watch?v=sB6mOJdrxGY"
+   "url": "https://www.youtube.com/watch?v=GUI8DNhx9PE",
+   "video": "https://www.youtube.com/watch?v=GUI8DNhx9PE"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Roxy Dekker - Ga Dan! (official video)",
-   "samenvatting": "De officiële clip van Roxy Dekker.",
+   "titel": "Roxy Dekker - Online (official audio)",
+   "samenvatting": "Een nummer van Roxy Dekker om naar te luisteren.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=52u4NREAkDU",
-   "video": "https://www.youtube.com/watch?v=52u4NREAkDU"
+   "url": "https://www.youtube.com/watch?v=aH8-FK4SQ68",
+   "video": "https://www.youtube.com/watch?v=aH8-FK4SQ68"
   },
   {
    "label": "Maksim",
-   "titel": "Maksim - Als Ik Voor Jou Kon Kiezen",
+   "titel": "MAKSIM - 'Ik Wil Dat Je Liegt'",
    "samenvatting": "Een nummer van Maksim om naar te luisteren.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=nfAw86BJZgw",
-   "video": "https://www.youtube.com/watch?v=nfAw86BJZgw"
+   "url": "https://www.youtube.com/watch?v=4iflTFhQOO8",
+   "video": "https://www.youtube.com/watch?v=4iflTFhQOO8"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! 🎄",
-   "sub": "Vandaag ontdek je Jordanië en knutsel je een papieren kip.",
+   "titel": "Goeiemorgen Ida! ✈️",
+   "sub": "Vandaag ontdek je Portugal en vouw je een vliegtuigje.",
    "iconen": [
-    "🎄",
-    "🇯🇴",
-    "🐔",
-    "🦦",
+    "✈️",
+    "🇵🇹",
+    "🐼",
     "🥣",
+    "🌅",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🐰",
-   "sub": "Kijk naar schattige babykonijntjes, eendjes en otters.",
+   "titel": "Goeiemiddag Ida! 🦥",
+   "sub": "Kijk naar baby-capybara's, panda's en een luiaard.",
    "iconen": [
-    "🐰",
-    "🦆",
-    "🦦",
+    "🦥",
+    "🐼",
     "🌍",
     "📺",
+    "✈️",
     "⭐"
    ]
   },
   "avond": {
    "titel": "Fijne avond, Ida! 🌙",
-   "sub": "Kan jij raden wat natter wordt naarmate het meer droogt?",
+   "sub": "Wat heeft tanden maar kan niet bijten? Probeer het raadsel!",
    "iconen": [
     "🌙",
     "🧩",
     "🎶",
-    "🐟",
+    "🍲",
     "⭐",
     "🍵"
    ]
@@ -200,52 +206,49 @@
   }
  },
  "knutsel": {
-  "titel": "Een papieren kip knutselen",
-  "intro": "Met gekleurd papier maak je een vrolijke kip.",
+  "titel": "Een papieren vliegtuigje vouwen",
+  "intro": "Met één blad papier vouw je een vliegtuigje dat echt ver vliegt.",
   "materiaal": [
-   "Gekleurd papier",
-   "Een kinderschaar",
-   "Lijm",
-   "Een stift",
-   "Eventueel wiebeloogjes"
+   "Een blad A4-papier",
+   "Kleurstiften om te versieren",
+   "Een open ruimte om te testen"
   ],
   "stappen": [
-   "Bekijk eerst de foto's op de pagina.",
-   "Knip een grote eivorm uit papier voor het lichaam.",
-   "Knip een kleine kam, een snavel en een vleugel uit ander papier.",
-   "Plak de kam, de snavel en de vleugel op het lichaam.",
-   "Teken of plak een oogje op je kip.",
-   "Knip eventueel pootjes en plak ze onderaan."
+   "Vouw het blad in de lengte dubbel en vouw het weer open: je hebt nu een middenlijn.",
+   "Vouw de twee bovenste hoeken naar de middenlijn, zodat er een punt ontstaat.",
+   "Vouw de twee schuine randen nog eens naar de middenlijn.",
+   "Vouw het hele ding dubbel langs de middenlijn, met de vouwen aan de buitenkant.",
+   "Vouw elke kant naar beneden tot een vleugel, die parallel loopt met de onderkant.",
+   "Buig de uiteinden van de vleugels een klein beetje omhoog en gooi voorzichtig."
   ],
-  "tip": "Maak er meerdere in verschillende kleuren, dan heb je een hele kippenfamilie.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/4593-eenvoudige-papieren-kip-maken-creatief-knutselidee-voor-kinderen",
-  "bron": "Tutkit"
+  "tip": "Hou je vliegtuigje licht en gooi niet te hard: zachtjes met je hand vooruit werkt het best.",
+  "video": "https://www.youtube.com/watch?v=NN_GKPJNpuE",
+  "bron": "YouTube"
  },
  "eten": {
-  "titel": "Zalm met broccoli en aardappelpuree",
-  "intro": "Een zachte, gezonde visschotel die iedereen aan tafel kan eten.",
+  "titel": "Luiemadammensoep met vis",
+  "intro": "Een snelle, warme soep met veel groenten en zachte vis.",
   "ingredienten": [
-   "4 zalmfilets (ca. 500 g)",
-   "800 g aardappelen",
-   "1 broccoli (ca. 400 g)",
-   "1 citroen",
-   "2 el olijfolie",
-   "50 ml melk",
-   "1 el boter",
-   "peper en zout",
-   "een handvol verse dille of peterselie"
+   "500 g kant-en-klare soepgroenten",
+   "1 l visbouillon",
+   "300 g stevige witte vis",
+   "150 g gerookte heilbotfilet (mag je weglaten)",
+   "1 bosje peterselie of dille",
+   "Een scheut olijfolie",
+   "Peper",
+   "Een snuifje zout"
   ],
   "stappen": [
-   "Schil de aardappelen en snijd ze in stukken (met hulp van een volwassene).",
-   "Kook de aardappelen ongeveer 15 minuten, met hulp van een volwassene.",
-   "Verdeel de broccoli in roosjes en stoom of kook ze de laatste 5 minuten mee.",
-   "Wrijf de zalm in met olijfolie, peper en zout en bak hem in de pan of oven, met hulp van een volwassene.",
-   "Stamp de aardappelen met melk en boter tot puree.",
-   "Leg alles op het bord en knijp er wat citroen over."
+   "Laat een volwassene de olijfolie warm maken in een grote pot.",
+   "Doe de soepgroenten erbij en laat ze 2 minuten zacht worden.",
+   "Giet de visbouillon erbij en laat 10 minuten zachtjes koken, met hulp van een volwassene.",
+   "Snijd de vis in stukjes van 2 à 3 cm en doe ze in de soep.",
+   "Laat de soep opnieuw koken, zet het vuur lager en laat 5 minuten onder een deksel garen.",
+   "Kruid met peper en een klein beetje zout en strooi de gehakte kruiden erover. Lekker met brood of een gekookt aardappeltje."
   ],
-  "tip": "Hou je niet van dille? Gebruik gewoon peterselie.",
-  "url": "https://www.weightwatchers.com/nl/recept/zalm-la-bordelaise-broccoli-aardappelpannetje/5cebf5902326d5001cfc8a9e",
-  "bron": "WW"
+  "tip": "Vind je rookvis te sterk? Laat de gerookte heilbot dan gewoon weg.",
+  "url": "https://njam.tv/recepten/luiemadammensoep-met-vis",
+  "bron": "Njam!"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -288,6 +291,7 @@
   "Mexicaanse rijstschotel met bonen, paprika en wortel",
   "Ovenschotel met kippengehakt en bloemkoolsaus",
   "Milde pompoen-linzensoep met broodstokjes",
-  "Zalm met broccoli en aardappelpuree"
+  "Zalm met broccoli en aardappelpuree",
+  "Luiemadammensoep met vis"
  ]
 }
