@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-26T11:55:00+07:00",
+ "bijgewerkt": "2026-12-27T11:32:13+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -46,208 +46,204 @@
   "Namibië",
   "Kazachstan",
   "Jordanië",
-  "Portugal"
+  "Portugal",
+  "Kroatië"
  ],
  "nieuws": [
+  {
+   "titel": "NASA deelt foto van een 'kerstboom-sterrenstelsel'",
+   "samenvatting": "NASA deelde op eerste kerstdag een foto van een sterrenstelsel dat op een kerstboom lijkt. Het staat ongeveer 2.500 lichtjaar van de aarde en heeft groene wolken en kleurige puntjes als kerstlichtjes.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2645301"
+  },
+  {
+   "titel": "Jens maakt de eindstand van Serious Request bekend",
+   "samenvatting": "Jens kreeg vorig jaar op kerstavond brandwonden. Nu maakte hij de eindstand van Serious Request bekend en liep hij zelf 125 kilometer voor het Brandwondencentrum.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2645257"
+  },
+  {
+   "titel": "Gesmokkelde papegaaieneieren zijn uitgekomen",
+   "samenvatting": "Bijna alle gesmokkelde papegaaieneieren uit Nicaragua zijn uitgekomen. De jonge vogels worden nu verzorgd in een speciale opvang.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2645320"
+  },
   {
    "titel": "Politie vindt voedsel dat 14 jaar over datum is in Duitse supermarkt",
    "samenvatting": "In een supermarkt in Duisburg vond de politie ongeveer 250 producten die te oud waren, vooral blikken groenten. Eén ding was zelfs 14 jaar over datum. De winkel mocht weer open nadat het weggegooid was.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2645326"
-  },
-  {
-   "titel": "Gesmokkelde papegaaieneieren zijn uitgekomen",
-   "samenvatting": "Bijna alle papegaaieneieren die op Schiphol werden gevonden, zijn uitgekomen. De vogels zijn flink gegroeid en wonen nu in een speciaal opvangcentrum.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645320"
-  },
-  {
-   "titel": "Karrewiet van vrijdag 25 december",
-   "samenvatting": "Bekijk het kindernieuws van Karrewiet van kerstdag.",
-   "bron": "Karrewiet (VRT)",
-   "url": "https://www.vrt.be/vrtmax/a-z/karrewiet/2026/karrewiet-d20261226/"
-  },
-  {
-   "titel": "Pascal Jansen is de nieuwe trainer van Feyenoord",
-   "samenvatting": "Voetbalclub Feyenoord heeft een nieuwe trainer: Pascal Jansen.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645355"
   }
  ],
  "dieren": [
   {
-   "titel": "Baby capybara's spelen: superschattig",
+   "titel": "Babydieren: 8 minuten vol schattigheid",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=m9UE83BCROM",
+   "url": "https://www.youtube.com/watch?v=3Rf0dIk_Eec",
    "soort": "video"
   },
   {
-   "titel": "Baby panda's spelen met de verzorger",
+   "titel": "Babyolifant, jonge poema en beer spelen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=l73rmrLTHQc",
+   "url": "https://www.youtube.com/watch?v=SNilQ5qeVWU",
    "soort": "video"
   },
   {
-   "titel": "Een schattige baby-luiaard",
+   "titel": "Schattige babydieren in 4K",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=mBFihubuOW0",
+   "url": "https://www.youtube.com/watch?v=RhOwyHWGqWg",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-26",
-  "naam": "Portugal",
-  "hoofdstad": "Lissabon",
-  "vlag": "🇵🇹",
-  "iso2": "pt",
-  "iso": "620",
-  "lat": 39.6,
-  "lon": -8.0,
-  "inwoners": "ongeveer 10,5 miljoen",
+  "datum": "2026-12-27",
+  "naam": "Kroatië",
+  "hoofdstad": "Zagreb",
+  "vlag": "🇭🇷",
+  "iso2": "hr",
+  "iso": "191",
+  "lat": 45.1,
+  "lon": 15.2,
+  "inwoners": "ongeveer 3,9 miljoen",
   "weetjes": [
-   "Portugal ligt aan de Atlantische Oceaan en heeft maar één buurland: Spanje.",
-   "Pastéis de nata zijn kleine roomtaartjes met een knapperig korstje. Ze zijn in Portugal supergewild.",
-   "Bij het stadje Nazaré komen enorme golven aan land. Surfers komen er van heinde en verre om erop te surfen."
+   "Kroatië ligt aan de Adriatische Zee en heeft meer dan duizend eilanden.",
+   "De dalmatiër, de hond met de zwarte vlekjes, komt uit de streek Dalmatië in Kroatië.",
+   "Kroatië grenst aan Slovenië, Hongarije, Servië, Bosnië en Herzegovina en Montenegro."
   ]
  },
  "raadsel": {
-  "vraag": "Wat heeft tanden maar kan niet bijten?",
-  "oplossing": "Een kam",
-  "uitleg": "Een kam heeft tanden om door je haar te gaan, maar bijten kan hij niet.",
+  "vraag": "Welk woord wordt korter als je er twee letters aan toevoegt?",
+  "oplossing": "Kort",
+  "uitleg": "Kort plus de letters 'er' wordt 'korter'. Dat is het woord dat kleiner in lengte betekent.",
   "opties": [
-   "Een kam",
-   "Een haai",
-   "Een slang"
+   "Kort",
+   "Lang",
+   "Klein"
   ]
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille - Vuurwerk (officiële videoclip)",
+   "titel": "Camille - Magie (officiële videoclip)",
    "samenvatting": "Een officiële clip van Camille om naar te kijken.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=vRqlmR2t5Iw",
-   "video": "https://www.youtube.com/watch?v=vRqlmR2t5Iw"
+   "url": "https://www.youtube.com/watch?v=OBGMb_Mw79c",
+   "video": "https://www.youtube.com/watch?v=OBGMb_Mw79c"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs - Erop Of Eronder (lyric video)",
-   "samenvatting": "De lyric video van Pommelien Thijs.",
+   "titel": "Pommelien Thijs en Meau live met 'Het Midden'",
+   "samenvatting": "Een live-optreden van Pommelien Thijs samen met Meau.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=GUI8DNhx9PE",
-   "video": "https://www.youtube.com/watch?v=GUI8DNhx9PE"
+   "url": "https://www.youtube.com/watch?v=V1lDB6JMAjA",
+   "video": "https://www.youtube.com/watch?v=V1lDB6JMAjA"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Roxy Dekker - Online (official audio)",
-   "samenvatting": "Een nummer van Roxy Dekker om naar te luisteren.",
+   "titel": "Roxy Dekker - GO BESTFRIEND (officiële video)",
+   "samenvatting": "Een officiële clip van Roxy Dekker om naar te kijken.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=aH8-FK4SQ68",
-   "video": "https://www.youtube.com/watch?v=aH8-FK4SQ68"
-  },
-  {
-   "label": "Maksim",
-   "titel": "MAKSIM - 'Ik Wil Dat Je Liegt'",
-   "samenvatting": "Een nummer van Maksim om naar te luisteren.",
-   "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=4iflTFhQOO8",
-   "video": "https://www.youtube.com/watch?v=4iflTFhQOO8"
+   "url": "https://www.youtube.com/watch?v=iH3hlsxBUAM",
+   "video": "https://www.youtube.com/watch?v=iH3hlsxBUAM"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! ✈️",
-   "sub": "Vandaag ontdek je Portugal en vouw je een vliegtuigje.",
+   "titel": "Goeiemorgen Ida! 🥜",
+   "sub": "Vandaag leer je over Kroatië en rijg je een pindaketting voor de vogels.",
    "iconen": [
-    "✈️",
-    "🇵🇹",
-    "🐼",
+    "🥜",
+    "🇭🇷",
+    "🐘",
     "🥣",
     "🌅",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🦥",
-   "sub": "Kijk naar baby-capybara's, panda's en een luiaard.",
+   "titel": "Goeiemiddag Ida! 🐘",
+   "sub": "Kijk naar schattige babydieren en ontdek Kroatië, het land van de dalmatiër.",
    "iconen": [
-    "🦥",
-    "🐼",
-    "🌍",
-    "📺",
-    "✈️",
+    "🐘",
+    "🐶",
+    "🇭🇷",
+    "🎶",
+    "🥜",
     "⭐"
    ]
   },
   "avond": {
-   "titel": "Fijne avond, Ida! 🌙",
-   "sub": "Wat heeft tanden maar kan niet bijten? Probeer het raadsel!",
+   "titel": "Fijne avond Ida! 🌟",
+   "sub": "Eet vanavond een ovenschotel met kip en luister naar een lied van Camille.",
    "iconen": [
-    "🌙",
-    "🧩",
-    "🎶",
-    "🍲",
-    "⭐",
-    "🍵"
+    "🌟",
+    "🇭🇷",
+    "🎵",
+    "🍽️",
+    "🐦",
+    "✨"
    ]
   },
   "nacht": {
-   "titel": "Slaap lekker, Ida! 😴",
-   "sub": "Morgen wacht er weer een nieuw land en een nieuwe knutsel.",
+   "titel": "Slaap lekker Ida! 🌙",
+   "sub": "Morgen wacht er weer een nieuw land, raadsel en knutsel op je.",
    "iconen": [
-    "😴",
     "🌙",
     "⭐",
-    "🧸",
-    "🌍",
-    "💤"
+    "😴",
+    "🦉",
+    "🛌",
+    "✨"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een papieren vliegtuigje vouwen",
-  "intro": "Met één blad papier vouw je een vliegtuigje dat echt ver vliegt.",
+  "titel": "Een pindaketting voor de vogels",
+  "intro": "Rijg ongezouten pinda's aan een touw en hang ze in een boom: een feestmaal voor de wintervogels.",
   "materiaal": [
-   "Een blad A4-papier",
-   "Kleurstiften om te versieren",
-   "Een open ruimte om te testen"
+   "Ongezouten pinda's in de schil",
+   "Een stevig touw of garen",
+   "Een stompe wolnaald (met hulp van een volwassene)",
+   "Een schaaltje"
   ],
   "stappen": [
-   "Vouw het blad in de lengte dubbel en vouw het weer open: je hebt nu een middenlijn.",
-   "Vouw de twee bovenste hoeken naar de middenlijn, zodat er een punt ontstaat.",
-   "Vouw de twee schuine randen nog eens naar de middenlijn.",
-   "Vouw het hele ding dubbel langs de middenlijn, met de vouwen aan de buitenkant.",
-   "Vouw elke kant naar beneden tot een vleugel, die parallel loopt met de onderkant.",
-   "Buig de uiteinden van de vleugels een klein beetje omhoog en gooi voorzichtig."
+   "Leg een handvol pinda's in een schaaltje.",
+   "Knip een stuk touw van ongeveer een armlengte af.",
+   "Doe het touw door de wolnaald en maak een grote knoop onderaan.",
+   "Prik voorzichtig door het midden van een pinda en schuif ze tot aan de knoop.",
+   "Rijg zo nog zo'n 15 pinda's na elkaar aan het touw.",
+   "Knoop de twee uiteinden aan elkaar en hang de ketting in een boom of struik."
   ],
-  "tip": "Hou je vliegtuigje licht en gooi niet te hard: zachtjes met je hand vooruit werkt het best.",
-  "video": "https://www.youtube.com/watch?v=NN_GKPJNpuE",
-  "bron": "YouTube"
+  "tip": "Gebruik enkel ongezouten pinda's, want zout is slecht voor vogels. Heeft iemand in de buurt een pinda-allergie? Kies dan iets anders.",
+  "url": "https://www.kidsproof.nl/utrecht/blog/zelf-vogelvoer-maken-met-kinderen-vetbolletje-pindas-rijgen",
+  "bron": "Kidsproof"
  },
  "eten": {
-  "titel": "Luiemadammensoep met vis",
-  "intro": "Een snelle, warme soep met veel groenten en zachte vis.",
+  "titel": "Ovenschotel met kip en kruidenkaas",
+  "intro": "Zachte kip en veel groenten onder een romig kaassausje.",
   "ingredienten": [
-   "500 g kant-en-klare soepgroenten",
-   "1 l visbouillon",
-   "300 g stevige witte vis",
-   "150 g gerookte heilbotfilet (mag je weglaten)",
-   "1 bosje peterselie of dille",
-   "Een scheut olijfolie",
-   "Peper",
-   "Een snuifje zout"
+   "4 kipfilets",
+   "400 g krielaardappelen",
+   "1 kleine broccoli",
+   "250 g champignons",
+   "1 courgette",
+   "1 rode paprika",
+   "200 g kruidenkaas",
+   "150 tot 200 ml melk",
+   "150 g geraspte kaas",
+   "peper en zout"
   ],
   "stappen": [
-   "Laat een volwassene de olijfolie warm maken in een grote pot.",
-   "Doe de soepgroenten erbij en laat ze 2 minuten zacht worden.",
-   "Giet de visbouillon erbij en laat 10 minuten zachtjes koken, met hulp van een volwassene.",
-   "Snijd de vis in stukjes van 2 à 3 cm en doe ze in de soep.",
-   "Laat de soep opnieuw koken, zet het vuur lager en laat 5 minuten onder een deksel garen.",
-   "Kruid met peper en een klein beetje zout en strooi de gehakte kruiden erover. Lekker met brood of een gekookt aardappeltje."
+   "Snijd de krielaardappelen in vieren en kook ze gaar in gezouten water (met hulp van een volwassene).",
+   "Snijd de kip in reepjes en bak ze aan in een klontje boter (met hulp van een volwassene).",
+   "Snijd de groenten in stukjes en laat ze met de kip meegaren.",
+   "Verwarm de kruidenkaas met de melk in een steelpan tot er een saus ontstaat (met hulp van een volwassene).",
+   "Leg de kip en groenten in een ovenschaal, schik de aardappelen erbovenop en giet de saus eroverheen.",
+   "Strooi de geraspte kaas erover en gratineer tot de kaas goudbruin is (met hulp van een volwassene)."
   ],
-  "tip": "Vind je rookvis te sterk? Laat de gerookte heilbot dan gewoon weg.",
-  "url": "https://njam.tv/recepten/luiemadammensoep-met-vis",
+  "tip": "Heb je geen kruidenkaas? Gebruik dan room- of smeerkaas met wat kruiden.",
+  "url": "https://njam.tv/recepten/ovenschotel-met-kip-en-kruidenkaas",
   "bron": "Njam!"
  },
  "eten_gebruikt": [
@@ -292,6 +288,7 @@
   "Ovenschotel met kippengehakt en bloemkoolsaus",
   "Milde pompoen-linzensoep met broodstokjes",
   "Zalm met broccoli en aardappelpuree",
-  "Luiemadammensoep met vis"
+  "Luiemadammensoep met vis",
+  "Ovenschotel met kip en kruidenkaas"
  ]
 }

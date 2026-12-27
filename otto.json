@@ -1,6 +1,18 @@
 {
- "bijgewerkt": "2026-12-26T11:55:00+07:00",
+ "bijgewerkt": "2026-12-27T11:32:13+07:00",
  "nieuws": [
+  {
+   "titel": "NASA-foto: een sterrenstelsel als kerstboom",
+   "samenvatting": "NASA deelde een foto van een sterrenstelsel dat op een kerstboom lijkt. Er zitten kleurige puntjes in die op lichtjes lijken.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2645301"
+  },
+  {
+   "titel": "Papegaaieneieren zijn uitgekomen",
+   "samenvatting": "Bijna alle papegaaieneieren die gesmokkeld waren, zijn uitgekomen. De kleine vogels krijgen nu goede zorg.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2645320"
+  },
   {
    "titel": "Pascal Jansen is de nieuwe trainer van Feyenoord",
    "samenvatting": "Feyenoord heeft een nieuwe trainer. Hij heet Pascal Jansen.",
@@ -12,45 +24,33 @@
    "samenvatting": "Een man kreeg een straf omdat zijn wekker te hard stond.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2645089"
-  },
-  {
-   "titel": "Zeehondencentrum gered en kan open blijven",
-   "samenvatting": "Het zeehondencentrum was in gevaar, maar het is gered. De zeehonden worden dus nog altijd geholpen.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645131"
-  },
-  {
-   "titel": "Nieuwswekker: chocolademunten en 4,2 miljoen voor het Glazen Huis",
-   "samenvatting": "In de Nieuwswekker hoor je dat het Glazen Huis 4,2 miljoen euro heeft opgehaald.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2644732"
   }
  ],
  "wetenschap": [
   {
-   "emoji": "🥜",
-   "titel": "Pinda's groeien onder de grond",
-   "tekst": "Een pindaplant bloeit boven de grond, maar daarna buigt de bloemsteel naar beneden. De pinda's groeien dan onder de grond."
+   "emoji": "🐟",
+   "titel": "Een zalm vindt de weg terug naar huis",
+   "tekst": "Een zalm zwemt terug naar de rivier waar hij geboren is. Daar legt hij zelf zijn eitjes."
   },
   {
-   "emoji": "🥔",
-   "titel": "Aardappelen zijn naar de ruimte geweest",
-   "tekst": "In 1995 groeiden aardappelplantjes in de ruimte, aan boord van een ruimteveer. Het was een proef om te kijken hoe astronauten later eten kunnen kweken."
+   "emoji": "🐍",
+   "titel": "Een paling reist naar de Sargassozee",
+   "tekst": "Een paling zwemt helemaal naar de Sargassozee in de Atlantische Oceaan om eitjes te leggen. Dat is heel ver van huis."
   },
   {
-   "emoji": "🏅",
-   "titel": "Goud kan je supertje dun uitkloppen",
-   "tekst": "Van maar één gram goud kan je een velletje van ongeveer een vierkante meter maken. Goud is namelijk heel zacht en rekbaar."
+   "emoji": "🕸️",
+   "titel": "Spinnenzijde is superstevig",
+   "tekst": "Een draad van spinnenzijde is sterker dan een stalen draad van dezelfde dikte. Toch is hij heel dun en licht."
   },
   {
-   "emoji": "🏜️",
-   "titel": "Woestijnzand waait tot in het regenwoud",
-   "tekst": "Stof uit de Sahara waait over de oceaan en regent neer in het Amazonewoud. Het bevat voedingsstoffen waar de planten blij mee zijn."
+   "emoji": "🐜",
+   "titel": "Termieten bouwen torens van aarde",
+   "tekst": "Termieten bouwen heuvels die enkele meters hoog kunnen worden. Binnenin zitten gangen en kamers."
   },
   {
-   "emoji": "💭",
-   "titel": "Iedereen droomt elke nacht",
-   "tekst": "Als je slaapt, droom je meerdere keren per nacht. Ook als je je dromen de volgende ochtend niet meer weet."
+   "emoji": "💦",
+   "titel": "Zweet ruikt eigenlijk niet",
+   "tekst": "Zweet zelf ruikt bijna nergens naar. De geur komt van bacteriën op je huid die het zweet opeten."
   }
  ],
  "duivels": [
@@ -74,38 +74,38 @@
   }
  ],
  "raadsel": {
-  "vraag": "Een boer heeft 12 kippen en 5 koeien. Hoeveel poten hebben ze samen?",
-  "oplossing": "44",
-  "uitleg": "Een kip heeft 2 poten: 12 keer 2 is 24. Een koe heeft 4 poten: 5 keer 4 is 20. Samen is dat 24 plus 20 is 44."
+  "vraag": "In een fruitschaal liggen 6 appels en 9 peren. Je eet er 5 op. Hoeveel stukken fruit liggen er nog?",
+  "oplossing": "10",
+  "uitleg": "6 appels plus 9 peren is 15 stukken fruit. Daar gaan er 5 af: 15 min 5 is 10."
  },
  "mop": {
-  "vraag": "Wat is zwart, wit en rood?",
-  "antwoord": "Een verlegen zebra!"
+  "vraag": "Waarom gaat een bij naar de bijkapper?",
+  "antwoord": "Omdat haar haar in de war zit van al dat gezoem!"
  },
  "land": {
-  "datum": "2026-12-26",
-  "naam": "Portugal",
-  "hoofdstad": "Lissabon",
-  "vlag": "🇵🇹",
-  "iso2": "pt",
-  "iso": "620",
-  "lat": 39.6,
-  "lon": -8.0,
-  "inwoners": "ongeveer 10,5 miljoen",
+  "datum": "2026-12-27",
+  "naam": "Kroatië",
+  "hoofdstad": "Zagreb",
+  "vlag": "🇭🇷",
+  "iso2": "hr",
+  "iso": "191",
+  "lat": 45.1,
+  "lon": 15.2,
+  "inwoners": "ongeveer 3,9 miljoen",
   "weetjes": [
-   "Portugal ligt aan de zee, de Atlantische Oceaan.",
-   "Het enige buurland van Portugal is Spanje.",
-   "In Portugal eten ze kleine roomtaartjes die pastéis de nata heten."
+   "Kroatië ligt aan de zee, de Adriatische Zee.",
+   "Er liggen meer dan duizend eilanden in de zee voor Kroatië.",
+   "De hond met de zwarte vlekjes, de dalmatiër, komt uit Kroatië."
   ]
  },
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Otto! 🌅",
-   "sub": "Vandaag ontdek je Portugal en leer je 3 nieuwe Engelse woorden.",
+   "sub": "Vandaag ontdek je Kroatië en leer je 3 nieuwe Engelse woorden.",
    "iconen": [
     "🌅",
-    "🇵🇹",
-    "🐞",
+    "🇭🇷",
+    "🐟",
     "🥣",
     "🚲",
     "⭐"
@@ -113,70 +113,70 @@
   },
   "middag": {
    "titel": "Goeiemiddag Otto! 🚲",
-   "sub": "Weet jij wie de fiets bedacht? Lees het bij de uitvinding!",
+   "sub": "Weet jij hoe een jong schaap heet? Doe de quiz en lees over vallende sterren.",
    "iconen": [
     "🚲",
-    "🧑‍🚀",
-    "🌍",
     "⚽",
-    "🐨",
+    "🇭🇷",
+    "🧲",
+    "🌠",
     "⭐"
    ]
   },
   "avond": {
-   "titel": "Fijne avond, Otto! 🌙",
-   "sub": "Kan jij het rekenraadsel met de kippen en koeien oplossen?",
+   "titel": "Fijne avond Otto! 🌟",
+   "sub": "Lees over de balpen en zoek het antwoord op het rekenraadsel.",
    "iconen": [
-    "🌙",
-    "🐔",
-    "🐄",
-    "🧩",
-    "⭐",
-    "📖"
+    "🌟",
+    "🇭🇷",
+    "🐜",
+    "🍽️",
+    "🧊",
+    "✨"
    ]
   },
   "nacht": {
-   "titel": "Slaap lekker, Otto! 😴",
-   "sub": "Droom maar mooi: iedereen droomt elke nacht. Tot morgen!",
+   "titel": "Slaap lekker Otto! 🌙",
+   "sub": "Morgen wacht er weer een nieuw land, een mop en nieuwe weetjes op je.",
    "iconen": [
-    "😴",
     "🌙",
-    "💭",
     "⭐",
-    "🧸",
-    "💤"
+    "😴",
+    "🦉",
+    "🛌",
+    "✨"
    ]
   }
  },
  "heelal": {
-  "emoji": "🧑‍🚀",
-  "titel": "Astronauten worden langer in de ruimte",
-  "tekst": "In de ruimte is er bijna geen zwaartekracht. Daardoor wordt de ruggengraat van een astronaut niet meer samengedrukt. Een astronaut kan dan een paar centimeter langer worden. Terug op aarde krimpt hij weer tot zijn gewone lengte."
+  "emoji": "🌠",
+  "titel": "Een vallende ster is geen ster",
+  "tekst": "Een vallende ster is een klein stukje steen of stof uit de ruimte. Het komt supersnel de dampkring van de aarde in. Door de snelheid wordt het zo heet dat het opbrandt en licht geeft. Zo'n lichtstreep noemen we een meteoor."
  },
  "engels": [
   {
-   "emoji": "🐞",
-   "en": "ladybug",
-   "uitspraak": "LAY-dee-bug",
-   "nl": "lieveheersbeestje",
-   "voorbeeld": "A ladybug is sitting on my finger.",
-   "voorbeeld_nl": "Er zit een lieveheersbeestje op mijn vinger."
+   "emoji": "🫧",
+   "en": "bubble",
+   "uitspraak": "BUB-ul",
+   "nl": "bel",
+   "voorbeeld": "The baby blows a big bubble.",
+   "voorbeeld_nl": "De baby blaast een grote bel."
   },
   {
-   "emoji": "🍝",
-   "en": "colander",
-   "uitspraak": "KOL-en-der",
-   "nl": "vergiet",
-   "voorbeeld": "Dad pours the pasta into the colander.",
-   "voorbeeld_nl": "Papa giet de pasta in het vergiet."
+   "emoji": "🧲",
+   "en": "magnet",
+   "uitspraak": "MAG-nit",
+   "nl": "magneet",
+   "voorbeeld": "The magnet sticks to the fridge.",
+   "voorbeeld_nl": "De magneet blijft aan de koelkast plakken."
   },
   {
-   "emoji": "😉",
-   "en": "to wink",
-   "uitspraak": "tu WINK",
-   "nl": "knipogen",
-   "voorbeeld": "She winks at her little brother.",
-   "voorbeeld_nl": "Ze knipoogt naar haar broertje."
+   "emoji": "🧊",
+   "en": "icicle",
+   "uitspraak": "AI-si-kul",
+   "nl": "ijspegel",
+   "voorbeeld": "A long icicle hangs from the roof.",
+   "voorbeeld_nl": "Er hangt een lange ijspegel aan het dak."
   }
  ],
  "dino_gebruikt": [
@@ -345,7 +345,10 @@
   "zipper",
   "ladybug",
   "colander",
-  "to wink"
+  "to wink",
+  "bubble",
+  "magnet",
+  "icicle"
  ],
  "mop_gebruikt": [
   "Waarom is een spin zo goed met computers?",
@@ -394,7 +397,8 @@
   "Waarom ging de banaan naar de dokter?",
   "Wat is het favoriete vak van een slang?",
   "Wat is groen en gaat op en neer?",
-  "Wat is zwart, wit en rood?"
+  "Wat is zwart, wit en rood?",
+  "Waarom gaat een bij naar de bijkapper?"
  ],
  "wetenschap_gebruikt": [
   "Een octopus heeft drie harten",
@@ -611,16 +615,21 @@
   "Aardappelen zijn naar de ruimte geweest",
   "Goud kan je supertje dun uitkloppen",
   "Woestijnzand waait tot in het regenwoud",
-  "Iedereen droomt elke nacht"
+  "Iedereen droomt elke nacht",
+  "Een zalm vindt de weg terug naar huis",
+  "Een paling reist naar de Sargassozee",
+  "Spinnenzijde is superstevig",
+  "Termieten bouwen torens van aarde",
+  "Zweet ruikt eigenlijk niet"
  ],
  "quiz": {
-  "vraag": "Wat eet een koala bijna uitsluitend?",
-  "oplossing": "Eucalyptusbladeren",
-  "uitleg": "Koala's eten bijna alleen de bladeren van eucalyptusbomen en slapen veel om die zware kost te verteren.",
+  "vraag": "Hoe heet het jong van een schaap?",
+  "oplossing": "Lam",
+  "uitleg": "Een jong schaapje heet een lam. In het voorjaar zie je vaak veel lammetjes in de wei.",
   "opties": [
-   "Eucalyptusbladeren",
-   "Bananen",
-   "Gras"
+   "Lam",
+   "Kalf",
+   "Veulen"
   ]
  },
  "quiz_gebruikt": [
@@ -633,12 +642,13 @@
   "Welk dier is het snelst op land?",
   "Welk deel van je lichaam pompt het bloed rond?",
   "Welk dier is het enige zoogdier dat echt kan vliegen?",
-  "Wat eet een koala bijna uitsluitend?"
+  "Wat eet een koala bijna uitsluitend?",
+  "Hoe heet het jong van een schaap?"
  ],
  "uitvinding": {
-  "emoji": "🚲",
-  "titel": "De fiets",
-  "tekst": "De Duitser Karl Drais bedacht in 1817 een voorloper van de fiets. Je zat erop en stootte jezelf vooruit met je voeten, want er waren nog geen trappers. Later kwamen de pedalen erbij. Zo werd het de fiets die jij nu kent."
+  "emoji": "🖊️",
+  "titel": "De balpen",
+  "tekst": "De Hongaar László Bíró bedacht de balpen in de jaren 1930. Onderaan de pen zit een klein balletje dat rolt en inkt op het papier brengt. Zijn patent kreeg hij in 1938. Daarvoor schreven mensen vooral met pen en vloeibare inkt, die vaak vlekte."
  },
  "uitvinding_gebruikt": [
   "De telefoon",
@@ -650,7 +660,8 @@
   "De ijslolly",
   "De pleister",
   "De trampoline",
-  "De fiets"
+  "De fiets",
+  "De balpen"
  ],
  "gebruikt": []
 }

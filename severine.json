@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-26T11:55:00+07:00",
+ "bijgewerkt": "2026-12-27T11:32:13+07:00",
  "gezondheid": {
   "streak": 0,
   "laatste": {
@@ -9,17 +9,17 @@
    "notitie": null
   },
   "week": {
-   "dagen": 6,
-   "water": 2.5,
+   "dagen": 5,
+   "water": 2.43,
    "koffie": 1.0,
    "sport": 0,
    "sauna": 0,
-   "alcoholvrij": 6,
+   "alcoholvrij": 5,
    "alcohol": 0,
-   "fysiek": 1.83,
+   "fysiek": 2.0,
    "mentaal": 2.0,
    "ziek": 0,
-   "water25": 4
+   "water25": 3
   },
   "jaar": {
    "dagen": 67,
@@ -31,10 +31,6 @@
   },
   "reeksen": {
    "water": [
-    {
-     "d": "2026-12-13",
-     "v": 2.83
-    },
     {
      "d": "2026-12-14",
      "v": 2.66
@@ -86,13 +82,13 @@
     {
      "d": "2026-12-26",
      "v": null
+    },
+    {
+     "d": "2026-12-27",
+     "v": null
     }
    ],
    "koffie": [
-    {
-     "d": "2026-12-13",
-     "v": 1.0
-    },
     {
      "d": "2026-12-14",
      "v": 1.0
@@ -143,15 +139,15 @@
     },
     {
      "d": "2026-12-26",
+     "v": null
+    },
+    {
+     "d": "2026-12-27",
      "v": null
     }
    ],
    "alcohol": [
     {
-     "d": "2026-12-13",
-     "v": 0.0
-    },
-    {
      "d": "2026-12-14",
      "v": 0.0
     },
@@ -202,30 +198,34 @@
     {
      "d": "2026-12-26",
      "v": null
+    },
+    {
+     "d": "2026-12-27",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Het logboek bevat voor de laatste 14 dagen enkel invoer van 13 t/m 18 dec; sinds 19 dec staat er niets meer in.",
-   "Water: gemiddeld 2,5 l per dag, precies op je doel van 2,5 l.",
-   "Op 4 van de 6 dagen haalde je dat doel; 15 dec was de beste dag (3,58 l), 18 dec de laagste (1,0 l).",
-   "Koffie bleef elke dag bij 1 kop en alle 6 dagen waren alcoholvrij.",
-   "Er stond geen sportdag in de periode; de laatste was 16 nov (wandelen), dus wat beweging zou deze week welkom zijn.",
-   "Kort samengevat: een goed waterritme en rustige gewoontes, met het meeste winst in beweging en in het weer bijhouden van je logboek."
+   "Het logboek loopt tot 18 december; daarna zijn er geen invoeren meer, dus de cijfers hieronder gaan over 5 ingevulde dagen van de laatste 14.",
+   "Je dronk gemiddeld 2,43 l water per dag, net onder je doel van 2,5 l; op 3 van de 5 dagen haalde je het doel.",
+   "Uitschieters: 15 december was de beste waterdag (3,58 l) en 18 december de laagste (1,0 l).",
+   "Alle 5 geregistreerde dagen waren alcoholvrij en je hield het op 1 koffie per dag.",
+   "Sport: er was geen sportdag in de laatste 14 dagen; de laatste dateert van 16 november (wandelen).",
+   "Conclusie: een goede basis voor water, alcohol en koffie; vul het logboek weer aan en voeg wat beweging toe, bijvoorbeeld een wandeling."
   ]
  },
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Sévérine",
-   "sub": "Vandaag: een soep van rode linzen, een wandeling in de Ardennen en een blik op Alentejo."
+   "sub": "Vandaag: koffietrends voor thuis, Griekenland in de winter en een wandeling bij Vielsalm."
   },
   "middag": {
    "titel": "Goeiemiddag Sévérine",
-   "sub": "Ontdek vandaag trends in koffie en wijn, plus citytrips met de trein."
+   "sub": "Ontdek winterzon in Europa, Rubens in Antwerpen en een soep van rode linzen."
   },
   "avond": {
    "titel": "Fijne avond Sévérine",
-   "sub": "Een rustig moment: je horoscoop en de wijsheid van vandaag wachten op je."
+   "sub": "Een rustig moment: je horoscoop en een boek dat de Goodreads Choice Awards won."
   },
   "nacht": {
    "titel": "Slaap rustig Sévérine",
@@ -265,134 +265,107 @@
   "Mad Mabel",
   "A Married Little Christmas",
   "We Burned So Bright",
-  "The Wolf and the Crown of Blood"
+  "The Wolf and the Crown of Blood",
+  "Mad Mabel"
  ],
  "boek": {
-  "titel": "The Wolf and the Crown of Blood",
-  "auteur": "Elizabeth May",
-  "samenvatting": "Prinses Bryony Devaliant is een 'anker': haar bloed houdt de sluier tussen goden en mensen in stand, en ze moet daarom om de veertien dagen sterven en worden teruggebracht. Wanneer onrust opduikt, stuurt de god van de stormen zijn huurmoordenaar, de Wolf, om haar definitief te doden. Tussen die twee ontstaat een verboden aantrekkingskracht die de grens tussen de werelden bedreigt. Een duistere romantasy geïnspireerd op Beauty and the Beast en Eros en Psyche.",
-  "waarom": "Een duistere, trage romantasy-vijandschap die je moeilijk loslaat.",
-  "sterren": "4.08",
-  "aantal": "19,782",
+  "titel": "Mad Mabel",
+  "auteur": "Sally Hepworth",
+  "samenvatting": "Elsie Mabel Fitzpatrick is 81, eigenzinnig en woont al zestig jaar in dezelfde straat in Melbourne. Wanneer een buurman dood wordt aangetroffen, komt haar verleden als 'Mad Mabel' weer boven en staat ze opnieuw in de schijnwerpers. Ze besluit haar eigen verhaal te vertellen, terwijl hoofdstukken uit haar kindertijd steeds meer onthullen.",
+  "waarom": "Winnaar van de Goodreads Choice Awards 2026 in de categorie Mystery & Thriller.",
+  "sterren": "4.37",
+  "aantal": "435.509",
   "bron": "Goodreads",
-  "url": "https://goodreads.com/book/show/231387291"
+  "url": "https://www.goodreads.com/book/show/239859448",
+  "isbn": "9781250284549"
  },
  "ontdek": [
   {
-   "label": "Portugal",
-   "titel": "Alentejo groeit uit tot hotspot voor luxehotels",
-   "samenvatting": "Euronews noemt nieuwe en vernieuwde adressen in Melides, Comporta en Ourique, en geeft een voorproefje van projecten in Évora en Monsaraz voor 2027. Een tip voor wie een rustige regio zoekt die verder gaat dan de Algarve.",
-   "bron": "Euronews",
-   "url": "https://www.euronews.com/travel/2026/06/26/how-portugals-alentejo-region-has-become-a-hotspot-for-luxury-hotel-openings"
-  },
-  {
-   "label": "Recept",
-   "titel": "Ottolenghi: rode-linzensoep met snijbiet",
-   "samenvatting": "Een plantaardige soep rond rode linzen en snijbiet, ideaal voor koude dagen en vol vezels en eiwitten.",
-   "bron": "Ottolenghi",
-   "url": "https://ottolenghi.co.uk/pages/recipes/red-lentil-chard-soup"
-  },
-  {
-   "label": "Wandelroute",
-   "titel": "Wandelen in het natuurpark van de Twee Ourthes",
-   "samenvatting": "Een wandelinspiratie in de Belgische Ardennen, rond de rivieren de Ourthe Occidentale en Orientale; ideaal voor een winterse dagtrip met de trein of auto.",
-   "bron": "Decathlon Outdoor",
-   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/natural-park-two-ourthes"
-  },
-  {
-   "label": "Mode",
-   "titel": "Dior lente/zomer 2027: schoonheid in de imperfecties van de natuur",
-   "samenvatting": "De Dior-show voor lente-zomer 2027 haalt zijn inspiratie bij de natuur en haar onvolkomenheden, volgens ELLE.",
-   "bron": "Elle",
-   "url": "https://www.elle.be/nl/440144-dior-lente-zomer-2027-review.html"
+   "label": "Citytrip",
+   "titel": "Winterzon in Europa: 12 bestemmingen om te ontsnappen aan de kou",
+   "samenvatting": "De ANWB zet twaalf Europese plekken op een rij waar je in de winter nog zon vindt, handig als inspiratie voor een korte vlucht vanaf Brussel, Charleroi of Eindhoven.",
+   "bron": "ANWB",
+   "url": "https://www.anwb.nl/vakantie/inspiratie/winterzon-in-europa"
   },
   {
    "label": "Koffietrend",
-   "titel": "World of Coffee Brussels 2026: de hoogtepunten",
-   "samenvatting": "Barista Magazine blikt terug op het koffiefestival in Brussel, met nieuws over specialty coffee, baristakampioenschappen en nieuwe spelers uit Europa.",
-   "bron": "Barista Magazine",
-   "url": "https://www.baristamagazine.com/highlights-from-world-of-coffee-brussels-2026-part-one/"
+   "titel": "Specialty-koffietrends om in de gaten te houden",
+   "samenvatting": "De Londense brander Climpson & Sons zet in zijn journal de specialty-koffietrends op een rij.",
+   "bron": "Climpson & Sons",
+   "url": "https://climpsonandsons.com/blogs/journal/2026-specialty-coffee-trends-to-watch"
   },
   {
-   "label": "Gezond leven",
-   "titel": "Meer vezels verlagen je bloeddruk, en misschien weten we nu waarom",
-   "samenvatting": "Nieuw onderzoek zoekt een verklaring voor het bloeddrukverlagende effect van vezelrijke voeding: een extra reden voor peulvruchten, groenten en volkoren granen.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm"
-  },
-  {
-   "label": "Wijntrend",
-   "titel": "Test-Aankoop proefde 24 alcoholvrije schuimwijnen",
-   "samenvatting": "De beste scoorde 86 punten (€8,99), de beste koop 77 punten (€3,99). De test bevat prijzen van €3,99 tot €13,29, handig voor wie het nieuwe jaar zonder alcohol inzet.",
-   "bron": "Test-Aankoop",
-   "url": "https://www.test-aankoop.be/wijn/schuimwijnen/nieuws/test-beste-alcoholvrije-schuimwijnen"
-  },
-  {
-   "label": "Citytrip",
-   "titel": "Citytrips met de trein in Europa",
-   "samenvatting": "Een overzicht van steden die je vanuit België comfortabel met de trein bereikt, ideaal voor een weekend zonder vliegtuig.",
-   "bron": "Your Little Black Book",
-   "url": "https://www.yourlittleblackbook.me/favourites/leuke-city-trips-met-trein/"
-  },
-  {
-   "label": "Recept",
-   "titel": "Ottolenghi: gestoofde kikkererwten met tamarinde en tomaat",
-   "samenvatting": "Een kruidige, volledig plantaardige stoofpot met kikkererwten, tamarinde en tomaat; lekker met volkorenbrood of granen.",
-   "bron": "Ottolenghi",
-   "url": "https://ottolenghi.co.uk/pages/recipes/tamarind-tomato-braised-chickpeas"
+   "label": "Griekenland",
+   "titel": "Griekenland in de winter: rustige eilanden en winterse gerechten",
+   "samenvatting": "Veel Griekse eilanden blijven open, met minder toeristen en rustigere sites. Tips: de paleizen van Knossos op Kreta, het Apollo-theater op Syros en het carnaval van Patras vanaf midden januari.",
+   "bron": "Ferryhopper",
+   "url": "https://www.ferryhopper.com/en/blog/featured/greece-autumn-winter-what-to-do"
   },
   {
    "label": "Antwerpen",
-   "titel": "KMSKA: Late chef-d'œuvre",
-   "samenvatting": "Het Koninklijk Museum voor Schone Kunsten Antwerpen (KMSKA) programmeert een activiteit rond late meesterwerken: een culturele tip voor tussen de feestdagen.",
-   "bron": "KMSKA",
-   "url": "https://www.kmska.be/en/event/kmska-late-chef-doeuvre"
+   "titel": "Antwerpen viert 450 jaar Rubens met een jaarprogramma in 2027",
+   "samenvatting": "Antwerpen herdenkt in 2027 de geboorte van Peter Paul Rubens 450 jaar geleden met een programma dat het hele jaar loopt.",
+   "bron": "TripByTrip",
+   "url": "https://tripbytrip.org/2026/11/12/antwerp-marks-450-years-since-the-birth-of-peter-paul-rubens-with-year-long-programme/"
   },
   {
-   "label": "Interieur",
-   "titel": "De groentrends voor 2027 en hoe je ze combineert",
-   "samenvatting": "Rodi zet de groentinten voor 2027 op een rij en toont hoe je ze in je interieur combineert.",
-   "bron": "Rodi",
-   "url": "https://www.rodi.nl/wonen/duurzaam/516493/dit-zijn-de-groentrends-voor-2027-en-zo-combineer-je-ze"
+   "label": "Gezond leven",
+   "titel": "Pinda's eten en je hersenen: wat 16 weken doet",
+   "samenvatting": "Onderzoekers van Maastricht University Medical Center lieten 31 gezonde ouderen 16 weken lang elke dag 60 gram ongezouten pinda's eten. Dat verbeterde de insulinegevoeligheid in hersengebieden die met geheugen te maken hebben.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/10/261030003001.htm"
   },
   {
-   "label": "Wonen",
-   "titel": "Wijzigingen in Mijn VerbouwPremie",
-   "samenvatting": "De Vlaamse overheid legt uit wat er verandert aan de renovatiepremie, handig als je dit jaar iets wil isoleren of verbouwen.",
-   "bron": "Vlaanderen.be",
-   "url": "https://www.vlaanderen.be/wonen-in-vlaanderen/nieuws/wijzigingen-mijn-verbouwpremie-vanaf-1-maart-2026"
+   "label": "Recept",
+   "titel": "Rode linzensoep met geroosterde kikkererwten en feta",
+   "samenvatting": "Een plantaardig-mediterrane soep: rode linzen als basis, afgewerkt met knapperig geroosterde kikkererwten en feta. Vult goed en past in de winter.",
+   "bron": "Libelle Lekker",
+   "url": "https://www.libelle-lekker.be/bekijk-recept/93527/rodelinzensoep-met-geroosterde-kikker-erwten-en-feta-1"
+  },
+  {
+   "label": "Koffietrend",
+   "titel": "Vijf koffietrends voor 2027: thuis wordt de nieuwe koffiebar",
+   "samenvatting": "Het artikel noemt de café-ervaring thuis, ijskoffie het hele jaar, stijlvolle koffiehoeken in de keuken, cocktailtechnieken in koffie en wellnesskoffie met extra ingrediënten als eiwit of probiotica.",
+   "bron": "Homes & Gardens",
+   "url": "https://www.homesandgardens.com/household/kitchen-appliances/home-coffee-trends-2027"
+  },
+  {
+   "label": "Wandelroute",
+   "titel": "Tien wandelingen rond Vielsalm in de Ardennen",
+   "samenvatting": "Rond Vielsalm vind je lussen van 4 tot 7,6 km, onder meer de canyon de Trôs Maret (7,1 km), de drie moerassen van Libert Farm (4,7 km) en een wandeling in La Gleize (5,2 km).",
+   "bron": "Decathlon Outdoor",
+   "url": "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-vielsalm"
+  },
+  {
+   "label": "Antwerpen",
+   "titel": "KMSKA maakt tentoonstellingen voor 2027 bekend, van Bruegel tot David Claerbout",
+   "samenvatting": "Het Koninklijk Museum voor Schone Kunsten Antwerpen kondigt zijn tentoonstellingsprogramma voor 2027 aan, met onder meer Bruegel en David Claerbout.",
+   "bron": "Brussels Times",
+   "url": "https://www.brusselstimes.com/2401870/antwerps-royal-museum-of-fine-arts-unveils-its-2027-programme"
+  },
+  {
+   "label": "Wijntrend",
+   "titel": "Dry January: alcoholvrij drinken groeit, maar vangt de krimp maar deels op",
+   "samenvatting": "Het artikel stelt dat de alcoholconsumptie in Nederland al jaren daalt en dat alcoholvrije alternatieven die daling slechts gedeeltelijk opvangen. Een mooi uitgangspunt voor wie in januari eens alcoholvrije wijn of bubbels wil proberen.",
+   "bron": "MT/Sprout",
+   "url": "https://mtsprout.nl/groei/businessmodellen/dry-january-alcoholconsumptie-alcoholvrij"
+  },
+  {
+   "label": "Mode",
+   "titel": "Welke modetrends van 2027 kun je nu al dragen?",
+   "samenvatting": "Een overzicht van de modetrends voor 2027 die je nu al kunt oppikken, zodat je je garderobe stap voor stap kunt vernieuwen.",
+   "bron": "Irish News",
+   "url": "https://www.irishnews.com/life/the-2027-fashion-trends-to-hop-on-now-T2HFU4GQRJMD5EQV3LH3G5AZOE/"
+  },
+  {
+   "label": "Griekenland",
+   "titel": "Griekse eilanden die je het hele jaar kunt bezoeken",
+   "samenvatting": "Kreta heeft twee internationale luchthavens en voorzieningen die het hele jaar open zijn, Lefkada hangt via een brug aan het vasteland en Evia ligt ongeveer een uur van Athene. Corfu heeft in de winter minder rechtstreekse vluchten.",
+   "bron": "Elxis",
+   "url": "https://elxis.com/nl/greek-islands-you-can-visit-year-round"
   }
  ],
  "ontdek_gebruikt": [
-  {
-   "datum": "2026-12-12",
-   "onderwerpen": [
-    "Citytrip",
-    "Gezond leven",
-    "Griekenland",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Portugal",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend"
-   ],
-   "urls": [
-    "https://www.revigorate.com/alentejo.html",
-    "https://www.plus.nl/recept/traybake-met-kikkererwten-r-ge0021",
-    "https://fashionunited.de/nachrichten/mode/trendbericht-fruhjahr-sommer-2027-eine-saison-der-polykrise-zwischen-genuss-schutz-und-der-leisen-ruckkehr-der-eleganz/2026052866943",
-    "https://www.baristamagazine.com/4-cool-cafes-in-antwerp-belgium/",
-    "https://www.myboutiquehotel.com/nl/hotel-greek-islands/",
-    "https://www.idealhome.co.uk/all-rooms/home-decor-trends-2027",
-    "https://www.thewinesociety.com/discover/explore/expertise/what-to-drink-in-2026/",
-    "https://www.elle.be/nl/389255-waarom-ben-ik-moe-winterdip-vermoeidheid.html",
-    "https://www.anwb.nl/wandelen/wandelroutes/winterwandeling",
-    "https://www.anwb.nl/kampioen/toplijst/kerststeden-europa",
-    "https://suitcasemag.com/sweet-nothings-a-road-trip-through-portugals-wild-west",
-    "https://nieuws.nl/zakelijk/hoe-we-de-donkere-dagen-doorkomen-zonder-winterdip"
-   ]
-  },
   {
    "datum": "2026-12-14",
    "onderwerpen": [
@@ -781,29 +754,57 @@
     "https://www.rodi.nl/wonen/duurzaam/516493/dit-zijn-de-groentrends-voor-2027-en-zo-combineer-je-ze",
     "https://www.vlaanderen.be/wonen-in-vlaanderen/nieuws/wijzigingen-mijn-verbouwpremie-vanaf-1-maart-2026"
    ]
+  },
+  {
+   "datum": "2026-12-27",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Griekenland",
+    "Koffietrend",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend"
+   ],
+   "urls": [
+    "https://www.anwb.nl/vakantie/inspiratie/winterzon-in-europa",
+    "https://climpsonandsons.com/blogs/journal/2026-specialty-coffee-trends-to-watch",
+    "https://www.ferryhopper.com/en/blog/featured/greece-autumn-winter-what-to-do",
+    "https://tripbytrip.org/2026/11/12/antwerp-marks-450-years-since-the-birth-of-peter-paul-rubens-with-year-long-programme/",
+    "https://www.sciencedaily.com/releases/2026/10/261030003001.htm",
+    "https://www.libelle-lekker.be/bekijk-recept/93527/rodelinzensoep-met-geroosterde-kikker-erwten-en-feta-1",
+    "https://www.homesandgardens.com/household/kitchen-appliances/home-coffee-trends-2027",
+    "https://www.decathlon-outdoor.com/nl-be/inspire/belgium/city-vielsalm",
+    "https://www.brusselstimes.com/2401870/antwerps-royal-museum-of-fine-arts-unveils-its-2027-programme",
+    "https://mtsprout.nl/groei/businessmodellen/dry-january-alcoholconsumptie-alcoholvrij",
+    "https://www.irishnews.com/life/the-2027-fashion-trends-to-hop-on-now-T2HFU4GQRJMD5EQV3LH3G5AZOE/",
+    "https://elxis.com/nl/greek-islands-you-can-visit-year-round"
+   ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Je energie is zacht maar helder. Neem vandaag de tijd om één ding af te werken voor je aan iets nieuws begint.",
-   "stier": "Een vertrouwde plek geeft je rust. Geniet van een eenvoudig moment en laat de drukte even liggen.",
-   "tweelingen": "Een gesprek brengt een leuk inzicht. Luister ook naar wat er tussen de regels gezegd wordt.",
-   "kreeft": "Thuis voelt vandaag extra warm aan. Een kleine attentie voor iemand dichtbij doet jou net zo goed.",
-   "leeuw": "Je straalt zonder moeite. Gun anderen ook de ruimte, dan wordt de dag nog gezelliger.",
-   "maagd": "Geen perfecte planning vandaag: laat wat los en kijk wat er vanzelf op je pad komt.",
-   "weegschaal": "Je vindt makkelijk de juiste toon. Een rustige wandeling helpt om je gedachten te ordenen.",
-   "schorpioen": "Je intuïtie is scherp. Vertrouw op je gevoel, maar neem de tijd voor je beslist.",
-   "boogschutter": "Een kleine uitstap of een nieuw idee maakt je blij. Houd de dag licht en nieuwsgierig.",
-   "steenbok": "Je hebt een goede grip op de dag. Gun jezelf een pauze met iets lekkers en warms.",
-   "waterman": "Je creativiteit komt op gang. Schrijf een idee op, ook als je het nog niet meteen gebruikt.",
-   "vissen": "Je voelt je zacht gestemd. Een moment van stilte of muziek geeft je de rust die je nodig hebt."
+   "ram": "Een rustige zondag past je goed. Kies één ding dat je echt wilt doen en laat de rest even rusten.",
+   "stier": "Je geniet vandaag van kleine, vertrouwde dingen. Een warme drank en een goed gesprek doen meer dan je denkt.",
+   "tweelingen": "Je hoofd zit vol ideeën. Schrijf ze op en laat ze even rijpen voor je er iets mee doet.",
+   "kreeft": "Thuis voelt vandaag extra zacht aan. Gun jezelf tijd om op te laden voor de week die komt.",
+   "leeuw": "Je straalt zonder veel moeite. Laat anderen meegenieten van je warmte, maar bewaar ook wat voor jezelf.",
+   "maagd": "Een kleine opruimactie brengt rust in je hoofd. Doe het op je eigen tempo en zonder druk.",
+   "weegschaal": "Je zoekt evenwicht tussen samen zijn en alleen zijn. Luister naar wat je op dit moment nodig hebt.",
+   "schorpioen": "Een stil moment geeft je helderheid. Wat je vandaag voelt, mag er gewoon zijn.",
+   "boogschutter": "Een wandeling in de frisse lucht zet je gedachten op een rij. Laat je benen kiezen waar je heen gaat.",
+   "steenbok": "Je plant graag vooruit, maar vandaag mag het zonder lijstje. Geniet van het moment zoals het komt.",
+   "waterman": "Een vriendelijk bericht van iemand die je een tijd niet sprak, kan je dag verhelderen. Geef zelf ook een seintje.",
+   "vissen": "Je gevoel is vandaag je beste kompas. Neem tijd voor muziek, een boek of gewoon even dromen."
   },
-  "bron": "Eigen rustige teksten voor 26 december (geen externe bron)"
+  "bron": "Eigen rustige teksten voor 27 december (geen externe bron)"
  },
  "quote": {
-  "tekst": "Let niet op de fouten van anderen, op wat zij deden of naliet; let op je eigen daden, op wat je zelf deed en naliet.",
-  "auteur": "Dhammapada",
-  "bron": "Dhammapada, vers 50 (vrij vertaald)"
+  "tekst": "Als je kunt helpen, help dan. Als je dat niet kunt, doe dan in elk geval geen kwaad.",
+  "auteur": "Dalai Lama",
+  "bron": "Veelgeciteerde uitspraak (vrij vertaald)"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -848,33 +849,34 @@
   "Een dwaas die zijn dwaasheid inziet,",
   "Beter dan duizend lege woorden is",
   "Druppel voor druppel wordt de kruik",
-  "Let niet op de fouten van"
+  "Let niet op de fouten van",
+  "Als je kunt helpen, help dan."
  ],
  "vandaag": [
   {
    "bron": "Samen",
-   "wanneer": "Za 26 dec, 14:30",
-   "wat": "Kerst bij Oma 🎄 (tot 21:30)"
-  },
-  {
-   "bron": "Samen",
-   "wanneer": "Zo 27 dec",
+   "wanneer": "Zo 27 – ma 28 dec",
    "wat": "Kerst Hasselt"
   },
   {
-   "bron": "Wereld",
-   "wanneer": "Wo 23 dec",
-   "wat": "Een tijdelijk kerstbestand tussen Oekraïne en Rusland, aangekondigd door president Trump, ging in op 23 december."
+   "bron": "Samen",
+   "wanneer": "Ma 28 dec, 10:00",
+   "wat": "Ida weg met oma"
   },
   {
    "bron": "Wereld",
-   "wanneer": "Do 24 dec",
-   "wat": "De VS en China verlengen hun handelsbestand met zes maanden."
+   "wanneer": "Za 26 dec",
+   "wat": "President Zelensky waarschuwt voor een 'massale aanval' van Rusland vóór het nieuwe jaar."
   },
   {
-   "bron": "België",
-   "wanneer": "Do 24 dec",
-   "wat": "OCAD waarschuwt voor een mogelijke aanslag tegen defensiebedrijven en verhoogt tijdelijk het dreigingsniveau."
+   "bron": "Wereld",
+   "wanneer": "Za 26 dec",
+   "wat": "Trump dreigt met militair ingrijpen in Cuba; het Amerikaanse leger verplaatst tankvliegtuigen naar Florida."
+  },
+  {
+   "bron": "Wereld",
+   "wanneer": "Za 26 dec",
+   "wat": "In Oostenrijk is het lawinegevaar groot na hevige sneeuwval: dorpen zijn geïsoleerd en wintersportgebieden gesloten."
   }
  ]
 }
