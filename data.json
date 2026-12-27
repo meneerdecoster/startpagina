@@ -1,50 +1,45 @@
 {
- "bijgewerkt": "2026-12-26T11:40:00+07:00",
+ "bijgewerkt": "2026-12-27T11:32:13+07:00",
  "huis": {
-  "kwh_vandaag": 7.7,
-  "pv_vandaag": 0.6,
-  "prijs_betaald": 0.2618,
-  "prijs_markt": 0.2741,
-  "besparing": -0.13,
-  "besparing_totaal": -1.3,
-  "laaduren_vandaag": "Goedkoopste nodige uren tussen 0 u en 6 u, tot 90%",
-  "oordeel": "De EMS-sturing was op 25 december in lijn met je regels: alle gelogde netlaadmomenten voldeden aan de voorwaarden (goedkope uren, SoC < 50%, forecast < 4 kWh, netladen toegestaan).",
-  "netladen": "Vannacht netladen om 03:00 (10% naar 13%) en om 04:00 vanaf 13%; dat laatste liep bij het nachtrapport nog door. Op 25 dec: 04:00 (29% naar 50%) en 06:09 (48% naar 90%).",
-  "rapport_datum": "2026-12-25",
+  "kwh_vandaag": 10.5,
+  "pv_vandaag": 1.0,
+  "prijs_betaald": 0.218,
+  "prijs_markt": 0.2207,
+  "besparing": -0.18,
+  "besparing_totaal": -1.47,
+  "laaduren_vandaag": "Goedkoopste uren om 3 u, 4 u, 5 u en 6 u (vanaf 13,5 ct); zon verwacht: 4,3 kWh",
+  "oordeel": "Alle netlaadbeurten van 26 december volgden de regels van de sturing.",
+  "netladen": "Vannacht netladen vanaf 02:00 (start op 10%); dat liep bij het nachtrapport nog door. Op 26 dec: 03:00 (10% naar 13%), 04:00 (13% naar 50%) en 06:55 (45% naar 46%).",
+  "rapport_datum": "2026-12-26",
   "start_datum": "2026-12-22",
   "laadbeurten": [
    {
-    "tijd": "03:00",
+    "tijd": "02:00",
     "soc_start": 10,
-    "soc_eind": 13
-   },
-   {
-    "tijd": "04:00",
-    "soc_start": 13,
     "soc_eind": null
    }
   ],
   "laatste_netladen": {
-   "datum": "2026-12-26",
-   "tijd": "04:00",
-   "soc_start": 13,
+   "datum": "2026-12-27",
+   "tijd": "02:00",
+   "soc_start": 10,
    "soc_eind": null
   }
  },
  "vandaag": [
   {
    "bron": "Samen",
-   "datum": "2026-12-26",
-   "tijd": "14:30",
-   "wanneer": "Za 26 dec, 14:30 (BE)",
-   "wat": "Kerst bij Oma tot 21:30"
-  },
-  {
-   "bron": "Samen",
    "datum": "2026-12-27",
    "tot": "2026-12-28",
    "wanneer": "Zo 27 – ma 28 dec",
    "wat": "Kerst Hasselt"
+  },
+  {
+   "bron": "Samen",
+   "datum": "2026-12-28",
+   "tijd": "10:00",
+   "wanneer": "Ma 28 dec, 10:00 (BE)",
+   "wat": "Ida weg met oma"
   }
  ],
  "markten": [
@@ -82,6 +77,13 @@
    "url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026"
   },
   {
+   "label": "Natuurkunde",
+   "titel": "Een dun laagje koolstofmoleculen bepaalt de richting van elektrische vonken",
+   "samenvatting": "Onderzoekers van ISTA ontdekten dat een uiterst dunne laag koolstofhoudende moleculen uit de omgeving bepaalt in welke richting lading tussen botsende deeltjes stroomt. Dat kan helpen verklaren hoe de eerste vonken ontstonden die mogelijk het leven op aarde op gang brachten.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm"
+  },
+  {
    "label": "Robotica",
    "titel": "Wielen-humanoïde Alpha haalt 222.000 taakuitvoeringen in fabrieken",
    "samenvatting": "Het Londense Humanoid zegt dat zijn Alpha-robots meer dan 222.000 keer een taak uitvoerden in drie fabrieksklussen. In een test bij Siemens haalde de robot 60 bakverplaatsingen per uur; een nieuwe generatie volgt begin 2027.",
@@ -89,11 +91,11 @@
    "url": "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027"
   },
   {
-   "label": "Fotonica",
-   "titel": "China synchroniseert 10.621 laserelementen in een wereldprimeur",
-   "samenvatting": "Onderzoekers van de National University of Defence Technology brachten 10.621 optische elementen in fase. De intensiteit door een pinhole ging gemiddeld 365 keer omhoog, al betekent dat geen evenredige winst in totaal laservermogen.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/science/china-10621-laser-elements-world-first"
+   "label": "Biotech",
+   "titel": "Onbekend stukje DNA blijkt een oorzaak van diabetes bij baby's",
+   "samenvatting": "Onderzoekers van de Universiteit van Exeter vonden dat mutaties in twee genen die functioneel RNA maken (RNU4ATAC en RNU6ATAC) ongeveer 800 andere genen verstoren. Dat geeft nieuwe aanknopingspunten voor onderzoek naar type 1-diabetes.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
   },
   {
    "label": "Ruimte",
@@ -101,13 +103,6 @@
    "samenvatting": "In NGC 4698, 55 miljoen lichtjaar ver, draait de kern haaks op de schijf. Dat komt waarschijnlijk door gas van buitenaf, mogelijk na een botsing met een kleiner stelsel; het centrale zwarte gat groeit ook actief.",
    "bron": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm"
-  },
-  {
-   "label": "Microscopie",
-   "titel": "Laser-draaikolkjes laten microscopische objecten in 3D draaien zonder aanraking",
-   "samenvatting": "Onderzoekers van het Karlsruhe Institute of Technology verwarmen met een snel scannende laser de vloeistof rond een staal, zodat spiraalstromen het object laten roteren. Dat opent de weg naar 3D-microscopie vanuit meerdere hoeken.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261211205707.htm"
   },
   {
    "label": "Materialen",
@@ -120,24 +115,24 @@
  "goednieuws": [
   {
    "label": "Gezondheid",
+   "titel": "Gen-bewerkte stamceltherapie voorkomt zware sikkelcelcrises bij jongeren",
+   "samenvatting": "In een belangrijke studie voorkwam een gen-bewerkte stamceltherapie ernstige sikkelcelcrises bij 49 jonge patiënten, meldt het bedrijf Beam met positieve resultaten.",
+   "bron": "Nature World News",
+   "url": "https://www.natureworldnews.com/articles/74512/20261215/base-edited-stem-cell-therapy-prevents-severe-sickle-cell-crises-49-young-patients.htm"
+  },
+  {
+   "label": "Gezondheid",
    "titel": "Een jaar sporten bijna halveert hartritmestoornissen",
    "samenvatting": "In een Noorse BMJ-studie met 295 patiënten daalde de tijd in boezemfibrillatie van 7,1% naar 3,9% (-45%) na een jaar begeleid en thuis bewegen, met minder ziekenhuisopnames.",
    "bron": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
   },
   {
-   "label": "Gezondheid",
-   "titel": "Darmbacteriën en de zenuw naar de hersenen: geheugenverlies omkeerbaar bij muizen",
-   "samenvatting": "Stanford- en Arc-onderzoekers zagen dat veroudering van de darmflora de vaguszenuw verstoort; bij oude muizen herstelde activeren daarvan het geheugen. Of dit ook bij mensen werkt, is nog niet bewezen.",
+   "label": "Dieren",
+   "titel": "Bijen krijgen met een ontbrekende voedingsstof veel meer broed",
+   "samenvatting": "Onderzoekers vonden zes sterolen die bijen normaal uit stuifmeel halen; een gistsupplement met die stoffen gaf tot 15 keer meer larven. Een verwant voer verlaagde in veldproeven de wintersterfte met ongeveer de helft.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm"
-  },
-  {
-   "label": "Gezondheid",
-   "titel": "Meer vezels verlagen je bloeddruk, en nu begrijpen we mogelijk waarom",
-   "samenvatting": "Nieuw onderzoek wijst een mechanisme aan achter het bloeddrukverlagende effect van vezelrijke voeding.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
   },
   {
    "label": "België",
@@ -163,26 +158,38 @@
  ],
  "sport": [
   {
+   "label": "Royal Antwerp FC",
+   "titel": "Antwerp-voorzitter Vandermeiren blikt terug op de overname",
+   "samenvatting": "Voorzitter Jacques Vandermeiren vertelt hoe de financiële problemen bij het vastgoedbedrijf van Paul Gheysens ook de club raakten. Dat leidde volgens hem tot de overname door Antwerpse ondernemers met Wouter Vandenhaute als hoofdaandeelhouder.",
+   "bron": "Voetbalkrant",
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-26/antwerp-voorzitter-jaecques-vandermeiren-dan-was-het-licht-helemaal-uitgegaan-bij-antwerp"
+  },
+  {
    "label": "Veldrijden",
    "titel": "Nieuwenhuis wint Azencross in Loenhout solo, Nys tweede",
    "samenvatting": "Joris Nieuwenhuis reed in Loenhout solo naar de zege en liet Thibau Nys achter zich; bij de vrouwen won Lucinda Brand.",
    "bron": "Cycling UpToDate",
    "url": "https://cyclinguptodate.com/cycling/results-azencross-loenhout-2026-joris-nieuwenhuis-and-lucinda-brand-come-away-victorious-against-nys-and-casasola"
-  },
-  {
-   "label": "Rode Duivels",
-   "titel": "Belgisch duel op kerstdag in de woestijn: Benteke tegen Faes",
-   "samenvatting": "In de UAE Pro League speelde Al-Wahda met ex-Duivel Christian Benteke (6 goals in 18 matchen) tegen Shabab Al-Ahli met verdediger Wout Faes.",
-   "bron": "Voetbalkrant",
-   "url": "https://voetbalkrant.com/nieuws/2026-12-25/opmerkelijk-belgisch-duel-op-kerstdag-in-de-woestijn"
   }
  ],
  "opkomend": [
   {
-   "titel": "20 debuutalbums uit 2026 die je niet mocht missen",
-   "samenvatting": "Dansende Beren zet twintig debuutplaten van dit jaar op een rij: een mooie gids om nieuwe namen te ontdekken.",
+   "titel": "De 30 beste Belgische singles van 2026",
+   "samenvatting": "Dansende Beren selecteert dertig Belgische singles van het jaar, op alfabetische volgorde, met onder meer Camille Yembe, Charlotte Adigéry & Bolis Pupul en Captain Kaiser.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/24/20-debuutalbums-uit-2026-die-je-niet-mocht-missen/"
+   "url": "https://www.dansendeberen.be/2026/12/23/de-30-beste-belgische-singles-van-2026/"
+  },
+  {
+   "titel": "Nieuwe single MASSE - 'Can't Cry'",
+   "samenvatting": "MASSE is het soloproject van PREKOWSKI-gitarist Wout Van Tieghem. 'Can't Cry' start als rustige singer-songwriter en barst halverwege open in rockgitaren; het debuutalbum Head Guiding volgt op 17 mei 2027.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/11/nieuwe-single-masse-cant-cry/"
+  },
+  {
+   "titel": "Debuutsingle Michiel Libberecht - 'Adrienne'",
+   "samenvatting": "Michiel Libberecht stelt zich voor met zijn debuutsingle 'Adrienne'.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/03/debuutsingle-michiel-libberecht-adrienne/"
   },
   {
    "titel": "Nieuwe single Kookaburra - 'Wanderer'",
@@ -197,36 +204,54 @@
    "url": "https://www.dansendeberen.be/2026/12/19/nieuwe-single-dressed-like-boys-berlin/"
   },
   {
-   "titel": "Nieuwe single Big Muffin' - 'Avelo'",
-   "samenvatting": "Big Muffin' lanceert 'Avelo'; op 29 januari staat de band in TRIX in Antwerpen.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/17/nieuwe-single-big-muffin-avelo/"
-  },
-  {
    "titel": "Nieuwe single RANT. - 'Red Pill'",
    "samenvatting": "RANT. brengt de nieuwe single 'Red Pill'.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/19/nieuwe-single-rant-red-pill/"
-  },
-  {
-   "titel": "Nieuwe single Eosine - 'Faust'",
-   "samenvatting": "Eosine komt met de nieuwe single 'Faust'.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/15/nieuwe-single-eosine-faust/"
   }
  ],
  "fire": [
+  {
+   "titel": "Hoe Belgische freelancers op hun eigen voorwaarden met pensioen kunnen",
+   "samenvatting": "Curvo bekijkt hoe zelfstandigen en freelancers in België hun pensioen zelf kunnen opbouwen, zonder te rekenen op enkel het wettelijk pensioen.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/how-belgian-freelancers-can-retire-on-their-own-terms"
+  },
+  {
+   "titel": "Van een vage zorg over je pensioen naar een concreet plan",
+   "samenvatting": "Een verhaal van Curvo over Rob, die zijn pensioenzorgen omzette in een concreet beleggingsplan.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/nl/verhalen/rob-van-pensioenzorgen-naar-concreet-plan"
+  },
+  {
+   "titel": "Hoe bereik je financiële vrijheid in België?",
+   "samenvatting": "Een gids over de stappen richting financiële vrijheid in België: sparen, beleggen en de Belgische fiscaliteit.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/article/financial-freedom-belgium"
+  },
+  {
+   "titel": "Hoeveel brengt pensioensparen echt op? ETF's versus pensioenspaarfondsen",
+   "samenvatting": "Test-Aankoop rekent na wat pensioensparen werkelijk oplevert en zet het naast beleggen in een wereld-ETF.",
+   "bron": "Test-Aankoop",
+   "url": "https://www.test-aankoop.be/invest/sparen/pensioensparen/artikels/pensioensparen-etf-langetermijnsparen-strategie"
+  },
+  {
+   "titel": "Stefan Willems over FIRE op VRT",
+   "samenvatting": "Spaarvarkens-oprichter Stefan Willems legt op VRT uit wat FIRE is en hoe Vlamingen er mee bezig zijn.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/stefan-willems-op-vrt-over-fire"
+  },
+  {
+   "titel": "Meerwaardebelasting in België: zo houd je het bij",
+   "samenvatting": "Een praktische gids over het bijhouden van je beleggingen voor de Belgische meerwaardebelasting.",
+   "bron": "De Belegger",
+   "url": "https://www.debelegger.nl/gids/meerwaardebelasting-belgie-beleggingen"
+  },
   {
    "titel": "ETF's of pensioensparen: wat levert meer op voor je pensioen?",
    "samenvatting": "Curvo simuleert tot je 65e: ongeveer €428.000 in een ETF tegenover €148.000 in een pensioenspaarfonds en €91.000 in tak 21, vooral door kosten, rendement en de eindbelasting.",
    "bron": "Curvo",
    "url": "https://curvo.eu/article/etf-vs-belgian-pension-saving"
-  },
-  {
-   "titel": "Pensioensparen in 2026: limiet en belastingvoordeel",
-   "samenvatting": "Je kan in 2026 tot €1.350 inleggen; 30% voordeel op de eerste €1.050 en 25% erboven, dus maximaal ongeveer €337,50 terug.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/belgian-pension-saving-guide"
   },
   {
    "titel": "Meerwaardebelasting: moet je voor 31 december nog verkopen?",
@@ -235,53 +260,13 @@
    "url": "https://www.test-aankoop.be/invest/beleggen/fiscaliteit-and-rechten/artikels/2026/12/meerwaardebelasting-beleggingen-verkopen-voor-jaareinde"
   },
   {
-   "titel": "Hoe FIRE'n in België",
-   "samenvatting": "Curvo legt uit hoe je in België financieel onafhankelijk raakt en vroeger stopt met werken.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/fire-financial-independence-retire-early-belgium"
-  },
-  {
-   "titel": "Financiële vrijheid bereiken in België",
-   "samenvatting": "Een Belgisch stappenplan naar financiële vrijheid met beleggen en fiscaliteit als uitgangspunt.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/financial-freedom-belgium"
-  },
-  {
-   "titel": "'Ik geloof dat FIRE haalbaar is voor Jan Modaal'",
-   "samenvatting": "Stefan Willems zegt dat FIRE begint bij je uitgaven onder controle houden en daarna extra inkomsten zoeken. Zijn motto: hard, maar ook slimmer werken.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
-  },
-  {
    "titel": "Zij gingen heel vroeg met pensioen: 'Het kan echt, ook met weinig geld'",
    "samenvatting": "Nieuwsuur sprak mensen die vroeg stopten: een ex-ondernemer die nu rondvliegt in een vliegtuigje, en een koppel dat zuinig leeft en elke uitgave in een spreadsheet bijhoudt. Het artikel dateert van 2019 maar blijft herkenbaar.",
    "bron": "NOS Nieuwsuur",
    "url": "https://nos.nl/nieuwsuur/artikel/2298130-zij-gingen-heel-vroeg-met-pensioen-het-kan-echt-ook-met-weinig-geld"
-  },
-  {
-   "titel": "Financieel onafhankelijk: hoeveel moet je sparen?",
-   "samenvatting": "Legt de regel van 25 en de 4%-regel uit en wijst op het risico van een beurscrash vlak na je pensioen. Tijdloos artikel uit 2020.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/financieel-onafhankelijk-hoeveel-sparen"
-  },
-  {
-   "titel": "Rentenieren in het buitenland met dividendaristocraten",
-   "samenvatting": "Interview met Patrick Verlee, FIRE-liefhebber die dividendinkomen wil laten opbouwen als vervanging van het Belgisch pensioen. Interview uit 2021.",
-   "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/interview-patrick-verlee-over-rentenieren-in-het-buitenland-en-dividendaristocraten"
   }
  ],
  "optredens": [
-  {
-   "datum": "2026-12-26",
-   "artiest": "Triggerfinger",
-   "titel": null,
-   "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": null,
-   "url": "https://www.deroma.be/nl/event/triggerfinger-12"
-  },
   {
    "datum": "2026-12-27",
    "artiest": "Triggerfinger",
@@ -1264,45 +1249,41 @@
   }
  ],
  "gezondheid": {
-  "streak": 44,
+  "streak": 45,
   "laatste": {
-   "datum": "2026-12-25",
-   "stappen": 147.0,
-   "slaap": 6.82,
-   "hrv": 38.0,
+   "datum": "2026-12-26",
+   "stappen": 4.0,
+   "slaap": null,
+   "hrv": 46.0,
    "rhr": null,
    "water": null,
    "sporttype": null,
-   "bedtijd": "22:25",
-   "opstaan": "05:18"
+   "bedtijd": null,
+   "opstaan": null
   },
   "week": {
-   "stappen": 9987.64,
-   "slaap": 6.93,
-   "hrv": 51.0,
-   "rhr": 50.08,
-   "water": 2.11,
-   "diep": 39.83,
-   "rem": 110.92,
+   "stappen": 10062.86,
+   "slaap": 6.91,
+   "hrv": 51.29,
+   "rhr": 50.25,
+   "water": 2.2,
+   "diep": 40.09,
+   "rem": 110.36,
    "dagen": 14,
-   "sportdagen": 1,
-   "alcoholvrij": 9,
-   "koffie": 1.46,
+   "sportdagen": 2,
+   "alcoholvrij": 8,
+   "koffie": 1.62,
    "stappen10k": 9,
    "water3l": 4
   },
   "jaar": {
-   "dagen": 107,
-   "sport_pct": 36,
+   "dagen": 108,
+   "sport_pct": 37,
    "water": 2.53,
-   "alcohol_week": 6.1
+   "alcohol_week": 6.2
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-12-12",
-     "v": 8500.0
-    },
     {
      "d": "2026-12-13",
      "v": 12000.0
@@ -1353,18 +1334,18 @@
     },
     {
      "d": "2026-12-25",
-     "v": 147.0
+     "v": 9696.0
     },
     {
      "d": "2026-12-26",
+     "v": 4.0
+    },
+    {
+     "d": "2026-12-27",
      "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-12",
-     "v": 7.16
-    },
     {
      "d": "2026-12-13",
      "v": 6.75
@@ -1420,13 +1401,13 @@
     {
      "d": "2026-12-26",
      "v": null
+    },
+    {
+     "d": "2026-12-27",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-12",
-     "v": 55.0
-    },
     {
      "d": "2026-12-13",
      "v": 49.0
@@ -1477,18 +1458,22 @@
     },
     {
      "d": "2026-12-25",
-     "v": 38.0
+     "v": 51.0
     },
     {
      "d": "2026-12-26",
+     "v": 46.0
+    },
+    {
+     "d": "2026-12-27",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "Slaap zakte van gemiddeld 7,2 naar 6,7 uur; 21 en 22 dec waren het kortst (5,2 en 5,6 u).",
-   "Water viel na de reis terug van ruim 2,5 naar zo'n 1,5 liter per dag, ver onder je doel van 3 liter.",
-   "Sinds thuiskomst staat bijna elke dag alcohol genoteerd; HRV bleef stabiel, maar daalde op 25 dec naar 38."
+   "Slaap zakte naar ±6,6 u, met een dieptepunt van 5,2 u na het café op 21 dec.",
+   "Stappen daalden van ±12.150 naar ±9.300 per dag nu de reisweek voorbij is.",
+   "HRV steeg wel (±53 tegenover ±49): rust na de reis doet blijkbaar deugd."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
