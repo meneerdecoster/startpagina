@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-28T13:34:51+00:00",
+ "bijgewerkt": "2026-12-28T14:31:51+00:00",
  "assets": {
   "Bitcoin": {
    "avg": 6.014188,
@@ -14,7 +14,7 @@
   },
   "Obligaties": {
    "avg": 4.944844,
-   "gewicht": 7.6
+   "gewicht": 7.5
   }
  },
  "prognose": {
@@ -26,8 +26,8 @@
     "leeftijd": 58.3,
     "maand": "2046-09",
     "doel_nominaal": 1790000.0,
-    "maand_nominaal": "2036-08",
-    "leeftijd_nominaal": 48.21
+    "maand_nominaal": "2036-07",
+    "leeftijd_nominaal": 48.13
    },
    "realistisch": {
     "rendement": 0.06,
