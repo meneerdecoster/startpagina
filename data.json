@@ -1,28 +1,33 @@
 {
- "bijgewerkt": "2026-12-27T11:32:13+07:00",
+ "bijgewerkt": "2026-12-28T11:35:35+07:00",
  "huis": {
-  "kwh_vandaag": 10.5,
-  "pv_vandaag": 1.0,
-  "prijs_betaald": 0.218,
-  "prijs_markt": 0.2207,
-  "besparing": -0.18,
-  "besparing_totaal": -1.47,
-  "laaduren_vandaag": "Goedkoopste uren om 3 u, 4 u, 5 u en 6 u (vanaf 13,5 ct); zon verwacht: 4,3 kWh",
-  "oordeel": "Alle netlaadbeurten van 26 december volgden de regels van de sturing.",
-  "netladen": "Vannacht netladen vanaf 02:00 (start op 10%); dat liep bij het nachtrapport nog door. Op 26 dec: 03:00 (10% naar 13%), 04:00 (13% naar 50%) en 06:55 (45% naar 46%).",
-  "rapport_datum": "2026-12-26",
+  "kwh_vandaag": 7.1,
+  "pv_vandaag": 4.0,
+  "prijs_betaald": 0.14,
+  "prijs_markt": 0.183,
+  "besparing": 0.09,
+  "besparing_totaal": -1.38,
+  "laaduren_vandaag": "Goedkoopste uren om 2 u, 3 u, 4 u en 5 u (vanaf 12,9 ct); zon verwacht: 2,7 kWh",
+  "oordeel": "Alle laadbeurten van 27 december volgden de regels van de sturing.",
+  "netladen": "Vannacht netladen vanaf 03:05 (60% naar 85% om 04:25); om 05:05 startte een nieuwe beurt op 84% die bij het nachtrapport nog doorliep. Op 27 dec laadde de batterij vooral 's nachts en 's ochtends tot 87-89%.",
+  "rapport_datum": "2026-12-27",
   "start_datum": "2026-12-22",
   "laadbeurten": [
    {
-    "tijd": "02:00",
-    "soc_start": 10,
+    "tijd": "03:05",
+    "soc_start": 60,
+    "soc_eind": 85
+   },
+   {
+    "tijd": "05:05",
+    "soc_start": 84,
     "soc_eind": null
    }
   ],
   "laatste_netladen": {
-   "datum": "2026-12-27",
-   "tijd": "02:00",
-   "soc_start": 10,
+   "datum": "2026-12-28",
+   "tijd": "05:05",
+   "soc_start": 84,
    "soc_eind": null
   }
  },
@@ -40,99 +45,111 @@
    "tijd": "10:00",
    "wanneer": "Ma 28 dec, 10:00 (BE)",
    "wat": "Ida weg met oma"
+  },
+  {
+   "bron": "ETF",
+   "datum": "2026-12-28",
+   "wanneer": "Ma 28 dec",
+   "wat": "Wall Street heropent na de kerstdagen; de markt rekent op een mogelijke Fed-renteverhoging in januari."
+  },
+  {
+   "bron": "Samen",
+   "datum": "2026-12-29",
+   "tijd": "09:00",
+   "wanneer": "Di 29 dec, 09:00 (BE)",
+   "wat": "Genk met familie Armand"
+  },
+  {
+   "bron": "Samen",
+   "datum": "2026-12-29",
+   "wanneer": "Di 29 dec",
+   "wat": "Mien jarig 🥳"
   }
  ],
  "markten": [
   {
-   "titel": "Wall Street sluit 23 december weer hoger: S&P 500 op 7.378",
-   "samenvatting": "De S&P 500 won 0,8% tot 7.378 punten, de Dow 0,7% tot 50.106 en de Nasdaq 1,1% tot 25.029. Een zesmaandelijkse verlenging van het Amerikaans-Chinese handelsbestand gaf de beurs extra steun. Goed voor je wereld-aandelen-ETF.",
-   "bron": "ABC News (AP)",
-   "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+   "titel": "Wall Street sluit kerstavond hoger: S&P 500 op 7.431",
+   "samenvatting": "Op 24 december won de S&P 500 0,7% tot 7.430,92, de Dow 0,9% tot 50.539 en de Nasdaq 0,6%. Meta en Alphabet trokken de beurs omhoog en de VS en China verlengden hun handelsbestand met zes maanden. Goed voor je wereld-aandelen-ETF.",
+   "bron": "Business Today",
+   "url": "https://www.businesstoday.com.my/2026/12/25/wall-street-gets-a-christmas-boost-from-megacap-stocks/"
   },
   {
-   "titel": "Bitcoin springt kerstavond 5% omhoog tot bijna $50.000",
-   "samenvatting": "Na de dunne handel rond de optie-expiratie klom bitcoin op kerstavond met meer dan 5% (ongeveer $2.600) naar bijna $50.000. Dat raakt rechtstreeks je bitcoinpositie.",
-   "bron": "TalkMarkets",
-   "url": "https://talkmarkets.com/article/christmas-eve-rally-sees-bitcoin-reclaim-50000-gold-climb-1"
+   "titel": "Bitcoin sluit kerst af rond $49.300, tweede kerst op rij lager",
+   "samenvatting": "Op 25 december schommelde bitcoin tussen $46.800 en $50.500 en noteerde rond $49.300, zo'n 43% lager dan een jaar eerder. Dunne handel, ETF-uitstroom en een zwakke macro-omgeving drukken, en december was een van de zwakste maanden sinds 2013. Raakt rechtstreeks je bitcoinpositie.",
+   "bron": "Crypto Briefing",
+   "url": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/"
+  },
+  {
+   "titel": "Zilver wint 2% tot $43,35, goud houdt $3.650 vast in dunne kerstmarkt",
+   "samenvatting": "Zilver steeg op 25 december met 2% tot ongeveer $43,35 per ounce en goud won 0,5% tot $3.650. Kern-PCE-inflatie staat op 3,4% en de markt geeft ruim 50% kans op een Fed-renteverhoging in januari. Dat raakt je zilverpositie en, via de rente, je obligatie-ETF.",
+   "bron": "USAGold",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
   },
   {
    "titel": "10-jaarsrente blijft boven 5%, markt rekent op renteverhoging Fed in januari",
    "samenvatting": "De Amerikaanse 10-jaarsrente sloot de week rond 5%, kern-PCE-inflatie staat op 3,4% (hoogste in drie jaar) en de markt geeft ongeveer 85% kans op een renteverhoging in januari. Dat weegt op je obligatie-ETF.",
    "bron": "GSI Exchange",
    "url": "https://gsiexchange.com/treasury-yields-hold-above-5-as-gold-slips-under-3-600/"
-  },
-  {
-   "titel": "Zilver wint 2,3% tot ruim $42,7 per ounce op kerstavond",
-   "samenvatting": "Zilver (januari-futures) steeg op 24 december 2,27% tot $42,76 per ounce, goud won 0,74% tot $3.645. Raakt je zilverpositie; de handel was dun door de feestdagen.",
-   "bron": "TalkMarkets",
-   "url": "https://talkmarkets.com/article/christmas-eve-rally-sees-bitcoin-reclaim-50000-gold-climb-1"
   }
  ],
  "tech": [
   {
-   "label": "Wiskunde × AI",
-   "titel": "Stanford-fysicus werkt met AI-model een theorie voor kwantumzwaartekracht uit",
-   "samenvatting": "Venkatesa Chandrasekaran stelt een theorie voor die een oneindig resultaat in een gravitonberekening vermijdt en de entropie van zwarte gaten reproduceert. Hij liep de bewijzen door met een OpenAI-model. Let op: het is een preprint die nog niet is gecontroleerd door vakgenoten.",
-   "bron": "The Quantum Insider",
-   "url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026"
-  },
-  {
-   "label": "Natuurkunde",
-   "titel": "Een dun laagje koolstofmoleculen bepaalt de richting van elektrische vonken",
-   "samenvatting": "Onderzoekers van ISTA ontdekten dat een uiterst dunne laag koolstofhoudende moleculen uit de omgeving bepaalt in welke richting lading tussen botsende deeltjes stroomt. Dat kan helpen verklaren hoe de eerste vonken ontstonden die mogelijk het leven op aarde op gang brachten.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm"
-  },
-  {
-   "label": "Robotica",
-   "titel": "Wielen-humanoïde Alpha haalt 222.000 taakuitvoeringen in fabrieken",
-   "samenvatting": "Het Londense Humanoid zegt dat zijn Alpha-robots meer dan 222.000 keer een taak uitvoerden in drie fabrieksklussen. In een test bij Siemens haalde de robot 60 bakverplaatsingen per uur; een nieuwe generatie volgt begin 2027.",
+   "label": "AI",
+   "titel": "Claude Opus 5.6 en Sonnet 5.6 uit: beter in beeld en bronnencontrole",
+   "samenvatting": "Anthropic bracht op 21 december nieuwe modellen uit met meer focus op vision, ruimtelijk redeneren en het controleren van bronnen, tegen dezelfde prijs als de vorige versie. Tegelijk komt er een bètafunctie die van een tekstbeschrijving een 3D-printbaar model maakt.",
    "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/ai-robotics/humanoid-robot-alpha-wheeled-2027"
+   "url": "https://interestingengineering.com/ai-robotics/anthropic-claude-opus-sonnet-5-6-models"
+  },
+  {
+   "label": "Chips",
+   "titel": "Chinese AI-chip met diamantlaag slurpt 3.000 watt",
+   "samenvatting": "Hygon toonde de DCU-4G, een AI-chip met een diamantlaag die de warmte verspreidt en ruim twee keer het vermogen van Nvidia's B300 trekt. Volgens de fabrikant haalt hij 42 tot 64% van de piekprestaties van die B300 en is hij nog niet breed verkrijgbaar.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/ai-robotics/china-ai-chip-diamond-cooling-hygon"
+  },
+  {
+   "label": "Energie",
+   "titel": "BYD-vrachtwagen laadt in 8 minuten van 10 naar 70%",
+   "samenvatting": "De nieuwe elektrische T5 van BYD werkt met 1.000 volt en een aangepaste Blade-accu en laadt volgens de fabrikant ook bij -20 °C snel op. Die cijfers komen van BYD zelf en zijn nog niet onafhankelijk getest.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/transportation/byd-eight-minute-flash-charging-t5-electric-truck"
+  },
+  {
+   "label": "Quantum",
+   "titel": "Quantumchip verwerkt 3.000 keer meer licht zonder op te warmen",
+   "samenvatting": "Chalmers-onderzoekers bevestigden een kristal aan een chip zodat warmte beter wegloopt. Vlak boven het absolute nulpunt halveerde dat de ruis sterk en kon de chip meer dan 3.000 keer zoveel optische energie aan, een stap naar bruikbare quantumnetwerken.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/science/chip-handles-light-effectively-quantum-network"
   },
   {
    "label": "Biotech",
-   "titel": "Onbekend stukje DNA blijkt een oorzaak van diabetes bij baby's",
-   "samenvatting": "Onderzoekers van de Universiteit van Exeter vonden dat mutaties in twee genen die functioneel RNA maken (RNU4ATAC en RNU6ATAC) ongeveer 800 andere genen verstoren. Dat geeft nieuwe aanknopingspunten voor onderzoek naar type 1-diabetes.",
+   "titel": "Levende computer van bacteriën rekent met veel minder middelen",
+   "samenvatting": "Onderzoekers van McGill bouwden een computer waarin vermenigvuldigende bacteriën veel wiskundige mogelijkheden tegelijk doorzoeken. Het is een aanvulling op gewone computers, mogelijk nuttig voor encryptie, biologie en AI.",
    "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261215225744.htm"
+   "url": "https://sciencedaily.com/releases/2026/12/261218221246.htm"
   },
   {
-   "label": "Ruimte",
-   "titel": "Hubble ziet sterrenstelsel waarvan het centrum zijwaarts draait",
-   "samenvatting": "In NGC 4698, 55 miljoen lichtjaar ver, draait de kern haaks op de schijf. Dat komt waarschijnlijk door gas van buitenaf, mogelijk na een botsing met een kleiner stelsel; het centrale zwarte gat groeit ook actief.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm"
-  },
-  {
-   "label": "Materialen",
-   "titel": "Zeldzame aardmetalen halen uit rode modder, het afval van aluminiumproductie",
-   "samenvatting": "Een gerichte aanpassing van het Bayer-proces haalt zeldzame aardmetalen, scandium en gallium uit rode modder, in zuivere stromen. Een stap richting recyclage van kritieke grondstoffen.",
-   "bron": "BrightSurf",
-   "url": "https://www.brightsurf.com/news/12DQM6E1/bayer-process-primes-red-mud-for-selective-rare-earth-mineral-extraction.html"
+   "label": "Bouw",
+   "titel": "China toont tunnelboormachine van 13 meter breed met ingebouwde 'dokter'",
+   "samenvatting": "De hardrock-boormachine Pobi heeft een zelfontwikkeld hoofdlager van zo'n 7,6 meter en sensoren die de gezondheid van de machine volgen. De eerste praktijktest staat gepland op een snelweg in Jiangxi.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/innovation/china-largest-tunnel-boring-machine"
   }
  ],
  "goednieuws": [
   {
    "label": "Gezondheid",
-   "titel": "Gen-bewerkte stamceltherapie voorkomt zware sikkelcelcrises bij jongeren",
-   "samenvatting": "In een belangrijke studie voorkwam een gen-bewerkte stamceltherapie ernstige sikkelcelcrises bij 49 jonge patiënten, meldt het bedrijf Beam met positieve resultaten.",
-   "bron": "Nature World News",
-   "url": "https://www.natureworldnews.com/articles/74512/20261215/base-edited-stem-cell-therapy-prevents-severe-sickle-cell-crises-49-young-patients.htm"
+   "titel": "Nieuwe stooltest spoort 90% van de darmkankers op",
+   "samenvatting": "Onderzoekers uit Genève ontwikkelden met machine learning een test op bacteriën in een ontlastingsstaal. Ze haalt 90% tegenover 94% bij een colonoscopie en kan een goedkopere eerste screening worden; een klinische studie wordt voorbereid.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
   },
   {
-   "label": "Gezondheid",
-   "titel": "Een jaar sporten bijna halveert hartritmestoornissen",
-   "samenvatting": "In een Noorse BMJ-studie met 295 patiënten daalde de tijd in boezemfibrillatie van 7,1% naar 3,9% (-45%) na een jaar begeleid en thuis bewegen, met minder ziekenhuisopnames.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
-  },
-  {
-   "label": "Dieren",
-   "titel": "Bijen krijgen met een ontbrekende voedingsstof veel meer broed",
-   "samenvatting": "Onderzoekers vonden zes sterolen die bijen normaal uit stuifmeel halen; een gistsupplement met die stoffen gaf tot 15 keer meer larven. Een verwant voer verlaagde in veldproeven de wintersterfte met ongeveer de helft.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+   "label": "Klimaat",
+   "titel": "Oud cement in 60 seconden weer bruikbaar",
+   "samenvatting": "Rice University gebruikt flitsverhitting om afbraakcement te herbruiken. Volgens modellen scheelt dat zo'n 60% broeikasgassen, maar het moet nog buiten het lab bewezen worden.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/innovation/demolition-waste-turn-into-reusable-cement"
   },
   {
    "label": "België",
@@ -142,11 +159,11 @@
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/kerstfeest-kwetsbare-gezinnen-collection-hotel-gent/"
   },
   {
-   "label": "Wetenschap",
-   "titel": "Gewoon hout omgevormd tot een doorzichtig, buigzaam supermateriaal",
-   "samenvatting": "Onderzoekers maakten van gewoon hout een transparant en flexibel materiaal dat volgens het bericht kan wedijveren met aluminium. Een mogelijk duurzaam alternatief voor glas en plastic.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+   "label": "Gezondheid",
+   "titel": "Gen-bewerkte stamceltherapie voorkomt zware sikkelcelcrises bij jongeren",
+   "samenvatting": "In een belangrijke studie voorkwam een gen-bewerkte stamceltherapie ernstige sikkelcelcrises bij 49 jonge patiënten, meldt het bedrijf Beam met positieve resultaten.",
+   "bron": "Nature World News",
+   "url": "https://www.natureworldnews.com/articles/74512/20261215/base-edited-stem-cell-therapy-prevents-severe-sickle-cell-crises-49-young-patients.htm"
   },
   {
    "label": "Natuur",
@@ -154,104 +171,105 @@
    "samenvatting": "In Manitoba (Canada) vonden onderzoekers twee zeldzame bijensoorten in het reservaat waar bizons voor gevarieerde habitats zorgen.",
    "bron": "Positive News",
    "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+  },
+  {
+   "label": "Dieren",
+   "titel": "Bijen krijgen met een ontbrekende voedingsstof veel meer broed",
+   "samenvatting": "Onderzoekers vonden zes sterolen die bijen normaal uit stuifmeel halen; een gistsupplement met die stoffen gaf tot 15 keer meer larven. Een verwant voer verlaagde in veldproeven de wintersterfte met ongeveer de helft.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
   }
  ],
  "sport": [
+  {
+   "label": "Rode Duivels",
+   "titel": "Valencia mikt op twee Rode Duivels",
+   "samenvatting": "Valencia wil in de winter Dodi Lukébakio (Benfica, vraagprijs rond 20 miljoen) en Johan Bakayoko (Leipzig) halen. Bakayoko lijkt financieel haalbaarder.",
+   "bron": "Voetbalkrant",
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-27/rode-duivels-komen-in-aanmerking-voor-dezelfde-transfer-een-groot-probleem"
+  },
   {
    "label": "Royal Antwerp FC",
    "titel": "Antwerp-voorzitter Vandermeiren blikt terug op de overname",
    "samenvatting": "Voorzitter Jacques Vandermeiren vertelt hoe de financiële problemen bij het vastgoedbedrijf van Paul Gheysens ook de club raakten. Dat leidde volgens hem tot de overname door Antwerpse ondernemers met Wouter Vandenhaute als hoofdaandeelhouder.",
    "bron": "Voetbalkrant",
    "url": "https://www.voetbalkrant.com/nieuws/2026-12-26/antwerp-voorzitter-jaecques-vandermeiren-dan-was-het-licht-helemaal-uitgegaan-bij-antwerp"
-  },
-  {
-   "label": "Veldrijden",
-   "titel": "Nieuwenhuis wint Azencross in Loenhout solo, Nys tweede",
-   "samenvatting": "Joris Nieuwenhuis reed in Loenhout solo naar de zege en liet Thibau Nys achter zich; bij de vrouwen won Lucinda Brand.",
-   "bron": "Cycling UpToDate",
-   "url": "https://cyclinguptodate.com/cycling/results-azencross-loenhout-2026-joris-nieuwenhuis-and-lucinda-brand-come-away-victorious-against-nys-and-casasola"
   }
  ],
  "opkomend": [
   {
-   "titel": "De 30 beste Belgische singles van 2026",
-   "samenvatting": "Dansende Beren selecteert dertig Belgische singles van het jaar, op alfabetische volgorde, met onder meer Camille Yembe, Charlotte Adigéry & Bolis Pupul en Captain Kaiser.",
+   "titel": "Nieuwe single Dr. Sure's Unusual Practice - '22.000 Kids'",
+   "samenvatting": "Dansende Beren pikte op 22 december de nieuwe single '22.000 Kids' van Dr. Sure's Unusual Practice op, een tip voor wie de scène volgt.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/23/de-30-beste-belgische-singles-van-2026/"
+   "url": "https://www.dansendeberen.be/2026/12/22/nieuwe-single-dr-sure-unusual-practice-22000-kids/"
   },
   {
-   "titel": "Nieuwe single MASSE - 'Can't Cry'",
-   "samenvatting": "MASSE is het soloproject van PREKOWSKI-gitarist Wout Van Tieghem. 'Can't Cry' start als rustige singer-songwriter en barst halverwege open in rockgitaren; het debuutalbum Head Guiding volgt op 17 mei 2027.",
+   "titel": "Nieuwe single Petey USA - 'Lighthouse'",
+   "samenvatting": "Op 23 december verscheen 'Lighthouse', de nieuwe single van Petey USA, een van de jongste aanwinsten in de nieuwe-singleslijst van Dansende Beren.",
    "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/11/nieuwe-single-masse-cant-cry/"
-  },
-  {
-   "titel": "Debuutsingle Michiel Libberecht - 'Adrienne'",
-   "samenvatting": "Michiel Libberecht stelt zich voor met zijn debuutsingle 'Adrienne'.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/03/debuutsingle-michiel-libberecht-adrienne/"
+   "url": "https://www.dansendeberen.be/2026/12/23/nieuwe-single-petey-usa-lighthouse/"
   },
   {
    "titel": "Nieuwe single Kookaburra - 'Wanderer'",
-   "samenvatting": "Kookaburra brengt op kerstdag de nieuwe single 'Wanderer' uit.",
+   "samenvatting": "Kookaburra bracht op 25 december 'Wanderer' uit.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/25/nieuwe-single-kookaburra-wanderer/"
+  },
+  {
+   "titel": "Nieuwe single How Much Art - 'How Much Art (II)'",
+   "samenvatting": "How Much Art komt op 22 december met een tweede deel van zijn titelnummer.",
+   "bron": "Dansende Beren",
+   "url": "https://www.dansendeberen.be/2026/12/22/nieuwe-single-how-much-art-how-much-art-ii/"
   },
   {
    "titel": "Nieuwe single Dressed Like Boys - 'Berlin'",
    "samenvatting": "Dressed Like Boys kondigt zich aan met de nieuwe single 'Berlin'.",
    "bron": "Dansende Beren",
    "url": "https://www.dansendeberen.be/2026/12/19/nieuwe-single-dressed-like-boys-berlin/"
-  },
-  {
-   "titel": "Nieuwe single RANT. - 'Red Pill'",
-   "samenvatting": "RANT. brengt de nieuwe single 'Red Pill'.",
-   "bron": "Dansende Beren",
-   "url": "https://www.dansendeberen.be/2026/12/19/nieuwe-single-rant-red-pill/"
   }
  ],
  "fire": [
   {
-   "titel": "Hoe Belgische freelancers op hun eigen voorwaarden met pensioen kunnen",
-   "samenvatting": "Curvo bekijkt hoe zelfstandigen en freelancers in België hun pensioen zelf kunnen opbouwen, zonder te rekenen op enkel het wettelijk pensioen.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/how-belgian-freelancers-can-retire-on-their-own-terms"
+   "titel": "Financiële onafhankelijkheid en vroeg met pensioen: een gids",
+   "samenvatting": "Saxo legt uit hoe FIRE werkt: spaarquote, beleggen en de 4%-regel als vertrekpunt om te berekenen hoeveel kapitaal je nodig hebt.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/learn/guides/trading-strategies/financial-independence-retire-early-fire-a-guide"
   },
   {
-   "titel": "Van een vage zorg over je pensioen naar een concreet plan",
-   "samenvatting": "Een verhaal van Curvo over Rob, die zijn pensioenzorgen omzette in een concreet beleggingsplan.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/nl/verhalen/rob-van-pensioenzorgen-naar-concreet-plan"
+   "titel": "Vroeg met pensioen: een complete gids om vooruit te plannen",
+   "samenvatting": "Een stappenplan van Saxo om vervroegd te stoppen met werken, van budget en buffers tot beleggen en het overbruggen van de jaren tot je wettelijk pensioen.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-early-a-complete-guide-to-planning-ahead"
   },
   {
-   "titel": "Hoe bereik je financiële vrijheid in België?",
-   "samenvatting": "Een gids over de stappen richting financiële vrijheid in België: sparen, beleggen en de Belgische fiscaliteit.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/financial-freedom-belgium"
-  },
-  {
-   "titel": "Hoeveel brengt pensioensparen echt op? ETF's versus pensioenspaarfondsen",
-   "samenvatting": "Test-Aankoop rekent na wat pensioensparen werkelijk oplevert en zet het naast beleggen in een wereld-ETF.",
-   "bron": "Test-Aankoop",
-   "url": "https://www.test-aankoop.be/invest/sparen/pensioensparen/artikels/pensioensparen-etf-langetermijnsparen-strategie"
-  },
-  {
-   "titel": "Stefan Willems over FIRE op VRT",
-   "samenvatting": "Spaarvarkens-oprichter Stefan Willems legt op VRT uit wat FIRE is en hoe Vlamingen er mee bezig zijn.",
+   "titel": "F.I.R.E. en het belang van je spaarpercentage",
+   "samenvatting": "Op Spaarvarkens lees je waarom je spaarpercentage zwaarder doorweegt dan je rendement als je sneller financieel onafhankelijk wil worden.",
    "bron": "Spaarvarkens",
-   "url": "https://spaarvarkens.be/stefan-willems-op-vrt-over-fire"
+   "url": "https://spaarvarkens.be/f-i-r-e-en-het-belang-van-je-spaarpercentage"
   },
   {
-   "titel": "Meerwaardebelasting in België: zo houd je het bij",
-   "samenvatting": "Een praktische gids over het bijhouden van je beleggingen voor de Belgische meerwaardebelasting.",
-   "bron": "De Belegger",
-   "url": "https://www.debelegger.nl/gids/meerwaardebelasting-belgie-beleggingen"
+   "titel": "“Ik geloof dat FIRE haalbaar is voor Jan Modaal”",
+   "samenvatting": "Een gesprek op Spaarvarkens over of je FIRE ook met een gewoon loon kan halen, en wat dat vraagt qua keuzes.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/ik-geloof-dat-fire-haalbaar-is-voor-jan-modaal"
   },
   {
-   "titel": "ETF's of pensioensparen: wat levert meer op voor je pensioen?",
-   "samenvatting": "Curvo simuleert tot je 65e: ongeveer €428.000 in een ETF tegenover €148.000 in een pensioenspaarfonds en €91.000 in tak 21, vooral door kosten, rendement en de eindbelasting.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/article/etf-vs-belgian-pension-saving"
+   "titel": "Rentenieren in het buitenland en dividendaristocraten: interview met Patrick Verlee",
+   "samenvatting": "Patrick Verlee vertelt over rentenieren in het buitenland en over beleggen in dividendaristocraten.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/interview-patrick-verlee-over-rentenieren-in-het-buitenland-en-dividendaristocraten"
+  },
+  {
+   "titel": "Waarom werken we? Financiële onafhankelijkheid begint bij jou",
+   "samenvatting": "Een bezinning op Spaarvarkens over wat werk je oplevert en hoe je eigen definitie van financiële vrijheid de rest bepaalt.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/waarom-werken-we-financiele-onafhankelijkheid-begint-bij-jou"
+  },
+  {
+   "titel": "Het wettelijk pensioen is een piramidespel",
+   "samenvatting": "Een opiniestuk op Spaarvarkens over de houdbaarheid van het wettelijk pensioen en waarom zelf sparen en beleggen belangrijker wordt.",
+   "bron": "Spaarvarkens",
+   "url": "https://spaarvarkens.be/het-wettelijk-pensioen-is-een-piramidespel-en-een-probleem-dat-dient-aangepakt-te-worden"
   },
   {
    "titel": "Meerwaardebelasting: moet je voor 31 december nog verkopen?",
@@ -267,16 +285,6 @@
   }
  ],
  "optredens": [
-  {
-   "datum": "2026-12-27",
-   "artiest": "Triggerfinger",
-   "titel": "Extra concert (ook 26 dec)",
-   "soort": "muziek",
-   "zaal": "De Roma (Borgerhout)",
-   "uur": "20:00",
-   "status": null,
-   "url": "https://www.deroma.be/nl/event/triggerfinger-15"
-  },
   {
    "datum": "2026-12-28",
    "artiest": "Morrissey",
@@ -1249,7 +1257,7 @@
   }
  ],
  "gezondheid": {
-  "streak": 45,
+  "streak": 0,
   "laatste": {
    "datum": "2026-12-26",
    "stappen": 4.0,
@@ -1262,19 +1270,19 @@
    "opstaan": null
   },
   "week": {
-   "stappen": 10062.86,
-   "slaap": 6.91,
-   "hrv": 51.29,
-   "rhr": 50.25,
-   "water": 2.2,
-   "diep": 40.09,
-   "rem": 110.36,
-   "dagen": 14,
+   "stappen": 9913.85,
+   "slaap": 6.92,
+   "hrv": 51.46,
+   "rhr": 50.45,
+   "water": 2.11,
+   "diep": 41.0,
+   "rem": 112.1,
+   "dagen": 13,
    "sportdagen": 2,
-   "alcoholvrij": 8,
-   "koffie": 1.62,
-   "stappen10k": 9,
-   "water3l": 4
+   "alcoholvrij": 7,
+   "koffie": 1.67,
+   "stappen10k": 8,
+   "water3l": 3
   },
   "jaar": {
    "dagen": 108,
@@ -1284,10 +1292,6 @@
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-12-13",
-     "v": 12000.0
-    },
     {
      "d": "2026-12-14",
      "v": 11000.0
@@ -1343,13 +1347,13 @@
     {
      "d": "2026-12-27",
      "v": null
+    },
+    {
+     "d": "2026-12-28",
+     "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-13",
-     "v": 6.75
-    },
     {
      "d": "2026-12-14",
      "v": 8.18
@@ -1405,13 +1409,13 @@
     {
      "d": "2026-12-27",
      "v": null
+    },
+    {
+     "d": "2026-12-28",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-13",
-     "v": 49.0
-    },
     {
      "d": "2026-12-14",
      "v": 43.0
@@ -1467,13 +1471,17 @@
     {
      "d": "2026-12-27",
      "v": null
+    },
+    {
+     "d": "2026-12-28",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Slaap zakte naar ±6,6 u, met een dieptepunt van 5,2 u na het café op 21 dec.",
-   "Stappen daalden van ±12.150 naar ±9.300 per dag nu de reisweek voorbij is.",
-   "HRV steeg wel (±53 tegenover ±49): rust na de reis doet blijkbaar deugd."
+   "Slaap schommelde: twee korte nachten (±5,4 u), daarna 8,3 u op 24 dec.",
+   "HRV zakte van de piek van 72 (20 dec) naar ±46–51.",
+   "Stappen lagen vóór kerst rond 10.000; sinds 26 dec ontbreken ze, dus even invullen."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
