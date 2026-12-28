@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27T11:32:13+07:00",
+ "bijgewerkt": "2026-12-28T11:41:32+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -47,204 +47,216 @@
   "Kazachstan",
   "Jordanië",
   "Portugal",
-  "Kroatië"
+  "Kroatië",
+  "Zuid-Korea"
  ],
  "nieuws": [
+  {
+   "titel": "Nieuwswekker: witte kerst in Australië en een kerstboom in de ruimte",
+   "samenvatting": "In de Nieuwswekker gaat het over een witte kerst in Australië en over een kerstboom in de ruimte.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2645300"
+  },
+  {
+   "titel": "Bhenud viert kerst met een Nederlands gezin",
+   "samenvatting": "Bhenud kwam uit Iran naar Nederland. Hij vierde kerst met een gezin uit de buurt, dat zijn buddy is: ze spreken elke week af om samen iets leuks te doen.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2645417"
+  },
+  {
+   "titel": "Eerste beelden van de Zelda-film",
+   "samenvatting": "Er komt een bioscoopfilm over het spel The Legend of Zelda. Nu zijn de eerste stukjes te zien.",
+   "bron": "NOS Jeugdjournaal",
+   "url": "https://jeugdjournaal.nl/l/2645132"
+  },
   {
    "titel": "NASA deelt foto van een 'kerstboom-sterrenstelsel'",
    "samenvatting": "NASA deelde op eerste kerstdag een foto van een sterrenstelsel dat op een kerstboom lijkt. Het staat ongeveer 2.500 lichtjaar van de aarde en heeft groene wolken en kleurige puntjes als kerstlichtjes.",
    "bron": "NOS Jeugdjournaal",
    "url": "https://jeugdjournaal.nl/l/2645301"
-  },
-  {
-   "titel": "Jens maakt de eindstand van Serious Request bekend",
-   "samenvatting": "Jens kreeg vorig jaar op kerstavond brandwonden. Nu maakte hij de eindstand van Serious Request bekend en liep hij zelf 125 kilometer voor het Brandwondencentrum.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645257"
-  },
-  {
-   "titel": "Gesmokkelde papegaaieneieren zijn uitgekomen",
-   "samenvatting": "Bijna alle gesmokkelde papegaaieneieren uit Nicaragua zijn uitgekomen. De jonge vogels worden nu verzorgd in een speciale opvang.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645320"
-  },
-  {
-   "titel": "Politie vindt voedsel dat 14 jaar over datum is in Duitse supermarkt",
-   "samenvatting": "In een supermarkt in Duisburg vond de politie ongeveer 250 producten die te oud waren, vooral blikken groenten. Eén ding was zelfs 14 jaar over datum. De winkel mocht weer open nadat het weggegooid was.",
-   "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645326"
   }
  ],
  "dieren": [
   {
-   "titel": "Babydieren: 8 minuten vol schattigheid",
+   "titel": "Aww: schattige eendenkuikens",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=3Rf0dIk_Eec",
+   "url": "https://www.youtube.com/watch?v=Ic7-EVuh8is",
    "soort": "video"
   },
   {
-   "titel": "Babyolifant, jonge poema en beer spelen",
+   "titel": "Otter leert haar jong zwemmen",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=SNilQ5qeVWU",
+   "url": "https://www.youtube.com/watch?v=A4Eckn9KX1E",
    "soort": "video"
   },
   {
-   "titel": "Schattige babydieren in 4K",
+   "titel": "Babycapibara's zijn zo lief",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=RhOwyHWGqWg",
+   "url": "https://www.youtube.com/watch?v=WsLksFWOrpc",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-27",
-  "naam": "Kroatië",
-  "hoofdstad": "Zagreb",
-  "vlag": "🇭🇷",
-  "iso2": "hr",
-  "iso": "191",
-  "lat": 45.1,
-  "lon": 15.2,
-  "inwoners": "ongeveer 3,9 miljoen",
+  "datum": "2026-12-28",
+  "naam": "Zuid-Korea",
+  "hoofdstad": "Seoul",
+  "vlag": "🇰🇷",
+  "iso2": "kr",
+  "iso": "410",
+  "lat": 36.5,
+  "lon": 127.8,
+  "inwoners": "ongeveer 51 miljoen",
   "weetjes": [
-   "Kroatië ligt aan de Adriatische Zee en heeft meer dan duizend eilanden.",
-   "De dalmatiër, de hond met de zwarte vlekjes, komt uit de streek Dalmatië in Kroatië.",
-   "Kroatië grenst aan Slovenië, Hongarije, Servië, Bosnië en Herzegovina en Montenegro."
+   "In Zuid-Korea eet je vaak kimchi: groenten die zijn ingemaakt met pittige kruiden.",
+   "De snelle KTX-trein rijdt er met zo'n 300 kilometer per uur.",
+   "Het land ligt op een schiereiland; het enige buurland over land is Noord-Korea."
   ]
  },
  "raadsel": {
-  "vraag": "Welk woord wordt korter als je er twee letters aan toevoegt?",
-  "oplossing": "Kort",
-  "uitleg": "Kort plus de letters 'er' wordt 'korter'. Dat is het woord dat kleiner in lengte betekent.",
+  "vraag": "Wat heeft een rug en bladzijden maar kan niet lopen?",
+  "oplossing": "Een boek",
+  "uitleg": "Een boek heeft een rug (waar de bladzijden aan vastzitten) en bladzijden, maar het blijft op zijn plek liggen.",
   "opties": [
-   "Kort",
-   "Lang",
-   "Klein"
+   "Een boek",
+   "Een stoel",
+   "Een krant"
   ]
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille - Magie (officiële videoclip)",
-   "samenvatting": "Een officiële clip van Camille om naar te kijken.",
+   "titel": "Camille - Isabella (officiële videoclip)",
+   "samenvatting": "Kijk en luister mee naar deze clip van Camille.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=OBGMb_Mw79c",
-   "video": "https://www.youtube.com/watch?v=OBGMb_Mw79c"
+   "url": "https://www.youtube.com/watch?v=Ju4o4_zpVTA",
+   "video": "https://www.youtube.com/watch?v=Ju4o4_zpVTA"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs en Meau live met 'Het Midden'",
-   "samenvatting": "Een live-optreden van Pommelien Thijs samen met Meau.",
+   "titel": "Pommelien Thijs - ZILVER (officiële video)",
+   "samenvatting": "Kijk en luister mee naar deze clip van Pommelien Thijs.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=V1lDB6JMAjA",
-   "video": "https://www.youtube.com/watch?v=V1lDB6JMAjA"
+   "url": "https://www.youtube.com/watch?v=zPwa5uW01oY",
+   "video": "https://www.youtube.com/watch?v=zPwa5uW01oY"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Roxy Dekker - GO BESTFRIEND (officiële video)",
-   "samenvatting": "Een officiële clip van Roxy Dekker om naar te kijken.",
+   "titel": "Roxy Dekker - live op Pinkpop 2026",
+   "samenvatting": "Kijk en luister mee naar deze clip van Roxy Dekker.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=iH3hlsxBUAM",
-   "video": "https://www.youtube.com/watch?v=iH3hlsxBUAM"
+   "url": "https://www.youtube.com/watch?v=pX7xUFrSBC4",
+   "video": "https://www.youtube.com/watch?v=pX7xUFrSBC4"
+  },
+  {
+   "label": "Maksim",
+   "titel": "MAKSIM - Ik Mis Je Elke Dag",
+   "samenvatting": "Kijk en luister mee naar deze clip van Maksim.",
+   "bron": "YouTube",
+   "url": "https://www.youtube.com/watch?v=jjQ7WQFws1g",
+   "video": "https://www.youtube.com/watch?v=jjQ7WQFws1g"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! 🥜",
-   "sub": "Vandaag leer je over Kroatië en rijg je een pindaketting voor de vogels.",
+   "titel": "Goeiemorgen Ida! 🇰🇷",
+   "sub": "Vandaag reis je naar Zuid-Korea en draai je een papieren slang.",
    "iconen": [
-    "🥜",
-    "🇭🇷",
-    "🐘",
+    "🇰🇷",
+    "🐍",
+    "🦦",
     "🥣",
     "🌅",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🐘",
-   "sub": "Kijk naar schattige babydieren en ontdek Kroatië, het land van de dalmatiër.",
+   "titel": "Goeiemiddag Ida! 🦦",
+   "sub": "Kijk naar schattige eendjes en otters en lees over Zuid-Korea.",
    "iconen": [
-    "🐘",
-    "🐶",
-    "🇭🇷",
+    "🦦",
+    "🐥",
+    "🇰🇷",
     "🎶",
-    "🥜",
+    "✂️",
     "⭐"
    ]
   },
   "avond": {
-   "titel": "Fijne avond Ida! 🌟",
-   "sub": "Eet vanavond een ovenschotel met kip en luister naar een lied van Camille.",
+   "titel": "Fijne avond Ida! 🍝",
+   "sub": "Maak pasta met verborgen groenten en luister naar Roxy.",
    "iconen": [
+    "🍝",
     "🌟",
-    "🇭🇷",
     "🎵",
-    "🍽️",
-    "🐦",
-    "✨"
+    "🇰🇷",
+    "🧩",
+    "🌙"
    ]
   },
   "nacht": {
-   "titel": "Slaap lekker Ida! 🌙",
-   "sub": "Morgen wacht er weer een nieuw land, raadsel en knutsel op je.",
+   "titel": "Slaapwel, Ida 🌙",
+   "sub": "Morgen wacht er weer een nieuw land en een nieuw raadsel.",
    "iconen": [
     "🌙",
     "⭐",
     "😴",
-    "🦉",
+    "🧸",
     "🛌",
     "✨"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een pindaketting voor de vogels",
-  "intro": "Rijg ongezouten pinda's aan een touw en hang ze in een boom: een feestmaal voor de wintervogels.",
+  "titel": "Een draaiende papieren slang",
+  "intro": "Een slang van één papieren cirkel die rond kan draaien aan een touwtje.",
   "materiaal": [
-   "Ongezouten pinda's in de schil",
-   "Een stevig touw of garen",
-   "Een stompe wolnaald (met hulp van een volwassene)",
-   "Een schaaltje"
+   "Stevig wit papier of karton",
+   "Kleurpotloden of stiften",
+   "Een schaar (met hulp van een volwassene)",
+   "Een stukje touw of draad",
+   "Plakband"
   ],
   "stappen": [
-   "Leg een handvol pinda's in een schaaltje.",
-   "Knip een stuk touw van ongeveer een armlengte af.",
-   "Doe het touw door de wolnaald en maak een grote knoop onderaan.",
-   "Prik voorzichtig door het midden van een pinda en schuif ze tot aan de knoop.",
-   "Rijg zo nog zo'n 15 pinda's na elkaar aan het touw.",
-   "Knoop de twee uiteinden aan elkaar en hang de ketting in een boom of struik."
+   "Teken met een bord of deksel een grote cirkel op het papier en knip hem uit, met hulp van een volwassene.",
+   "Kleur de cirkel mooi met strepen, bolletjes of ruiten, zoals een echte slang.",
+   "Teken vanaf de rand een brede spiraal naar het midden toe, als een slakkenhuis.",
+   "Knip langs de spiraal. Het midden blijft over als kop van de slang.",
+   "Teken ogen op de kop en maak een rood tongetje van papier.",
+   "Plak het touwtje op de kop en hang je slang op: hij draait zachtjes rond."
   ],
-  "tip": "Gebruik enkel ongezouten pinda's, want zout is slecht voor vogels. Heeft iemand in de buurt een pinda-allergie? Kies dan iets anders.",
-  "url": "https://www.kidsproof.nl/utrecht/blog/zelf-vogelvoer-maken-met-kinderen-vetbolletje-pindas-rijgen",
-  "bron": "Kidsproof"
+  "tip": "Hang hem boven een warm plekje, dan draait hij door de opstijgende lucht vanzelf.",
+  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/3509-papieren-slang-kleurrijk-knutselidee-voor-kinderen-vanaf-5-jaar",
+  "bron": "Tutkit"
  },
  "eten": {
-  "titel": "Ovenschotel met kip en kruidenkaas",
-  "intro": "Zachte kip en veel groenten onder een romig kaassausje.",
+  "titel": "Pasta met verborgen groenten, walnoot en parmezaan",
+  "intro": "Een tomatensaus vol geraspte groenten die je er nauwelijks uit proeft.",
   "ingredienten": [
-   "4 kipfilets",
-   "400 g krielaardappelen",
-   "1 kleine broccoli",
-   "250 g champignons",
-   "1 courgette",
-   "1 rode paprika",
-   "200 g kruidenkaas",
-   "150 tot 200 ml melk",
-   "150 g geraspte kaas",
+   "400 g tortiglioni of andere pasta",
+   "2 uien",
+   "2 teentjes knoflook",
+   "2 courgettes",
+   "6 wortelen",
+   "2 tl Italiaanse kruiden",
+   "2 blikken tomatenblokjes",
+   "60 g walnoten",
+   "20 g basilicum",
+   "60 g parmezaanschilfers",
+   "2 el olijfolie",
    "peper en zout"
   ],
   "stappen": [
-   "Snijd de krielaardappelen in vieren en kook ze gaar in gezouten water (met hulp van een volwassene).",
-   "Snijd de kip in reepjes en bak ze aan in een klontje boter (met hulp van een volwassene).",
-   "Snijd de groenten in stukjes en laat ze met de kip meegaren.",
-   "Verwarm de kruidenkaas met de melk in een steelpan tot er een saus ontstaat (met hulp van een volwassene).",
-   "Leg de kip en groenten in een ovenschaal, schik de aardappelen erbovenop en giet de saus eroverheen.",
-   "Strooi de geraspte kaas erover en gratineer tot de kaas goudbruin is (met hulp van een volwassene)."
+   "Kook de pasta beetgaar volgens de verpakking en bewaar een kop kookvocht (met hulp van een volwassene).",
+   "Snipper de ui, pers de knoflook en rasp de courgettes en wortelen grof.",
+   "Stoof de ui even in olijfolie en voeg knoflook, courgette en wortel toe (met hulp van een volwassene).",
+   "Voeg de kruiden en de tomatenblokjes toe en laat 10 minuten zachtjes pruttelen.",
+   "Rooster de walnoten kort in een droge pan, hak ze grof en pluk de basilicum.",
+   "Meng de pasta door de saus, voeg wat kookvocht toe als het te droog is, en strooi er noten, basilicum en parmezaan over."
   ],
-  "tip": "Heb je geen kruidenkaas? Gebruik dan room- of smeerkaas met wat kruiden.",
-  "url": "https://njam.tv/recepten/ovenschotel-met-kip-en-kruidenkaas",
-  "bron": "Njam!"
+  "tip": "Het recept is voor 2 personen gemaakt; hier is alles verdubbeld voor 4.",
+  "url": "https://15gram.be/recepten/pasta-met-verborgen-groenten-walnoot-en-parmezaan",
+  "bron": "15gram"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -289,6 +301,7 @@
   "Milde pompoen-linzensoep met broodstokjes",
   "Zalm met broccoli en aardappelpuree",
   "Luiemadammensoep met vis",
-  "Ovenschotel met kip en kruidenkaas"
+  "Ovenschotel met kip en kruidenkaas",
+  "Pasta met verborgen groenten, walnoot en parmezaan"
  ]
 }
