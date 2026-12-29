@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-28T11:41:32+07:00",
+ "bijgewerkt": "2026-12-29T11:41:26+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -48,214 +48,205 @@
   "Jordanië",
   "Portugal",
   "Kroatië",
-  "Zuid-Korea"
+  "Zuid-Korea",
+  "Mongolië"
  ],
  "nieuws": [
   {
-   "titel": "Nieuwswekker: witte kerst in Australië en een kerstboom in de ruimte",
-   "samenvatting": "In de Nieuwswekker gaat het over een witte kerst in Australië en over een kerstboom in de ruimte.",
+   "titel": "Warme kerst: bijna 12 graden",
+   "samenvatting": "Met kerst was het in Nederland heel warm, gemiddeld bijna 12 graden. Zo warm was het al meer dan tien jaar niet meer.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645300"
+   "url": "https://jeugdjournaal.nl/l/2645454"
   },
   {
-   "titel": "Bhenud viert kerst met een Nederlands gezin",
-   "samenvatting": "Bhenud kwam uit Iran naar Nederland. Hij vierde kerst met een gezin uit de buurt, dat zijn buddy is: ze spreken elke week af om samen iets leuks te doen.",
+   "titel": "Zeldzame vogel voor het huis: kinderen verkopen lekkers",
+   "samenvatting": "In een boom voor het huis van Gijs en Jasmijn zat een zeldzame vogel uit Azië. Er kwamen veel vogelspotters kijken, dus verkochten Gijs en Jasmijn warme chocolademelk en cake.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645417"
+   "url": "https://jeugdjournaal.nl/l/2645265"
   },
   {
-   "titel": "Eerste beelden van de Zelda-film",
-   "samenvatting": "Er komt een bioscoopfilm over het spel The Legend of Zelda. Nu zijn de eerste stukjes te zien.",
+   "titel": "Apen in Indonesië zingen minder door bosbranden",
+   "samenvatting": "Op het eiland Borneo branden al maanden grote bosbranden. De rook zorgt ervoor dat gibbons minder zingen, en dat is niet fijn voor hen, want zo praten ze met elkaar.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645132"
+   "url": "https://jeugdjournaal.nl/artikel/2645422-apen-in-indonesie-zingen-minder-door-bosbranden"
   },
   {
-   "titel": "NASA deelt foto van een 'kerstboom-sterrenstelsel'",
-   "samenvatting": "NASA deelde op eerste kerstdag een foto van een sterrenstelsel dat op een kerstboom lijkt. Het staat ongeveer 2.500 lichtjaar van de aarde en heeft groene wolken en kleurige puntjes als kerstlichtjes.",
+   "titel": "Lucas kijkt achter de schermen bij de nieuwe Harry Potter-serie",
+   "samenvatting": "Lucas mocht naar Londen om te zien hoe de nieuwe Harry Potter-serie wordt gemaakt. Hij mocht de acteurs interviewen, maar moest beloven niets te verklappen.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645301"
+   "url": "https://jeugdjournaal.nl/l/2645117"
   }
  ],
  "dieren": [
   {
-   "titel": "Aww: schattige eendenkuikens",
+   "titel": "Schattige baby-konijntjes in een rij",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=Ic7-EVuh8is",
+   "url": "https://www.youtube.com/watch?v=FC4Kun_BimM",
    "soort": "video"
   },
   {
-   "titel": "Otter leert haar jong zwemmen",
+   "titel": "De schattigste babyhamsters",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=A4Eckn9KX1E",
+   "url": "https://www.youtube.com/watch?v=QSAduRA8xz8",
    "soort": "video"
   },
   {
-   "titel": "Babycapibara's zijn zo lief",
+   "titel": "De liefste babydieren bij elkaar",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=WsLksFWOrpc",
+   "url": "https://www.youtube.com/watch?v=mz8Cr_a7nzs",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-28",
-  "naam": "Zuid-Korea",
-  "hoofdstad": "Seoul",
-  "vlag": "🇰🇷",
-  "iso2": "kr",
-  "iso": "410",
-  "lat": 36.5,
-  "lon": 127.8,
-  "inwoners": "ongeveer 51 miljoen",
+  "datum": "2026-12-29",
+  "naam": "Mongolië",
+  "hoofdstad": "Ulaanbaatar",
+  "vlag": "🇲🇳",
+  "iso2": "mn",
+  "iso": "496",
+  "lat": 46.9,
+  "lon": 103.8,
+  "inwoners": "ongeveer 3,5 miljoen",
   "weetjes": [
-   "In Zuid-Korea eet je vaak kimchi: groenten die zijn ingemaakt met pittige kruiden.",
-   "De snelle KTX-trein rijdt er met zo'n 300 kilometer per uur.",
-   "Het land ligt op een schiereiland; het enige buurland over land is Noord-Korea."
+   "In Mongolië leven veel nomaden: families die met hun dieren rondtrekken en wonen in een ronde tent, een ger.",
+   "Het land heeft ongeveer evenveel of zelfs meer dieren dan mensen: paarden, schapen, geiten, koeien en kamelen.",
+   "Mongolië ligt tussen twee grote landen: Rusland in het noorden en China in het zuiden. Een deel van de Gobi-woestijn ligt er ook."
   ]
  },
  "raadsel": {
-  "vraag": "Wat heeft een rug en bladzijden maar kan niet lopen?",
-  "oplossing": "Een boek",
-  "uitleg": "Een boek heeft een rug (waar de bladzijden aan vastzitten) en bladzijden, maar het blijft op zijn plek liggen.",
+  "vraag": "Wat gaat elk jaar omhoog maar komt nooit meer omlaag?",
+  "oplossing": "Je leeftijd",
+  "uitleg": "Elke verjaardag wordt je leeftijd een jaartje groter en dat kan nooit meer kleiner worden.",
   "opties": [
-   "Een boek",
-   "Een stoel",
-   "Een krant"
+   "Je leeftijd",
+   "Een ballon",
+   "De zon"
   ]
  },
  "mensen": [
   {
    "label": "Camille",
-   "titel": "Camille - Isabella (officiële videoclip)",
+   "titel": "Camille - In De Regen (officiële videoclip)",
    "samenvatting": "Kijk en luister mee naar deze clip van Camille.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=Ju4o4_zpVTA",
-   "video": "https://www.youtube.com/watch?v=Ju4o4_zpVTA"
+   "url": "https://www.youtube.com/watch?v=MSIjJIFK2zA",
+   "video": "https://www.youtube.com/watch?v=MSIjJIFK2zA"
   },
   {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs - ZILVER (officiële video)",
+   "titel": "Pommelien Thijs & MEAU - Het midden (officiële video)",
    "samenvatting": "Kijk en luister mee naar deze clip van Pommelien Thijs.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=zPwa5uW01oY",
-   "video": "https://www.youtube.com/watch?v=zPwa5uW01oY"
+   "url": "https://www.youtube.com/watch?v=u5JtktdlSWs",
+   "video": "https://www.youtube.com/watch?v=u5JtktdlSWs"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Roxy Dekker - live op Pinkpop 2026",
+   "titel": "Roxy Dekker - Ga Dan! (officiële video)",
    "samenvatting": "Kijk en luister mee naar deze clip van Roxy Dekker.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=pX7xUFrSBC4",
-   "video": "https://www.youtube.com/watch?v=pX7xUFrSBC4"
-  },
-  {
-   "label": "Maksim",
-   "titel": "MAKSIM - Ik Mis Je Elke Dag",
-   "samenvatting": "Kijk en luister mee naar deze clip van Maksim.",
-   "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=jjQ7WQFws1g",
-   "video": "https://www.youtube.com/watch?v=jjQ7WQFws1g"
+   "url": "https://www.youtube.com/watch?v=52u4NREAkDU",
+   "video": "https://www.youtube.com/watch?v=52u4NREAkDU"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! 🇰🇷",
-   "sub": "Vandaag reis je naar Zuid-Korea en draai je een papieren slang.",
+   "titel": "Goeiemorgen Ida! 🇲🇳",
+   "sub": "Vandaag reis je naar Mongolië en maak je een stoere leeuw van papier.",
    "iconen": [
-    "🇰🇷",
-    "🐍",
-    "🦦",
+    "🇲🇳",
+    "🦁",
+    "🐎",
     "🥣",
     "🌅",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🦦",
-   "sub": "Kijk naar schattige eendjes en otters en lees over Zuid-Korea.",
+   "titel": "Goeiemiddag Ida! 🐰",
+   "sub": "Kijk naar schattige baby-konijntjes en hamstertjes.",
    "iconen": [
-    "🦦",
-    "🐥",
-    "🇰🇷",
-    "🎶",
-    "✂️",
+    "🐰",
+    "🐹",
+    "🇲🇳",
+    "🍚",
+    "🌤️",
     "⭐"
    ]
   },
   "avond": {
-   "titel": "Fijne avond Ida! 🍝",
-   "sub": "Maak pasta met verborgen groenten en luister naar Roxy.",
+   "titel": "Goeienavond Ida! 🎵",
+   "sub": "Raad het raadsel van vandaag en luister naar een liedje van Camille.",
    "iconen": [
-    "🍝",
-    "🌟",
     "🎵",
-    "🇰🇷",
     "🧩",
-    "🌙"
+    "🦁",
+    "🇲🇳",
+    "📖",
+    "🌟"
    ]
   },
   "nacht": {
    "titel": "Slaapwel, Ida 🌙",
-   "sub": "Morgen wacht er weer een nieuw land en een nieuw raadsel.",
+   "sub": "Morgen wacht er weer een nieuw land en een nieuwe knutsel.",
    "iconen": [
     "🌙",
     "⭐",
-    "😴",
     "🧸",
     "🛌",
+    "😴",
     "✨"
    ]
   }
  },
  "knutsel": {
-  "titel": "Een draaiende papieren slang",
-  "intro": "Een slang van één papieren cirkel die rond kan draaien aan een touwtje.",
+  "titel": "Een leeuw van papier en een wc-rol",
+  "intro": "Van een lege wc-rol en wat papier maak je een stoere leeuw met een grote manen.",
   "materiaal": [
-   "Stevig wit papier of karton",
-   "Kleurpotloden of stiften",
+   "Een lege wc-rol",
+   "Geel en oranje papier",
+   "Stiften of kleurpotloden",
    "Een schaar (met hulp van een volwassene)",
-   "Een stukje touw of draad",
-   "Plakband"
+   "Lijm"
   ],
   "stappen": [
-   "Teken met een bord of deksel een grote cirkel op het papier en knip hem uit, met hulp van een volwassene.",
-   "Kleur de cirkel mooi met strepen, bolletjes of ruiten, zoals een echte slang.",
-   "Teken vanaf de rand een brede spiraal naar het midden toe, als een slakkenhuis.",
-   "Knip langs de spiraal. Het midden blijft over als kop van de slang.",
-   "Teken ogen op de kop en maak een rood tongetje van papier.",
-   "Plak het touwtje op de kop en hang je slang op: hij draait zachtjes rond."
+   "Plak geel papier rond de wc-rol, zodat de rol helemaal bedekt is.",
+   "Knip uit oranje papier een brede strook en knip er aan één kant franjes in: dat wordt de manen.",
+   "Plak de manen rond het bovenste deel van de rol.",
+   "Teken met stiften de ogen, een neus en een grote lach op het gezicht.",
+   "Knip twee kleine rondjes voor de oortjes en plak ze boven op de rol.",
+   "Knip een lang staartje uit papier met een kwastje op het einde en plak het aan de achterkant."
   ],
-  "tip": "Hang hem boven een warm plekje, dan draait hij door de opstijgende lucht vanzelf.",
-  "url": "https://www.tutkit.com/nl/diy-decoratie-knutselen/3509-papieren-slang-kleurrijk-knutselidee-voor-kinderen-vanaf-5-jaar",
-  "bron": "Tutkit"
+  "tip": "Gebruik verschillende tinten oranje en geel voor de manen: dat ziet er extra stoer uit.",
+  "video": "https://www.youtube.com/watch?v=sH1Qw188dr4",
+  "bron": "YouTube"
  },
  "eten": {
-  "titel": "Pasta met verborgen groenten, walnoot en parmezaan",
-  "intro": "Een tomatensaus vol geraspte groenten die je er nauwelijks uit proeft.",
+  "titel": "Gelakte kip met gebakken rijst en broccoli",
+  "intro": "Zoet-zoute kip met knapperige broccoli en rijst die lekker naar gember en limoen ruikt.",
   "ingredienten": [
-   "400 g tortiglioni of andere pasta",
-   "2 uien",
-   "2 teentjes knoflook",
-   "2 courgettes",
-   "6 wortelen",
-   "2 tl Italiaanse kruiden",
-   "2 blikken tomatenblokjes",
-   "60 g walnoten",
-   "20 g basilicum",
-   "60 g parmezaanschilfers",
-   "2 el olijfolie",
-   "peper en zout"
+   "300 g jasmijnrijst",
+   "4 kipfilets",
+   "2 broccoli's",
+   "4 el sojasaus",
+   "2 el honing",
+   "sap van 1 limoen",
+   "20 g verse gember",
+   "4 lente-uitjes",
+   "60 g cashewnoten",
+   "2 el sesamolie en 4 el neutrale olie om te bakken"
   ],
   "stappen": [
-   "Kook de pasta beetgaar volgens de verpakking en bewaar een kop kookvocht (met hulp van een volwassene).",
-   "Snipper de ui, pers de knoflook en rasp de courgettes en wortelen grof.",
-   "Stoof de ui even in olijfolie en voeg knoflook, courgette en wortel toe (met hulp van een volwassene).",
-   "Voeg de kruiden en de tomatenblokjes toe en laat 10 minuten zachtjes pruttelen.",
-   "Rooster de walnoten kort in een droge pan, hak ze grof en pluk de basilicum.",
-   "Meng de pasta door de saus, voeg wat kookvocht toe als het te droog is, en strooi er noten, basilicum en parmezaan over."
+   "Kook de rijst zachtjes in water met een deksel op de pan, ongeveer 10 tot 13 minuten, en maak ze los met een vork.",
+   "Meng de sojasaus, honing en het limoensap. Dep de kipfilets droog en smeer ze in met een deel van die saus.",
+   "Snijd de broccoli in roosjes, rasp de gember en snijd de lente-uitjes (wit en groen apart).",
+   "Kook de broccoli 4 tot 5 minuten en spoel ze af met koud water. Doe dit met hulp van een volwassene.",
+   "Bak de kip met hulp van een volwassene ongeveer 5 minuten per kant en smeer er tijdens het bakken steeds saus over.",
+   "Bak in de pan het witte deel van de lente-ui en de gember, voeg de rijst, broccoli, cashewnoten, sesamolie en de rest van de saus toe en serveer met de kip."
   ],
-  "tip": "Het recept is voor 2 personen gemaakt; hier is alles verdubbeld voor 4.",
-  "url": "https://15gram.be/recepten/pasta-met-verborgen-groenten-walnoot-en-parmezaan",
+  "tip": "Strooi er sesamzaad en het groene van de lente-ui over voor een mooi bord.",
+  "url": "https://15gram.be/recepten/gelakte-kip-met-gebakken-rijst-en-broccoli",
   "bron": "15gram"
  },
  "eten_gebruikt": [
@@ -302,6 +293,7 @@
   "Zalm met broccoli en aardappelpuree",
   "Luiemadammensoep met vis",
   "Ovenschotel met kip en kruidenkaas",
-  "Pasta met verborgen groenten, walnoot en parmezaan"
+  "Pasta met verborgen groenten, walnoot en parmezaan",
+  "Gelakte kip met gebakken rijst en broccoli"
  ]
 }
