@@ -1,57 +1,32 @@
 {
- "bijgewerkt": "2026-12-28T11:35:35+07:00",
+ "bijgewerkt": "2026-12-29T11:35:31+07:00",
  "huis": {
-  "kwh_vandaag": 7.1,
-  "pv_vandaag": 4.0,
-  "prijs_betaald": 0.14,
-  "prijs_markt": 0.183,
-  "besparing": 0.09,
-  "besparing_totaal": -1.38,
-  "laaduren_vandaag": "Goedkoopste uren om 2 u, 3 u, 4 u en 5 u (vanaf 12,9 ct); zon verwacht: 2,7 kWh",
-  "oordeel": "Alle laadbeurten van 27 december volgden de regels van de sturing.",
-  "netladen": "Vannacht netladen vanaf 03:05 (60% naar 85% om 04:25); om 05:05 startte een nieuwe beurt op 84% die bij het nachtrapport nog doorliep. Op 27 dec laadde de batterij vooral 's nachts en 's ochtends tot 87-89%.",
-  "rapport_datum": "2026-12-27",
+  "kwh_vandaag": 11.3,
+  "pv_vandaag": 2.1,
+  "prijs_betaald": 0.124,
+  "prijs_markt": 0.181,
+  "besparing": 0.47,
+  "besparing_totaal": -0.92,
+  "laaduren_vandaag": "Goedkoopste uren om 3 u, 4 u, 5 u en 6 u (vanaf 15,7 ct); zon verwacht: 3,0 kWh",
+  "oordeel": "Alle laadbeurten van 28 december volgden de regels van de sturing.",
+  "netladen": "Op 28 dec laadde de batterij 's nachts en 's ochtends in vier beurten tot 85-89%. Vannacht startte om 02:00 een nieuwe beurt op 10%, die bij het nachtrapport nog doorliep.",
+  "rapport_datum": "2026-12-28",
   "start_datum": "2026-12-22",
   "laadbeurten": [
    {
-    "tijd": "03:05",
-    "soc_start": 60,
-    "soc_eind": 85
-   },
-   {
-    "tijd": "05:05",
-    "soc_start": 84,
+    "tijd": "02:00",
+    "soc_start": 10,
     "soc_eind": null
    }
   ],
   "laatste_netladen": {
-   "datum": "2026-12-28",
-   "tijd": "05:05",
-   "soc_start": 84,
+   "datum": "2026-12-29",
+   "tijd": "02:00",
+   "soc_start": 10,
    "soc_eind": null
   }
  },
  "vandaag": [
-  {
-   "bron": "Samen",
-   "datum": "2026-12-27",
-   "tot": "2026-12-28",
-   "wanneer": "Zo 27 – ma 28 dec",
-   "wat": "Kerst Hasselt"
-  },
-  {
-   "bron": "Samen",
-   "datum": "2026-12-28",
-   "tijd": "10:00",
-   "wanneer": "Ma 28 dec, 10:00 (BE)",
-   "wat": "Ida weg met oma"
-  },
-  {
-   "bron": "ETF",
-   "datum": "2026-12-28",
-   "wanneer": "Ma 28 dec",
-   "wat": "Wall Street heropent na de kerstdagen; de markt rekent op een mogelijke Fed-renteverhoging in januari."
-  },
   {
    "bron": "Samen",
    "datum": "2026-12-29",
@@ -64,35 +39,55 @@
    "datum": "2026-12-29",
    "wanneer": "Di 29 dec",
    "wat": "Mien jarig 🥳"
+  },
+  {
+   "bron": "ETF",
+   "datum": "2026-12-29",
+   "wanneer": "Di 29 dec",
+   "wat": "Laatste handelsweek van 2026: goud staat onder druk door de verwachte Fed-renteverhoging in januari; Wall Street zakte gisteren lichtjes."
+  },
+  {
+   "bron": "Mich",
+   "datum": "2026-12-30",
+   "tijd": "09:00",
+   "wanneer": "Wo 30 dec, 09:00 (BE)",
+   "wat": "Koffie met Charlotte"
   }
  ],
  "markten": [
   {
-   "titel": "Wall Street sluit kerstavond hoger: S&P 500 op 7.431",
-   "samenvatting": "Op 24 december won de S&P 500 0,7% tot 7.430,92, de Dow 0,9% tot 50.539 en de Nasdaq 0,6%. Meta en Alphabet trokken de beurs omhoog en de VS en China verlengden hun handelsbestand met zes maanden. Goed voor je wereld-aandelen-ETF.",
-   "bron": "Business Today",
-   "url": "https://www.businesstoday.com.my/2026/12/25/wall-street-gets-a-christmas-boost-from-megacap-stocks/"
+   "titel": "Wall Street zakt licht door Amerikaanse aanval op Cuba en zorgen over chipwet",
+   "samenvatting": "De S&P 500 sloot maandag 0,16% lager op 7.418,97, de Dow 0,11% lager en de Nasdaq ongeveer 0,4% lager. Chipaandelen zoals Nvidia en Micron gaven toe door de exportwet voor chips. Dit raakt je wereld-aandelen-ETF rechtstreeks.",
+   "bron": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
   },
   {
-   "titel": "Bitcoin sluit kerst af rond $49.300, tweede kerst op rij lager",
-   "samenvatting": "Op 25 december schommelde bitcoin tussen $46.800 en $50.500 en noteerde rond $49.300, zo'n 43% lager dan een jaar eerder. Dunne handel, ETF-uitstroom en een zwakke macro-omgeving drukken, en december was een van de zwakste maanden sinds 2013. Raakt rechtstreeks je bitcoinpositie.",
-   "bron": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/"
+   "titel": "Bitcoin houdt rond $49.000 stand na een week van +4,7%",
+   "samenvatting": "Bitcoin stond zondag op ongeveer $49.282, 4,7% hoger op weekbasis, en maandag rond $49.000; dat is nog altijd zo'n 45% onder het niveau van begin dit jaar. De Amerikaanse spot-bitcoin-ETF's haalden over de week netto maar $7,6 miljoen op, na uitstroom begin van de week.",
+   "bron": "CryptoTicker",
+   "url": "https://cryptoticker.io/en/crypto-market-week-52-2026/"
   },
   {
-   "titel": "Zilver wint 2% tot $43,35, goud houdt $3.650 vast in dunne kerstmarkt",
-   "samenvatting": "Zilver steeg op 25 december met 2% tot ongeveer $43,35 per ounce en goud won 0,5% tot $3.650. Kern-PCE-inflatie staat op 3,4% en de markt geeft ruim 50% kans op een Fed-renteverhoging in januari. Dat raakt je zilverpositie en, via de rente, je obligatie-ETF.",
-   "bron": "USAGold",
-   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/"
+   "titel": "Goud zakt onder $3.600, zilver blijft stabiel rond $42,50",
+   "samenvatting": "Goud verloor maandag 0,9% tot $3.600 door een sterke dollar en de verwachting van nog een renteverhoging van de Fed in januari. Zilver bleef vrijwel onveranderd op $42,47; platina steeg 2,2%. Raakt je zilverpositie.",
+   "bron": "USAGOLD",
+   "url": "https://www.usagold.com/daily-precious-metals-market-report-december-28-2026/"
   },
   {
-   "titel": "10-jaarsrente blijft boven 5%, markt rekent op renteverhoging Fed in januari",
-   "samenvatting": "De Amerikaanse 10-jaarsrente sloot de week rond 5%, kern-PCE-inflatie staat op 3,4% (hoogste in drie jaar) en de markt geeft ongeveer 85% kans op een renteverhoging in januari. Dat weegt op je obligatie-ETF.",
-   "bron": "GSI Exchange",
-   "url": "https://gsiexchange.com/treasury-yields-hold-above-5-as-gold-slips-under-3-600/"
+   "titel": "Rendement 10-jaars Amerikaanse staatsobligatie blijft rond 5%",
+   "samenvatting": "Het 10-jaarsrendement stond maandag rond 5,04%, terwijl de markt rekent op een nieuwe renteverhoging van de Fed in januari. Voor je obligatie-ETF betekent een hogere rente lagere koersen op korte termijn, maar een hoger rendement vooruit.",
+   "bron": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
   }
  ],
  "tech": [
+  {
+   "label": "AI",
+   "titel": "Neutrino-2 perst een redeneermodel van 26 miljard parameters in 4,8 GB",
+   "samenvatting": "Fermion Research zegt dat zijn model Neutrino-2 een groot redeneermodel tot 4,80 GB comprimeert en naar eigen zeggen 98,8% van de nauwkeurigheid behoudt. Onafhankelijk getest is dat nog niet, maar het zou AI op gewone laptops dichterbij brengen.",
+   "bron": "ThursdAI",
+   "url": "https://thursdai.news/releases/2026-12"
+  },
   {
    "label": "AI",
    "titel": "Claude Opus 5.6 en Sonnet 5.6 uit: beter in beeld en bronnencontrole",
@@ -115,41 +110,27 @@
    "url": "https://interestingengineering.com/transportation/byd-eight-minute-flash-charging-t5-electric-truck"
   },
   {
-   "label": "Quantum",
-   "titel": "Quantumchip verwerkt 3.000 keer meer licht zonder op te warmen",
-   "samenvatting": "Chalmers-onderzoekers bevestigden een kristal aan een chip zodat warmte beter wegloopt. Vlak boven het absolute nulpunt halveerde dat de ruis sterk en kon de chip meer dan 3.000 keer zoveel optische energie aan, een stap naar bruikbare quantumnetwerken.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/science/chip-handles-light-effectively-quantum-network"
-  },
-  {
-   "label": "Biotech",
-   "titel": "Levende computer van bacteriën rekent met veel minder middelen",
-   "samenvatting": "Onderzoekers van McGill bouwden een computer waarin vermenigvuldigende bacteriën veel wiskundige mogelijkheden tegelijk doorzoeken. Het is een aanvulling op gewone computers, mogelijk nuttig voor encryptie, biologie en AI.",
+   "label": "Ruimte",
+   "titel": "De Maan bewaart een archief van ontplofte sterren tot 100 miljoen jaar terug",
+   "samenvatting": "Een model van hoe meteorieten het maanstof dooreen mengen, klopt met de Apollo-boorkernen. Daardoor kan radioactief puin van supernova's in de Maanbodem 80 tot 100 miljoen jaar terug uitgelezen worden met toekomstige Artemis-kernen.",
    "bron": "ScienceDaily",
-   "url": "https://sciencedaily.com/releases/2026/12/261218221246.htm"
+   "url": "https://www.sciencedaily.com/releases/2026/12/261213035446.htm"
   },
   {
-   "label": "Bouw",
-   "titel": "China toont tunnelboormachine van 13 meter breed met ingebouwde 'dokter'",
-   "samenvatting": "De hardrock-boormachine Pobi heeft een zelfontwikkeld hoofdlager van zo'n 7,6 meter en sensoren die de gezondheid van de machine volgen. De eerste praktijktest staat gepland op een snelweg in Jiangxi.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/innovation/china-largest-tunnel-boring-machine"
+   "label": "Kosmos",
+   "titel": "Vervormd licht van een quasar kan 'fuzzy' donkere materie verraden",
+   "samenvatting": "Onderzoekers uit Hongkong en Peking maakten de eerste 3D-golfsimulaties van 'fuzzy' donkere materie en voorspelden zo hoe die licht buigt. De voorspelling paste beter bij de beelden van een bekende quasar dan gangbare modellen, al bewijst dat nog niets.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
   }
  ],
  "goednieuws": [
   {
    "label": "Gezondheid",
-   "titel": "Nieuwe stooltest spoort 90% van de darmkankers op",
-   "samenvatting": "Onderzoekers uit Genève ontwikkelden met machine learning een test op bacteriën in een ontlastingsstaal. Ze haalt 90% tegenover 94% bij een colonoscopie en kan een goedkopere eerste screening worden; een klinische studie wordt voorbereid.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
-  },
-  {
-   "label": "Klimaat",
-   "titel": "Oud cement in 60 seconden weer bruikbaar",
-   "samenvatting": "Rice University gebruikt flitsverhitting om afbraakcement te herbruiken. Volgens modellen scheelt dat zo'n 60% broeikasgassen, maar het moet nog buiten het lab bewezen worden.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/innovation/demolition-waste-turn-into-reusable-cement"
+   "titel": "Bhutan officieel malariavrij verklaard",
+   "samenvatting": "De WHO certificeerde Bhutan als malariavrij. In 1994, op het hoogtepunt, telde het land nog bijna 40.000 gevallen.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
   },
   {
    "label": "België",
@@ -159,11 +140,11 @@
    "url": "https://www.vrt.be/vrtnws/nl/2026/12/24/kerstfeest-kwetsbare-gezinnen-collection-hotel-gent/"
   },
   {
-   "label": "Gezondheid",
-   "titel": "Gen-bewerkte stamceltherapie voorkomt zware sikkelcelcrises bij jongeren",
-   "samenvatting": "In een belangrijke studie voorkwam een gen-bewerkte stamceltherapie ernstige sikkelcelcrises bij 49 jonge patiënten, meldt het bedrijf Beam met positieve resultaten.",
-   "bron": "Nature World News",
-   "url": "https://www.natureworldnews.com/articles/74512/20261215/base-edited-stem-cell-therapy-prevents-severe-sickle-cell-crises-49-young-patients.htm"
+   "label": "Energie",
+   "titel": "Oude kolencentrales worden batterijparken",
+   "samenvatting": "Een derde van de netaansluitingen op gesloten Britse kolencentrales wordt nu gebruikt voor grootschalige batterijopslag, volgens denktank Ember. Zo krijgt bestaande infrastructuur een tweede leven voor groene stroom.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
   },
   {
    "label": "Natuur",
@@ -178,22 +159,29 @@
    "samenvatting": "Onderzoekers vonden zes sterolen die bijen normaal uit stuifmeel halen; een gistsupplement met die stoffen gaf tot 15 keer meer larven. Een verwant voer verlaagde in veldproeven de wintersterfte met ongeveer de helft.",
    "bron": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Gratis bus voor 16- en 17-jarigen en goedkopere langeafstandstreinen",
+   "samenvatting": "De Britse regering kondigde een plafond van 60 pence per mijl aan voor langeafstandstickets (Londen-Bristol van £139 naar £70) en gratis busvervoer voor 16- en 17-jarigen in Engeland vanaf 2028.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
   }
  ],
  "sport": [
   {
    "label": "Rode Duivels",
-   "titel": "Valencia mikt op twee Rode Duivels",
-   "samenvatting": "Valencia wil in de winter Dodi Lukébakio (Benfica, vraagprijs rond 20 miljoen) en Johan Bakayoko (Leipzig) halen. Bakayoko lijkt financieel haalbaarder.",
+   "titel": "Tielemans helpt Manchester United uit de degradatiezone",
+   "samenvatting": "Volgens Voetbalkrant helpt Youri Tielemans Manchester United uit de degradatiezone en geeft hij er na afloop zijn commentaar bij.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-27/rode-duivels-komen-in-aanmerking-voor-dezelfde-transfer-een-groot-probleem"
+   "url": "https://voetbalkrant.com/nieuws/2026-12-28/tielemans-helpt-manchester-united-uit-degradatiezone-dit-heeft-hij-te-zeggen"
   },
   {
    "label": "Royal Antwerp FC",
-   "titel": "Antwerp-voorzitter Vandermeiren blikt terug op de overname",
-   "samenvatting": "Voorzitter Jacques Vandermeiren vertelt hoe de financiële problemen bij het vastgoedbedrijf van Paul Gheysens ook de club raakten. Dat leidde volgens hem tot de overname door Antwerpse ondernemers met Wouter Vandenhaute als hoofdaandeelhouder.",
+   "titel": "Antwerp wil de Bosuil ombouwen voor miljoenen extra inkomsten",
+   "samenvatting": "Antwerp broedt op een plan om de Bosuil om te bouwen en zo miljoenen extra inkomsten te halen. Ex-speler Wesley Sonck is sportief somber: volgens hem pakt de ploeg niet veel punten meer.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-26/antwerp-voorzitter-jaecques-vandermeiren-dan-was-het-licht-helemaal-uitgegaan-bij-antwerp"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-28/antwerp-wil-bosuil-ombouwen-plan-voor-miljoenen-extra-inkomsten-opleveren"
   }
  ],
  "opkomend": [
@@ -285,16 +273,6 @@
   }
  ],
  "optredens": [
-  {
-   "datum": "2026-12-28",
-   "artiest": "Morrissey",
-   "titel": null,
-   "soort": "muziek",
-   "zaal": "013 (Tilburg)",
-   "uur": null,
-   "status": null,
-   "url": "https://www.songkick.com/fr/concerts/43183770-morrissey-at-013-poppodium"
-  },
   {
    "datum": "2027-01-14",
    "artiest": "Dave Hause and The Mermaid",
@@ -1270,19 +1248,19 @@
    "opstaan": null
   },
   "week": {
-   "stappen": 9913.85,
-   "slaap": 6.92,
-   "hrv": 51.46,
-   "rhr": 50.45,
-   "water": 2.11,
-   "diep": 41.0,
-   "rem": 112.1,
-   "dagen": 13,
+   "stappen": 9823.33,
+   "slaap": 6.78,
+   "hrv": 52.17,
+   "rhr": 51.0,
+   "water": 2.02,
+   "diep": 40.89,
+   "rem": 110.0,
+   "dagen": 12,
    "sportdagen": 2,
-   "alcoholvrij": 7,
-   "koffie": 1.67,
-   "stappen10k": 8,
-   "water3l": 3
+   "alcoholvrij": 6,
+   "koffie": 1.73,
+   "stappen10k": 7,
+   "water3l": 2
   },
   "jaar": {
    "dagen": 108,
@@ -1292,10 +1270,6 @@
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-12-14",
-     "v": 11000.0
-    },
     {
      "d": "2026-12-15",
      "v": 12500.0
@@ -1351,13 +1325,13 @@
     {
      "d": "2026-12-28",
      "v": null
+    },
+    {
+     "d": "2026-12-29",
+     "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-14",
-     "v": 8.18
-    },
     {
      "d": "2026-12-15",
      "v": 7.19
@@ -1413,13 +1387,13 @@
     {
      "d": "2026-12-28",
      "v": null
+    },
+    {
+     "d": "2026-12-29",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-14",
-     "v": 43.0
-    },
     {
      "d": "2026-12-15",
      "v": 43.0
@@ -1475,13 +1449,17 @@
     {
      "d": "2026-12-28",
      "v": null
+    },
+    {
+     "d": "2026-12-29",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Slaap schommelde: twee korte nachten (±5,4 u), daarna 8,3 u op 24 dec.",
-   "HRV zakte van de piek van 72 (20 dec) naar ±46–51.",
-   "Stappen lagen vóór kerst rond 10.000; sinds 26 dec ontbreken ze, dus even invullen."
+   "Laatste logboekdag is 26/12; de data van de laatste dagen ontbreekt.",
+   "Slaap bleef rond 6,8 uur; kortste nacht (5,2 uur) volgde op de caféavond van 21/12.",
+   "Stappen en water zakten sinds de thuiskomst: weer meer water drinken helpt."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
