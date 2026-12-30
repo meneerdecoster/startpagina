@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-29T11:41:26+07:00",
+ "bijgewerkt": "2026-12-30T11:50:00+07:00",
  "gebruikt": [
   "Vietnam",
   "Maleisië",
@@ -49,140 +49,133 @@
   "Portugal",
   "Kroatië",
   "Zuid-Korea",
-  "Mongolië"
+  "Mongolië",
+  "Zwitserland"
  ],
  "nieuws": [
   {
-   "titel": "Warme kerst: bijna 12 graden",
-   "samenvatting": "Met kerst was het in Nederland heel warm, gemiddeld bijna 12 graden. Zo warm was het al meer dan tien jaar niet meer.",
+   "titel": "Kerst op de Malediven toch niet verboden",
+   "samenvatting": "Even leek het verboden om kerst te vieren op de Malediven. De regering zegt nu dat dat een foutje was, dus iedereen mag gewoon kerst vieren.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645454"
+   "url": "https://jeugdjournaal.nl/l/2645474"
   },
   {
-   "titel": "Zeldzame vogel voor het huis: kinderen verkopen lekkers",
-   "samenvatting": "In een boom voor het huis van Gijs en Jasmijn zat een zeldzame vogel uit Azië. Er kwamen veel vogelspotters kijken, dus verkochten Gijs en Jasmijn warme chocolademelk en cake.",
+   "titel": "Gebouw wordt gesloopt en dat gaat maar net goed",
+   "samenvatting": "In Turkije wordt een flatgebouw gesloopt. Bij het instorten waait een grote stofwolk over de snelweg, maar er raakt niemand gewond.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645265"
+   "url": "https://jeugdjournaal.nl/l/2645638"
   },
   {
-   "titel": "Apen in Indonesië zingen minder door bosbranden",
-   "samenvatting": "Op het eiland Borneo branden al maanden grote bosbranden. De rook zorgt ervoor dat gibbons minder zingen, en dat is niet fijn voor hen, want zo praten ze met elkaar.",
+   "titel": "Voorbereidingen voor vreugdevuren Scheveningen begonnen",
+   "samenvatting": "Op het strand van Scheveningen bouwen ze grote stapels hout voor de vreugdevuren van oud en nieuw. Er gelden wel strenge regels.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/artikel/2645422-apen-in-indonesie-zingen-minder-door-bosbranden"
+   "url": "https://jeugdjournaal.nl/l/2645528"
   },
   {
-   "titel": "Lucas kijkt achter de schermen bij de nieuwe Harry Potter-serie",
-   "samenvatting": "Lucas mocht naar Londen om te zien hoe de nieuwe Harry Potter-serie wordt gemaakt. Hij mocht de acteurs interviewen, maar moest beloven niets te verklappen.",
+   "titel": "Kinderen balen van problemen met cadeaubonnen",
+   "samenvatting": "Hackers stalen gegevens bij een bedrijf dat cadeaubonnen maakt. Daardoor werken veel cadeaubonnen niet meer.",
    "bron": "NOS Jeugdjournaal",
-   "url": "https://jeugdjournaal.nl/l/2645117"
+   "url": "https://jeugdjournaal.nl/l/2644796"
   }
  ],
  "dieren": [
   {
-   "titel": "Schattige baby-konijntjes in een rij",
+   "titel": "Schattige babydieren spelen met hun mama's",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=FC4Kun_BimM",
+   "url": "https://www.youtube.com/watch?v=JFH1a1jTDVE",
    "soort": "video"
   },
   {
-   "titel": "De schattigste babyhamsters",
+   "titel": "Lieve babydieren met rustige muziek",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=QSAduRA8xz8",
+   "url": "https://www.youtube.com/watch?v=YfFxYc-4u7U",
    "soort": "video"
   },
   {
-   "titel": "De liefste babydieren bij elkaar",
+   "titel": "De schattigste babydieren: een vrolijke compilatie",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=mz8Cr_a7nzs",
+   "url": "https://www.youtube.com/watch?v=-DXeyW6-qb0",
    "soort": "video"
   }
  ],
  "films": [],
  "land": {
-  "datum": "2026-12-29",
-  "naam": "Mongolië",
-  "hoofdstad": "Ulaanbaatar",
-  "vlag": "🇲🇳",
-  "iso2": "mn",
-  "iso": "496",
-  "lat": 46.9,
-  "lon": 103.8,
-  "inwoners": "ongeveer 3,5 miljoen",
+  "datum": "2026-12-30",
+  "naam": "Zwitserland",
+  "hoofdstad": "Bern",
+  "vlag": "🇨🇭",
+  "iso2": "ch",
+  "iso": "756",
+  "lat": 46.8,
+  "lon": 8.2,
+  "inwoners": "ongeveer 9 miljoen",
   "weetjes": [
-   "In Mongolië leven veel nomaden: families die met hun dieren rondtrekken en wonen in een ronde tent, een ger.",
-   "Het land heeft ongeveer evenveel of zelfs meer dieren dan mensen: paarden, schapen, geiten, koeien en kamelen.",
-   "Mongolië ligt tussen twee grote landen: Rusland in het noorden en China in het zuiden. Een deel van de Gobi-woestijn ligt er ook."
+   "In Zwitserland spreken mensen vier talen: Duits, Frans, Italiaans en Romazjisch.",
+   "Het land staat bekend om chocolade, kaas en horloges.",
+   "Zwitserland ligt midden in Europa, zonder zee, en grenst onder meer aan Duitsland, Frankrijk, Italië en Oostenrijk. Een groot deel van het land is bergachtig: de Alpen."
   ]
  },
  "raadsel": {
-  "vraag": "Wat gaat elk jaar omhoog maar komt nooit meer omlaag?",
-  "oplossing": "Je leeftijd",
-  "uitleg": "Elke verjaardag wordt je leeftijd een jaartje groter en dat kan nooit meer kleiner worden.",
+  "vraag": "Ik heb steden maar geen huizen, bergen maar geen bomen en water maar geen vissen. Wat ben ik?",
+  "oplossing": "Een landkaart",
+  "uitleg": "Op een landkaart staan steden, bergen en meren getekend, maar het zijn alleen tekeningen.",
   "opties": [
-   "Je leeftijd",
-   "Een ballon",
-   "De zon"
+   "Een landkaart",
+   "Een schilderij",
+   "Een bordspel"
   ]
  },
  "mensen": [
   {
-   "label": "Camille",
-   "titel": "Camille - In De Regen (officiële videoclip)",
-   "samenvatting": "Kijk en luister mee naar deze clip van Camille.",
-   "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=MSIjJIFK2zA",
-   "video": "https://www.youtube.com/watch?v=MSIjJIFK2zA"
-  },
-  {
    "label": "Pommelien Thijs",
-   "titel": "Pommelien Thijs & MEAU - Het midden (officiële video)",
-   "samenvatting": "Kijk en luister mee naar deze clip van Pommelien Thijs.",
+   "titel": "Pommelien Thijs - Atlas (officiële video)",
+   "samenvatting": "Luister naar een nummer van Pommelien Thijs.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=u5JtktdlSWs",
-   "video": "https://www.youtube.com/watch?v=u5JtktdlSWs"
+   "url": "https://www.youtube.com/watch?v=C0FC1hO8aMc",
+   "video": "https://www.youtube.com/watch?v=C0FC1hO8aMc"
   },
   {
    "label": "Roxy Dekker",
-   "titel": "Roxy Dekker - Ga Dan! (officiële video)",
-   "samenvatting": "Kijk en luister mee naar deze clip van Roxy Dekker.",
+   "titel": "Roxy Dekker - Jouw Idee (officiële audio)",
+   "samenvatting": "Luister naar een nummer van Roxy Dekker.",
    "bron": "YouTube",
-   "url": "https://www.youtube.com/watch?v=52u4NREAkDU",
-   "video": "https://www.youtube.com/watch?v=52u4NREAkDU"
+   "url": "https://www.youtube.com/watch?v=-zusRk7qwZE",
+   "video": "https://www.youtube.com/watch?v=-zusRk7qwZE"
   }
  ],
  "header": {
   "ochtend": {
-   "titel": "Goeiemorgen Ida! 🇲🇳",
-   "sub": "Vandaag reis je naar Mongolië en maak je een stoere leeuw van papier.",
+   "titel": "Goeiemorgen Ida! 🏔️",
+   "sub": "Vandaag reis je naar Zwitserland en maak je een bloem van papier.",
    "iconen": [
-    "🇲🇳",
-    "🦁",
-    "🐎",
+    "🏔️",
+    "🇨🇭",
+    "🌸",
     "🥣",
     "🌅",
     "⭐"
    ]
   },
   "middag": {
-   "titel": "Goeiemiddag Ida! 🐰",
-   "sub": "Kijk naar schattige baby-konijntjes en hamstertjes.",
+   "titel": "Goeiemiddag Ida! 🧀",
+   "sub": "Kijk naar schattige babydieren en raad het raadsel over de landkaart.",
    "iconen": [
-    "🐰",
-    "🐹",
-    "🇲🇳",
-    "🍚",
+    "🧀",
+    "🐾",
+    "🧩",
+    "🇨🇭",
     "🌤️",
     "⭐"
    ]
   },
   "avond": {
-   "titel": "Goeienavond Ida! 🎵",
-   "sub": "Raad het raadsel van vandaag en luister naar een liedje van Camille.",
+   "titel": "Goeienavond Ida! 🌸",
+   "sub": "Er wacht een lekkere ovenschotel met broccoli en een nummer van Pommelien Thijs.",
    "iconen": [
+    "🌸",
+    "🥦",
     "🎵",
-    "🧩",
-    "🦁",
-    "🇲🇳",
+    "🍝",
     "📖",
     "🌟"
    ]
@@ -201,53 +194,51 @@
   }
  },
  "knutsel": {
-  "titel": "Een leeuw van papier en een wc-rol",
-  "intro": "Van een lege wc-rol en wat papier maak je een stoere leeuw met een grote manen.",
+  "titel": "Een bloem van gekleurd papier",
+  "intro": "Met wat kleurrijk papier maak je een vrolijke bloem die nooit verwelkt.",
   "materiaal": [
-   "Een lege wc-rol",
-   "Geel en oranje papier",
-   "Stiften of kleurpotloden",
+   "Gekleurd papier",
    "Een schaar (met hulp van een volwassene)",
-   "Lijm"
+   "Lijm of plakband",
+   "Een groen rietje of een potlood",
+   "Stiften"
   ],
   "stappen": [
-   "Plak geel papier rond de wc-rol, zodat de rol helemaal bedekt is.",
-   "Knip uit oranje papier een brede strook en knip er aan één kant franjes in: dat wordt de manen.",
-   "Plak de manen rond het bovenste deel van de rol.",
-   "Teken met stiften de ogen, een neus en een grote lach op het gezicht.",
-   "Knip twee kleine rondjes voor de oortjes en plak ze boven op de rol.",
-   "Knip een lang staartje uit papier met een kwastje op het einde en plak het aan de achterkant."
+   "Knip uit gekleurd papier zes bloemblaadjes in de vorm van een druppel.",
+   "Knip een kleine ronde cirkel uit geel papier: dat is het hart van de bloem.",
+   "Plak de blaadjes met de punt onder tegen het hart, zodat ze een ster vormen.",
+   "Teken met een stift een gezichtje of streepjes op het hart.",
+   "Plak de bloem aan een groen rietje als steel.",
+   "Maak er nog meer in andere kleuren en zet ze samen in een glas."
   ],
-  "tip": "Gebruik verschillende tinten oranje en geel voor de manen: dat ziet er extra stoer uit.",
-  "video": "https://www.youtube.com/watch?v=sH1Qw188dr4",
+  "tip": "Rol de blaadjes even rond een potlood, dan krullen ze mooi om.",
+  "video": "https://www.youtube.com/watch?v=IemxDy65_KU",
   "bron": "YouTube"
  },
  "eten": {
-  "titel": "Gelakte kip met gebakken rijst en broccoli",
-  "intro": "Zoet-zoute kip met knapperige broccoli en rijst die lekker naar gember en limoen ruikt.",
+  "titel": "Ovenschotel met volkorenpasta, broccoli en witte kaas",
+  "intro": "Een romige ovenschotel met veel broccoli en een goudbruin korstje.",
   "ingredienten": [
-   "300 g jasmijnrijst",
-   "4 kipfilets",
-   "2 broccoli's",
-   "4 el sojasaus",
-   "2 el honing",
-   "sap van 1 limoen",
-   "20 g verse gember",
-   "4 lente-uitjes",
-   "60 g cashewnoten",
-   "2 el sesamolie en 4 el neutrale olie om te bakken"
+   "300 g volkorenfusilli",
+   "700 g broccoli",
+   "1 prei",
+   "2 teentjes knoflook",
+   "265 g witte kaas in blokjes (zoals feta)",
+   "2 el volkorenmeel",
+   "400 ml halfvolle melk",
+   "85 g rucola"
   ],
   "stappen": [
-   "Kook de rijst zachtjes in water met een deksel op de pan, ongeveer 10 tot 13 minuten, en maak ze los met een vork.",
-   "Meng de sojasaus, honing en het limoensap. Dep de kipfilets droog en smeer ze in met een deel van die saus.",
-   "Snijd de broccoli in roosjes, rasp de gember en snijd de lente-uitjes (wit en groen apart).",
-   "Kook de broccoli 4 tot 5 minuten en spoel ze af met koud water. Doe dit met hulp van een volwassene.",
-   "Bak de kip met hulp van een volwassene ongeveer 5 minuten per kant en smeer er tijdens het bakken steeds saus over.",
-   "Bak in de pan het witte deel van de lente-ui en de gember, voeg de rijst, broccoli, cashewnoten, sesamolie en de rest van de saus toe en serveer met de kip."
+   "Zet de oven aan op 180 °C (met hulp van een volwassene).",
+   "Snijd de broccoli in kleine roosjes en hak de prei en knoflook fijn (met hulp van een volwassene).",
+   "Bak de prei, knoflook en de helft van de broccoli 3 minuten, doe er het meel bij, roer en giet de melk erbij. Laat 5 minuten pruttelen (met hulp van een volwassene).",
+   "Mix de helft van de rucola door de saus tot hij glad is.",
+   "Kook de pasta beetgaar en doe de rest van de broccoli de laatste 2 minuten mee.",
+   "Meng pasta, saus en kaas in een ovenschaal en bak 20 minuten tot hij goudbruin is. Serveer met de rest van de rucola."
   ],
-  "tip": "Strooi er sesamzaad en het groene van de lente-ui over voor een mooi bord.",
-  "url": "https://15gram.be/recepten/gelakte-kip-met-gebakken-rijst-en-broccoli",
-  "bron": "15gram"
+  "tip": "Geen rucola in huis? Spinazie werkt ook.",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1194896/ovenschotel-met-volkorenpasta-broccoli-en-witte-kaas",
+  "bron": "Allerhande"
  },
  "eten_gebruikt": [
   "Kikkererwtencurry met spinazie en tomaat",
@@ -294,6 +285,7 @@
   "Luiemadammensoep met vis",
   "Ovenschotel met kip en kruidenkaas",
   "Pasta met verborgen groenten, walnoot en parmezaan",
-  "Gelakte kip met gebakken rijst en broccoli"
+  "Gelakte kip met gebakken rijst en broccoli",
+  "Ovenschotel met volkorenpasta, broccoli en witte kaas"
  ]
 }
