@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-31T02:56:33+01:00",
+ "bijgewerkt": "2026-12-31T09:57:40+01:00",
  "podcasts": [
   {
    "show": "De Lange Termijn",
@@ -7,6 +7,12 @@
    "apple_id": 1661777225,
    "dag": 4,
    "afleveringen": [
+    {
+     "titel": "#216 - Onze voorspellingen voor 2026: wat klopte ervan?",
+     "datum": "2026-12-31",
+     "url": "https://podcasters.spotify.com/pod/show/jasper-oelers6/episodes/216---Onze-voorspellingen-voor-2026-wat-klopte-ervan-e3ve95f",
+     "kort": "Vorig jaar rond kerst blikten Twan en Jasper anderhalf uur lang vooruit op 2026. Nu leggen ze hun voorspellingen naast wat er echt gebeurde: van NVIDIA en bitcoin tot goud, AI en de rente. Wie zat er goed, wie zat ernaast, en wat nemen ze mee naar 2027?…"
+    },
     {
      "titel": "#215 - De grote 2027-vooruitblik: onze verwachtingen",
      "datum": "2026-12-24",
@@ -18,12 +24,6 @@
      "datum": "2026-12-17",
      "url": "https://podcasters.spotify.com/pod/show/jasper-oelers6/episodes/214---Kies-jij-5-rendement-met-rust-of-30-met-angst-e3uadv4",
      "kort": "Twan zit met een dilemma. Ga je voor 5% per jaar en slaap je rustig, of voor 20 tot 30% per jaar met elke maand die knoop in je maag? We hebben het erover hoe je die keuze voor jezelf maakt. Ook bespreken we waarom zelfs Stanley Druckenmiller nu nauwelijks…"
-    },
-    {
-     "titel": "#213 - Uitstappen in een crash? Zo mis je de beste dagen",
-     "datum": "2026-12-10",
-     "url": "https://podcasters.spotify.com/pod/show/jasper-oelers6/episodes/213---Uitstappen-in-een-crash--Zo-mis-je-de-beste-dagen-e3tr0ht",
-     "kort": "Wie op vrijdag 20 november in paniek verkocht, miste maandag de beste beursdag van het jaar. En dat is geen toeval: de tien beste dagen van de Nasdaq 100 lagen allemaal vlak bij een harde klap. Twan en Jasper bespreken wat je doet als alles rood staat. Wat is…"
     }
    ]
   },
