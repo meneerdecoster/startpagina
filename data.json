@@ -1,24 +1,24 @@
 {
- "bijgewerkt": "2026-12-31T11:35:11+07:00",
+ "bijgewerkt": "2027-01-01T11:40:00+07:00",
  "huis": {
-  "kwh_vandaag": 8.9,
-  "pv_vandaag": 0.3,
-  "prijs_betaald": 0.157,
-  "prijs_markt": 0.224,
-  "besparing": 0.53,
-  "besparing_totaal": -0.27,
+  "kwh_vandaag": 16.7,
+  "pv_vandaag": 3.5,
+  "prijs_betaald": 0.213,
+  "prijs_markt": 0.221,
+  "besparing": -0.07,
+  "besparing_totaal": -0.34,
   "laadbeurten": [
    {
     "tijd": "02:00",
     "soc_start": 21,
-    "soc_eind": null
+    "soc_eind": 89
    }
   ],
   "laatste_netladen": {
    "datum": "2026-12-31",
    "tijd": "02:00",
    "soc_start": 21,
-   "soc_eind": null
+   "soc_eind": 89
   },
   "laaduren": [
    2,
@@ -26,33 +26,40 @@
    4,
    5
   ],
-  "laaduren_vandaag": "Goedkoopste uren: 3, 4, 5 en 23 u",
-  "oordeel": "Alle laadbeurten van 30 december volgden de regels van de sturing.",
-  "netladen": "Op 30 dec laadde de batterij 's nachts van 25% naar 82% en 's ochtends nog in zes korte beurten tot 89%. Vannacht startte om 02:00 een nieuwe beurt op 21%; om 05:20 stond de batterij op 82% en liep het laden nog.",
-  "rapport_datum": "2026-12-30",
+  "laaduren_vandaag": "Goedkoopste uren: 6, 7, 9 en 10 u",
+  "oordeel": "Alle laadbeurten van 31 december volgden de regels van de sturing.",
+  "netladen": "Op 31 dec laadde de batterij 's nachts van 21 naar 89% (02:00 tot 05:45); door het kleine prijsverschil kostte dat netto € 0,07. Vannacht (1 jan) werd niet van het net geladen; om 05:20 stond de batterij op 10%.",
+  "rapport_datum": "2026-12-31",
   "start_datum": "2026-12-22"
  },
  "vandaag": [
   {
    "bron": "ETF",
-   "datum": "2026-12-31",
-   "wanneer": "Do 31 dec",
-   "wat": "Laatste beursdag van 2026: de Amerikaanse 10-jaarsrente staat rond 5,08% en de markt rekent op ongeveer 85% kans op een renteverhoging in januari. Druk op wereld-ETF en obligatie-ETF."
+   "datum": "2027-01-01",
+   "wanneer": "Vr 1 jan",
+   "wat": "Nieuwjaarsdag: de beurzen zijn dicht. Wall Street en Europa heropenen maandag 4 januari, na een 2026 waarin de S&P 500 ongeveer 6% won."
   },
   {
    "bron": "ETF",
-   "datum": "2026-12-31",
-   "wanneer": "Do 31 dec",
-   "wat": "Zilver noteert rond $41,90 en staat ruim 40% lager dit jaar; sterke dollar en rente boven 5% wegen op edelmetalen."
+   "datum": "2027-01-01",
+   "wanneer": "Vr 1 jan",
+   "wat": "Bitcoin (rond $49.000): vandaag verlopen de nieuwjaarsopties op Deribit, met meer puts dan calls (put/call 1,33). Dat wijst op afdekking tegen een daling."
   },
   {
-   "bron": "ETF",
-   "datum": "2026-12-31",
-   "wanneer": "Do 31 dec",
-   "wat": "Bitcoin zakte naar zo'n $48.000 (Fear & Greed-index op 10) en de oudejaarsopties verlopen."
+   "bron": "Mich",
+   "datum": "2027-01-02",
+   "tijd": "10:00",
+   "wanneer": "Za 2 jan",
+   "wat": "Energie.be: antwoord en tweede bevestiging binnen? (10:00)"
   }
  ],
  "markten": [
+  {
+   "titel": "Wall Street sluit 2026 in mineur af: S&P 500 ruim 6% winst over het jaar",
+   "samenvatting": "Op de laatste beursdag zakten Dow en S&P 500 0,9% en de Nasdaq 1%, terwijl obligatierentes opliepen. Over heel 2026 won de S&P 500 zo'n 6%, de Nasdaq ruim 5% en de Dow 3%: goed nieuws voor je wereld-ETF, maar veel minder dan in de jaren ervoor.",
+   "bron": "Headliner (IEX)",
+   "url": "https://financieel.headliner.nl/item/jaarwinsten-op-wall-street-beperkt-na-verliezen-op-oudejaarsdag-refdb-126770"
+  },
   {
    "titel": "Wall Street sluit voor de tweede dag lager; 10-jaarsrente boven 5%",
    "samenvatting": "Op 29 december verloor de S&P 500 0,3% (7.393 punten) en de Nasdaq 0,6%, door een nieuwe terugval van grote techaandelen en chipmakers. Bij het slot lag de 10-jaarsrente op 5,06%; dat drukt je wereld-aandelen-ETF.",
@@ -70,15 +77,37 @@
    "samenvatting": "Op 30 december won zilver 0,7%, maar het staat nog zo'n 40% lager dit jaar. De dollar zit dicht bij een 21-maandenhoogte en de rente rond 5% maakt edelmetaal zonder rendement minder aantrekkelijk; dat raakt je zilverpositie.",
    "bron": "USAGOLD",
    "url": "https://www.usagold.com/daily-precious-metals-market-report-december-30-2026/"
-  },
-  {
-   "titel": "Bitcoin zakt naar $48.000 door angst op de cryptomarkt",
-   "samenvatting": "Op 30 december verloor bitcoin ruim 2% en de Fear & Greed-index stond op 10. Een Amerikaanse rechter schorste bovendien goedkeuringen voor aandelen-perpetuals; dat raakt bitcoin volgens het artikel slechts aan de randen.",
-   "bron": "CryptoTicker",
-   "url": "https://cryptoticker.io/en/crypto-market-december-30-2026"
   }
  ],
  "tech": [
+  {
+   "label": "Energie",
+   "titel": "China haalt waterstof uit zeewater op megawatt-schaal, zonder eerst te ontzouten",
+   "samenvatting": "Een Chinese proef draaide 80 uur non-stop en leverde 16.000 kubieke meter waterstof met minstens 99,99% zuiverheid, rechtstreeks uit zeewater. Het is volgens het artikel de grootste proef van dit type op zee.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/energy/china-seawater-hydrogen-production-megawatt-sea-trial"
+  },
+  {
+   "label": "Biotech",
+   "titel": "Zijdegel houdt hartritme vast bij varkens, zonder elektronische pacemaker",
+   "samenvatting": "Taiwanese onderzoekers spoten een zijdegel in het hart van varkens met een volledig hartblok; het hart hield 28 dagen zelf een normaal ritme aan. Het resultaat komt uit één varken en is nog niet bij mensen getest.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/science/silk-gel-biological-pacemaker-pig-heart"
+  },
+  {
+   "label": "Wiskunde × AI",
+   "titel": "AI ontwerpt defecten die supergeleiders tot 15 keer meer stroom laten dragen",
+   "samenvatting": "MIT-onderzoekers gebruikten reinforcement learning om defectpatronen in supergeleidende dunne lagen te optimaliseren: tot 15 keer meer stroomdichtheid dan bij willekeurige defecten. Het resultaat komt uit simulaties; proeven moeten nog bevestigen dat het in de praktijk werkt.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/innovation/mit-reinforcement-learning-superconducting-magnets-fusion"
+  },
+  {
+   "label": "Quantum",
+   "titel": "Chipgebaseerd quantumnetwerk van 150 km op gewone glasvezel",
+   "samenvatting": "Onderzoekers van PolyU bouwden het eerste chipgebaseerde QKD-netwerk ter wereld, 150 km lang op commerciële glasvezel. Quantumsleutels, post-quantumcryptografie en AES draaien er tegelijk op, als gelaagde beveiliging.",
+   "bron": "Interesting Engineering",
+   "url": "https://interestingengineering.com/innovation/93-mile-long-chip-based-qkd-network"
+  },
   {
    "label": "Robotica",
    "titel": "Xiaomi-robots vouwen 3.294 dozen in 20 uur met één algemeen robotmodel",
@@ -87,48 +116,34 @@
    "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
   },
   {
-   "label": "Fusie",
-   "titel": "Chinees testtoestel SWORD verhoogt de deeltjesflux voor fusiereactoren tienvoudig",
-   "samenvatting": "Het toestel van het Instituut voor Plasmafysica haalde 10²⁵ deeltjes per vierkante meter per seconde, tien keer meer dan voorheen. Zo kunnen materialen voor toekomstige fusiereactoren onder realistischer omstandigheden getest worden.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/energy/chinas-plasma-device-boosts-particle-flux"
-  },
-  {
    "label": "Energie",
    "titel": "China bouwt offshore-windturbine van 25 megawatt die tyfoons moet weerstaan",
    "samenvatting": "Shanghai Electric rondde in Shantou een turbine van 22 tot 25 MW af, ontworpen voor tyfoons van categorie 17. Ze moet nog test- en netaansluitingen doorstaan voor de massaproductie start.",
    "bron": "Interesting Engineering",
    "url": "https://interestingengineering.com/energy/china-builds-massive-25-mw-sea-wind-turbine"
-  },
-  {
-   "label": "Quantum",
-   "titel": "Magnetische wervelingen verklappen verborgen fouten in quantumchips",
-   "samenvatting": "Onderzoekers van Brown University lazen gebreken in magnetische tunnelovergangen af zonder het toestel te beschadigen. Het zijn korrelgrenzen in het metaal, en de methode is veel goedkoper dan een elektronenmicroscoop.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm"
-  },
-  {
-   "label": "Materialen",
-   "titel": "Eerste LED's met isolerende nanodeeltjes en moleculaire 'antennes'",
-   "samenvatting": "Onderzoekers van Cambridge sturen nanodeeltjes elektrisch aan via moleculen die als antenne werken. De LED's draaien op zo'n 5 volt en geven heel zuiver nabij-infrarood licht, bruikbaar voor medische beeldvorming en datacommunicatie.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
-  },
-  {
-   "label": "Batterijen",
-   "titel": "Siliciumanode haalt in testcellen 50% meer capaciteit dan grafiet",
-   "samenvatting": "Het bedrijf 1414 Degrees meldt zo'n 550 mAh/g voor zijn SiNTL-materiaal, tegenover circa 372 voor grafiet. Het blijft een bedrijfsclaim: de eerste prototypecellen komen pas in maart 2027, en over de resterende capaciteit na 640 cycli zegt het bedrijf niets.",
-   "bron": "Interesting Engineering",
-   "url": "https://interestingengineering.com/energy/silicon-anode-battery-prototype-cells"
   }
  ],
  "goednieuws": [
   {
-   "label": "Gezondheid",
-   "titel": "Bhutan is door de WHO malariavrij verklaard",
-   "samenvatting": "In 1994 telde het land bijna 40.000 gevallen. Na een noodplan in 2010 zakte het aantal tot nul.",
+   "label": "Natuur",
+   "titel": "Positive News: de 24 beste goednieuwsverhalen van 2026",
+   "samenvatting": "Een jaaroverzicht met onder meer het Global Ocean Treaty en medische doorbraken: een handige terugblik op wat er dit jaar wél goed ging.",
    "bron": "Positive News",
-   "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+   "url": "https://www.positive.news/society/what-went-right-in-2026-the-good-news-that-mattered/"
+  },
+  {
+   "label": "Klimaat",
+   "titel": "Festival-plas wordt meststof voor duizenden bomen in Wales",
+   "samenvatting": "Een startup uit Bristol zamelt op festivals urine in en maakt er meststof van voor een driejarig project waarin duizenden inheemse bomen groeien.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/wee-cycling-the-startup-feeding-trees-with-festival-waste/"
+  },
+  {
+   "label": "Samenleving",
+   "titel": "Hoe vergeving en vriendschap haat kunnen overwinnen",
+   "samenvatting": "Maurits Chabot reisde de wereld rond om mensen te ontmoeten die schijnbaar onoverbrugbare kloven overstegen.",
+   "bron": "Positive News",
+   "url": "https://www.positive.news/society/how-forgiveness-and-friendship-can-overcome-hatred/"
   },
   {
    "label": "Samenleving",
@@ -150,36 +165,22 @@
    "samenvatting": "Ashland United Methodist Church in South Carolina haalde ruim 25.000 dollar op en kocht daarmee medische schulden van 2,5 miljoen dollar af.",
    "bron": "Columbia Daily",
    "url": "https://www.coladaily.com/communities/columbia-church-leading-medical-debt-relief-campaign/article_30c7766f-0cf1-4335-ab86-487f41f62c57.html"
-  },
-  {
-   "label": "België",
-   "titel": "Brasschaat: vuurwerk inleveren in ruil voor gratis schaatsen",
-   "samenvatting": "Wie vuurwerk afgeeft, mag gratis schaatsen op WNTR Brasschaat. Zo wil de gemeente overlast en gevaar rond nieuwjaar beperken.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/gratis-schaatsen-wntr-in-ruil-voor-vuurwerk-in-brasschaat/"
-  },
-  {
-   "label": "België",
-   "titel": "Criminaliteit op het Brusselse openbaar vervoer daalt met ruim 15%",
-   "samenvatting": "Volgens de cijfers die VRT NWS meldt, ging het aantal misdrijven op het openbaar vervoer in Brussel met meer dan 15 procent omlaag.",
-   "bron": "VRT NWS",
-   "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/criminaliteit-op-openbaar-vervoer-in-brussel-daalt-met-ruim-15-p"
   }
  ],
  "sport": [
   {
    "label": "Rode Duivels",
-   "titel": "Doku ziet frisse energie bij de Rode Duivels onder Van Bommel",
-   "samenvatting": "Jérémy Doku miste de eerste interlandperiode onder de nieuwe bondscoach, maar scoorde en gaf in november een assist. Als 24-jarige voelt hij zich een ervaren speler en wil hij een leidersrol opnemen.",
+   "titel": "Kevin De Bruyne naar PSV? Het salarisakkoord is het laatste struikelblok",
+   "samenvatting": "Volgens voetbalkrant moet De Bruyne nog een akkoord over zijn persoonlijke voorwaarden bereiken met PSV, terwijl Napoli en PSV volgens La Repubblica dicht bij een deal staan. De tijdsdruk draait om het trainingskamp in Marbella dat op 2 januari begint.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-29/jeremy-doku-kijkt-tegenwoordig-met-een-andere-blik-naar-zijn-rol-bij-de-rode-duivels"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-29/nieuwe-wending-rond-transfer-kevin-de-bruyne-naar-psv-plots-opvallend-struikelblok"
   },
   {
    "label": "Royal Antwerp FC",
-   "titel": "Antwerp staat op een kantelpunt: analist wil meer dan nieuwe spelers",
-   "samenvatting": "Na de heenronde bengelt Antwerp in de lagere regionen. Patrick Goots vindt dat de mentaliteit moet veranderen en dat de club mogelijk in de winter moet versterken.",
+   "titel": "Na 0-3 tegen Gent noemen analisten Antwerp degradatiekandidaat",
+   "samenvatting": "Na de nederlaag tegen KAA Gent zeggen Wesley Sonck en Filip Joos dat Antwerp door de jonge ploeg en de onervaren coach tot de degradatiekandidaten hoort.",
    "bron": "Voetbalkrant",
-   "url": "https://www.voetbalkrant.com/nieuws/2026-12-29/antwerp-staat-op-een-kantelpunt-analist-wil-meer-dan-alleen-nieuwe-spelers"
+   "url": "https://www.voetbalkrant.com/nieuws/2026-12-29/wesley-sonck-maakt-antwerp-helemaal-af-ook-joos-is-formeel"
   }
  ],
  "opkomend": [
@@ -216,22 +217,40 @@
  ],
  "fire": [
   {
-   "titel": "Tips voor de Belgische belegger met Tim Nijsmans",
-   "samenvatting": "De Antwerpse vermogensbeheerder pleit voor passief beleggen in brede, goedkope ETF's met regelmatige inleg en waarschuwt dat de hoge kosten van bankfondsen moeilijk terug te verdienen zijn.",
+   "titel": "Financiële vrijheid in België: zo bereken je je vrijheidsgetal",
+   "samenvatting": "Curvo legt uit hoe je financiële onafhankelijkheid bereikt: jaarlijkse uitgaven maal 25, voor België liever voorzichtiger rekenen met 3% of 2,5% opname, en laag-kost indexfondsen bijhouden.",
    "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/tips-voor-de-belgische-belegger-met-tim-nijsmans"
+   "url": "https://curvo.eu/nl/artikel/financiele-vrijheid-belgie"
   },
   {
-   "titel": "Hangmatbelegger Yoran Brondsema over passief ETF-beleggen",
-   "samenvatting": "Volgens de co-auteur van De hangmatbelegger winnen goedkope, accumulerende ETF's met automatische inleg het van actieve fondsen, mits je kalm blijft bij schommelingen.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/hangmatbelegger-etf-yoran-brondsema"
+   "titel": "ETF of pensioensparen? Test-Aankoop vergelijkt op leeftijd en risicoprofiel",
+   "samenvatting": "Volgens de analyse kan een wereld-ETF onder de 50 op lange termijn meer opbrengen dan een pensioenspaarfonds; ouderen schuiven beter naar defensievere producten.",
+   "bron": "Test-Aankoop",
+   "url": "https://www.test-aankoop.be/invest/sparen/pensioensparen/artikels/2026/10/pensioensparen-etf-langetermijnsparen-strategie"
   },
   {
-   "titel": "Geld beleggen in België: ETF's, belastingen en meerwaardebelasting",
-   "samenvatting": "De gids pleit voor accumulerende ETF's om de 30% roerende voorheffing op dividenden te vermijden en wijst op de meerwaardebelasting van 10% en de beurstaks.",
+   "titel": "Vroeg met pensioen: begin met een doelbedrag van 25 tot 33 keer je uitgaven",
+   "samenvatting": "Saxo rekent voor hoe groot je pot moet zijn, met een veilig opnamepercentage van 3 tot 4%, en waarschuwt voor marktdalingen, inflatie en een lange pensioenperiode.",
+   "bron": "Saxo",
+   "url": "https://www.home.saxo/nl-be/learn/guides/personal-finance/how-to-retire-early-a-complete-guide-to-planning-ahead"
+  },
+  {
+   "titel": "ETF of pensioensparen: wat loont in België?",
+   "samenvatting": "Curvo zet beleggen in ETF's naast het klassieke pensioensparen en kijkt naar kosten, fiscaal voordeel en flexibiliteit.",
    "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/geld-beleggen-belgie"
+   "url": "https://curvo.eu/nl/artikel/etf-vs-pensioensparen"
+  },
+  {
+   "titel": "Pensioensparen en belastingen: wat je fiscaal terugkrijgt",
+   "samenvatting": "Curvo overloopt hoe het belastingvoordeel van pensioensparen werkt en wat er bij opname aan belasting op staat.",
+   "bron": "Curvo",
+   "url": "https://curvo.eu/nl/artikel/pensioensparen-belastingen"
+  },
+  {
+   "titel": "Zij gingen heel vroeg met pensioen: 'Het kan echt, ook met weinig geld'",
+   "samenvatting": "Nieuwsuur laat mensen aan het woord die heel vroeg stopten met werken en vertellen hoe ze dat deden.",
+   "bron": "NOS Nieuwsuur",
+   "url": "https://nos.nl/nieuwsuur/artikel/2298130-zij-gingen-heel-vroeg-met-pensioen-het-kan-echt-ook-met-weinig-geld"
   },
   {
    "titel": "Op je 40ste met pensioen: hoeveel spaar je en hoeveel kapitaal heb je nodig?",
@@ -250,24 +269,6 @@
    "samenvatting": "Voor eind 2026 kun je nog pensioensparen en langetermijnsparen aanvullen en andere aftrekbare uitgaven doen, zodat je in 2027 minder belasting betaalt.",
    "bron": "Test Aankoop",
    "url": "https://www.test-aankoop.be/geld/belastingen/nieuws/fiscale-eindejaarstips"
-  },
-  {
-   "titel": "Pensioensparen: de eindleeftijd blijft 64 jaar",
-   "samenvatting": "BNP Paribas Fortis legt uit tot welke leeftijd je fiscaal voordelig kan blijven pensioensparen, relevant als je je eigen aanvullende pot opbouwt.",
-   "bron": "BNP Paribas Fortis",
-   "url": "https://www.bnpparibasfortis.be/nl/public/article/pensioensparen-eindleeftijd-blijft-vierenzetig-jaar"
-  },
-  {
-   "titel": "Pensioenhervorming: 3 maatregelen die jouw pensioen raken",
-   "samenvatting": "Test Aankoop zet de maatregelen van de pensioenhervorming op een rij en wat ze betekenen voor je wettelijk pensioen, een reden om zelf extra op te bouwen.",
-   "bron": "Test Aankoop",
-   "url": "https://www.test-aankoop.be/geld/pensioensparen/nieuws/pensioenhervorming-belgie-3-maatregelen-pensioenverlaging"
-  },
-  {
-   "titel": "De meeste Belgen accepteren dat ze tot 67 werken. Moet dat?",
-   "samenvatting": "Curvo legt uit hoe FIRE ook in België haalbaar is met veel sparen en slim beleggen in goedkope indexfondsen. De 4%-regel: vermenigvuldig je jaaruitgaven met 25 voor je FIRE-getal.",
-   "bron": "Curvo",
-   "url": "https://curvo.eu/nl/artikel/fire-financial-independence-retire-early-belgie"
   }
  ],
  "optredens": [
@@ -1233,7 +1234,7 @@
   }
  ],
  "gezondheid": {
-  "streak": 49,
+  "streak": 0,
   "laatste": {
    "datum": "2026-12-30",
    "stappen": 5764.0,
@@ -1246,32 +1247,28 @@
    "opstaan": "08:11"
   },
   "week": {
-   "stappen": 9931.93,
-   "slaap": 6.81,
-   "hrv": 54.43,
-   "rhr": 54.31,
-   "water": 1.72,
-   "diep": 38.5,
-   "rem": 103.25,
-   "dagen": 14,
+   "stappen": 9695.92,
+   "slaap": 6.74,
+   "hrv": 54.31,
+   "rhr": 54.25,
+   "water": 1.71,
+   "diep": 38.09,
+   "rem": 101.73,
+   "dagen": 13,
    "sportdagen": 5,
-   "alcoholvrij": 4,
-   "koffie": 1.93,
-   "stappen10k": 8,
+   "alcoholvrij": 3,
+   "koffie": 2.0,
+   "stappen10k": 7,
    "water3l": 0
   },
   "jaar": {
-   "dagen": 112,
-   "sport_pct": 38,
-   "water": 2.5,
-   "alcohol_week": 7.1
+   "dagen": 0,
+   "sport_pct": null,
+   "water": null,
+   "alcohol_week": null
   },
   "reeksen": {
    "stappen": [
-    {
-     "d": "2026-12-17",
-     "v": 13000.0
-    },
     {
      "d": "2026-12-18",
      "v": 15335.0
@@ -1327,13 +1324,13 @@
     {
      "d": "2026-12-31",
      "v": null
+    },
+    {
+     "d": "2027-01-01",
+     "v": null
     }
    ],
    "slaap": [
-    {
-     "d": "2026-12-17",
-     "v": 7.56
-    },
     {
      "d": "2026-12-18",
      "v": null
@@ -1389,13 +1386,13 @@
     {
      "d": "2026-12-31",
      "v": null
+    },
+    {
+     "d": "2027-01-01",
+     "v": null
     }
    ],
    "hrv": [
-    {
-     "d": "2026-12-17",
-     "v": 56.0
-    },
     {
      "d": "2026-12-18",
      "v": 51.0
@@ -1451,13 +1448,17 @@
     {
      "d": "2026-12-31",
      "v": null
+    },
+    {
+     "d": "2027-01-01",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "Slaap steeg naar gemiddeld 7,1 uur, tegen 6,5 uur de week ervoor.",
-   "Stappen zakten naar ±8.800 per dag; 27 december (kerst bij familie) bleef op 2.591.",
-   "Water blijft onder je doel (gemiddeld 1,7 l): zet vandaag een fles binnen handbereik."
+   "Slaap steeg naar gemiddeld 7,1 u (week ervoor 6,5 u), maar je rusthartslag liep op van 52 naar 56.",
+   "Stappen zakten van 11.100 naar 8.800 per dag; 27/12 (kerst bij Mammie en Pappie) was de rustigste met 2.591.",
+   "Water blijft rond 1,7 l per dag: drink wat meer, zeker op feestdagen met alcohol."
   ],
   "logboek_url": "https://docs.google.com/spreadsheets/d/1sesegvvXNE2gad7gHHlkSNobu6emh-iQlCn71dA4Hi8/edit"
  }
