@@ -23,7 +23,7 @@ CASH_RENTE = 0.02           # per jaar
 SCENARIO = {"voorzichtig": 0.04, "realistisch": 0.06}  # rendement beleggingen per jaar (nominaal)
 
 DOELEN = {"bitcoin": 50, "zilver": 60}  # verkoopdoel in % boven gemiddelde aankoopprijs
-NAAM = {"SPYI.DE": "Wereld-ETF", "0GGH.L": "Obligaties", "XS2940466316.SG": "Bitcoin", "PHAG.AS": "Zilver"}
+NAAM = {"SPYI.DE": "Wereld-ETF", "0GGH.L": "Obligaties", "XS2940466316.SG": "Bitcoin", "IB1T.PA": "Bitcoin", "IMIE.PA": "Wereld-ETF", "PHAG.AS": "Zilver"}
 
 
 def laad_plan(data, src):
