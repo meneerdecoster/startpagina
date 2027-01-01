@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-31T11:46:35+07:00",
+ "bijgewerkt": "2027-01-01T11:58:00+07:00",
  "gezondheid": {
   "streak": 0,
   "laatste": {
@@ -9,32 +9,28 @@
    "notitie": null
   },
   "week": {
-   "dagen": 1,
-   "water": 1.0,
-   "koffie": 1.0,
+   "dagen": 0,
+   "water": null,
+   "koffie": null,
    "sport": 0,
    "sauna": 0,
-   "alcoholvrij": 1,
+   "alcoholvrij": 0,
    "alcohol": 0,
-   "fysiek": 2.0,
-   "mentaal": 2.0,
+   "fysiek": null,
+   "mentaal": null,
    "ziek": 0,
    "water25": 0
   },
   "jaar": {
-   "dagen": 67,
-   "sport_pct": 21,
-   "water": 2.31,
-   "alcohol_week": 2.3,
-   "sauna": 24,
-   "oneup": 9
+   "dagen": 0,
+   "sport_pct": null,
+   "water": null,
+   "alcohol_week": null,
+   "sauna": 0,
+   "oneup": 0
   },
   "reeksen": {
    "water": [
-    {
-     "d": "2026-12-18",
-     "v": 1.0
-    },
     {
      "d": "2026-12-19",
      "v": null
@@ -85,15 +81,15 @@
     },
     {
      "d": "2026-12-31",
+     "v": null
+    },
+    {
+     "d": "2027-01-01",
      "v": null
     }
    ],
    "koffie": [
     {
-     "d": "2026-12-18",
-     "v": 1.0
-    },
-    {
      "d": "2026-12-19",
      "v": null
     },
@@ -143,15 +139,15 @@
     },
     {
      "d": "2026-12-31",
+     "v": null
+    },
+    {
+     "d": "2027-01-01",
      "v": null
     }
    ],
    "alcohol": [
     {
-     "d": "2026-12-18",
-     "v": 0.0
-    },
-    {
      "d": "2026-12-19",
      "v": null
     },
@@ -202,34 +198,38 @@
     {
      "d": "2026-12-31",
      "v": null
+    },
+    {
+     "d": "2027-01-01",
+     "v": null
     }
    ]
   },
   "inzichten": [
-   "De laatste invoer in je logboek was op 18/12; daarna is er niets genoteerd, dus de 14-daagse cijfers rusten op één dag.",
-   "Die dag bleef je water op 1,0 l, ruim 1,5 l onder je doel van 2,5 l.",
-   "Wel was het een alcoholvrije dag, met één koffie en geen sport.",
-   "Over het hele jaar zit je gemiddeld op 2,31 l water per dag, net onder je doel.",
-   "Je sportte op 21% van de ingevulde dagen, dronk gemiddeld 2,3 alcohol per week en ging op 24 dagen naar de sauna.",
-   "Conclusie: vul de laatste dagen nog aan, dan geven de trends weer een echt beeld."
+   "De laatste invoer in je logboek is van 18/12; de 14 dagen daarna zijn leeg, dus er valt niets over die periode te zeggen.",
+   "Op de vijf ingevulde dagen van 14 tot 18 december dronk je gemiddeld 2,4 l water, net onder je doel van 2,5 l.",
+   "Op drie van die vijf dagen haalde je het doel: 15/12 was de hoogste waterdag met 3,58 l, 16/12 had 3,08 l en 14/12 had 2,66 l.",
+   "Daarna zakte het water: 1,83 l op 17/12 en maar 1,0 l op 18/12, de laagste dag.",
+   "Je dronk elke dag één koffie, de vijf dagen waren alcoholvrij en er is geen sport genoteerd.",
+   "Conclusie: een sterke start en een dip op het einde; vul de voorbije dagen aan, dan wordt het beeld weer volledig."
   ]
  },
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Sévérine",
-   "sub": "Vandaag: een Ottolenghi-aubergine, een wandeling in het Hallerbos en Madeira als reisidee."
+   "sub": "Gelukkig nieuwjaar: vandaag een wandeling van Gouvy naar de bron van de Ourthe en de interieurtrends van 2027."
   },
   "middag": {
    "titel": "Goeiemiddag Sévérine",
-   "sub": "Tijd voor koffie en inspiratie: de Pantone-kleur van 2027 en vier citytrips met de trein."
+   "sub": "Tijd voor koffie en inspiratie: specialty coffee, Griekse eilanden en de mode van lente 2027."
   },
   "avond": {
    "titel": "Goeienavond Sévérine",
-   "sub": "Een rustige oudejaarsavond met John of John van Douglas Stuart."
+   "sub": "Een rustige nieuwjaarsavond met Ottolenghi's peulvruchten en John of John van Douglas Stuart."
   },
   "nacht": {
    "titel": "Slaap zacht, Sévérine",
-   "sub": "Morgen begint een nieuw jaar met verse inspiratie."
+   "sub": "Morgen wacht weer verse inspiratie in het nieuwe jaar."
   }
  },
  "boek_gebruikt": [
@@ -284,121 +284,91 @@
  },
  "ontdek": [
   {
-   "label": "Portugal",
-   "titel": "Madeira: kleinschalig overnachten in quinta's en kleine hotels",
-   "samenvatting": "Reischeck selecteert tien kleinschalige verblijven op Madeira, onder meer in Ponta do Sol, Funchal, Santana en Porto Moniz. Handig om een route langs de noord- en zuidkust uit te stippelen.",
-   "bron": "Reischeck",
-   "url": "https://www.reischeck.nl/kleinschalige-accommodaties-madeira"
-  },
-  {
    "label": "Interieur",
-   "titel": "Aqua Splash: de Pantone-kleur van 2027 in huis",
-   "samenvatting": "Pantone koos een heldere blauwgroene tint. Domino raadt aan ze groot te gebruiken, op een muur of vloer, en te combineren met navy, oker, bordeaux of havermout.",
-   "bron": "Domino",
-   "url": "https://domino.com/style-shopping/pantone-color-of-the-year-2027"
+   "titel": "Ideal Home: dit zijn de woontrends van 2027",
+   "samenvatting": "Het 'lived-in' interieur wint het van het perfecte Instagram-huis, je mengt stukken uit verschillende periodes, saliegroen en mos duiken op als kleurentrend en brons keert terug als warm metaal.",
+   "bron": "Ideal Home",
+   "url": "https://www.idealhome.co.uk/all-rooms/home-decor-trends-2027"
   },
   {
-   "label": "Recept",
-   "titel": "Wintersalade met gehakte groenten en chili-tahindressing",
-   "samenvatting": "Een frisse, plantaardige salade van wintergroenten met een dressing van tahin en chili, volgens de Waitrose-receptpagina.",
-   "bron": "Waitrose",
-   "url": "https://www.waitrose.com/ecom/recipe/winter-vegetable-chopped-salad-with-chilli-tahini-dressing"
-  },
-  {
-   "label": "Citytrip",
-   "titel": "Vier citytrips over de grens met de trein: Luxemburg, Rijsel, Maastricht en Aken",
-   "samenvatting": "B-Europe geeft per stad een tip: de Bock-kazematten in Luxemburg, het Palais Rihour in Rijsel, de grotten van de Sint-Pietersberg in Maastricht en de Carolus Thermen in Aken. Maastricht ligt op minder dan 2 uur van Brussel.",
-   "bron": "B-Europe",
-   "url": "https://www.b-europe.com/NL/Blog/Citytrip-over-de-belgische-grens"
+   "label": "Griekenland",
+   "titel": "De mooiste Griekse eilanden: van Samos tot Zakynthos",
+   "samenvatting": "Een lijst met onder meer Samos (de watervallen van Potami), Lefkas (witte kiezelstranden), Skopelos (de kapel uit Mamma Mia!), Santorini (het uitzicht in Oia) en Zakynthos (Navagio Beach met het scheepswrak). Handig om te kiezen welk eiland bij je reisstijl past.",
+   "bron": "TUI",
+   "url": "https://www.tui.nl/smile/blog/mooiste-griekse-eilanden/"
   },
   {
    "label": "Wijntrend",
-   "titel": "Drinktrends 2027: qvevri-wijn, Cap Classique en citrus",
-   "samenvatting": "Club Oenologique ziet aandacht voor herkomst en ambacht, zoals qvevri-wijnen uit Georgië, en voor Zuid-Afrikaanse Cap Classique als betaalbaar alternatief voor champagne.",
-   "bron": "Club Oenologique",
-   "url": "https://cluboenologique.com/story/drink-trends-2027/"
-  },
-  {
-   "label": "Wonen",
-   "titel": "Renoveren in 2027: wat verandert er?",
-   "samenvatting": "Stad Gent zet de wijzigingen voor 2027 op een rij: onder meer een mogelijke terugbetaling van 35% voor verhuurders en een hogere Mijn VerbouwLening. Let op: sommige wijzigingen waren nog niet definitief goedgekeurd.",
-   "bron": "Stad Gent",
-   "url": "https://stad.gent/nl/huisplus/nieuws-evenementen/renoveren-dit-verandert-er-2027"
-  },
-  {
-   "label": "Gezond leven",
-   "titel": "Dry January: wat een maand zonder alcohol oplevert",
-   "samenvatting": "Volgens Test Aankoop slaap je beter, kun je je beter concentreren en bespaar je geld. Een Brits onderzoek uit 2016 toont dat wie een maand stopt, daarna vaak minder drinkt.",
-   "bron": "Test Aankoop",
-   "url": "https://www.test-aankoop.be/gezond/dagelijkse-verzorging/welzijn/nieuws/de-voordelen-van-een-maand-geen-alcohol-drinken"
+   "titel": "Biowijn groeit terwijl de wijnmarkt krimpt",
+   "samenvatting": "De wereldwijde wijnconsumptie daalde naar 208 miljoen hectoliter, maar biowijn groeit met meer dan 10% per jaar en wordt geschat op zo'n 13 miljard dollar in 2025. Vooral jongere drinkers zorgen voor die vraag.",
+   "bron": "Vinetur",
+   "url": "https://www.vinetur.com/en/amp/20260618102941/organic-wine-sales-keep-rising-as-the-global-wine-market-shrinks.html"
   },
   {
    "label": "Wandelroute",
-   "titel": "Sequoiawandeling in het Hallerbos (5 km)",
-   "samenvatting": "Een rondwandeling van zo'n 5 km vanaf de parking aan de Hogebermweg in Halle, langs reuzensequoia's tussen eiken en beuken. In het voorjaar kleurt het bos blauw met wilde hyacinten.",
-   "bron": "Nodemapp",
-   "url": "https://nodemapp.com/en/hiking/routes/r1213/sequoiawandeling"
+   "titel": "'De grens over': 19 km wandelen van Gouvy naar de bron van de Ourthe",
+   "samenvatting": "Een route langs de Luxemburgse grens, van het station van Gouvy naar Wathermal, de bron van de Ourthe. Vertrekken kan dus met de trein.",
+   "bron": "NMBS",
+   "url": "https://www.belgiantrain.be/nl/travel-ideas/inspiration/discover-belgium/walks/long-trails"
   },
   {
    "label": "Koffietrend",
-   "titel": "Benjamin Brassart (Boo Coffee Roasters) is wereldkampioen koffiebranden",
-   "samenvatting": "De Belg won op 27 juni 2026 de titel tijdens World of Coffee in Brussel.",
+   "titel": "Van commodity naar craft: hoe specialty coffee de markt verandert",
+   "samenvatting": "Specialty coffee is volgens Forbes België volwassen geworden, met een wereldwijde marktwaarde van zo'n 111,5 miljard dollar in 2025. Antwerpen is Europa's grootste koffiehaven, en het Belgische 3RDWave Coffee koppelt met een smaakquiz abonnees aan bonen van specialty-branders.",
    "bron": "Forbes België",
-   "url": "https://www.forbes.be/nl/belg-kroont-zich-tot-wereldkampioen-koffiebranden/"
-  },
-  {
-   "label": "Recept",
-   "titel": "Ottolenghi: gevulde aubergine in curry-kokosdal",
-   "samenvatting": "Gegrilde aubergineplakken worden opgerold met spinazie, paneer of tofu, limoenrasp en koriander. Ze garen in een dikke saus van rode linzen en kokosmelk met kerrie en komijn.",
-   "bron": "Ottolenghi",
-   "url": "https://ottolenghi.co.uk/recipes/stuffed-aubergine-in-curry-and-coconut-dal-flavour-pg-152"
-  },
-  {
-   "label": "Antwerpen",
-   "titel": "Madmum opent koffiebar in het voormalige Starbucks-pand in Antwerpen-Centraal",
-   "samenvatting": "De Leuvense koffiebrander serveert specialty coffee en bakkerijproducten; de officiële opening was op 30 september 2026.",
-   "bron": "Made in Antwerpen",
-   "url": "https://www.made-in.be/antwerpen/madmum-opent-officieel-de-deuren-in-voormalig-starbucks-pand/"
+   "url": "https://www.forbes.be/nl/van-commodity-naar-craft-hoe-specialty-coffee-de-koffiemarkt-verandert/"
   },
   {
    "label": "Mode",
-   "titel": "Sneakertrends 2027: slanke runners en een veertigste verjaardag voor de Air Max 1",
-   "samenvatting": "Volgens Sneakerjagers worden retro runners smaller en kleurrijker, komen archiefmodellen terug en blijven strakke, minimalistische sneakers populair. De Air Max 1 wordt in 2027 veertig.",
-   "bron": "Sneakerjagers",
-   "url": "https://www.sneakerjagers.com/n/sneakertrends-2027/8324"
+   "titel": "Copenhagen Fashion Week: 5 trends voor lente en zomer 2027",
+   "samenvatting": "Luchtige, wolkachtige jurken, gewaagd lagen dragen, jaren-80-schouderpads, wijde witte blouses en zachte citroengele tinten: vijf looks van de Deense catwalks.",
+   "bron": "Who What Wear",
+   "url": "https://www.whowhatwear.com/fashion/runway/copenhagen-fashion-week-runway-spring-summer-2027"
+  },
+  {
+   "label": "Recept",
+   "titel": "Ottolenghi's nieuwsbrief over kikkererwten, linzen en bonen",
+   "samenvatting": "Yotam Ottolenghi zet peulvruchten centraal, met onder meer een linzen-venkel-parmezaansoep met geroosterde tomatensalsa en een romige bonensoep met boerenkool en gremolata van gepreserveerde citroen.",
+   "bron": "Ottolenghi (Substack)",
+   "url": "https://ottolenghi.substack.com/p/chickpeas-lentils-and-every-bean"
+  },
+  {
+   "label": "Antwerpen",
+   "titel": "KMSKA maakt de tentoonstellingen van 2027 bekend: van Warhol tot Bruegel",
+   "samenvatting": "Het museum kondigt acht tentoonstellingen aan, onder meer 'A Love Affair' over vroege tekeningen van Andy Warhol (12 februari tot 16 mei 2027) en 'Too Crazy for Words' over Bruegel en spreekwoorden (27 februari tot 6 juni 2027).",
+   "bron": "TripByTrip",
+   "url": "https://tripbytrip.org/2026/12/28/kmska-announces-ambitious-2027-exhibition-programme-from-bruegel-to-david-claerbout/"
+  },
+  {
+   "label": "Citytrip",
+   "titel": "Drie stedentrips dichtbij met de trein: Aken, Keulen en Rotterdam",
+   "samenvatting": "Vanuit Brussel-Zuid zit je in ongeveer 1u12 in Aken, 1u53 in Keulen en 1u10 in Rotterdam. Tip in Aken: de kathedraal met de relieken van Karel de Grote.",
+   "bron": "Elle België",
+   "url": "https://www.elle.be/nl/369748-3-stedentrips-dichtbij-waar-je-met-de-trein-naartoe-kan.html"
+  },
+  {
+   "label": "Gezond leven",
+   "titel": "Werken goede voornemens echt? Onderzoek geeft een verrassend antwoord",
+   "samenvatting": "Ongeveer 59% van de deelnemers hield na een jaar grotendeels vast aan zijn voornemen. Klassieke tips zoals SMART-doelen of een buddy leverden geen duidelijk voordeel op; onderzoekers pleiten voor een flexibele aanpak waarin tegenslagen normaal zijn.",
+   "bron": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+  },
+  {
+   "label": "Wonen",
+   "titel": "Test-Aankoop: energie besparen in huis",
+   "samenvatting": "Test-Aankoop zet isolatie, zonnepanelen, warmtepompen, kleine besparende ingrepen en energiecontracten op een rij tijdens zijn Welcome Home-evenement.",
+   "bron": "Test-Aankoop",
+   "url": "https://www.test-aankoop.be/familie-prive/vrije-tijd/nieuws/welcome-home-energie"
+  },
+  {
+   "label": "Portugal",
+   "titel": "Vier roadtrips door Portugal, van de Algarve tot de Douro",
+   "samenvatting": "Onder meer de kustlijn van de Alentejo en de Algarve (320 km, 2-3 dagen) en de Douro-vallei van Porto naar Miranda do Douro (358 km, 3 dagen). Tip: neem de veerboot naar Ilha Deserta.",
+   "bron": "Lonely Planet",
+   "url": "https://www.lonelyplanet.com/news/best-road-trips-in-portugal"
   }
  ],
  "ontdek_gebruikt": [
-  {
-   "datum": "2026-12-18",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Portugal",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.whowhatwear.com/fashion/trends/2027-trends-to-wear-now",
-    "https://www.inkl.com/news/bright-sparks-yotam-ottolenghi-s-winter-vegetable-recipes",
-    "https://visitwallonia.be/nl/3/doen/ecoverantwoorde-vakanties/milieuvriendelijke-activiteiten/beste-milieuvriendelijke-activiteiten-in-wallonie/escapardenne-grote-grensoverschrijdende-wandelroute/13070",
-    "https://www.decorilla.com/interior-design-trends-2027",
-    "https://www.eurostar.com/be-nl/bestemmingen/kerstmarkten-europa",
-    "https://vu.nl/nl/nieuws/2026/nieuw-onderzoek-naar-het-darmmicrobioom",
-    "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/",
-    "https://www.vrt.be/vrtnws/nl/2026/12/05/na-4-maanden-renoveren-antwerpse-drukkerijmuseum-plantin-moretus/",
-    "https://www.joandso.com/boutique-hotels-and-guesthouses-portugal",
-    "https://www.vinetur.com/en/amp/20261214113232/native-italian-white-varieties-appear-on-70-of-british-wine-lists-in-a-distributors-review.html",
-    "https://www.test-aankoop.be/woning-energie/huis-water-verwarmen/nieuws/woning-winterklaar-maken",
-    "https://ottolenghi.substack.com/p/my-new-years-smorgasbord"
-   ]
-  },
   {
    "datum": "2026-12-19",
    "onderwerpen": [
@@ -781,29 +751,60 @@
     "https://www.made-in.be/antwerpen/madmum-opent-officieel-de-deuren-in-voormalig-starbucks-pand/",
     "https://www.sneakerjagers.com/n/sneakertrends-2027/8324"
    ]
+  },
+  {
+   "datum": "2027-01-01",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Griekenland",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Portugal",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://www.idealhome.co.uk/all-rooms/home-decor-trends-2027",
+    "https://www.tui.nl/smile/blog/mooiste-griekse-eilanden/",
+    "https://www.vinetur.com/en/amp/20260618102941/organic-wine-sales-keep-rising-as-the-global-wine-market-shrinks.html",
+    "https://www.belgiantrain.be/nl/travel-ideas/inspiration/discover-belgium/walks/long-trails",
+    "https://www.forbes.be/nl/van-commodity-naar-craft-hoe-specialty-coffee-de-koffiemarkt-verandert/",
+    "https://www.whowhatwear.com/fashion/runway/copenhagen-fashion-week-runway-spring-summer-2027",
+    "https://ottolenghi.substack.com/p/chickpeas-lentils-and-every-bean",
+    "https://tripbytrip.org/2026/12/28/kmska-announces-ambitious-2027-exhibition-programme-from-bruegel-to-david-claerbout/",
+    "https://www.elle.be/nl/369748-3-stedentrips-dichtbij-waar-je-met-de-trein-naartoe-kan.html",
+    "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+    "https://www.test-aankoop.be/familie-prive/vrije-tijd/nieuws/welcome-home-energie",
+    "https://www.lonelyplanet.com/news/best-road-trips-in-portugal"
+   ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Kijk vandaag terug op wat het jaar je gebracht heeft en laat één verplichting los. Zo komt er ruimte voor een plan dat al even op de plank lag.",
-   "stier": "Dromen over reizen of plannen voor later mag, maar boeken hoeft nog niet. Houd je gevoelens rustig en geniet van wat je vertrouwd is.",
-   "tweelingen": "Rond vandaag nog een gedeelde zaak af voor het nieuwe jaar begint. Daarna is er ruimte voor een gesprek dat dieper gaat dan je verwacht.",
-   "kreeft": "Je hoeft niet alle stemmingen van anderen mee te dragen. Eén andere reactie van jou kan een oud patroon doorbreken.",
-   "leeuw": "Pak één kleine ergernis in je werk of gewoontes praktisch aan. Twijfel aan jezelf mag even komen, het gaat ook weer weg.",
-   "maagd": "Je hebt veel energie om iets af te ronden of te starten waar je plezier in hebt. Een luchtig plan voor het nieuwe jaar kan serieuzer worden dan gedacht.",
-   "weegschaal": "Laat los wat je uitput en zeg duidelijk wat je wel en niet wil bij het feestje van vanavond. Je grenzen aangeven geeft rust.",
-   "schorpioen": "Eindelijk vind je de woorden voor een gevoel dat al een tijd in je zit. Let op dat verlangen en vrijgevigheid je niet te veel laten uitgeven.",
-   "boogschutter": "Kijk naar het jaar door te vragen wat je echt vreugde of vooruitgang bracht. Bekijk ook de echte kosten van een reis- of creatief idee.",
-   "steenbok": "Schrap een paar goede voornemens en hou enkel over wat ook in januari nog haalbaar is. Morgen krijg je de drive om iets af te maken dat te lang bleef liggen.",
-   "waterman": "Wat stilte en tijd voor jezelf helpen je zacht het nieuwe jaar in. Een gevoelig onderwerp mag je later kalm bekijken.",
-   "vissen": "Vrienden en groepsplannen staan centraal vandaag. Een losse gedachte kan morgen concreet worden; beloftes maak je het best nuchter."
+   "ram": "Het nieuwe jaar begint met veel energie. Kies één ding dat je echt wilt aanpakken en laat de rest even rusten.",
+   "stier": "Vandaag past een rustig tempo. Geniet van vertrouwde dingen en geef jezelf ruimte om gewoon te zijn.",
+   "tweelingen": "Een gesprek brengt vandaag een nieuw idee. Schrijf het op, het hoeft nog niet meteen uitgewerkt te zijn.",
+   "kreeft": "Thuis en dierbaren staan centraal. Een klein gebaar van zorg doet meer dan je denkt.",
+   "leeuw": "Je straalt vandaag vanzelf. Gun anderen de ruimte, dan voel je hoe sterk een groep samen kan zijn.",
+   "maagd": "Orde scheppen geeft rust, maar je hoeft niet alles vandaag op te lossen. Begin met één klein hoekje.",
+   "weegschaal": "Zoek vandaag naar evenwicht tussen samen en alleen. Een wandeling kan helderheid brengen.",
+   "schorpioen": "Je voelt goed aan wat echt belangrijk is. Volg je intuïtie bij een kleine keuze en wees mild voor jezelf.",
+   "boogschutter": "Het nieuwe jaar nodigt uit tot dromen. Denk aan een plek of plan dat je nieuwsgierig maakt, zonder druk.",
+   "steenbok": "Je hebt zin in structuur en dat mag. Houd je doelen klein en haalbaar, dan blijft het aangenaam.",
+   "waterman": "Een frisse kijk op een oud onderwerp helpt je vooruit. Deel je idee met iemand die je vertrouwt.",
+   "vissen": "Laat je vandaag leiden door wat rust geeft: muziek, een boek of een warme kop thee."
   },
-  "bron": "Eigen woorden, losjes gebaseerd op de weekhoroscoop van Elle België (28 dec - 3 jan)."
+  "bron": "Eigen woorden; geen bron met de horoscoop van vandaag gevonden."
  },
  "quote": {
-  "tekst": "De geest gaat aan alles vooraf. Wie spreekt of handelt met een zuivere geest, wordt door geluk gevolgd als door een schaduw die nooit weggaat.",
+  "tekst": "Beter dan duizend keer duizend mensen overwinnen in de strijd, is één mens overwinnen: jezelf.",
   "auteur": "Dhammapada",
-  "bron": "Dhammapada, vers 2, vrij vertaald"
+  "bron": "Dhammapada, vers 103, vrij vertaald"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -853,9 +854,15 @@
   "Er is geen weg naar geluk;",
   "Doe geen kwaad, doe veel goeds",
   "Niets verdwijnt totdat het ons heeft",
-  "De geest gaat aan alles vooraf."
+  "De geest gaat aan alles vooraf.",
+  "Beter dan duizend keer duizend mensen"
  ],
  "vandaag": [
+  {
+   "bron": "België",
+   "wanneer": "Vr 1 jan",
+   "wat": "Oudejaarsnacht in België: meerdere arrestaties in Antwerpen en Brussel, terwijl ongeveer 50.000 mensen het vuurwerk aan het Atomium volgden."
+  },
   {
    "bron": "Wereld",
    "wanneer": "Wo 30 dec",
@@ -865,11 +872,6 @@
    "bron": "Wereld",
    "wanneer": "Jaarwisseling",
    "wat": "Rusland en Oekraïne zouden een nieuwjaarsbestand van 48 uur laten ingaan; of het staakt-het-vuren standhoudt, is nog onzeker."
-  },
-  {
-   "bron": "België",
-   "wanneer": "Wo 30 dec",
-   "wat": "In de federale politiek is de vraag niet meer of er verkiezingen komen, maar wanneer: een doorstart van Arizona of vervroegde verkiezingen."
   }
  ]
 }
