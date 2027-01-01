@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2027-01-01T10:49:08+00:00",
+ "bijgewerkt": "2027-01-01T11:20:06+00:00",
  "assets": {
   "Bitcoin": {
    "avg": 6.014188,
@@ -14,7 +14,7 @@
   },
   "Obligaties": {
    "avg": 4.944844,
-   "gewicht": 7.4
+   "gewicht": 7.5
   }
  },
  "prognose": {
@@ -23,17 +23,17 @@
   "scenario": {
    "voorzichtig": {
     "rendement": 0.04,
-    "leeftijd": 58.21,
-    "maand": "2046-08",
-    "doel_nominaal": 1780000.0,
+    "leeftijd": 58.3,
+    "maand": "2046-09",
+    "doel_nominaal": 1790000.0,
     "maand_nominaal": "2036-08",
     "leeftijd_nominaal": 48.21
    },
    "realistisch": {
     "rendement": 0.06,
-    "leeftijd": 51.05,
-    "maand": "2039-06",
-    "doel_nominaal": 1440000.0,
+    "leeftijd": 51.13,
+    "maand": "2039-07",
+    "doel_nominaal": 1450000.0,
     "maand_nominaal": "2034-10",
     "leeftijd_nominaal": 46.38
    }
