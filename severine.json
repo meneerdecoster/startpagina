@@ -1,235 +1,235 @@
 {
- "bijgewerkt": "2027-01-01T11:58:00+07:00",
+ "bijgewerkt": "2027-01-02T11:55:00+07:00",
  "gezondheid": {
-  "streak": 0,
+  "streak": 13,
   "laatste": {
-   "datum": "2026-12-18",
-   "water": 1.0,
+   "datum": "2027-01-01",
+   "water": 3.0,
    "sporttype": null,
    "notitie": null
   },
   "week": {
-   "dagen": 0,
-   "water": null,
-   "koffie": null,
-   "sport": 0,
-   "sauna": 0,
-   "alcoholvrij": 0,
-   "alcohol": 0,
-   "fysiek": null,
-   "mentaal": null,
+   "dagen": 13,
+   "water": 1.19,
+   "koffie": 2.08,
+   "sport": 3,
+   "sauna": 9,
+   "alcoholvrij": 2,
+   "alcohol": 30.0,
+   "fysiek": 2.0,
+   "mentaal": 1.31,
    "ziek": 0,
-   "water25": 0
+   "water25": 1
   },
   "jaar": {
-   "dagen": 0,
-   "sport_pct": null,
-   "water": null,
-   "alcohol_week": null,
-   "sauna": 0,
+   "dagen": 1,
+   "sport_pct": 0,
+   "water": 3.0,
+   "alcohol_week": 0.0,
+   "sauna": 1,
    "oneup": 0
   },
   "reeksen": {
    "water": [
     {
-     "d": "2026-12-19",
-     "v": null
-    },
-    {
      "d": "2026-12-20",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-21",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-22",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-23",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-24",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-25",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-26",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-27",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-28",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-29",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-30",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-31",
-     "v": null
+     "v": 1.5
     },
     {
      "d": "2027-01-01",
+     "v": 3.0
+    },
+    {
+     "d": "2027-01-02",
      "v": null
     }
    ],
    "koffie": [
     {
-     "d": "2026-12-19",
-     "v": null
-    },
-    {
      "d": "2026-12-20",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-21",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-22",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-23",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-24",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-25",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-26",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-27",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-28",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-29",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-30",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-31",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2027-01-01",
+     "v": 3.0
+    },
+    {
+     "d": "2027-01-02",
      "v": null
     }
    ],
    "alcohol": [
     {
-     "d": "2026-12-19",
-     "v": null
-    },
-    {
      "d": "2026-12-20",
-     "v": null
+     "v": 3.0
     },
     {
      "d": "2026-12-21",
-     "v": null
+     "v": 3.0
     },
     {
      "d": "2026-12-22",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-23",
-     "v": null
+     "v": 0.0
     },
     {
      "d": "2026-12-24",
-     "v": null
+     "v": 1.0
     },
     {
      "d": "2026-12-25",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-26",
-     "v": null
+     "v": 4.0
     },
     {
      "d": "2026-12-27",
-     "v": null
+     "v": 4.0
     },
     {
      "d": "2026-12-28",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-29",
-     "v": null
+     "v": 5.0
     },
     {
      "d": "2026-12-30",
-     "v": null
+     "v": 2.0
     },
     {
      "d": "2026-12-31",
-     "v": null
+     "v": 3.0
     },
     {
      "d": "2027-01-01",
+     "v": 0.0
+    },
+    {
+     "d": "2027-01-02",
      "v": null
     }
    ]
   },
   "inzichten": [
-   "De laatste invoer in je logboek is van 18/12; de 14 dagen daarna zijn leeg, dus er valt niets over die periode te zeggen.",
-   "Op de vijf ingevulde dagen van 14 tot 18 december dronk je gemiddeld 2,4 l water, net onder je doel van 2,5 l.",
-   "Op drie van die vijf dagen haalde je het doel: 15/12 was de hoogste waterdag met 3,58 l, 16/12 had 3,08 l en 14/12 had 2,66 l.",
-   "Daarna zakte het water: 1,83 l op 17/12 en maar 1,0 l op 18/12, de laagste dag.",
-   "Je dronk elke dag één koffie, de vijf dagen waren alcoholvrij en er is geen sport genoteerd.",
-   "Conclusie: een sterke start en een dip op het einde; vul de voorbije dagen aan, dan wordt het beeld weer volledig."
+   "Je dronk de laatste 14 dagen gemiddeld 1,19 l water per dag, ruim onder je doel van 2,5 l.",
+   "De laatste 7 dagen ging het beter (gemiddeld 1,42 l tegenover 1,0 l de week ervoor), maar je haalde het doel maar op 1 dag: 1 januari met 3,0 l, meteen je hoogste dag; de laagste was 20 december met 1,0 l.",
+   "Alcohol: 30 glazen in 13 dagen en slechts 2 alcoholvrije dagen, waarvan 1 januari er één is.",
+   "Koffie bleef stabiel rond 2 per dag.",
+   "Sport: 3 sportdagen in 14 dagen, 1 de laatste week tegenover 2 de week ervoor; de sauna kwam 9 keer voor.",
+   "Conclusie: meer water en een paar extra alcoholvrije dagen zijn de makkelijkste winst om het nieuwe jaar mee te starten."
   ]
  },
  "header": {
   "ochtend": {
    "titel": "Goeiemorgen Sévérine",
-   "sub": "Gelukkig nieuwjaar: vandaag een wandeling van Gouvy naar de bron van de Ourthe en de interieurtrends van 2027."
+   "sub": "Vandaag: koffietrends voor 2027, de nieuwe deco-stijlen en een winters Griekenland."
   },
   "middag": {
    "titel": "Goeiemiddag Sévérine",
-   "sub": "Tijd voor koffie en inspiratie: specialty coffee, Griekse eilanden en de mode van lente 2027."
+   "sub": "Tijd voor een pauze: drie weekendjes weg met de trein vanuit Brussel."
   },
   "avond": {
    "titel": "Goeienavond Sévérine",
-   "sub": "Een rustige nieuwjaarsavond met Ottolenghi's peulvruchten en John of John van Douglas Stuart."
+   "sub": "Een rustige avond: lees over La Roche in de winter of over dry January."
   },
   "nacht": {
    "titel": "Slaap zacht, Sévérine",
-   "sub": "Morgen wacht weer verse inspiratie in het nieuwe jaar."
+   "sub": "Morgen weer nieuwe ontdekkingen, van wandelroutes tot wijn."
   }
  },
  "boek_gebruikt": [
@@ -284,121 +284,91 @@
  },
  "ontdek": [
   {
-   "label": "Interieur",
-   "titel": "Ideal Home: dit zijn de woontrends van 2027",
-   "samenvatting": "Het 'lived-in' interieur wint het van het perfecte Instagram-huis, je mengt stukken uit verschillende periodes, saliegroen en mos duiken op als kleurentrend en brons keert terug als warm metaal.",
-   "bron": "Ideal Home",
-   "url": "https://www.idealhome.co.uk/all-rooms/home-decor-trends-2027"
+   "label": "Koffietrend",
+   "titel": "Koffietrends 2027: koffie thuis, ready-to-drink en gastvrijheid",
+   "samenvatting": "Volgens Perfect Daily Grind blijven de koffieprijzen schommelen, zetten meer mensen thuis koffie en groeit ready-to-drink bij de jongste generaties. In cafés maakt vooral gastvrijheid het verschil.",
+   "bron": "Perfect Daily Grind",
+   "url": "https://perfectdailygrind.com/2026/12/coffee-trends-2027/"
   },
   {
-   "label": "Griekenland",
-   "titel": "De mooiste Griekse eilanden: van Samos tot Zakynthos",
-   "samenvatting": "Een lijst met onder meer Samos (de watervallen van Potami), Lefkas (witte kiezelstranden), Skopelos (de kapel uit Mamma Mia!), Santorini (het uitzicht in Oia) en Zakynthos (Navagio Beach met het scheepswrak). Handig om te kiezen welk eiland bij je reisstijl past.",
-   "bron": "TUI",
-   "url": "https://www.tui.nl/smile/blog/mooiste-griekse-eilanden/"
+   "label": "Interieur",
+   "titel": "Deze decotrends zijn in 2027 passé, maar krijgen een frisse update",
+   "samenvatting": "Strak minimalisme wordt Raw Japandi, zachte aardetinten worden Dark Glam en gecureerde imperfectie wordt Maximalist Eclectic. Ook timeless design krijgt een retro-randje.",
+   "bron": "Elle België",
+   "url": "https://www.elle.be/nl/445898-deze-decotrends-zijn-in-2027-passe-maar-krijgen-een-frisse-update.html"
   },
   {
    "label": "Wijntrend",
-   "titel": "Biowijn groeit terwijl de wijnmarkt krimpt",
-   "samenvatting": "De wereldwijde wijnconsumptie daalde naar 208 miljoen hectoliter, maar biowijn groeit met meer dan 10% per jaar en wordt geschat op zo'n 13 miljard dollar in 2025. Vooral jongere drinkers zorgen voor die vraag.",
+   "titel": "Dry January 2027: 45% van de Fransen overweegt mee te doen",
+   "samenvatting": "Een Franse enquête: 41% wil in 2027 minder alcohol drinken en 15% drinkt alcoholvrije wijn, waarvan 27% minstens drie keer per week. Een signaal dat 0%-wijn uit de niche is.",
    "bron": "Vinetur",
-   "url": "https://www.vinetur.com/en/amp/20260618102941/organic-wine-sales-keep-rising-as-the-global-wine-market-shrinks.html"
-  },
-  {
-   "label": "Wandelroute",
-   "titel": "'De grens over': 19 km wandelen van Gouvy naar de bron van de Ourthe",
-   "samenvatting": "Een route langs de Luxemburgse grens, van het station van Gouvy naar Wathermal, de bron van de Ourthe. Vertrekken kan dus met de trein.",
-   "bron": "NMBS",
-   "url": "https://www.belgiantrain.be/nl/travel-ideas/inspiration/discover-belgium/walks/long-trails"
-  },
-  {
-   "label": "Koffietrend",
-   "titel": "Van commodity naar craft: hoe specialty coffee de markt verandert",
-   "samenvatting": "Specialty coffee is volgens Forbes België volwassen geworden, met een wereldwijde marktwaarde van zo'n 111,5 miljard dollar in 2025. Antwerpen is Europa's grootste koffiehaven, en het Belgische 3RDWave Coffee koppelt met een smaakquiz abonnees aan bonen van specialty-branders.",
-   "bron": "Forbes België",
-   "url": "https://www.forbes.be/nl/van-commodity-naar-craft-hoe-specialty-coffee-de-koffiemarkt-verandert/"
-  },
-  {
-   "label": "Mode",
-   "titel": "Copenhagen Fashion Week: 5 trends voor lente en zomer 2027",
-   "samenvatting": "Luchtige, wolkachtige jurken, gewaagd lagen dragen, jaren-80-schouderpads, wijde witte blouses en zachte citroengele tinten: vijf looks van de Deense catwalks.",
-   "bron": "Who What Wear",
-   "url": "https://www.whowhatwear.com/fashion/runway/copenhagen-fashion-week-runway-spring-summer-2027"
-  },
-  {
-   "label": "Recept",
-   "titel": "Ottolenghi's nieuwsbrief over kikkererwten, linzen en bonen",
-   "samenvatting": "Yotam Ottolenghi zet peulvruchten centraal, met onder meer een linzen-venkel-parmezaansoep met geroosterde tomatensalsa en een romige bonensoep met boerenkool en gremolata van gepreserveerde citroen.",
-   "bron": "Ottolenghi (Substack)",
-   "url": "https://ottolenghi.substack.com/p/chickpeas-lentils-and-every-bean"
-  },
-  {
-   "label": "Antwerpen",
-   "titel": "KMSKA maakt de tentoonstellingen van 2027 bekend: van Warhol tot Bruegel",
-   "samenvatting": "Het museum kondigt acht tentoonstellingen aan, onder meer 'A Love Affair' over vroege tekeningen van Andy Warhol (12 februari tot 16 mei 2027) en 'Too Crazy for Words' over Bruegel en spreekwoorden (27 februari tot 6 juni 2027).",
-   "bron": "TripByTrip",
-   "url": "https://tripbytrip.org/2026/12/28/kmska-announces-ambitious-2027-exhibition-programme-from-bruegel-to-david-claerbout/"
+   "url": "https://www.vinetur.com/en/20261208112783/45-of-french-consumers-are-considering-dry-january-in-2027-a-survey-finds.html"
   },
   {
    "label": "Citytrip",
-   "titel": "Drie stedentrips dichtbij met de trein: Aken, Keulen en Rotterdam",
-   "samenvatting": "Vanuit Brussel-Zuid zit je in ongeveer 1u12 in Aken, 1u53 in Keulen en 1u10 in Rotterdam. Tip in Aken: de kathedraal met de relieken van Karel de Grote.",
-   "bron": "Elle België",
-   "url": "https://www.elle.be/nl/369748-3-stedentrips-dichtbij-waar-je-met-de-trein-naartoe-kan.html"
+   "titel": "Drie weekendjes weg vanuit Brussel, elk minder dan 3 uur met de trein",
+   "samenvatting": "Essen (2u39) met het UNESCO-complex Zollverein, Reims (2u11) met champagnehuizen als Veuve Clicquot en Den Haag (2u32) met het strand van Scheveningen.",
+   "bron": "B-Europe",
+   "url": "https://www.b-europe.com/NL/Blog/Weekendje-weg-vanuit-Brussel"
   },
   {
    "label": "Gezond leven",
-   "titel": "Werken goede voornemens echt? Onderzoek geeft een verrassend antwoord",
-   "samenvatting": "Ongeveer 59% van de deelnemers hield na een jaar grotendeels vast aan zijn voornemen. Klassieke tips zoals SMART-doelen of een buddy leverden geen duidelijk voordeel op; onderzoekers pleiten voor een flexibele aanpak waarin tegenslagen normaal zijn.",
-   "bron": "ScienceDaily",
-   "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+   "titel": "Vier tips om je goede voornemens vol te houden",
+   "samenvatting": "Een Nijmeegse onderzoeker raadt aan het leuk te maken, niet alles tegelijk te willen, het simpel te houden en er een concrete als-dan-actie aan te koppelen, bijvoorbeeld tien minuten wandelen bij stress.",
+   "bron": "Radboud Universiteit",
+   "url": "https://www.ru.nl/onderzoek/onderzoeksnieuws/vier-tips-om-je-goede-voornemens-ook-in-februari-door-te-zetten"
+  },
+  {
+   "label": "Mode",
+   "titel": "Lente/zomer 2027: een seizoen tussen genot, bescherming en elegantie",
+   "samenvatting": "Het trendrapport van FashionUnited beschrijft een seizoen waarin genot, bescherming en een stille terugkeer van elegantie samenkomen.",
+   "bron": "FashionUnited",
+   "url": "https://fashionunited.com/news/fashion/spring-summer-2027-trend-report-navigating-a-polycrisis-season-of-pleasure-protection-and-the-quiet-return-of-elegance/2026052872627"
+  },
+  {
+   "label": "Antwerpen",
+   "titel": "Bonbon in het Pelgrimhuis: Bourgondische keuken met Parijse sfeer",
+   "samenvatting": "Dit Antwerpse restaurant (geopend in september 2025) werkt met kaarslicht, live piano in het weekend, een verborgen stadsterras en een privézaal boven. Achter de zaak zit een oud-manager van The Villa.",
+   "bron": "Made in Antwerpen",
+   "url": "https://www.made-in.be/antwerpen/ex-manager-the-villa-start-restaurant-in-hartje-antwerpen-ik-ben-helemaal-verliefd-op-de-atmosfeer-van-parijs/"
+  },
+  {
+   "label": "Recept",
+   "titel": "Ottolenghi's winterse groenten als volwaardige maaltijd",
+   "samenvatting": "Yotam Ottolenghi toont hoe winterse groenten, met specerijen en peulvruchten, een hele maaltijd kunnen dragen. Volgt hij dat spoor, dan kom je uit bij plantaardig en vol smaak.",
+   "bron": "inkl (The Guardian)",
+   "url": "https://www.inkl.com/news/yotam-ottolenghi-s-recipes-for-winter-vegetables-as-standalone-meals"
   },
   {
    "label": "Wonen",
-   "titel": "Test-Aankoop: energie besparen in huis",
-   "samenvatting": "Test-Aankoop zet isolatie, zonnepanelen, warmtepompen, kleine besparende ingrepen en energiecontracten op een rij tijdens zijn Welcome Home-evenement.",
-   "bron": "Test-Aankoop",
-   "url": "https://www.test-aankoop.be/familie-prive/vrije-tijd/nieuws/welcome-home-energie"
+   "titel": "Wat wijzigt er in 2027? Het overzicht van het Vlaams Energie- en Klimaatagentschap",
+   "samenvatting": "Het agentschap zet op een rij wat er in 2027 verandert voor wie bouwt, verbouwt of energie wil besparen.",
+   "bron": "VEKA",
+   "url": "https://www.vlaanderen.be/veka/wat-wijzigt-er-in-2027"
   },
   {
-   "label": "Portugal",
-   "titel": "Vier roadtrips door Portugal, van de Algarve tot de Douro",
-   "samenvatting": "Onder meer de kustlijn van de Alentejo en de Algarve (320 km, 2-3 dagen) en de Douro-vallei van Porto naar Miranda do Douro (358 km, 3 dagen). Tip: neem de veerboot naar Ilha Deserta.",
-   "bron": "Lonely Planet",
-   "url": "https://www.lonelyplanet.com/news/best-road-trips-in-portugal"
+   "label": "Wandelroute",
+   "titel": "La Roche-en-Ardenne in de winter",
+   "samenvatting": "Een tip voor een winterse uitstap in de Belgische Ardennen: wandelen rond La Roche, met het kasteel boven de stad en de Ourthe, en daarna opwarmen in de stad zelf.",
+   "bron": "Your Little Black Book",
+   "url": "https://www.yourlittleblackbook.me/doen-la-roche-winter-ardennen/"
+  },
+  {
+   "label": "Wonen",
+   "titel": "Prefab en collectieve renovatie: de toekomst van betaalbaar verbouwen?",
+   "samenvatting": "KBC bekijkt of geprefabriceerde bouwdelen en samen renoveren met een hele straat verbouwen betaalbaarder en sneller kunnen maken.",
+   "bron": "KBC",
+   "url": "https://www.kbc.be/particulieren/nl/thema/myhome/artikels/prefab-en-collectieve-renovatie-de-toekomst-van-betaalbaar-verbouwen.html"
+  },
+  {
+   "label": "Griekenland",
+   "titel": "Eilandhoppen in Griekenland: zo pak je het aan",
+   "samenvatting": "Mr & Mrs Smith, gespecialiseerd in boetiekhotels, legt uit hoe je door de Griekse eilanden hopt en welke eilanden goed bij elkaar passen. Handig om een reis met meerdere eilanden te plannen.",
+   "bron": "Mr & Mrs Smith",
+   "url": "https://www.mrandmrssmith.com/editorial/travel-guides/greek-island-guide"
   }
  ],
  "ontdek_gebruikt": [
-  {
-   "datum": "2026-12-19",
-   "onderwerpen": [
-    "Antwerpen",
-    "Citytrip",
-    "Gezond leven",
-    "Griekenland",
-    "Interieur",
-    "Koffietrend",
-    "Mode",
-    "Recept",
-    "Wandelroute",
-    "Wijntrend",
-    "Wonen"
-   ],
-   "urls": [
-    "https://www.whowhatwear.com/fashion/fashion-editor-2027-trends",
-    "https://www.rivercottage.net/recipes/stewed-chickpeas-with-winter-greens",
-    "https://www.health.harvard.edu/staying-healthy/eat-more-plant-based-proteins-to-boost-longevity",
-    "https://www.komoot.com/nl-nl/guide/10863/wandelen-in-antwerpen",
-    "https://perfectdailygrind.com/2026/06/hungary-growing-appetite-specialty-coffee/",
-    "https://www.homesandgardens.com/decor/living-rooms/living-room-trends-2027",
-    "https://tripbytrip.org/2026/12/03/museum-plantin-moretus-reopens-with-new-displays-for-double-anniversary/",
-    "https://qz.com/best-greek-islands-visit-2026",
-    "https://www.nsinternational.com/nl/kerstmarkten/trein-kerstmarkt-mechelen",
-    "https://www.vinetur.com/en/20261215113299/us-sales-of-nonalcoholic-wine-rose-206.html",
-    "https://woneninbeaufort.nl/blog/post/14262/slim-inrichten-van-een-kleine-woonkamer-10-praktische-tips-voor-een-ruimtelijk-effect/",
-    "https://tripbytrip.org/2026/11/24/antwerp-fine-arts-museum-kmska-announces-ambitious-exhibition-programme-for-2027-from-bruegel-to-david-claerbout/"
-   ]
-  },
   {
    "datum": "2026-12-20",
    "onderwerpen": [
@@ -782,29 +752,59 @@
     "https://www.test-aankoop.be/familie-prive/vrije-tijd/nieuws/welcome-home-energie",
     "https://www.lonelyplanet.com/news/best-road-trips-in-portugal"
    ]
+  },
+  {
+   "datum": "2027-01-02",
+   "onderwerpen": [
+    "Antwerpen",
+    "Citytrip",
+    "Gezond leven",
+    "Griekenland",
+    "Interieur",
+    "Koffietrend",
+    "Mode",
+    "Recept",
+    "Wandelroute",
+    "Wijntrend",
+    "Wonen"
+   ],
+   "urls": [
+    "https://perfectdailygrind.com/2026/12/coffee-trends-2027/",
+    "https://www.elle.be/nl/445898-deze-decotrends-zijn-in-2027-passe-maar-krijgen-een-frisse-update.html",
+    "https://www.vinetur.com/en/20261208112783/45-of-french-consumers-are-considering-dry-january-in-2027-a-survey-finds.html",
+    "https://www.b-europe.com/NL/Blog/Weekendje-weg-vanuit-Brussel",
+    "https://www.ru.nl/onderzoek/onderzoeksnieuws/vier-tips-om-je-goede-voornemens-ook-in-februari-door-te-zetten",
+    "https://fashionunited.com/news/fashion/spring-summer-2027-trend-report-navigating-a-polycrisis-season-of-pleasure-protection-and-the-quiet-return-of-elegance/2026052872627",
+    "https://www.made-in.be/antwerpen/ex-manager-the-villa-start-restaurant-in-hartje-antwerpen-ik-ben-helemaal-verliefd-op-de-atmosfeer-van-parijs/",
+    "https://www.inkl.com/news/yotam-ottolenghi-s-recipes-for-winter-vegetables-as-standalone-meals",
+    "https://www.vlaanderen.be/veka/wat-wijzigt-er-in-2027",
+    "https://www.yourlittleblackbook.me/doen-la-roche-winter-ardennen/",
+    "https://www.kbc.be/particulieren/nl/thema/myhome/artikels/prefab-en-collectieve-renovatie-de-toekomst-van-betaalbaar-verbouwen.html",
+    "https://www.mrandmrssmith.com/editorial/travel-guides/greek-island-guide"
+   ]
   }
  ],
  "horoscoop": {
   "tekens": {
-   "ram": "Het nieuwe jaar begint met veel energie. Kies één ding dat je echt wilt aanpakken en laat de rest even rusten.",
-   "stier": "Vandaag past een rustig tempo. Geniet van vertrouwde dingen en geef jezelf ruimte om gewoon te zijn.",
-   "tweelingen": "Een gesprek brengt vandaag een nieuw idee. Schrijf het op, het hoeft nog niet meteen uitgewerkt te zijn.",
-   "kreeft": "Thuis en dierbaren staan centraal. Een klein gebaar van zorg doet meer dan je denkt.",
-   "leeuw": "Je straalt vandaag vanzelf. Gun anderen de ruimte, dan voel je hoe sterk een groep samen kan zijn.",
-   "maagd": "Orde scheppen geeft rust, maar je hoeft niet alles vandaag op te lossen. Begin met één klein hoekje.",
-   "weegschaal": "Zoek vandaag naar evenwicht tussen samen en alleen. Een wandeling kan helderheid brengen.",
-   "schorpioen": "Je voelt goed aan wat echt belangrijk is. Volg je intuïtie bij een kleine keuze en wees mild voor jezelf.",
-   "boogschutter": "Het nieuwe jaar nodigt uit tot dromen. Denk aan een plek of plan dat je nieuwsgierig maakt, zonder druk.",
-   "steenbok": "Je hebt zin in structuur en dat mag. Houd je doelen klein en haalbaar, dan blijft het aangenaam.",
-   "waterman": "Een frisse kijk op een oud onderwerp helpt je vooruit. Deel je idee met iemand die je vertrouwt.",
-   "vissen": "Laat je vandaag leiden door wat rust geeft: muziek, een boek of een warme kop thee."
+   "ram": "Een nieuw jaar vraagt geen grote sprong. Kies één kleine gewoonte die je vandaag al kunt beginnen en houd het daarbij.",
+   "stier": "Je hebt behoefte aan vertrouwde dingen. Een rustig ontbijt en een wandeling doen meer voor je dan een druk plan.",
+   "tweelingen": "Je hoofd zit vol ideeën. Schrijf ze op, dan hoef je ze niet allemaal vandaag te onthouden.",
+   "kreeft": "Thuis voelt extra fijn. Sta even stil bij wie je graag dicht bij je hebt en laat hen dat weten.",
+   "leeuw": "Je straalt zonder het te forceren. Laat iemand anders eens de aandacht krijgen en geniet van de rust die dat geeft.",
+   "maagd": "Laat de lijstjes even liggen. Vandaag hoeft niets perfect te zijn om goed genoeg te zijn.",
+   "weegschaal": "Zoek de balans tussen doen en niets doen. Een kop thee op een stil moment helpt je kiezen wat echt belangrijk is.",
+   "schorpioen": "Wat je al een tijdje met je meedraagt, mag je vandaag een beetje loslaten. Praat erover met iemand die je vertrouwt.",
+   "boogschutter": "Je kijkt al vooruit naar nieuwe plekken. Een kaart bekijken of een reis dromen geeft je vandaag veel energie.",
+   "steenbok": "Je neemt het nieuwe jaar serieus, en dat is mooi. Plan ook iets dat puur voor je plezier is.",
+   "waterman": "Een onverwacht gesprek brengt je op een nieuw idee. Blijf nieuwsgierig en luister goed.",
+   "vissen": "Je voelt veel aan en dat mag. Geef jezelf vandaag ruimte om te dromen, te lezen of gewoon te zijn."
   },
   "bron": "Eigen woorden; geen bron met de horoscoop van vandaag gevonden."
  },
  "quote": {
-  "tekst": "Beter dan duizend keer duizend mensen overwinnen in de strijd, is één mens overwinnen: jezelf.",
+  "tekst": "Haat wordt nooit door haat overwonnen; haat wordt alleen overwonnen door liefde. Dat is een eeuwige wet.",
   "auteur": "Dhammapada",
-  "bron": "Dhammapada, vers 103, vrij vertaald"
+  "bron": "Dhammapada, vers 5, vrij vertaald"
  },
  "quote_gebruikt": [
   "Het verleden is voorbij, de toekomst is er nog niet",
@@ -855,23 +855,24 @@
   "Doe geen kwaad, doe veel goeds",
   "Niets verdwijnt totdat het ons heeft",
   "De geest gaat aan alles vooraf.",
-  "Beter dan duizend keer duizend mensen"
+  "Beter dan duizend keer duizend mensen",
+  "Haat wordt nooit door haat overwonnen;"
  ],
  "vandaag": [
   {
-   "bron": "België",
+   "bron": "Wereld",
    "wanneer": "Vr 1 jan",
-   "wat": "Oudejaarsnacht in België: meerdere arrestaties in Antwerpen en Brussel, terwijl ongeveer 50.000 mensen het vuurwerk aan het Atomium volgden."
+   "wat": "Nieuwe aanvallen op Iran gemeld: volgens NOS vielen de VS en Israël opnieuw doelen aan, met explosies op meerdere plaatsen."
   },
   {
    "bron": "Wereld",
-   "wanneer": "Wo 30 dec",
-   "wat": "De VN-Veiligheidsraad kwam bijeen over de Amerikaanse aanval op Cuba; volgens de New York Times vormden de drones geen gevaar voor de VS."
+   "wanneer": "Vr 1 jan",
+   "wat": "Rusland en Oekraïne beschuldigen elkaar van het schenden van het nieuwjaarsbestand."
   },
   {
    "bron": "Wereld",
-   "wanneer": "Jaarwisseling",
-   "wat": "Rusland en Oekraïne zouden een nieuwjaarsbestand van 48 uur laten ingaan; of het staakt-het-vuren standhoudt, is nog onzeker."
+   "wanneer": "Vr 1 jan",
+   "wat": "Storm Eric in Frankrijk: ongeveer 550.000 huishoudens zitten zonder stroom en bomen blokkeren het spoor."
   }
  ]
 }
